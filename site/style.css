@@ -89,6 +89,7 @@ h1 { text-wrap: balance; }
 .why { border-left: 2px solid var(--line); padding: 2px 0 2px 16px; margin: 30px 0 0; max-width: 64ch; }
 .why p { margin: 8px 0 0; font-size: 15px; line-height: 1.6; color: var(--ink); }
 .why p.mono { margin: 0; font: 500 12px/16px var(--mono); color: var(--meta); }
+.why.finds { margin-top: 28px; }
 .sheet { background: var(--card); border: 1px solid var(--line); border-radius: 8px; margin-top: 32px; }
 .sheet .sh { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 24px; border-bottom: 1px solid var(--div); }
 .sheet .sh .cap { color: var(--sec); }

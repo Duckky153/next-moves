@@ -36,3 +36,13 @@ Seven fresh reviewers read the finished week. Their reports stay private; what t
 - **The decisions file's note reworded, as a new version.** It quoted a private conversation. Only that note changed, locked as stage `amend-4-2026-W48`; no decision, rule or kind changed.
 - **Publishing fixed.** `publish.sh` now copies `review_page.py`, `summaries.py` and `clean_names.py`; its key scan looks for token values, not field names; its private-word scan skips compiled files and reads the word list's own per-file allowances. `summaries.py` reads the week's cost totals from `runs/2026-W48/costs.json`, since the call logs stay private.
 - **One correction to the AI reviewer's notes.** Its note on question 15 says the FAQ answer comes from the project managers page word for word. The answer rewords and reorders two lines from that page; the quoted lines themselves are on it. The reviewer's file is kept as written, with this correction here and under that note.
+
+## After publishing (2026-11-28)
+
+A fresh review of the demo film found page wording to fix. No number changed.
+
+- The rule test line now says where 19 comes from: the held-back moves drafted the same kind both ways.
+- The date above the headline says "asked Nov 25", so it isn't read as a second week date.
+- The list shows what the week found (none of 6,528 search results on sauna.ai; Reddit and YouTube barely cited; the outside site cited for the most questions), computed by `build.py` from the saved answers.
+- "Quoted from" under a draft is now "Sauna lines from": the lines are on Sauna's pages word for word, but the new copy may reword them.
+- The cited-page check line on "How it was checked" is plainer.

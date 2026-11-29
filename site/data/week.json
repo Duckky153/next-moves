@@ -24,6 +24,16 @@
   "wordware": 0
  },
  "near_zero": true,
+ "findings": {
+  "results": 6528,
+  "sauna_results": 0,
+  "links": 1035,
+  "reddit": 0,
+  "youtube": 1,
+  "top": "zapier.com",
+  "top_questions": 20,
+  "questions": 40
+ },
  "split": {
   "review": 10,
   "held": 30

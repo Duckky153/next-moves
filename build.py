@@ -63,6 +63,27 @@ def excerpt(text, named):
     return cut + "…"
 
 
+def findings(wk, rd, n_questions):
+    """What the week shows: search results seen, links cited, and the outside site cited for the most questions."""
+    results = sauna_results = 0
+    for f in sorted((wk / "answers").glob("*.json")):
+        a = j(f)
+        if a.get("status") != "ok":
+            continue
+        rs = (a.get("search") or {}).get("results") or []
+        results += len(rs)
+        sauna_results += sum(1 for r in rs if "sauna.ai" in (r.get("url") or ""))
+    cited = [(k.split("-")[0], c["domain"]) for k, r in rd.items() if r["status"] == "ok" for c in r["cited"]]
+    by_q = {}
+    for q, d in cited:
+        by_q.setdefault(d, set()).add(q)
+    top = max(sorted(by_q), key=lambda d: len(by_q[d])) if by_q else None
+    return {"results": results, "sauna_results": sauna_results, "links": len(cited),
+            "reddit": sum(1 for _, d in cited if d == "reddit.com" or d.endswith(".reddit.com")),
+            "youtube": sum(1 for _, d in cited if d in ("youtube.com", "youtu.be") or d.endswith(".youtube.com")),
+            "top": top, "top_questions": len(by_q[top]) if top else 0, "questions": n_questions}
+
+
 def build(week):
     wk = HERE / "runs" / week
     qw = j(wk / "questions-week.json")
@@ -188,6 +209,7 @@ def build(week):
         "count": {"named": qw["answers_named"], "good": qw["answers_good"], "failed": qw["answers_failed"],
                   "not_named": not_named, "wordware": qw["wordware_named"]},
         "near_zero": near_zero,
+        "findings": findings(wk, rd, len(qw["questions"])),
         "split": {"review": len(sp["A"]), "held": len(sp["B"])},
         "review": {"approved": sum(1 for d in dec.values() if d["decision"] == "approve"),
                    "changes": sum(1 for d in dec.values() if d["decision"] == "changes")},

@@ -75,6 +75,11 @@
       '<p class="lede">' + esc(fmt(ctx, { questions: num(D.questions), Review: Num(D.split.review), review: num(D.split.review), held: num(D.split.held),
         approved: num((D.review || {}).approved || 0), changes: num((D.review || {}).changes || 0) })) +
       (c.failed ? esc(fmt("context_failed", { failed: c.failed })) : "") + "</p>";
+    var F = D.findings;
+    if (F) h += '<div class="why finds"><p class="mono">' + esc(W.findings_title) + "</p><p>" + esc(fmt("findings", {
+      sauna: F.sauna_results === 0 ? "none" : F.sauna_results.toLocaleString("en-US"), results: F.results.toLocaleString("en-US"),
+      links: F.links.toLocaleString("en-US"), reddit: F.reddit === 0 ? "none" : num(F.reddit), youtube: F.youtube === 0 ? "none" : num(F.youtube),
+      top: F.top, top_q: F.top_questions, questions: F.questions })) + "</p></div>";
     h += '<div class="tabs" role="tablist">' + TABS.filter(function (t) { return n[t]; }).map(function (t) {
       return '<button role="tab" data-tab="' + esc(t) + '" aria-selected="' + (state.tab === t) + '">' + esc(W.tabs[t]) + '<span class="n">' + n[t] + "</span></button>";
     }).join("") + "</div>";

@@ -28,7 +28,7 @@
  "foot_reread_none": "No answer mentioned Sauna, so there was nothing to re-read.",
  "foot_rules": "The review wrote {N} new drafting rules.",
  "foot_rules_none": "No changes were requested this week, so no rule was added.",
- "foot_test": "On moves held back from review, {v2} of {n} drafts written with the new rules broke at least one of them, against {v1} of {n} written without them.",
+ "foot_test": "On the {n} held-back moves drafted the same kind both ways, {v2} drafts written with the new rules broke at least one of them, against {v1} written without them.",
  "foot_test_not": "Too few held-back moves broke a new rule without the new rules, so there was nothing to compare this week.",
  "how": "How it was checked",
  "code": "Code",
@@ -44,7 +44,7 @@
  "draft_failed": "The draft failed the checks twice, so there’s no move to show.",
  "target_cited": "This page is cited in {answers} answers that didn’t name Sauna, for {questions} questions.",
  "now": "On the page now",
- "quoted_from": "Quoted from {pages}",
+ "quoted_from": "Sauna lines from {pages}",
  "copy": "Copy the draft",
  "copied": "Copied",
  "changed": "How it changed",
@@ -95,7 +95,7 @@
  "checks_asked": "What was asked",
  "checks_asked_line": "{tools}, each through its own command-line tool with web search on, three times each on {dates}. Times are New York time.",
  "reread_none": "No answer mentioned Sauna, so the second check, a model from another company, had nothing to re-read.",
- "checks_sites": "When picking which page a move should point at, that model set aside {n} company websites the first filter let through.",
+ "checks_sites": "When choosing outside pages for notes, the second model left out {n} company websites that the first filter had let through.",
  "checks_test_pending": "This runs after the waiting moves are decided and drafted again.",
  "rules_exact": "The exact rules the drafter is given",
  "rules_start_shown": [
@@ -116,7 +116,7 @@
   "Call Sauna an assistant, never a chatbot, a workflow builder or an automation tool.",
   "The headline starts with a verb and is at most 43 characters."
  ],
- "kicker": "Claude Code and Codex · {dates}",
+ "kicker": "Claude Code and Codex · asked {dates}",
  "tabs": {
   "Waiting": "Waiting",
   "Approved": "Approved",
@@ -154,5 +154,7 @@
  "rule_from_one": "from question",
  "rule_from_many": "from questions",
  "and_word": "and",
- "foot_rules_ai": "The AI reviewer’s change requests made {N} new drafting rules."
+ "foot_rules_ai": "The AI reviewer’s change requests made {N} new drafting rules.",
+ "findings_title": "What the week shows",
+ "findings": "Sauna’s site came up in {sauna} of the {results} search results the two assistants saw. Of {links} cited links, Reddit had {reddit} and YouTube {youtube}; {top}’s pages were cited for {top_q} of the {questions} questions."
 }
