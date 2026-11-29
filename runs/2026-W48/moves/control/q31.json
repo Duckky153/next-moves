@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/real-estate-agents",
+  "headline": "Add a lead follow-up FAQ to agents page",
+  "detail": "Make this the first question under Good to know: \"Can Sauna follow up with my leads until they reply?\" Answer: \"Yes. Sauna drafts the response to every new inquiry in your voice and keeps the cadence going until they reply. You approve each follow-up before it sends, and you can run it by text on iMessage.\" In later weekly reads of q31, check whether this page shows up among the cited pages and whether any answer names Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Draft the response to every new inquiry in your voice and keep the cadence going until they reply.",
+   "No. Sauna drafts the replies and follow-ups; you decide what sends.",
+   "Yes — text it on iMessage and it does the work and replies in the thread.",
+   "Sauna is an AI assistant for real estate agents that keeps every lead warm while you're showing property."
+  ],
+  "evidence": [
+   "https://lofty.com/blog/is-there-a-real-estate-crm-that-automatically-follows-up-with-leads",
+   "https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up",
+   "https://myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents",
+   "https://ylopo.com/real-estate-ai-for-lead-follow-up"
+  ]
+ },
+ "input_sha": "4d0f1fc2f75f0e2d",
+ "candidates": [
+  "https://sauna.ai/use-cases/real-estate-agents",
+  "https://sauna.ai/use-cases/commercial-real-estate-brokers",
+  "https://sauna.ai/use-cases/real-estate-acquisitions-associates",
+  "https://sauna.ai/use-cases/real-estate-analysts"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Draft the response to every new inquiry in your voice and keep the cadence going until they reply.",
+   "page": "https://sauna.ai/use-cases/real-estate-agents"
+  },
+  {
+   "fact": "No. Sauna drafts the replies and follow-ups; you decide what sends.",
+   "page": "https://sauna.ai/use-cases/real-estate-agents"
+  },
+  {
+   "fact": "Yes — text it on iMessage and it does the work and replies in the thread.",
+   "page": "https://sauna.ai/use-cases/real-estate-agents"
+  },
+  {
+   "fact": "Sauna is an AI assistant for real estate agents that keeps every lead warm while you're showing property.",
+   "page": "https://sauna.ai/use-cases/real-estate-agents"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q31",
+ "round": "control",
+ "rules": "start"
+}

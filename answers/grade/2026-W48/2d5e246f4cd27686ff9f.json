@@ -1,0 +1,12 @@
+{
+ "request_sha": "2d5e246f4cd27686ff9f",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_19": "It includes a request to editors and review links, beyond describing what Sauna does.",
+  "rule_20": "It names three later-read checks: citation, page text, and answers mentioning Sauna."
+ }
+}

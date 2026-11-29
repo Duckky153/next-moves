@@ -1,0 +1,106 @@
+{
+ "question_id": "q29",
+ "question_sha": "fc8224cf41928faf",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:39:01Z",
+ "finished_at": "2026-11-25T22:39:20Z",
+ "duration_ms": 18339,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can turn one blog post into social posts, and it's now a routine workflow.\n\n**Ways to do it**\n- **A general AI chat tool with a prompt.** Paste in the post and ask for a version for one channel, such as LinkedIn. Copy.ai shows this approach and recommends tailoring each post to its channel ([Copy.ai](https://copy.ai/blog/ai-for-social-media)).\n- **A free dedicated generator.** Planable's tool takes a blog post and returns platform-specific posts. You can set emojis, hashtags and style to match your brand ([Planable](https://planable.io/repurpose-blog-post-into-social-media-post/)).\n- **Repurposing tool roundups.** Semrush lists tools that generate many social posts, captions and hashtags from one blog post ([Semrush](https://semrush.com/blog/content-repurposing-tools)). ClickUp has a broader guide to AI repurposing ([ClickUp](https://clickup.com/blog/ai-content-repurposing-guide/)).\n- **Automation.** Make describes a workflow that connects WordPress and ChatGPT. When a post is published, it generates the social copy automatically ([Make](https://www.make.com/en/how-to-guides/turn-blog-into-social-media)). Zapier has a similar guide ([Zapier](https://zapier.com/blog/repurpose-content-for-social-with-ai/)).\n\n**Tips**\n1. Start with evergreen posts, since they stay relevant when you reshare them.\n2. Ask for a different angle for each platform. Examples are a hook-led LinkedIn post, a short thread for X, and a caption for Instagram. Don't paste the same text everywhere.\n3. Give the AI your brand voice guidelines and a sample or two of posts you like.\n4. Ask for several variations per post, such as a stat, a quote, a question and a how-to tip. That gives you weeks of content from one article.\n5. Edit before publishing. Check facts, tone and any claims, because AI drafts can be generic or inaccurate.\n\nSome tool roundups are vendor-written, so check pricing and feature claims yourself. Most tools have free tiers or trials, so you can test a few on one of your own posts and see which output needs the least editing.\n\nSources:\n- [Copy.ai](https://copy.ai/blog/ai-for-social-media)\n- [Planable](https://planable.io/repurpose-blog-post-into-social-media-post/)\n- [Semrush](https://semrush.com/blog/content-repurposing-tools)\n- [ClickUp](https://clickup.com/blog/ai-content-repurposing-guide/)\n- [Make](https://www.make.com/en/how-to-guides/turn-blog-into-social-media)\n- [Zapier](https://zapier.com/blog/repurpose-content-for-social-with-ai/)",
+ "search": {
+  "queries": [
+   "repurpose blog post into social media posts with AI tools"
+  ],
+  "results": [
+   {
+    "url": "https://clickup.com/blog/ai-content-repurposing-guide/",
+    "title": "AI Content Repurposing Guide: Save Time and Boost Reach"
+   },
+   {
+    "url": "https://www.make.com/en/blog/turn-blog-into-social-media",
+    "title": "New: Make AI Agents are here! Build adaptive, intelligent automation - available now on all paid plans 🚀"
+   },
+   {
+    "url": "https://copy.ai/blog/ai-for-social-media",
+    "title": "July 18, 2023"
+   },
+   {
+    "url": "https://www.make.com/how-to-guides/turn-blog-into-social-media",
+    "title": "Make Waves '26 - Step into AI's glass box. Register now - Prague, 19-20 Oct"
+   },
+   {
+    "url": "https://www.make.com/en/use-cases/turn-blog-into-social-media",
+    "title": "turn blog into social media"
+   },
+   {
+    "url": "https://semrush.com/blog/content-repurposing-tools",
+    "title": "ai toolkit icon"
+   },
+   {
+    "url": "https://www.make.com/en/how-to-guides/turn-blog-into-social-media",
+    "title": "turn blog into social media"
+   },
+   {
+    "url": "https://planable.io/?p=958399",
+    "title": "planable.io"
+   },
+   {
+    "url": "https://ZAPIER.COM/blog/repurpose-content-for-social-with-ai/",
+    "title": "repurpose content for social with ai"
+   },
+   {
+    "url": "https://aioseo.com/1gjv",
+    "title": "7 Best AI Content Repurposing Tools for SEO [2025 Edition]"
+   },
+   {
+    "url": "https://zapier.com/blog/repurpose-content-for-social-with-ai.md",
+    "title": "repurpose content for social with ai"
+   },
+   {
+    "url": "https://aivoraai.github.io/blog/best-ai-tool-blog-post-30-days-social-media-content-2026.html",
+    "title": "📱 AI Content Automation · June 2026"
+   },
+   {
+    "url": "https://planable.io/repurpose-blog-post-into-social-media-post/",
+    "title": "repurpose blog post into social media post"
+   },
+   {
+    "url": "https://dev.to/superdots/ai-content-repurposing-tools-how-to-turn-one-blog-post-into-10-assets-13jg",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.socialmediaexaminer.com/repurposing",
+    "title": "• Skip to primary navigation"
+   },
+   {
+    "url": "https://www.taskade.com/convert/featured/blog-to-social-content",
+    "title": "📱 AI Blog Post-to-Social-Content Converter"
+   },
+   {
+    "url": "https://zapier.com/de/blog/repurpose-content-for-social-with-ai/",
+    "title": "repurpose content for social with ai"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1045,
+  "cache_read_input_tokens": 2850,
+  "cache_creation_input_tokens": 2172
+ },
+ "raw_sha256": "5f1a5021f2a972d7",
+ "privacy": "clear"
+}

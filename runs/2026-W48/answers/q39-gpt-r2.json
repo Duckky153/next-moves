@@ -1,0 +1,206 @@
+{
+ "question_id": "q39",
+ "question_sha": "53ff240498697b9f",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:26:26Z",
+ "finished_at": "2026-11-25T22:26:36Z",
+ "duration_ms": 10646,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Recommendation: ChatGPT agent** for a general-purpose option. You can ask it to handle a recurring task, then set it to repeat daily, weekly, or monthly. It can use connected apps for work like research or checking information, and you can manage schedules from ChatGPT’s Scheduled page. Availability and usage limits depend on your plan. [ChatGPT agent scheduling](https://help.openai.com/en/articles/11752874-chatgpt-agent)\n\nIf your tasks are mainly fixed workflows across many business apps, consider **Zapier Agents**: they can run on a schedule, such as every day at 9 a.m. [Zapier agent triggers](https://help.zapier.com/hc/en-us/articles/45394909914381-Set-up-your-agents-trigger)\n\nStart with one low-risk task and review its results before giving it permission to take actions such as sending messages or changing records.",
+ "search": {
+  "queries": [
+   "AI agent recurring tasks schedule official scheduled tasks ChatGPT agent 2026",
+   "AI agent schedule recurring workflows official Zapier Agents schedule",
+   "AI agents recurring tasks schedule official Lindy AI"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude-vs-chatgpt-5-differences-that-could-change-which-ai-you-use",
+    "title": "Claude vs. ChatGPT: 5 key differences that could change which AI you use"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "title": "Scheduled tasks in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/11752874-chatgpt-agent",
+    "title": "ChatGPT agent | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.zapier.com/hc/en-us/articles/45394909914381-Set-up-your-agent-s-trigger",
+    "title": "Set up your agent's trigger – Zapier"
+   },
+   {
+    "url": "https://help.openai.com/am-et/articles/6825453-chatgpt-release-notes",
+    "title": "ChatGPT release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/11752874-chatgpt-agent",
+    "title": "ChatGPT agent | OpenAI Help Center"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Tasks and memory | ChatGPT Learn"
+   },
+   {
+    "url": "https://help.zapier.com/hc/en-us/articles/8496288648461-Schedule-Zap-workflows-to-run-at-specific-intervals",
+    "title": "Schedule Zap workflows to run at specific intervals – Zapier"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations?translationFallback=pt-BR",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001540-creating-and-managing-team-tasks-in-chatgpt",
+    "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations",
+    "title": "Scheduled automations | OpenAI API"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations?site_locale=en",
+    "title": "Scheduled automations | OpenAI API"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CToxp125mhc",
+    "title": "Schedule tasks with ChatGPT - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=GphgJjaKKhw",
+    "title": "Get started with ChatGPT Work - YouTube"
+   },
+   {
+    "url": "https://cdn.openai.com/business-guides-and-resources/a-business-leaders-guide-to-working-with-agents.pdf?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "How models shape an agent’s abilities"
+   },
+   {
+    "url": "https://cdn.openai.com/business-guides-and-resources/identifying-and-scaling-ai-use-cases.pdf",
+    "title": "# 6. Automations"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/How-to-Build-Agents-with-Microsoft-white-paper-Feb-2026.pdf",
+    "title": "Microsoft’s workflow and agent tools"
+   },
+   {
+    "url": "https://workflows.johnsavageai.com/download/computer-use-chatgpt-codex-guide.pdf",
+    "title": "How to enable Computer Use in ChatGPT / Codex"
+   },
+   {
+    "url": "https://aidigitaldesk.com/__l5e/assets-v1/d84ca35b-3fbb-4ca2-8942-282cb7deb664/complete-chatgpt-guide.pdf",
+    "title": "ChatGPT Guide Design"
+   },
+   {
+    "url": "https://docs.siesta.ai/pdf/Siesta_AI_Product_Specification_en.pdf",
+    "title": "# 12. Workflows"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1i1hxz3/tasks_beta_rolling_out_today/",
+    "title": "Tasks beta - rolling out today"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1wujmfu/new_bug_in_scheduled_tasks/",
+    "title": "New bug in Scheduled tasks"
+   },
+   {
+    "url": "https://www.axios.com/2025/01/14/chatgpt-tasks-openai-ai-assistant",
+    "title": "ChatGPT can remind you to do stuff now"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-just-tried-chatgpts-new-scheduled-tasks-feature-and-its-the-closest-thing-yet-to-a-real-ai-assistant",
+    "title": "I just tried ChatGPT's new 'Scheduled Tasks' feature - and it's the closest thing yet to a real AI assistant"
+   },
+   {
+    "url": "https://apnews.com/article/3a4572eb4cf4e95d8a0dfdad6e6ca065",
+    "title": "Meta launches personal AI agent, Muse, emphasizes safety and privacy"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/openai-just-launched-dots-heres-why-most-chatgpt-users-cant-try-them-yet",
+    "title": "OpenAI just launched Dots - here's why most ChatGPT users can't try them yet"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTPro/comments/1u8yd0l/chatgpt_pulse_ending_soon/",
+    "title": "ChatGPT Pulse ending soon"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1i1x09z",
+    "title": "Official ChatGPT Tasks System Prompt"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hermes_Agent",
+    "title": "Hermes Agent"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1l41cz1",
+    "title": "Anyone here using ChatGPT’s scheduled tasks feature? Looking for real-world use cases ⏰🤖"
+   },
+   {
+    "url": "https://www.reddit.com/r/CodexAutomation/comments/1vyfv9t/scheduled_tasks_can_now_trigger_from_gmail_slack/",
+    "title": "Scheduled tasks can now trigger from Gmail, Slack + GitHub events (event-driven automations + shareable tasks)"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1os5cnr",
+    "title": "What happened to Scheduled Tasks?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTPro/comments/1vigrip/can_chatgpt_work_automate_this/",
+    "title": "Can ChatGPT work automate this?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1xv5jxg/if_chatgpt_ever_messages_you_first_check/",
+    "title": "If ChatGPT ever messages you first, check Scheduled. A normal sentence can create a task, it keeps using your allowance even when it posts nothing, and your data export leaves it out"
+   },
+   {
+    "url": "https://www.reddit.com/r/WorkLifeChat/comments/1y5cn32/the_6_best_ai_agents_for_work_in_2026_which_ones/",
+    "title": "The 6 Best AI Agents for Work in 2026: Which Ones Can You Actually Use Daily?"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xrxj92/is_there_an_ai_thatll_actually_do_stuff_for_you/",
+    "title": "Is there an AI that’ll actually do stuff for you, not just chat?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1wkniu9/my_experience_with_scheduled_chatgpt_agents_on/",
+    "title": "My experience with scheduled ChatGPT agents on GitHub"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30229,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 292,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "26465fe33f0c7cd4",
+ "privacy": "clear"
+}

@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/lawyers",
+  "headline": "Rewrite item 01 around contract deadlines",
+  "detail": "In 'What Sauna does for lawyers', item 01 (Read the long document), replace the body with: 'Pull every date and deadline out of a long contract (renewal, notice, termination, payment), cite the clause each one comes from, and turn the obligations into a checklist you can act on. Once you approve, Sauna can add the dates to Google Calendar.' In a later weekly read, check whether any q26 answer cites sauna.ai/use-cases/lawyers.",
+  "current_line": "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on.",
+  "note": null,
+  "sauna_facts": [
+   "Read this contract, list the unusual clauses and every date or obligation, and draft a reply to opposing counsel flagging the three terms I should push back on.",
+   "It cites what it found so you can check it.",
+   "Sauna reads only what you connect, and acts only after you approve.",
+   "Plugs into the tools you already run — and thousands more, or any MCP server. Gmail Google Drive DocuSign Google Calendar"
+  ],
+  "evidence": [
+   "https://clio.com/resources/ai-for-lawyers/ai-contract-management",
+   "https://dotlegal.com/en/product/ai-features/contract-obligations",
+   "https://spellbook.com/learn/contract-data-extraction",
+   "https://help.lawvu.com/en/articles/10455026-workspace-intelligence-standard"
+  ]
+ },
+ "input_sha": "e21756d596f591eb",
+ "candidates": [
+  "https://sauna.ai/use-cases/lawyers",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Read this contract, list the unusual clauses and every date or obligation, and draft a reply to opposing counsel flagging the three terms I should push back on.",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  },
+  {
+   "fact": "It cites what it found so you can check it.",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  },
+  {
+   "fact": "Plugs into the tools you already run — and thousands more, or any MCP server. Gmail Google Drive DocuSign Google Calendar",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q26",
+ "round": 2,
+ "rules": "start+added"
+}

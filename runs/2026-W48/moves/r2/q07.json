@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/docusign",
+  "headline": "Lead DocuSign page with contract chasing",
+  "detail": "In the hero, under \"AI Agent for DocuSign\", replace the first sentence with: \"Sauna chases people who still haven't signed the contracts you sent in DocuSign: it lists who hasn't signed, drafts a polite follow-up to each, and waits for your approval before it sends.\" Leave the matching FAQ answer as it is. In a later weekly read, check whether any q07 answer cites sauna.ai/integrations/docusign.",
+  "current_line": "Sauna handles the document work in DocuSign: it drafts, reads, and chases — turning a request into a finished doc or tracking a signature until it's done.",
+  "note": null,
+  "sauna_facts": [
+   "Track who hasn't signed and draft the chase",
+   "List who hasn't signed in DocuSign and draft a polite follow-up to each.",
+   "waits for your approval before it writes anything"
+  ],
+  "evidence": [
+   "https://pandadoc.com/recipes/automated-document-reminders",
+   "https://zapier.com/templates/details/send-missing-e-signature-notice-to-outstanding-account-contacts-6e80d25dbf1f",
+   "https://goodsign.io/blog/automatic-signing-reminders-get-contracts-signed-faster",
+   "https://docusign.com/blog/quick-tip-reminders-and-expirations"
+  ]
+ },
+ "input_sha": "5b328f10b71d77ad",
+ "candidates": [
+  "https://sauna.ai/integrations/docusign",
+  "https://sauna.ai/integrations/people-data-labs",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Track who hasn't signed and draft the chase",
+   "page": "https://sauna.ai/integrations/docusign"
+  },
+  {
+   "fact": "List who hasn't signed in DocuSign and draft a polite follow-up to each.",
+   "page": "https://sauna.ai/integrations/docusign"
+  },
+  {
+   "fact": "waits for your approval before it writes anything",
+   "page": "https://sauna.ai/integrations/docusign"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q07",
+ "round": 2,
+ "rules": "start+added"
+}

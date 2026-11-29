@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/google-sheets",
+  "headline": "Add a monthly report FAQ to Sheets page",
+  "detail": "Make this the first question in the \"Good to know\" FAQ: \"Can Sauna build the monthly metrics report I make by hand?\" Answer: connect Google Sheets and ask in plain words for a one-page metrics report emailed to the team every Monday. Sauna runs it on a schedule, explains the trend or anomaly in plain English, and waits for your approval before it writes anything. In later weekly reads, check whether q12 answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Run a recurring metrics pack on a schedule",
+   "Build a one-page metrics report from Google Sheets and email it to the team every Monday.",
+   "Spot the trend or the anomaly and explain it in plain English",
+   "waits for your approval before it writes anything"
+  ],
+  "evidence": [
+   "https://dashthis.com/blog/how-to-use-ai-to-write-monthly-client-reports",
+   "https://thebricks.com/resources/how-to-automate-monthly-reports-with-ai",
+   "https://zapier.com/automation/reporting-automation/ai-monthly-reporting"
+  ]
+ },
+ "input_sha": "bd0d10ff479d442c",
+ "candidates": [
+  "https://sauna.ai/integrations/google-sheets",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Run a recurring metrics pack on a schedule",
+   "page": "https://sauna.ai/integrations/google-sheets"
+  },
+  {
+   "fact": "Build a one-page metrics report from Google Sheets and email it to the team every Monday.",
+   "page": "https://sauna.ai/integrations/google-sheets"
+  },
+  {
+   "fact": "Spot the trend or the anomaly and explain it in plain English",
+   "page": "https://sauna.ai/integrations/google-sheets"
+  },
+  {
+   "fact": "waits for your approval before it writes anything",
+   "page": "https://sauna.ai/integrations/google-sheets"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q12",
+ "round": "control",
+ "rules": "start"
+}

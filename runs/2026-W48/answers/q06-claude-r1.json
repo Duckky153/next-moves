@@ -1,0 +1,98 @@
+{
+ "question_id": "q06",
+ "question_sha": "784aac6c53932e4f",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:10:59Z",
+ "finished_at": "2026-11-25T22:11:17Z",
+ "duration_ms": 17776,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, but no AI will get you to inbox zero on its own. The tools can sort, label, archive and draft replies for you. You still have to decide on anything that needs your judgment, so the daily result depends on your settings and a short daily review.\n\n**Tools to consider**\n- **Inbox Zero** is built for this goal. It triages, labels and drafts replies in your existing Gmail or Outlook account. It is open source and can be self-hosted. Its own comparison ranks it first, so that claim comes from the vendor. ([comparison](https://www.getinboxzero.com/blog/post/best-ai-email-assistants))\n- **SaneBox** filters low-priority mail without making you switch email apps.\n- **Superhuman** is a paid email client for people with high volume who want speed.\n- **Shortwave** adds AI search and organization for Gmail users.\n- **Gemini in Gmail** and **Microsoft Copilot** are built in if you already use Google or Microsoft 365.\n- **Fyxer** and **Lindy** handle drafting, meeting follow-ups and multi-step workflows.\n\nThese are covered in roundups from [Missive](https://missiveapp.com/blog/ai-email-assistant), [Jotform](https://www.jotform.com/ai/best-ai-email-assistant/) and [Zapier](https://zapier.com/blog/best-ai-email-assistants/). Most of those roundups are written by vendors, so their rankings aren't independent. Check current pricing before you buy, because it changes often.\n\n**What gets you to zero each day**\n1. Let the AI auto-archive or label newsletters, receipts and notifications.\n2. Have it flag the few messages that need a reply and draft those replies.\n3. Spend 10–15 minutes a day approving or editing drafts and clearing what's left.\n4. Unsubscribe from senders you don't read. This cuts volume more than any tool does.\n\nIf you want to try one first, start with whatever is already in your inbox (Gemini or Copilot). If that isn't enough, try Inbox Zero's free trial.\n\nSources:\n- [16 Best AI Email Assistants in 2026 (Compared), Inbox Zero](https://www.getinboxzero.com/blog/post/best-ai-email-assistants)\n- [The 9 best AI email assistants in 2026, Missive](https://missiveapp.com/blog/ai-email-assistant)\n- [The 9 best AI email assistants of 2026, Jotform](https://www.jotform.com/ai/best-ai-email-assistant/)\n- [Best AI email assistants, Zapier](https://zapier.com/blog/best-ai-email-assistants/)",
+ "search": {
+  "queries": [
+   "best AI email assistant inbox zero automatically"
+  ],
+  "results": [
+   {
+    "url": "https://www.jotform.com/ai/best-ai-email-assistant/",
+    "title": "The 9 best AI email assistants of 2026"
+   },
+   {
+    "url": "https://www.zapier.com/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/es/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/ja/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/de/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/pt-br/blog/best-ai-email-assistant/",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-email-assistants/",
+    "title": "best ai email assistants"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-email-assistant/",
+    "title": "ai email assistant"
+   },
+   {
+    "url": "https://www.shopify.com/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://www.shopify.com/id/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://missiveapp.com/blog/ai-email-assistant",
+    "title": "The 9 best AI email assistants in 2026: from inbox helpers to autonomous agents"
+   },
+   {
+    "url": "https://hiverhq.com/blog/10-gmail-plugins-that-will-change-the-way-you-manage-your-inbox/",
+    "title": "Blog image"
+   },
+   {
+    "url": "https://www.hostinger.com/in/tutorials/?p=134263",
+    "title": "10 best AI email assistant tools for writing, automation, and inbox management"
+   },
+   {
+    "url": "https://390emails.shenshen.mit.edu",
+    "title": "Meet your AI email assistant that actually works"
+   },
+   {
+    "url": "https://www.getinboxzero.com/blog/post/best-ai-email-assistants",
+    "title": "16 Best AI Email Assistants in 2026 (Compared)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1032,
+  "cache_read_input_tokens": 2510,
+  "cache_creation_input_tokens": 2055
+ },
+ "raw_sha256": "2722959d06d8acaf",
+ "privacy": "clear"
+}

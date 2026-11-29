@@ -1,0 +1,106 @@
+{
+ "question_id": "q22",
+ "question_sha": "6ddd08443bc1334e",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:10:34Z",
+ "finished_at": "2026-11-25T22:10:54Z",
+ "duration_ms": 20386,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several tools can turn a long Slack thread into a ticket. The AI reads the thread and drafts the title, description, and sometimes acceptance criteria. You should still review the draft before filing it.\n\n**Built-in options**\n- **Jira:** The Jira Cloud for Slack app has AI quick actions and can create work items from natural-language requests. See [Atlassian's Jira for Slack overview](https://www.atlassian.com/blog/jira/jira-for-slack-app). Atlassian's [AI Work Creation from Slack](https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835) was in beta and limited to Premium and Enterprise plans. Rovo can also draft a Jira item from a thread, as in [this Atlassian community walkthrough](https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Advent-Calendar-Day-11-Dear-Rovo-thanks-for-turning-a-Slack/ba-p/3160094).\n- **Linear:** You can create issues from Slack with the Linear integration, as described in [Jotform's guide](https://www.jotform.com/blog/linear-slack-integration-create-issues-from-slack/).\n\n**Automation tools, if you want a custom setup**\n- **Zapier:** There's a [Slack-to-Linear ticket creator template](https://www.zapier.com/agents/templates/slack-to-linear-ticket-creator-ab5bea).\n- **Taskade:** A [workflow](https://www.taskade.com/automate/jira/slack-thread-issue) pulls the thread, drafts the issue, and files it in Jira.\n- **n8n:** This [workflow](https://n8n.io/workflows/16893) creates the ticket only after you approve the draft.\n\n**Caveats**\n- I only read search-result summaries, so I haven't checked pricing, current availability, or how accurate the drafts are.\n- Some features need paid plans or were in beta when these pages were written.\n- Long threads can lose nuance, so check the draft for the right owner, priority, and scope.\n\nIf you tell me which tracker you use (Jira, Linear, GitHub, or something else), I can narrow this down to one setup.\n\nSources:\n- [Jira for Slack app](https://www.atlassian.com/blog/jira/jira-for-slack-app)\n- [AI Work Creation from Slack (beta)](https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835)\n- [Rovo turning a Slack thread into a work item](https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Advent-Calendar-Day-11-Dear-Rovo-thanks-for-turning-a-Slack/ba-p/3160094)\n- [Linear Slack integration (Jotform)](https://www.jotform.com/blog/linear-slack-integration-create-issues-from-slack/)\n- [Zapier Slack to Linear template](https://www.zapier.com/agents/templates/slack-to-linear-ticket-creator-ab5bea)\n- [Taskade Slack thread to Jira](https://www.taskade.com/automate/jira/slack-thread-issue)\n- [n8n workflow](https://n8n.io/workflows/16893)",
+ "search": {
+  "queries": [
+   "AI turn Slack thread into ticket Jira Linear Slack AI create issue from thread"
+  ],
+  "results": [
+   {
+    "url": "https://www.atlassian.com/blog/jira/jira-for-slack-app",
+    "title": "jira for slack app"
+   },
+   {
+    "url": "https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835",
+    "title": "community.atlassian.com"
+   },
+   {
+    "url": "https://www.taskade.com/automate/jira/slack-thread-issue",
+    "title": "download dots"
+   },
+   {
+    "url": "https://community.atlassian.com/t5/Atlassian-Intelligence-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835",
+    "title": "atlassian.com"
+   },
+   {
+    "url": "https://www.zapier.com/agents/templates/slack-to-linear-ticket-creator-ab5bea",
+    "title": "Slack to Linear Ticket Creator"
+   },
+   {
+    "url": "https://n8n.io/workflows/16893",
+    "title": "n8n.io"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-create-and-manage-it-support-tickets-based-on-communication-channel-messages",
+    "title": "- Support Automation"
+   },
+   {
+    "url": "https://www.producthunt.com/products/ask-ellie/awards",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://zapier.com/automations/customer-service-success/omnichannel-support/email-to-ticket-conversion/create-service-desk-issues-from-threaded-support-messages",
+    "title": "create service desk issues from threaded support messages"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/slack-ai-integration-with-jira",
+    "title": "Slack AI integration with Jira: The definitive 2026 guide"
+   },
+   {
+    "url": "https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Advent-Calendar-Day-11-Dear-Rovo-thanks-for-turning-a-Slack/ba-p/3160094",
+    "title": "community.atlassian.com"
+   },
+   {
+    "url": "https://zapier.com/templates/details/engineering-work-intake-slack-jira",
+    "title": "engineering work intake slack jira"
+   },
+   {
+    "url": "https://www.jotform.com/blog/linear-slack-integration-create-issues-from-slack/",
+    "title": "Linear Slack integration: How to create issues from Slack"
+   },
+   {
+    "url": "https://www.trendhunter.com/trends/skipper-ai",
+    "title": "AI Ticket Assistants"
+   },
+   {
+    "url": "https://builder.aws.com/content/3E7S9SANtf4iodpZ7hKKhIOBStm/less-toil-more-flow-automating-the-path-from-request-to-implementation",
+    "title": "less toil more flow automating the path from request to implementation"
+   },
+   {
+    "url": "https://www.producthunt.com/products/skipper-ai/built-with",
+    "title": "built with"
+   },
+   {
+    "url": "https://zapier.com/fr/apps/jira-software-cloud/integrations/slack/1376926/create-summaries-of-slack-messages-and-add-them-to-jira-as-a-ticket-for-sprints",
+    "title": "Jira Software Cloud + Slack + OpenAI (GPT-4, DALL-E, Whisper)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1285,
+  "cache_read_input_tokens": 2513,
+  "cache_creation_input_tokens": 2489
+ },
+ "raw_sha256": "b245aead43aee731",
+ "privacy": "clear"
+}

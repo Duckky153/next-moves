@@ -1,0 +1,154 @@
+{
+ "question_id": "q24",
+ "question_sha": "5ae3c9265057a415",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:29:14Z",
+ "finished_at": "2026-11-25T22:29:26Z",
+ "duration_ms": 11348,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Some services let you email or forward a PDF to an address and receive an AI summary by email. For example, [MailSummary](https://mailsummary.to/) says it accepts PDF attachments and sends back a summary. Check the service’s file size limits and privacy policy before sending anything sensitive.\n\nA simpler option is to upload the PDF in a chat with [ChatGPT](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt) and ask for a short summary. ChatGPT supports PDF uploads; its current help page lists a 512 MB file size limit and a 2 million token limit for documents.",
+ "search": {
+  "queries": [
+   "site:help.openai.com ChatGPT upload PDF summarize files limits",
+   "site:support.google.com NotebookLM upload PDF sources email notebook",
+   "AI email PDF get summary by email PDF summarizer email service"
+  ],
+  "results": [
+   {
+    "url": "https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt",
+    "title": "Uploading files and audio to ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8555545-code-interpreter",
+    "title": "File Uploads FAQ | OpenAI Help Center"
+   },
+   {
+    "url": "https://support.google.com/gemininotebook/answer/16269187?hl=en",
+    "title": "Frequently asked questions - Gemini Notebook Help"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt",
+    "title": "Using Library to manage files in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://mailsummary.to/",
+    "title": "AI Email Summaries - Forward Any Email, Get a Summary in Seconds | mailsummary.to"
+   },
+   {
+    "url": "https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DDESKTOP&hl=en",
+    "title": "Add or discover new sources for your notebook - Computer - Gemini Notebook Help"
+   },
+   {
+    "url": "https://security.business.xerox.com/wp-content/uploads/2021/09/Xerox-Summarizer-App-Security-Guide.pdf",
+    "title": "Security Guide (Information Assurance Disclosure) Xerox® Summarizer App"
+   },
+   {
+    "url": "https://mail2action.com/",
+    "title": "Mail2Action — Email Summarizer & Thread Visualizer for Gmail & Outlook"
+   },
+   {
+    "url": "https://clickruntime.com/templates/summarise-pdfs-arriving-in-either-inbox",
+    "title": "Summarise PDF attachments arriving in Gmail or Outlook"
+   },
+   {
+    "url": "https://download.support.xerox.com/pub/documentation/APP_GALLERY/userdocs/any-os/en_GB/Xerox_Summarizer_App_QSG_v20250428_en.pdf",
+    "title": "# Xerox® Summarizer App"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "title": "ChatGPT release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://www.postscanmail.com/client-solutions/ai-mail-summary.html",
+    "title": "AI Mail Summaries for Scanned Mail | PostScan Mail"
+   },
+   {
+    "url": "https://support.google.com/gemininotebook/answer/16215270?hl=es",
+    "title": "Añadir o descubrir nuevas fuentes para tu notebook - Ordenador - Ayuda de NotebookLM"
+   },
+   {
+    "url": "https://www.maestrolabs.com/ai-email-summary",
+    "title": "AI email summary for Outlook & Gmail | MailMaestro"
+   },
+   {
+    "url": "https://support.visiblethread.com/hc/en-us/article_attachments/23408289989522",
+    "title": "PowerPoint Presentation"
+   },
+   {
+    "url": "https://download.support.xerox.com/pub/docs/APP_GALLERY/userdocs/any-os/en_GB/Xerox_Summarizer_App_QSG_EN.pdf",
+    "title": "QU ICK  START"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_ilbets/comments/1gd2nnb",
+    "title": "EmailSnap - Empower Your Email Routine with LLM Agents"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dfDl3pY1fwE",
+    "title": "Send meeting recaps with AI Assistant | Adobe Acrobat - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8KH-g86NtFE",
+    "title": "AI meeting summary: send meeting recap with AI Assistant in Acrobat - YouTube"
+   },
+   {
+    "url": "https://www.techradar.com/pro/software-services/nitro-pdf-review",
+    "title": "Nitro PDF (2026) review"
+   },
+   {
+    "url": "https://www.techradar.com/pro/perplexity-launches-an-ai-assistant-for-your-inbox-but-you-wont-believe-how-much-it-costs",
+    "title": "Perplexity launches an AI assistant for your inbox - but you won't believe how much it costs"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-just-launched-a-new-ai-agent-that-runs-your-inbox-heres-what-cc-actually-does",
+    "title": "Google just launched a new AI agent that runs your inbox: Here's what CC actually does"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-reset-my-gmail-inbox-for-the-new-year-with-these-5-handy-ai-prompts",
+    "title": "I reset my Gmail inbox for the new year with these 5 handy Gemini AI prompts"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-gave-muse-access-to-my-personal-data-and-now-i-know-why-personal-agents-are-probably-going-to-change-the-world",
+    "title": "I gave Muse access to my personal data, and now I know why personal agents are probably going to change the world"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/slashy-is-the-ai-email-app-replacing-notion-mail-heres-why",
+    "title": "Slashy is the AI email app replacing Notion Mail - here's why"
+   },
+   {
+    "url": "https://www.reddit.com/r/QualityAssurance/comments/1jggcax",
+    "title": "Automating AI Summarization"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1e42gpu",
+    "title": "I built an email summarizer that summarizes forwarded emails - No installation, download or signup needed! [50% off for the first 10 users]"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Readdle",
+    "title": "Readdle"
+   },
+   {
+    "url": "https://www.reddit.com/r/copilotstudio/comments/1jghip2",
+    "title": "AI Automation of PDF Summaries"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30246,
+  "cached_input_tokens": 9344,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 250,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "ceef93adbc9e742c",
+ "privacy": "clear"
+}

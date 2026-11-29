@@ -1,0 +1,14 @@
+{
+ "request_sha": "b47dd31aa66e314039b7",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_18": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_18": "It proposes a new page without establishing that no existing Sauna page can answer with one added line or FAQ.",
+  "rule_19": "It describes Sauna’s agenda drafting and follow-up without a contrast turn.",
+  "rule_20": "It names two things to look for: answers citing the address and answers naming Sauna."
+ }
+}

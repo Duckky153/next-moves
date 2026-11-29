@@ -1,0 +1,214 @@
+{
+ "question_id": "q24",
+ "question_sha": "5ae3c9265057a415",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:15:49Z",
+ "finished_at": "2026-11-25T22:16:06Z",
+ "duration_ms": 16354,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. One email-based option is [mailsummary.to](https://mailsummary.to/): attach the PDF, email it to `summary@mailsummary.to`, and it says it will reply with a summary. It offers five free summaries, then charges for credits. The service says it handles PDFs up to about 80 pages comfortably; results may vary for longer documents.\n\nYou can also upload a PDF directly to [ChatGPT](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt) and ask for a short summary. ChatGPT supports PDF uploads, subject to plan and file limits, but that happens in a chat rather than by emailing the file.\n\nFor either option, avoid sending sensitive documents unless you’re comfortable with that service’s data handling. You can ask for a specific format, such as “Summarize this in five bullets and list any deadlines.”",
+ "search": {
+  "queries": [
+   "AI email a PDF get summary email PDF assistant",
+   "send PDF by email AI summarize document email service",
+   "official ChatGPT upload PDF summarize file limits"
+  ],
+  "results": [
+   {
+    "url": "https://mailsummary.to/",
+    "title": "AI Email Summaries - Forward Any Email, Get a Summary in Seconds | mailsummary.to"
+   },
+   {
+    "url": "https://clickruntime.com/templates/summarise-pdfs-arriving-in-either-inbox",
+    "title": "Summarise PDF attachments arriving in Gmail or Outlook"
+   },
+   {
+    "url": "https://openai.com/academy/working-with-files/",
+    "title": "Working with files in ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://pdfen.com/blog/convert-email-to-pdf-with-ai",
+    "title": "Can ChatGPT, Claude or Gemini Convert Email to PDF? What AI Can (and Can't) Do | PDFengine"
+   },
+   {
+    "url": "https://papeer.ai/",
+    "title": "Papeer – Your Personal Letter Butler | AI-Powered Document Management"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8555545-code-interpreter",
+    "title": "File Uploads FAQ | OpenAI Help Center"
+   },
+   {
+    "url": "https://tryupsum.com/",
+    "title": "UpSum | Summarize any text in seconds | Try for free"
+   },
+   {
+    "url": "https://www.broadgun.com/pdfmachine/help/en/ai-email-extraction.html",
+    "title": "pdfMachine Help - AI extraction of email attributes"
+   },
+   {
+    "url": "https://mail.aionda.com/docs/handbook/en/ai-features.html",
+    "title": "AI assistance throughout the workspace | Aionda Mail handbook"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt",
+    "title": "Using Library to manage files in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.automatic-email-manager.com/support/solutions/articles/67000755810",
+    "title": "Action: Preprocess attachments with AI : Help"
+   },
+   {
+    "url": "https://www.bardeen.ai/playbooks/summarize-text-in-a-pdf-file-attached-to-an-email-in-gmail-and-save-to-a-google-doc",
+    "title": "Summarize text in a PDF file attached to an email in Gmail and save to a Google Doc | Bardeen AI"
+   },
+   {
+    "url": "https://support.visiblethread.com/hc/en-us/article_attachments/23408289989522",
+    "title": "PowerPoint Presentation"
+   },
+   {
+    "url": "https://cdn01.foxitsoftware.com/pub/foxit/manual/ai/Foxit_AI_Assistant_User_Manual.pdf",
+    "title": "Foxit AI Assistant User Manual"
+   },
+   {
+    "url": "https://cdn01.foxitsoftware.com/pub/foxit/manual/reader/en_us/foxit-pdf-reader-user-manual-2025.2.pdf",
+    "title": "Foxit PDF Reader User Manual 2025.2"
+   },
+   {
+    "url": "https://apphelp.readdle.com/index.php?from=2&id=1867&pg=file",
+    "title": "Submitting and uploading"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8KH-g86NtFE",
+    "title": "AI meeting summary: send meeting recap with AI Assistant in Acrobat - YouTube"
+   },
+   {
+    "url": "https://help.uis.cam.ac.uk/system/files/using_copilot_for_business_users_-_learner_-_january_2026_-_ltf23.pdf",
+    "title": "Common use cases:"
+   },
+   {
+    "url": "https://www.assistmyteam.com/downloads/manuals/GmailToPdfManual.pdf",
+    "title": "Help Manual: Email to PDF for Outlook"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dfDl3pY1fwE",
+    "title": "Send meeting recaps with AI Assistant | Adobe Acrobat - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_ilbets/comments/1gd2nnb",
+    "title": "EmailSnap - Empower Your Email Routine with LLM Agents"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1y1aowc/unable_to_upload_pdfs_to_chat_gpt_since_morning/",
+    "title": "Unable to upload PDFs to chat gpt since morning"
+   },
+   {
+    "url": "https://www.reddit.com/r/DocHub/comments/1xzjfyc/i_made_a_doc_with_the_ai_contract_generator_in/",
+    "title": "I made a doc with the ai contract generator in the gmail add-on but not sure it reads attachments. Anyone here tried it? How did it go?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1x53iun/pdfer_a_chrome_extension_that_turns_thousands_of/",
+    "title": "PDFer - a Chrome extension that turns thousands of Gmail messages into organized PDFs, all in your browser"
+   },
+   {
+    "url": "https://www.reddit.com/r/QualityAssurance/comments/1jggcax",
+    "title": "Automating AI Summarization"
+   },
+   {
+    "url": "https://www.reddit.com/r/paralegal/comments/z1dnow",
+    "title": "Software to export Gmail and attachments for discovery?"
+   },
+   {
+    "url": "https://www.reddit.com/r/B2BSaaS/comments/1x5aaqn/beta_testers_needed_converts_nonstandardized/",
+    "title": "Beta testers needed! Converts non-standardized email archives (.eml, .msg, ZIP) into long-term, audit-ready PDF/A compliance documents for legal, accounting, and HR teams."
+   },
+   {
+    "url": "https://www.reddit.com/r/copilotstudio/comments/1jghip2",
+    "title": "AI Automation of PDF Summaries"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotPro/comments/1jp63m1",
+    "title": "Batch Emails to PDF to Upload to Copilot"
+   },
+   {
+    "url": "https://www.techradar.com/pro/software-services/nitro-pdf-review",
+    "title": "Nitro PDF (2026) review"
+   },
+   {
+    "url": "https://www.techradar.com/pro/lumo-ai-review",
+    "title": "Lumo AI review"
+   },
+   {
+    "url": "https://www.reddit.com/r/betatests/comments/1x4pnhx/convert_emails_eml_msg_zip_to_pdfa_mass_mail/",
+    "title": "Convert emails, .eml, .msg, ZIP to PDF/A - mass mail convert"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.reddit.com/r/alphaandbetausers/comments/1x4g6xk/convert_emails_eml_msg_zip_to_pdfa_mass_mail/",
+    "title": "Convert emails, .eml, .msg, ZIP to PDF/A - mass mail convert"
+   },
+   {
+    "url": "https://www.reddit.com/r/betatests/comments/1x4g73k/convert_emails_eml_msg_zip_to_pdfa_mass_mail/",
+    "title": "Convert emails, .eml, .msg, ZIP to PDF/A - mass mail convert"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-had-10-000-unread-emails-here-is-the-exact-gemini-3-5-flash-prompt-i-used-to-clear-them-in-5-minutes",
+    "title": "I had 10,000 unread emails - here is the exact Gemini 3.5 Flash prompt I used to clear them in 5 minutes"
+   },
+   {
+    "url": "https://time.com/7094842/adobe-acrobat-ai-assistant/",
+    "title": "Smarter PDFs"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mailbird",
+    "title": "Mailbird"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Readdle",
+    "title": "Readdle"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Adobe_Acrobat",
+    "title": "Adobe Acrobat"
+   },
+   {
+    "url": "https://mailsummary.to/",
+    "title": "AI Email Summaries - Forward Any Email, Get a Summary in Seconds | mailsummary.to"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8555545-code-interpreter",
+    "title": "Uploading files and audio to ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://openai.com/academy/working-with-files/",
+    "title": "Working with files in ChatGPT | OpenAI"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57058,
+  "cached_input_tokens": 39168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 409,
+  "reasoning_output_tokens": 59
+ },
+ "raw_sha256": "d4d70ccb1fd888fc",
+ "privacy": "clear"
+}

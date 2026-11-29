@@ -1,0 +1,114 @@
+{
+ "question_id": "q26",
+ "question_sha": "66dd01df6eb69a78",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:05:56Z",
+ "finished_at": "2026-11-25T22:06:19Z",
+ "duration_ms": 23014,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "# Using AI to pull key deadlines out of long contracts\n\nSeveral categories of tool can do this. The search results were mostly vendor material, so treat the accuracy claims with caution.\n\n## Options\n\n1. **Contract-specific AI platforms.** These extract parties, effective, renewal and termination dates, payment terms and obligations. Some also summarize and flag risky clauses.\n   - [Spellbook](https://spellbook.com/learn/contract-data-extraction) offers contract data extraction. It says it sends alerts for renewals, SLA deadlines and deliverable dates. It also argues that generic AI models miss legal context in commercial agreements ([Spellbook](https://spellbook.com/learn/contract-intelligence-software)).\n   - [Thomson Reuters](https://legal.thomsonreuters.com/en/legal/topics/document-analysis-contract-review) and [Ironclad](https://ironcladapp.com/journal/legal-ai/harnessing-ai-for-contract-analysis) offer contract analysis. Ironclad describes the underlying technique as entity extraction.\n   - [Clio's guide](https://www.clio.com/resources/ai-for-lawyers/ai-contract-management/) covers AI contract management for law firms, including key-term extraction and calendar reminders built from the extracted dates.\n\n2. **Calendaring tools.** [LawToolBox](https://www.lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html) reads emails and attachments, including contracts and court orders. It then puts the extracted deadlines on matter calendars. It works with Microsoft 365 Copilot.\n\n3. **General AI assistants.** You can upload a contract and prompt for a deadline table. This is flexible and cheap. It is likely less reliable than a purpose-built tool, and you need to check confidentiality and data-retention terms first.\n\n## Practical workflow\n\n- **Ask for a structured output.** For example: \"List every date, deadline, notice period, renewal or termination trigger, and cure period. For each, give the clause number, exact quoted text, who must act, and the trigger event.\"\n- **Capture relative deadlines.** Examples are \"30 days after delivery\" and \"90 days before renewal.\" These are the easiest to get wrong. Have the tool show the trigger and how it computed the date.\n- **Check cross-references.** Look at amendments, schedules, definitions (such as \"Business Day\") and notice provisions. Deadlines are often buried there.\n- **Verify against the source.** One 2026 blog claims 85–95% accuracy ([source](https://aivoraai.github.io/blog/best-ai-tool-extracting-data-summarizing-legal-contracts-2026.html)), but it is unverified and marketing-style. Clio notes that checking the output is the lawyer's professional responsibility under ABA Model Rule 1.1.\n- **Protect client data.** Confirm the vendor's confidentiality, no-training and retention terms before uploading client contracts.\n\n## Recommendation\n\nPilot one or two contract-specific tools on a few contracts where you already know the deadlines. Compare what each tool catches and misses. Then put the verified dates into your firm's calendar system.\n\nSources:\n- [Spellbook – contract data extraction](https://spellbook.com/learn/contract-data-extraction)\n- [Spellbook – contract intelligence](https://spellbook.com/learn/contract-intelligence-software)\n- [Clio – AI contract management guide](https://www.clio.com/resources/ai-for-lawyers/ai-contract-management/)\n- [Thomson Reuters – contract review](https://legal.thomsonreuters.com/en/legal/topics/document-analysis-contract-review)\n- [Ironclad – AI contract analysis](https://ironcladapp.com/journal/legal-ai/harnessing-ai-for-contract-analysis)\n- [LawNext – LawToolBox and Copilot](https://www.lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html)\n- [Legal Tech AI blog, June 2026](https://aivoraai.github.io/blog/best-ai-tool-extracting-data-summarizing-legal-contracts-2026.html)",
+ "search": {
+  "queries": [
+   "AI tools extract key dates deadlines obligations from contracts for lawyers"
+  ],
+  "results": [
+   {
+    "url": "https://law.washu.edu/news/legal-contract-ai-software-in-academia-law-a-review/",
+    "title": "legal contract ai software in academia law a review"
+   },
+   {
+    "url": "https://signeasy.com/blog/business/ai-contract-data-extraction",
+    "title": "AI Contract Data Extraction: A Complete Guide"
+   },
+   {
+    "url": "https://www.clio.com/resources/ai-for-lawyers/ai-contract-management/",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://lawyerist.com/news/your-contracts-are-a-mess-let-the-ai-deal-with-it/",
+    "title": "your contracts are a mess let the ai deal with it"
+   },
+   {
+    "url": "https://www.clio.com/en-gb/resources/ai-for-lawyers/ai-contract-management/",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://www.clio.com/?p=56019",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://www.clio.com/uk/resources/ai-for-lawyers/ai-contract-management/",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://spellbook.com/learn/contract-intelligence-software",
+    "title": "Get Claude for Law"
+   },
+   {
+    "url": "https://legal.thomsonreuters.com/en/legal/topics/document-analysis-contract-review",
+    "title": "Trusted AI built on 175 years of Thomson Reuters knowledge. Meet The CoCo"
+   },
+   {
+    "url": "https://www.adobe.com/acrobat/business/resources/ai-contract-review.html",
+    "title": "ai contract review"
+   },
+   {
+    "url": "https://spellbook.com/learn/contract-data-extraction",
+    "title": "Demo Spellbook, get an Oura Ring 5*"
+   },
+   {
+    "url": "https://juro.com/learn/ai-contract-reader",
+    "title": "AI contract readers: what you need to know"
+   },
+   {
+    "url": "https://ironcladapp.com/journal/legal-ai/harnessing-ai-for-contract-analysis",
+    "title": "ironclad logo"
+   },
+   {
+    "url": "https://lawvu.com/news/speed-up-contract-turnaround-time-and-accelerate-business-outcomes-with-ai/",
+    "title": "LawVu logo"
+   },
+   {
+    "url": "https://sourceforge.net/software/product/Contract-Wrangler",
+    "title": "Conga Contract Intelligence"
+   },
+   {
+    "url": "https://aivoraai.github.io/blog/best-ai-tool-extracting-data-summarizing-legal-contracts-2026.html",
+    "title": "⚖️ Legal Tech AI · June 2026"
+   },
+   {
+    "url": "https://parseur.com/blog/idp-for-legal-ops",
+    "title": "IDP for Legal Ops - Contract and Court Filing Data Extraction Tools Compared"
+   },
+   {
+    "url": "https://www.lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html",
+    "title": "with launch of new ai features lawtoolbox is first legal app approved for use with copilot for microsoft 365"
+   },
+   {
+    "url": "https://www.2hatslogic.com/blog/contract-data-extraction-ai-automation/",
+    "title": "Contract Data Extraction How AI Automates Legal Document Processing"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1732,
+  "cache_read_input_tokens": 2519,
+  "cache_creation_input_tokens": 2610
+ },
+ "raw_sha256": "ae49e5852c7877d0",
+ "privacy": "clear"
+}

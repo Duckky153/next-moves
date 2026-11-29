@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/slack-catch-up-after-vacation",
+  "headline": "Publish a Slack catch-up page for returners",
+  "detail": "Title the page \"Catch up on Slack after vacation with Sauna\". Answer the question in the first paragraph: invite Sauna to your channels, then @mention it with a range like \"catch me up since Friday\". Show the #launch digest example and list what it pulls: decisions, open issues, what's waiting on you. Link /for-slack and /learn/slack for setup. In later weekly reads of q21, check whether any answer cites this address or names Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Coming back from a week off or a long weekend, ask for a summary by channel. Sauna pulls out decisions, open issues, and what's specifically waiting on you.",
+   "Catch up on a channel in one message",
+   "Works for any time range",
+   "Sauna only reads channels you explicitly invite it to, and only acts on what you explicitly ask."
+  ],
+  "evidence": [
+   "https://slack.com/help/articles/226410907-View-all-your-unread-messages",
+   "https://api.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+   "https://slack.com/help/articles/27918234552979-Tips-for-working-with-AI-in-Slack"
+  ]
+ },
+ "input_sha": "b7ef1256a6be83a3",
+ "candidates": [
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/integrations/slack",
+  "https://sauna.ai/learn/slack",
+  "https://sauna.ai/learn/slack/different"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Coming back from a week off or a long weekend, ask for a summary by channel. Sauna pulls out decisions, open issues, and what's specifically waiting on you.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Catch up on a channel in one message",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Works for any time range",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Sauna only reads channels you explicitly invite it to, and only acts on what you explicitly ask.",
+   "page": "https://sauna.ai/for-slack"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q21",
+ "round": "control",
+ "rules": "start"
+}

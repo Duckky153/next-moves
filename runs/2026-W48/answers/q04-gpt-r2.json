@@ -1,0 +1,271 @@
+{
+ "question_id": "q04",
+ "question_sha": "d633f525e6defc84",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:21:58Z",
+ "finished_at": "2026-11-25T22:22:17Z",
+ "duration_ms": 19286,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you use **Gmail**, try its built-in **Priority Inbox** first: it puts messages Gmail marks important at the top, while tabs like Promotions and Updates help move routine mail out of your main view. It’s the simplest place to start, with no extra app to set up. [Gmail’s inbox options](https://support.google.com/mail/answer/18522?hl=en-3)\n\nFor more customizable AI triage, **Shortwave** can label incoming mail based on instructions like “flag messages that need my reply” or “archive promotional blasts.” It can also group mail into focused inbox views and suggest a cleanup for you to review. Shortwave works with Gmail, and its AI processes your email, so check its [privacy details](https://www.shortwave.com/docs/guides/security/) before connecting a sensitive account. [Shortwave’s AI filters and inbox setup](https://www.shortwave.com/docs/guides/customize-your-shortwave-settings/) · [AI assistant](https://www.shortwave.com/docs/guides/ai-assistant/)\n\nIf you use **Outlook**, the built-in **Focused Inbox** sorts messages into Focused and Other. [Microsoft’s setup guide](https://support.microsoft.com/en-us/outlook/mail/focused-inbox-for-outlook?channel=null)\n\nMy quick pick: start with your email provider’s built-in sorting; try Shortwave if you want to define your own “needs me” rules. Whichever you use, check the flagged and archived mail for a few days before trusting its sorting completely.",
+ "search": {
+  "queries": [
+   "AI email assistant sort inbox prioritize important email official Gmail Gemini inbox features",
+   "Microsoft Outlook Copilot prioritize inbox email official focused inbox AI",
+   "AI email assistant inbox triage official Shortwave AI labels prioritize email",
+   "AI email assistant inbox sort prioritize official SaneBox features",
+   "site:support.google.com/mail Gmail automatically sort inbox categories important messages official",
+   "site:shortwave.com/docs inbox AI search prioritize email labels official Shortwave",
+   "site:sanebox.com features SaneBlackHole SaneLater AI email sorting official",
+   "site:shortwave.com pricing Gmail email client official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-reveals-how-a-hidden-software-defect-spiraled-into-a-global-outlook-outage",
+    "title": "Microsoft explains the Outlook outage that hit millions"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/prioritize-my-inbox?WT.mc_id=M365-MVP-9501",
+    "title": "Prioritize my inbox | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/copilot-outlook/prioritize-my-inbox?WT.mc_id=M365-MVP-9501",
+    "title": "Prioritize my inbox | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/triage-email-with-microsoft-365-copilot-in-outlook",
+    "title": "Triage email with Microsoft Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/mail/focused-inbox-for-outlook?channel=null",
+    "title": "Focused Inbox for Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/mail/focused-inbox-for-outlook?referral=LP",
+    "title": "Focused Inbox for Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/Outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "title": "Copilot in Outlook: New agentic experiences for email and calendar | Microsoft Community Hub"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/guides/ai-assistant/",
+    "title": "The Shortwave AI Assistant"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-au/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/chat-with-copilot-in-outlook",
+    "title": "Chat with Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accessibility/copilot/copilot-with-classic-outlook-tutorial-for-screen-reader-users",
+    "title": "Microsoft Copilot in Classic Outlook for Microsoft 365 - A tutorial for screen reader users | Microsoft Support"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/QRG-Summarise-emails.pdf",
+    "title": "Copilot, Starting your Day"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i6D6d-keRPM",
+    "title": "How to Find Important Emails in Outlook | Microsoft 365 - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dLHLNb9ZNFg",
+    "title": "How-to guide for Copilot in Outlook - YouTube"
+   },
+   {
+    "url": "https://d1faw2u3edxi8l.cloudfront.net/pdfs/Email%20Overload%20White%20Paper.pdf",
+    "title": "How SaneBox determines importance"
+   },
+   {
+    "url": "https://info.microsoft.com/rs/157-GQE-382/images/EN-WBNR-eBook-SREVM44455.pdf?version=0",
+    "title": "Microsoft Cloud  Partner Program"
+   },
+   {
+    "url": "https://www.microsoft.com/content/dam/microsoft/msc/documents/presentations/nonprofits/pdfs/Microsoft-365-Copilot-Playbook-for-Nonprofits.pdf",
+    "title": "NFP Copilot playbook"
+   },
+   {
+    "url": "https://static1.squarespace.com/static/6756033aceb0e07548abdd80/t/68ffa6d38d921b14f56f1e38/1761584851953/AI%2BTool%2BWorkbook%2B%282%29.pdf",
+    "title": "AI Tool Workbook"
+   },
+   {
+    "url": "https://d1faw2u3edxi8l.cloudfront.net/pdfs/100_Email_Tricks_Sanebox.pdf",
+    "title": "100 email tricks"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rtokji/outlook_automation_for_sales/",
+    "title": "Outlook Automation for Sales"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1vv8xde/copilot_outlook_can_it_really_manage_your_inbox/",
+    "title": "Copilot + Outlook: can it really manage your inbox without opening emails?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1ontolv",
+    "title": "How good is copilot at managing Outlook inbox?"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotPro/comments/1o8zw0z/copilot_in_outlook_inconsistent_underwhelming/",
+    "title": "CoPilot in Outlook - inconsistent, underwhelming"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xnl7vt/copilot_prioritize_my_inbox_fades_away_by_march/",
+    "title": "Copilot Prioritize My Inbox Fades Away by March 2027"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1vel5fv/is_there_a_secureaccurate_way_to_accurately/",
+    "title": "Is there a secure/accurate way to accurately triage Outlook inbox and track follow-ups?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1njdcuq",
+    "title": "Outlook Copilot: Prioritize My Inbox - Awesome!"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xz25zu/microsoft_ignite_day_1_my_excitement_about_today/",
+    "title": "Microsoft Ignite Day 1: My excitement about TODAY FEED"
+   },
+   {
+    "url": "https://www.reddit.com/r/businessemail/comments/1v3r9hg/best_email_client_for_ai_email_organization/",
+    "title": "Best email client for AI email organization?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1uxwjrk/copilot_chat_upgraded_outlook_notebooks_and/",
+    "title": "Copilot Chat Upgraded: Outlook, Notebooks and access to M365 data"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1uirixp/copilot_limitation/",
+    "title": "Copilot Limitation!"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-office/once-called-an-email-revolution-by-microsoft-this-outlook-feature-will-be-retired-next-week",
+    "title": "Microsoft pulls the plug on Outlook's AI inbox assistant"
+   },
+   {
+    "url": "https://www.axios.com/2026/01/08/google-ai-gmail-proofreader",
+    "title": "Google is adding an \"AI Inbox\" to Gmail"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-closed-my-inbox-and-waited-to-see-how-the-afternoon-went-i-gave-chatgpt-permission-to-watch-my-inbox-then-stopped-checking-my-email",
+    "title": "'I closed my inbox and waited to see how the afternoon went' - I gave ChatGPT permission to watch my inbox, then stopped checking my email"
+   },
+   {
+    "url": "https://www.reddit.com/r/MyAIAssistant/comments/1w76wzy/my_ai_sorted_the_email_pile_it_buried_the_one/",
+    "title": "My AI sorted the email pile. It buried the one message that needed a same-day reply."
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/gmail/gmail-ai-inbox-beta-for-ai-ultra-subscribers",
+    "title": "Gmail's new AI Inbox is here, but it'll cost you $250 a month"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SaneBox",
+    "title": "SaneBox"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Outlook",
+    "title": "Microsoft Outlook"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Outlook_%28mobile_app%29",
+    "title": "Microsoft Outlook (mobile app)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gmail",
+    "title": "Gmail"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/guides/customize-your-shortwave-settings/",
+    "title": "Customize your Shortwave"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/18522?hl=en-3",
+    "title": "Change your Gmail inbox layout - Computer - Gmail Help"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/guides/ai-assistant/",
+    "title": "The Shortwave AI Assistant"
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/9282729?hl=en",
+    "title": "Choose your inbox type - Google Workspace Learning Center"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/3094499?hl=en-VU",
+    "title": "Organise your emails into categories - Computer - Gmail Help"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/guides/method/",
+    "title": "The Shortwave Method"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/guides/security/",
+    "title": "Security & Privacy"
+   },
+   {
+    "url": "https://www.sanebox.com/help/138-beyond-sanelater-more-sane-folder-choices",
+    "title": "SaneBox | What is a feature?"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/migrations/migrating-from-gmail/",
+    "title": "Migrating from Gmail"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/references/shortcuts/",
+    "title": "Keyboard shortcuts & commands"
+   },
+   {
+    "url": "https://www.shortwave.com/changelog/",
+    "title": "Shortwave | Changelog"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/references/search/",
+    "title": "Search"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57730,
+  "cached_input_tokens": 39296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 582,
+  "reasoning_output_tokens": 20
+ },
+ "raw_sha256": "8dabbbd240265d3e",
+ "privacy": "clear"
+}

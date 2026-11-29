@@ -1,0 +1,98 @@
+{
+ "question_id": "q02",
+ "question_sha": "c2b83eb2acdeb103",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:50:32Z",
+ "finished_at": "2026-11-25T22:50:50Z",
+ "duration_ms": 17659,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, AI can help. How much it can do depends on your calendar.\n\n**What's available**\n- **Microsoft Outlook with Copilot:** You write plain-language \"calendar instructions,\" and Copilot applies them to new invites. Examples are accepting meetings from certain people or subjects when you're free, and declining low-priority ones by keyword or time window. See [Calendar Instructions in Outlook and Copilot](https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot). One caveat from that page is that the built-in auto-decline setting may act before Copilot evaluates your other instructions. [This overview of Copilot's RSVP feature](https://m365admin.handsontek.net/microsoft-365-copilot-proactively-rsvp-meetings-remove-canceled-meetings-outlook/) covers the same ground.\n- **Classic rules:** Outlook's older auto-accept/decline settings and rules work without AI. A Microsoft Q&A thread says they aren't supported in the new shared calendar experience. That answer is partly AI-generated, so verify it. See [Windows Report's guide](https://windowsreport.com/automatically-accept-meeting-invite/).\n- **Google Calendar or other setups:** You'd have to build your own agent. [Paradime's guide](https://www.paradime.io/guides/auto-decline-meetings-openclaw-paradime) describes one that checks pending invites every two hours. It scores them on attendees, subject, and description. It declines only if at least two decline reasons apply, which cuts down on mistaken declines.\n\n**Risks**\n- The AI will sometimes decline something important. [Workclaw's article](https://www.workclaw.com/blog/silent-calendar-policy-use-ai-to-auto-decline-invites) recommends giving the AI only metadata (organizer, attendees, duration, title). It also recommends audit logs and a way for people to opt out.\n- Auto-declining without telling anyone can annoy colleagues. A short note or a stated policy helps.\n\n**How to start**\n1. Write down your rules, such as \"always accept my manager and direct reports,\" \"decline anything with no agenda,\" or \"protect Tuesday and Thursday mornings.\"\n2. Start with suggestions or a daily digest of what the AI would decline. Switch to automatic action only after a few weeks of it getting things right.\n3. Auto-accept only for a short list of high-trust senders, and keep a folder or label for everything the AI declines so you can review it.\n\nIf you tell me which calendar you use, I can help you write the rules.\n\nSources:\n- [Calendar Instructions in Outlook and Copilot](https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot)\n- [Microsoft 365 Copilot: Proactively RSVP to meetings](https://m365admin.handsontek.net/microsoft-365-copilot-proactively-rsvp-meetings-remove-canceled-meetings-outlook/)\n- [Windows Report: Automatically Accept or Decline Meetings in Outlook](https://windowsreport.com/automatically-accept-meeting-invite/)\n- [Paradime: Auto-Decline Low-Priority Meetings](https://www.paradime.io/guides/auto-decline-meetings-openclaw-paradime)\n- [Workclaw: Silent Calendar Policy](https://www.workclaw.com/blog/silent-calendar-policy-use-ai-to-auto-decline-invites)",
+ "search": {
+  "queries": [
+   "AI assistant to decide which meeting invites to accept, auto decline meetings"
+  ],
+  "results": [
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot",
+    "title": "Calendar Instructions in Outlook and Copilot"
+   },
+   {
+    "url": "https://support.microsoft.com/outlook/calendar-instructions-in-outlook-and-copilot",
+    "title": "Calendar Instructions in Outlook and Copilot"
+   },
+   {
+    "url": "https://support.microsoft.com/en-US/Outlook/calendar-instructions-in-outlook-and-copilot",
+    "title": "Calendar Instructions in Outlook and Copilot"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/office/calendar-instructions-in-outlook-and-copilot-04f58b60-109a-4795-9774-e373bdd56d3f",
+    "title": "Applies To"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/answers/a/12772065",
+    "title": "learn.microsoft.com"
+   },
+   {
+    "url": "https://intercom.help/magicalhq/en/articles/7900374-al-notetaker-is-added-to-an-event-despite-my-decline",
+    "title": "7900374 al notetaker is added to an event despite my decline"
+   },
+   {
+    "url": "https://www.extendoffice.com/documents/outlook/5377-outlook-auto-accept-meeting-from-specific-person.html",
+    "title": "How to automatically accept meeting request from specific person in Outlook?"
+   },
+   {
+    "url": "https://windowsreport.com/automatically-accept-meeting-invite/",
+    "title": "How to Automatically Accept or Decline Meetings in Outlook?"
+   },
+   {
+    "url": "https://m365admin.handsontek.net/microsoft-365-copilot-proactively-rsvp-meetings-remove-canceled-meetings-outlook/",
+    "title": "Microsoft 365 Copilot: Proactively RSVP to meetings and remove canceled meetings in Outlook"
+   },
+   {
+    "url": "https://www.workclaw.com/blog/silent-calendar-policy-use-ai-to-auto-decline-invites",
+    "title": "Back to blog"
+   },
+   {
+    "url": "https://windowsreport.com/?p=1255051",
+    "title": "How to Automatically Accept or Decline Meetings in Outlook?"
+   },
+   {
+    "url": "https://www.infonaligy.com/blog/microsoft-copilot-calendar-agent-outlook-smb-guide",
+    "title": "microsoft copilot calendar agent outlook smb guide"
+   },
+   {
+    "url": "https://www.paradime.io/guides/auto-decline-meetings-openclaw-paradime",
+    "title": "How to Auto-Decline Low-Priority Meetings with OpenClaw in Paradime"
+   },
+   {
+    "url": "https://365community.online/?p=112654",
+    "title": "Your Calendar Just Got a Brain"
+   },
+   {
+    "url": "https://spaces.collab365.com/posts/microsoft-lets-copilot-accept-or-decline-outlook-m-FY9nWy",
+    "title": "Microsoft lets Copilot accept or decline Outlook meetings"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1275,
+  "cache_read_input_tokens": 2846,
+  "cache_creation_input_tokens": 2231
+ },
+ "raw_sha256": "ee74b00a86df6c4b",
+ "privacy": "clear"
+}

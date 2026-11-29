@@ -1,0 +1,211 @@
+{
+ "question_id": "q38",
+ "question_sha": "1193d9f880f332cc",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:18:22Z",
+ "finished_at": "2026-11-25T22:18:36Z",
+ "duration_ms": 14164,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want one simple place to start, try **ChatGPT**. You can ask it in everyday language to draft an email, summarize a long document, brainstorm ideas, or help plan your day. For example: *“Turn these notes into a short, friendly email.”* You can also attach a file and ask questions about it. [ChatGPT’s overview of what it can do](https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview)\n\nIf you mostly work in **Microsoft 365** or **Google Workspace**, try the AI assistant built into the apps you already use. **Microsoft Copilot** can help with tasks in Outlook, Word, Excel, PowerPoint, and Teams; **Gemini** can help draft and revise emails and documents in Gmail and Docs. [Microsoft Copilot overview](https://learn.microsoft.com/en-us/copilot/cowork) · [Google Workspace with Gemini](https://support.google.com/a/users/answer/15146419?hl=en)\n\nAI is useful for getting a first draft, pulling out key points, and making routine writing quicker. Check its work before sending or sharing it, especially if it involves facts, money, or private information.",
+ "search": {
+  "queries": [
+   "official ChatGPT work tasks writing summarize analyze files voice features",
+   "official Microsoft Copilot work tasks Word Outlook Teams summarize draft",
+   "official Google Gemini Workspace Gmail Docs help write summarize",
+   "official Anthropic Claude work tasks writing analysis documents"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt-just-upgraded-its-voice-dictation-so-i-stopped-typing-to-it-for-a-day-and-discovered-whether-talking-to-ai-really-is-better-than-typing",
+    "title": "ChatGPT's new voice dictation skills surprised me"
+   },
+   {
+    "url": "https://www.techradar.com/pro/good-news-for-ai-coders-anthropics-claude-ship-is-now-able-to-review-pull-requests-and-even-ship-code-fixes-all-on-its-own",
+    "title": "Good news for AI coders - Anthropic's Claude Ship is now able to review pull requests and even ship code fixes all on its own"
+   },
+   {
+    "url": "https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8",
+    "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/google-gemini-ai-gets-a-token-saving-update-that-anyone-can-appreciate-and-better-native-file-support",
+    "title": "Google Gemini AI gets a token saving update that anyone can appreciate - and better native file support"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+    "title": "ChatGPT Work and Codex | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "title": "ChatGPT release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://support.google.com/docs/answer/13447609?hl=en-4",
+    "title": "Write & edit with Gemini in Docs - Google Docs Editors Help"
+   },
+   {
+    "url": "https://support.google.com/docs/answer/13952129?hl=en",
+    "title": "Get started with Google Workspace with Gemini - Business / Enterprise - Google Docs Editors Help"
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/14506398?hl=en",
+    "title": "Summarize content & organize data - Google Workspace Learning Center"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/get-started-with-work",
+    "title": "Get started with ChatGPT Work | ChatGPT Learn"
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/15146419?hl=en",
+    "title": "Using Google Workspace with Gemini - Google Workspace Learning Center"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/copilot/cowork",
+    "title": "Copilot Cowork overview | Microsoft Learn"
+   },
+   {
+    "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/google-workspace-with-gemini?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Google Workspace with Gemini  |  Generative AI  |  Google Workspace Help"
+   },
+   {
+    "url": "https://support.google.com/docs/answer/14206696?hl=en-193",
+    "title": "Collaborate with Gemini in Google Docs - Computer - Google Docs Editors Help"
+   },
+   {
+    "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
+    "title": "ChatGPT is now a partner for your most ambitious work | OpenAI"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "title": "ChatGPT capabilities overview | OpenAI Help Center"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qtO940hejdE",
+    "title": "How to Use Gmail for Help Me Write, AI Summaries & Build Custom Gems | Gemini at Work - Lesson 5 - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+    "title": "Introducing Cowork: Claude Code for the rest of your work - YouTube"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/quick_start_guide_to_google_ai_at_work.pdf",
+    "title": "Helpful Tips for using"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final.pdf?li_ed=CwEAAAGTrygkPP1ySc9kBhH5hKk_spqldmIbrdVxat7hv5iaMYggPlggZrbDhwGcZGfx03TGTRRTzyOGP43JyviURyYp5NQx5BoQhw",
+    "title": "# Example use cases"
+   },
+   {
+    "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/34783bca828d7fa331f515ced26f1c9232151b2c.pdf",
+    "title": "Chapter 1\n\n# Product overview\n\nClaude shows up to"
+   },
+   {
+    "url": "https://assets.claude.com/433472e34b60db1a52ebf0b8c6600f057b6908c5.pdf",
+    "title": "# Key findings"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gws_gemini_marketing_whitepaper_online.pdf",
+    "title": "Gemini for\nGoogle Workspace: \nLevel up your \nmarke"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft365/comments/1sqnpvf/5_copilot_prompts_that_actually_saved_me_time/",
+    "title": "5 Copilot prompts that actually saved me time this week as an IT admin"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1fjsnn5",
+    "title": "Google WorkSpaceLabs Gemini:(AiRelatedFeatures)by:@Google"
+   },
+   {
+    "url": "https://www.reddit.com/r/GeminiFeedback/comments/1wcwrrz/gemini_now_cant_create_google_docs_anymore/",
+    "title": "Gemini now can't create google Docs anymore"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Claude_%28AI%29",
+    "title": "Claude (AI)"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1t58ty5/i_got_frontier_access_at_work_this_week_and/",
+    "title": "I got Frontier access at work this week and tested Copilot Cowork, here's what it actually does differently from Chat and the prompts that use it properly"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1v2aasa/app_context/",
+    "title": "App context"
+   },
+   {
+    "url": "https://www.reddit.com/r/googleworkspace/comments/1syl5az/some_practical_google_workspace_tips_that/",
+    "title": "Some practical Google Workspace tips that actually save me time in 2026"
+   },
+   {
+    "url": "https://apnews.com/article/4d3a7430f57cbc7c39e1c5f2b7d7e132",
+    "title": "Anthropic says its model Claude is helping to build the next version of itself"
+   },
+   {
+    "url": "https://www.axios.com/2026/09/16/anthropic-claude-docs-microsoft",
+    "title": "Anthropic debuts Claude Docs, raising stakes for Microsoft"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/gmail/gmails-help-me-write-can-now-mimic-how-you-speak-to-create-emails-for-you",
+    "title": "Gmail's 'Help me write' can now mimic how you speak to create emails for you"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ChatGPT",
+    "title": "ChatGPT"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1vmjydi/copilot_chat_basic_how_to_use_summarize_this/",
+    "title": "Copilot Chat Basic: How to Use “Summarize This Email” Without Saving It to Chat History"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1un715o/workflow_for_daily_emailsmeetingstasks_summary/",
+    "title": "Workflow for daily emails/meetings/tasks summary"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1uhboih/want_to_learn_copilot_chat_productivity_hacks/",
+    "title": "Want to learn copilot chat productivity hacks"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1pjznms/just_got_microsoft_copilot_at_work_how_do_you/",
+    "title": "Just got Microsoft Copilot at work, how do you actually use it in real workflows?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1bq389a",
+    "title": "Use case of M365 CoPilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/googledocs/comments/1hxh3dg",
+    "title": "Problem using Gemini to work on documents"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Anthropic",
+    "title": "Anthropic"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30241,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 373,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "cd17e7d4cb5a5e26",
+ "privacy": "clear"
+}

@@ -1,0 +1,14 @@
+{
+ "request_sha": "bd6000b0a62068959178",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It proposes one opening-line edit and adds no FAQ.",
+  "rule_19": "The replacement describes Sauna directly and uses no contrast turn.",
+  "rule_20": "It checks two later-read items: cited-page appearance and whether answers name Sauna."
+ }
+}

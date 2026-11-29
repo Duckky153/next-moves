@@ -1,0 +1,198 @@
+{
+ "question_id": "q21",
+ "question_sha": "70ed942b5875863b",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:42:09Z",
+ "finished_at": "2026-11-25T22:42:20Z",
+ "duration_ms": 11170,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes—Slack has built-in **Slack AI**. Use **Summarize** in a channel, DM, or thread to catch up on a specific conversation; it can summarize unread messages or a timeframe such as the last week. On Business+ and Enterprise+, **Recaps** can provide daily summaries of selected channels. Availability depends on your plan and workspace settings. [Slack’s AI feature guide](https://slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack)\n\nFor a vacation catch-up, open your busiest channels and summarize the time you were away, then check the linked source messages for decisions or action items. If your workspace doesn’t have Slack AI, ask your admin whether it’s available; third-party Slack summarizers also exist, but they need workspace access.",
+ "search": {
+  "queries": [
+   "Slack AI catch up summaries channels official 2025",
+   "Slack AI daily recap catch up official Slack",
+   "AI Slack summarize channels third party catch up vacation"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://catchupslack.com/summarize-slack-channel",
+    "title": "How to Summarize a Slack Channel or Thread with AI"
+   },
+   {
+    "url": "https://uit.stanford.edu/service/slack/stanford-slackai",
+    "title": "Stanford Slack AI | University IT"
+   },
+   {
+    "url": "https://slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://catchupslack.com/",
+    "title": "Catch Up for Slack: AI Summaries of Channels, Threads & DMs"
+   },
+   {
+    "url": "https://app.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://slack.com/resources/slack-for-admins/slack-ai-launch-communications",
+    "title": "Slack AI: Launch communications | Slack"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes",
+    "title": "Slack updates and changes | Slack"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/help/articles/27918234552979-Tips-for-working-with-AI-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://tarteebi.ai/slack-summarizer",
+    "title": "Tarteebi"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Slack-Workforce-Lab_New-trends-in-AI-use-among-customer-service-professionals_Spring-FY25.pdf",
+    "title": "JUNE - Slack Workforce Lab - New trends in AI use among CUSTOMER SERVICE professionals PROOFED"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Slack-Workforce-Lab_New-trends-in-AI-use-among-software-engineers_Spring-FY25.pdf",
+    "title": "JUNE - Slack Workforce Lab - New trends in AI use among SOFT ENG professionals PROOFED"
+   },
+   {
+    "url": "https://zapier.com/templates/details/catch-up-on-slack-with-ai",
+    "title": "Catch Up on Slack With AI | Zapier MCP | Zapier"
+   },
+   {
+    "url": "https://fireflies.ai/slack-assistant",
+    "title": "Fireflies.ai | AI Teammate to transcribe, summarize, analyze meetings, Real time AI note taker"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Slack-Workforce-Lab_New-trends-in-AI-use-among-customer-service-professionals.pdf",
+    "title": "New trends in AI use"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Slack-Workforce-Lab_New-trends-in-AI-use-among-IT-professionals_Spring-FY25.pdf",
+    "title": "JUNE - Slack Workforce Lab - New trends in AI use among IT professionals - PROOFED"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Slack-Workforce-Lab_New-trends-in-AI-use-among-marketing-professionals_Spring-FY25.pdf",
+    "title": "JUNE - Slack Workforce Lab - New trends in AI use among MARKETING professionals PROOFED"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/workforce-lab-ai-trends-marketing.pdf",
+    "title": "Slack Workforce Lab - New trends in AI use among MARKETING professionals PROOFED"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YiuB06wDf5I",
+    "title": "Slack AI | AI that works where you do - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=q1JFMm8biXo",
+    "title": "How to recap whatever you miss with AI in Slack - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1hqf45q",
+    "title": "I need help using AI to summarize channel activity."
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1cd5wjb",
+    "title": "Is there an app that reads your Slack messages to generate daily summaries of your activities?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1qzxafy/how_to_disable_the_recap/",
+    "title": "How to disable the Recap?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1k71bor",
+    "title": "Tired of Slack Overload? I built an AI Assistant (Echo Now AI) for Smarter Summaries - Thoughts?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/z8thuj",
+    "title": "We created a bot that summarizes long channels and threads ⚡️📝"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1mpwuuu",
+    "title": "Looking for an Internal Slack Analytics/Summary Solution (HealthTech, No Third-Party Apps, Gemini AI Available)"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1oarr2w/are_you_using_slack_ai_how_useful_do_you_find_it/",
+    "title": "Are you using Slack AI? How useful do you find it?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1fvb92v/slack_ai_anything_promising_yet/",
+    "title": "Slack AI, anything promising yet?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1qxjrhe/slack_is_noisy_email_is_worse_has_anyone_actually/",
+    "title": "Slack is noisy, email is worse -has anyone actually solved this?"
+   },
+   {
+    "url": "https://www.reddit.com/r/indiehackers/comments/1k5xss4",
+    "title": "Tired of Slack Overload? I built an AI Assistant (Echo Now AI) for Smarter Summaries - Thoughts?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1twt45l/building_a_slackbot_thoughts/",
+    "title": "Building a slackbot. Thoughts?!"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductHunters/comments/14xj40i",
+    "title": "Spoke.ai - Summarize Slack channels and threads with powerful & secure AI"
+   },
+   {
+    "url": "https://www.axios.com/2023/09/06/slack-ai-new-catch-up-feature",
+    "title": "Slack taps AI to help workers catch up from time off"
+   },
+   {
+    "url": "https://www.itpro.com/marketing-comms/business-communications/355389/slack-vs-microsoft-teams-business-messaging-apps",
+    "title": "Slack vs Microsoft Teams: Business messaging apps battle it out"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-use-gemini-spark-daily-here-are-7-prompts-that-show-what-it-can-really-do",
+    "title": "I use Gemini Spark daily - here are 7 prompts that show what it can really do"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-used-chatgpt-in-slack-to-turn-team-chats-into-weekly-status-reports",
+    "title": "I used ChatGPT in Slack to turn team chats into weekly status reports"
+   },
+   {
+    "url": "https://www.techradar.com/pro/slack-users-get-more-ai-at-a-more-unified-price-and-every-salesforce-user-now-gets-free-slack-access",
+    "title": "Slack users get more AI, at a more unified price - and every Salesforce user now gets free Slack access"
+   },
+   {
+    "url": "https://time.com/4641796/slack-artificial-intelligence-features-2017/",
+    "title": "How Slack Wants to Keep You From Getting Overwhelmed by Slack"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Slack_%28software%29",
+    "title": "Slack (software)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30185,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 269,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "2bfff14e2acc374f",
+ "privacy": "clear"
+}

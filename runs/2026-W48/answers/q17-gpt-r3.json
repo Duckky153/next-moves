@@ -1,0 +1,210 @@
+{
+ "question_id": "q17",
+ "question_sha": "b39523b16fc8343e",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:37:23Z",
+ "finished_at": "2026-11-25T22:37:39Z",
+ "duration_ms": 15680,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Yes, if you use an assistant that connects to your calendar.** For example, Arden says you can text it in iMessage to check, add, edit, move, or cancel Google Calendar events, and ask what your week looks like. Its site lists a three-day free trial, then $12.99 per month. [Arden](https://www.textarden.com/)\n\nThat’s different from iMessage itself managing your whole calendar. Apple’s Messages can surface suggestions from a conversation, and Calendar can create or change events from a description, but those features don’t by themselves amount to a text-based assistant you can ask to manage your schedule. [Apple’s overview of Apple Intelligence](https://www.apple.com/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/)\n\nSo if you mean “Can I text an assistant to handle routine calendar tasks?”—yes, with a connected service. Check that it supports your calendar provider and work account before relying on it; the example above advertises Google Calendar support.",
+ "search": {
+  "queries": [
+   "manage calendar by texting iMessage assistant calendar scheduling iMessage",
+   "iMessage AI assistant calendar add events text calendar assistant iMessage",
+   "Apple Messages iMessage calendar assistant Siri schedule events"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://support.apple.com/en-gb/guide/iphone/iph3d110f84/27/ios/27",
+    "title": "Create and edit events in Calendar on iPhone – Apple Support (UK)"
+   },
+   {
+    "url": "https://support.apple.com/en-asia/guide/iphone/iph3d110f84/ios",
+    "title": "Create and edit events in Calendar on iPhone - Apple Support"
+   },
+   {
+    "url": "https://www.apple.com/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/",
+    "title": "Apple Intelligence brings powerful AI capabilities into everyday experiences - Apple"
+   },
+   {
+    "url": "https://support.apple.com/en-lamr/guide/iphone/iph3d110f84/27/ios/27",
+    "title": "Create and edit events in Calendar on iPhone - Apple Support"
+   },
+   {
+    "url": "https://oriio.ai/help/ai-assistant/create-with-text/",
+    "title": "Create calendar events and tasks with text — Oriio"
+   },
+   {
+    "url": "https://www.textarden.com/",
+    "title": "Arden - Your AI Assistant"
+   },
+   {
+    "url": "https://support.apple.com/en-ge/guide/iphone/dom122pp864g/27/ios/27",
+    "title": "Use Apple Intelligence to stay organized and get things done on iPhone - Apple Support (GE)"
+   },
+   {
+    "url": "https://dev.undress.workers.dev/read-https-support.apple.com/en-gb/guide/iphone/iph3d110f84/15.0/ios/15.0",
+    "title": "Create and edit events in Calendar on iPhone – Apple Support (UK)"
+   },
+   {
+    "url": "https://support.apple.com/en-mt/guide/iphone/iph3d110f84/ios",
+    "title": "Create and edit events in Calendar on iPhone - Apple Support (MT)"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/mysync-plans-to-calendar/id6827129476",
+    "title": "‎mySync: Plans to Calendar App - App Store"
+   },
+   {
+    "url": "https://reading.serenaabinusa.workers.dev/readme-https-support.apple.com/en-tj/guide/iphone/create-and-edit-events-in-calendar-iph3d110f84/17.0/ios/17.0",
+    "title": "Create and edit events in Calendar on iPhone - Apple Support (TJ)"
+   },
+   {
+    "url": "https://support.apple.com/en-euro/guide/calendar/iclc121e66ee/mac",
+    "title": "Use Siri Suggestions in Calendar on Mac - Apple Support"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FiRj_YdRk08",
+    "title": "The New Messages Feature That Saves Me Time Every Day - YouTube"
+   },
+   {
+    "url": "https://fccid.io/m/83d3abaa2d68eb9d123d267c3fc3feccf0c241a592928e659144367ee541af58.pdf",
+    "title": "iPad User Guide"
+   },
+   {
+    "url": "https://fcc.report/FCC-ID/BCGA2377/5190780.pdf",
+    "title": "When using FaceTime or watching a video, tap"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dF7Smlnt_qE",
+    "title": "How to use Send Later in Messages on iPhone or iPad | Apple Support - YouTube"
+   },
+   {
+    "url": "https://fcc.report/FCC-ID/BCG-E8143A/6098267.pdf",
+    "title": "iPhone User Guide"
+   },
+   {
+    "url": "https://ttabvue.uspto.gov/ttabvue/ttabvue-91301398-OPP-1.pdf",
+    "title": "5/14/25, 10:35 AM"
+   },
+   {
+    "url": "https://fcc.report/FCC-ID/BCG-E8435A/6788675.pdf",
+    "title": "iPhone User Guide"
+   },
+   {
+    "url": "https://fccid.io/m/7b0a6c3adfc57eb4440ef42b25ab020db2152076120fa4219493462ef4a58aea.pdf",
+    "title": "iPhone User Guide"
+   },
+   {
+    "url": "https://www.reddit.com/r/Siri/comments/1xscw7b/why_does_siri_keep_asking_which_app_to_use_for/",
+    "title": "Why does Siri keep asking which app to use for calendar events when I always choose Apple Calendar?"
+   },
+   {
+    "url": "https://www.reddit.com/r/iOSBeta/comments/1we0enf/ios_27_rc_siri_ai_issues_with_calendar_reminders/",
+    "title": "[iOS 27 RC] Siri AI issues with Calendar / Reminders"
+   },
+   {
+    "url": "https://www.reddit.com/r/iAppList/comments/1xmf7yi/ios_272_added_some_useful_features_to_apples_own/",
+    "title": "iOS 27.2 added some useful features to Apple's own apps. Here are the ones worth knowing."
+   },
+   {
+    "url": "https://www.reddit.com/r/apple/comments/1wn58l4/two_cool_siri_ai_interactions/",
+    "title": "Two Cool Siri AI Interactions"
+   },
+   {
+    "url": "https://www.reddit.com/r/IBO/comments/1wkcdjk/i_made_a_free_imessage_bot_for_assignments_that_i/",
+    "title": "I made a free iMessage bot for assignments that I kept forgetting about in my classes"
+   },
+   {
+    "url": "https://www.reddit.com/r/Siri/comments/1w2rqee/can_siriai_schedule_text_messages/",
+    "title": "Can SiriAI schedule text messages?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ios/comments/1co8wsb",
+    "title": "NEW Issue with hyperlink and create an event to calender"
+   },
+   {
+    "url": "https://www.reddit.com/r/ios/comments/1wfl1ht/the_ability_to_snooze_imessages_would_be/",
+    "title": "The ability to snooze iMessages would be incredible"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1qh70v2/manage_your_email_and_calendar_through_imessage/",
+    "title": "Manage your email and calendar through iMessage"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseMotion/comments/1c72h6m",
+    "title": "Motion + Text Messages"
+   },
+   {
+    "url": "https://www.reddit.com/r/UIUC/comments/1wik3cn/i_made_a_free_imessage_bot_for_assignments_youll/",
+    "title": "I made a free iMessage bot for assignments you'll forget to put in your planner"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1qz1f6n/i_built_an_ai_assistant_that_lives_in_imessage/",
+    "title": "I built an AI assistant that lives in iMessage. 250K users, no app store, just me."
+   },
+   {
+    "url": "https://www.tomsguide.com/phones/iphones/the-hidden-ios-27-2-upgrade-that-turns-messages-into-one-tap-actions",
+    "title": "Apple just added Suggested Actions to iOS 27.2 - Apple Intelligence upgrade scans your texts to create one-tap buttons for Calendar, Reminders, Notes, and Maps"
+   },
+   {
+    "url": "https://www.t3.com/tech/iphones/i-tried-siri-ai-and-the-new-apple-intelligence-here-are-my-initial-thoughts",
+    "title": "I tried Siri AI and the new Apple Intelligence - here are my initial thoughts"
+   },
+   {
+    "url": "https://www.tomsguide.com/phones/iphones/how-to-use-visual-intelligence-on-iphone-to-make-calendar-events",
+    "title": "Apple Intelligence can create Calendar events with just a single reference image - here's how to do it"
+   },
+   {
+    "url": "https://www.tomsguide.com/phones/iphones/creating-calendar-events-in-ios-27-just-got-ridiculously-easy-and-im-never-going-back",
+    "title": "Creating calendar events in iOS 27 just got ridiculously easy, and I'm never going back"
+   },
+   {
+    "url": "https://www.techradar.com/phones/ios/ios-27-2-has-landed-with-a-wealth-of-updates-these-are-the-7-biggest-changes-including-siri-improvements-and-a-new-apple-music-icon",
+    "title": "iOS 27.2 launches with Siri updates, a new Apple Music icon, and more"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/apple-intelligence/i-finally-got-siri-ai-on-my-iphone-so-i-gave-it-5-jobs-i-normally-use-chatgpt-voice-for-i-wasnt-expecting-it-to-be-this-good",
+    "title": "I finally got Siri AI on my iPhone, so I gave it 5 jobs I normally use ChatGPT Voice for - I wasn't expecting it to be this good"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Siri",
+    "title": "Siri"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/IOS_27",
+    "title": "IOS 27"
+   },
+   {
+    "url": "https://www.textarden.com/",
+    "title": "Arden - Your AI Assistant"
+   },
+   {
+    "url": "https://www.apple.com/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/",
+    "title": "Apple Intelligence brings powerful AI capabilities into everyday experiences - Apple"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57397,
+  "cached_input_tokens": 39040,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 420,
+  "reasoning_output_tokens": 31
+ },
+ "raw_sha256": "f32afd5e3e2a4b7d",
+ "privacy": "clear"
+}

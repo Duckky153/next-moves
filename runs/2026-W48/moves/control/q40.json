@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/approvals",
+  "headline": "Publish a page on how Sauna asks first",
+  "detail": "Create /learn/approvals titled \"Sauna asks before it sends anything\". Start with one plain answer: anything that writes to your tools waits for your approval. Then give one example each for Slack, email and Gmail showing the draft and the approve step, plus a short FAQ. Check the rules with product before publishing. Link it from the compare page FAQs. In later weekly reads, check whether q40 answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Anything that writes to your tools waits for your approval. Sauna drafts it; you decide whether it goes.",
+   "Sauna drafts. You send. Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "Connects to your tools and does it, once you approve.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://docs.mistral.ai/vibe/work/safety-and-approvals",
+   "https://agentmail.to/docs/knowledge-base/human-in-the-loop",
+   "https://lava.so/docs/desktop/using-lava-safely",
+   "https://learn.nexudus.com/platform/ai/reviewing-actions"
+  ]
+ },
+ "input_sha": "9af87225ea126956",
+ "candidates": [
+  "https://sauna.ai/compare/chatgpt",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Anything that writes to your tools waits for your approval. Sauna drafts it; you decide whether it goes.",
+   "page": "https://sauna.ai/compare/chatgpt"
+  },
+  {
+   "fact": "Sauna drafts. You send. Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Connects to your tools and does it, once you approve.",
+   "page": "https://sauna.ai/compare/chatgpt"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/compare/chatgpt"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q40",
+ "round": "control",
+ "rules": "start"
+}

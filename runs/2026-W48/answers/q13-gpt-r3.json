@@ -1,0 +1,186 @@
+{
+ "question_id": "q13",
+ "question_sha": "5534e45536221876",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:41:40Z",
+ "finished_at": "2026-11-25T22:41:49Z",
+ "duration_ms": 8744,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Multiplayer** is a direct match: it says it researches who you’re meeting and their company before each call, then sends you a brief. For people you’ve met before, it can include past discussion, open action items, and likely topics. [Multiplayer’s meeting features](https://www.multiplayer.work/features/meetings)\n\nIf you mainly want a recap of previous meetings, [Brieflee](https://brieflee.ai/) says it sends a one-page brief before meetings with people you’ve met, covering decisions, outstanding promises, and agenda items.",
+ "search": {
+  "queries": [
+   "AI meeting assistant brief me on who I'm meeting before each call",
+   "AI pre-meeting briefing attendee research before calls assistant",
+   "AI meeting prep brief attendees before meeting product"
+  ],
+  "results": [
+   {
+    "url": "https://www.multiplayer.work/features/meetings",
+    "title": "AI meeting assistant — Multiplayer"
+   },
+   {
+    "url": "https://brieflee.ai/",
+    "title": "Brieflee: AI Meeting Intelligence"
+   },
+   {
+    "url": "https://meet-cedric.com/use-cases/meeting-prep",
+    "title": "Meeting prep: the brief an hour before the call | Cedric AI"
+   },
+   {
+    "url": "https://ember.do/en/tools/meeting-preparation-ai",
+    "title": "AI Meeting Prep for Sales Calls | Ember Origin"
+   },
+   {
+    "url": "https://vercel.town.com/routines/pre-meeting-brief",
+    "title": "Meeting Brief — AI Meeting Prep Before Every Call | Town"
+   },
+   {
+    "url": "https://hirekai.ai/meetings",
+    "title": "AI Meeting Assistant, No Bot in the Room | Kai"
+   },
+   {
+    "url": "https://meet-cedric.com/use-cases/ai-meeting-assistant",
+    "title": "AI Meeting Assistant That Presents and Attends | Cedric AI"
+   },
+   {
+    "url": "https://speak-y.com/blog/meeting-prep-brief-from-past-calls",
+    "title": "Speak-Y — Your Voice, Your Tool | AI Voice Input"
+   },
+   {
+    "url": "https://hirekai.ai/use-cases/brief-me-before-my-call",
+    "title": "Get Briefed Before a Call, from ChatGPT or Claude | Kai"
+   },
+   {
+    "url": "https://brieflymeetings.com/",
+    "title": "Briefly"
+   },
+   {
+    "url": "https://wiseorg.ai/agents/meetings/",
+    "title": "AI meeting assistant for notes and follow-ups | WiseOrg"
+   },
+   {
+    "url": "https://aventide.ai/know-who-youre-meeting",
+    "title": "Meeting Prep: Know Who You’re Meeting | Aventide"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Unlock%2BAI%2BCompanion%27s%2BPotential/732c559290c911ef999ea686e1d9339f",
+    "title": "When you don’t have time for your next steps..."
+   },
+   {
+    "url": "https://d2xo500swnpgl1.cloudfront.net/uploads/oaiacademy/Template-Agents-Requirements-Doc-6feb7499-8218-4fe5-991e-84ab8160ec98-1777561618668.pdf",
+    "title": "Template: Agents Requirements Doc"
+   },
+   {
+    "url": "https://sf16-va.larksuitecdn.com/goofy/ee/sce/hera/insightdownload/lark-guide-to-better-virtual-meetings.pdf",
+    "title": "7. Create a brief and share prior to the meeting"
+   },
+   {
+    "url": "https://www.hubspot.com/hubfs/%5BTake%20Home%20Slides%5D%20Fall%20Spotlight%20Product%20Roundup%20Webinar%20_%20Sept%2026%202024.pdf",
+    "title": "[Take Home Slides] Fall Spotlight Product Roundup Webinar | Sept 26 2024"
+   },
+   {
+    "url": "https://www.cooley.com/-/media/cooley/event-material/re-dc---legal-ethics-what-you-need-to-know-entering-2026.pdf",
+    "title": "PowerPoint Presentation"
+   },
+   {
+    "url": "https://www.audiocodes.com/media/mxtp5kns/meeting-insights-users-manual.pdf",
+    "title": "AudioCodes NexGen Meeting Insights User's Manual"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_FulcraDynamics/comments/1ueprgw/how_to_teach_your_ai_agent_about_your_meetings/",
+    "title": "How to Teach Your AI Agent About Your Meetings and Calls"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zr7__myvuQc",
+    "title": "Custom AI Meeting Prep Assistant - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/LLMDevs/comments/1wt4p9n/i_built_a_personal_ai_meeting_prep_assistant_that/",
+    "title": "I built a personal AI meeting prep assistant that remembers context for each contact"
+   },
+   {
+    "url": "https://www.reddit.com/r/wazomind/comments/1wsbms2/ai_meeting_assistant_that_answers_during_the_call/",
+    "title": "AI Meeting Assistant That Answers During the Call #Shorts"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductManagement/comments/1opzq91/what_tools_do_you_use_for_meeting_prep/",
+    "title": "What tools do you use for meeting prep?"
+   },
+   {
+    "url": "https://www.reddit.com/r/LLMDevs/comments/1wthhne/we_built_meetgieok_a_relationshipaware_meeting/",
+    "title": "We built MeetGieok — a relationship-aware meeting prep app that remembers what happened last time"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiNoteTaker/comments/1xzmvzo/what_should_ai_meeting_assistants_actually_be/",
+    "title": "What should AI meeting assistants actually be able to do in 2026?"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1j9a4hq",
+    "title": "Automating Pre-Call Research Using Exa and GPT4o"
+   },
+   {
+    "url": "https://www.reddit.com/r/indiehackers/comments/1j8x58l",
+    "title": "Automating Pre-Call Research with AI Agents"
+   },
+   {
+    "url": "https://www.axios.com/2026/11/10/anthropic-claude-meetings-knowledge-work",
+    "title": "Anthropic wants Claude to join your meetings"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://www.reddit.com/r/MarketingAutomation/comments/1oqas9z",
+    "title": "I got tired of researching clients before every meeting, so I built an AI Meeting Research Assistant in Emergent to do it for me"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/i-made-7-gemini-skills-to-handle-my-most-repetitive-prompts-youll-want-to-steal-4",
+    "title": "I made 7 Gemini Skills to handle my most repetitive prompts - #4 is my personal favorite"
+   },
+   {
+    "url": "https://www.reddit.com/r/SaaS/comments/1d2ec4w/39_ai_meeting_assistants_everyone_should_know/",
+    "title": "39 AI Meeting Assistants Everyone Should Know (Organized List)"
+   },
+   {
+    "url": "https://www.axios.com/2023/07/28/otterpilot-two-meetings-at-once-ai-assistant",
+    "title": "Ina Fried's \"Prompt\": Attend two meetings at once with OtterPilot"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-gave-muse-access-to-my-personal-data-and-now-i-know-why-personal-agents-are-probably-going-to-change-the-world",
+    "title": "I gave Muse access to my personal data, and now I know why personal agents are probably going to change the world"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_ActiveTasks/comments/1sk3g8n/i_built_an_ai_meeting_prep_assistant_paste/",
+    "title": "I built an AI meeting prep assistant — paste attendee names, get a full briefing doc in 2 minutes"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiForSmallBusiness/comments/1q7ucc4/my_client_meeting_workflow_that_actually_works/",
+    "title": "My client meeting workflow that actually works"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30187,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 218,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "a9465248b21265f3",
+ "privacy": "clear"
+}

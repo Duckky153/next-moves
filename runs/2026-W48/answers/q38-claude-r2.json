@@ -1,0 +1,98 @@
+{
+ "question_id": "q38",
+ "question_sha": "1193d9f880f332cc",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:21:21Z",
+ "finished_at": "2026-11-25T22:21:39Z",
+ "duration_ms": 18420,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You don't need anything technical to start. The easiest way in is a general AI chat assistant. You type a request in plain English, as you would to a coworker, and it replies.\n\n**Good places to start**\n- **ChatGPT or Claude.** Lindy's roundup calls ChatGPT the best all-purpose tool for everyday tasks and Claude its top pick for work. They can draft emails, summarize documents, rewrite text, brainstorm, and explain things simply. ([Lindy](https://www.lindy.ai/blog/the-5-best-ai-assistants-for-work-and-play))\n- **Gemini, if you use Google Workspace (Gmail, Docs).** Civic says it tends to blend into the workflow instead of sitting alongside it. ([Civic](https://www.civic.com/news/best-llm-models-for-beginners))\n- **Microsoft's built-in AI, if your company uses Microsoft 365.** Slack's 2026 list points to AI built into the apps you already use. ([Slack](https://slack.com/blog/ai/personal-ai-assistants))\n\n**Specialized helpers for specific jobs**\n- **Perplexity** for research.\n- **Otter** for transcribing and summarizing meetings.\n- **Shortwave** for email follow-ups. ([Lindy](https://www.lindy.ai/blog/the-5-best-ai-assistants-for-work-and-play))\n\nTechRadar also has a list of free AI productivity tools you could try first. ([TechRadar](https://www.techradar.com/computing/artificial-intelligence/from-chatgpt-to-notebooklm-these-are-the-10-best-free-ai-productivity-tools-to-help-you-get-things-done))\n\n**How to begin**\n1. Pick one tool, ideally the one that fits software you already use, and try its free version.\n2. Give it a real task. For example: \"Rewrite this email to sound friendlier,\" or \"Summarize this report in five bullet points.\"\n3. Be specific about who the audience is and what tone you want, then ask follow-ups to refine the result. Civic notes that beginners can do well with simple prompts and improve over time.\n4. Always check its work. AI can make mistakes, so review facts and numbers.\n5. Don't paste confidential company or customer information until you know your employer's AI policy.\n\nMany of these guides come from companies that sell AI products and tend to favor their own. Features and pricing also change quickly, so check current details before paying for anything. If you tell me your job and the tools you use, I can suggest a more specific choice.\n\nSources:\n- [Lindy: the 5 best AI assistants for work and play](https://www.lindy.ai/blog/the-5-best-ai-assistants-for-work-and-play)\n- [Civic: best LLM models for beginners](https://www.civic.com/news/best-llm-models-for-beginners)\n- [Slack: The Best Personal AI Assistants of 2026](https://slack.com/blog/ai/personal-ai-assistants)\n- [TechRadar: 10 best free AI productivity tools](https://www.techradar.com/computing/artificial-intelligence/from-chatgpt-to-notebooklm-these-are-the-10-best-free-ai-productivity-tools-to-help-you-get-things-done)",
+ "search": {
+  "queries": [
+   "best AI assistants for work tasks non-technical beginners"
+  ],
+  "results": [
+   {
+    "url": "https://clickup.com/blog/?p=444495",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2025"
+   },
+   {
+    "url": "https://www.grammarly.com/blog/ai/best-ai-assistants/",
+    "title": "Grammarly Home"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-personal-assistants/",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2026"
+   },
+   {
+    "url": "https://monday.com/blog/ai-agents/ai-assistants/",
+    "title": "ai assistants"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-personal-assistant/",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2026"
+   },
+   {
+    "url": "https://www.eweek.com/news/ai-productivity-tools-for-beginners/",
+    "title": "5 Beginner AI Tools That Will Actually Make Your Life Easier | eWeek"
+   },
+   {
+    "url": "https://www.civic.com/news/best-llm-models-for-beginners",
+    "title": "best llm models for beginners"
+   },
+   {
+    "url": "https://www.techrepublic.com/es/article/best-ai-personal-assistant/",
+    "title": "Best AI Personal Assistants for Work, Life & Productivity"
+   },
+   {
+    "url": "https://www.elegantthemes.com/blog/business/best-ai-assistants",
+    "title": "17 Best AI Assistants to Make You More Productive in 2025"
+   },
+   {
+    "url": "https://www.techrepublic.com/article/best-ai-personal-assistant/",
+    "title": "Best AI Personal Assistants for Work, Life & Productivity"
+   },
+   {
+    "url": "https://www.techradar.com/computing/artificial-intelligence/from-chatgpt-to-notebooklm-these-are-the-10-best-free-ai-productivity-tools-to-help-you-get-things-done",
+    "title": "From ChatGPT to NotebookLM, these are the 10 best free AI productivity tools to help you get things done"
+   },
+   {
+    "url": "https://monday.com/blog/wp-json/wp/v2/posts/360092",
+    "title": "monday.com"
+   },
+   {
+    "url": "https://www.lindy.ai/blog/the-5-best-ai-assistants-for-work-and-play.md",
+    "title": "the 5 best ai assistants for work and play"
+   },
+   {
+    "url": "https://www.lindy.ai/blog/the-5-best-ai-assistants-for-work-and-play",
+    "title": "the 5 best ai assistants for work and play"
+   },
+   {
+    "url": "https://slack.com/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1361,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 1804
+ },
+ "raw_sha256": "1eacf3250565818f",
+ "privacy": "clear"
+}

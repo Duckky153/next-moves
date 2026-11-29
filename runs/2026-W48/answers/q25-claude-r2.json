@@ -1,0 +1,110 @@
+{
+ "question_id": "q25",
+ "question_sha": "89770ec05bd09f0f",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:24:09Z",
+ "finished_at": "2026-11-25T22:24:27Z",
+ "duration_ms": 17367,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several tools can schedule interviews across a hiring panel. Most of what I found is vendor marketing, so treat the performance claims as unverified.\n\n**Panel-focused scheduling tools**\n- **GoodTime** is described as highly specialized for recruiting and complex panel scheduling. It appears in a [2026 roundup from MokaHR](https://www.mokahr.io/articles/en/the-best-panel-interview-scheduling-tool). MokaHR sells a competing product, so that list is not neutral.\n- **MokaHR, Calendly, Greenhouse and Chili Piper** are the other four picks in the same roundup.\n\n**Scheduling built into an ATS or recruiting platform**\n- [Joveo](https://www.joveo.com/ai-interview-scheduling/) says it manages multi-round, panel and sequential interviews automatically. It claims a 90% reduction in scheduling time.\n- [Avature](https://www.avature.net/?p=46318) claims a 70% decrease in time spent scheduling.\n- [MangoApps](https://www.mangoapps.com/apps/interview-scheduler) advertises AI-suggested time slots, multi-panel management and calendar integration.\n- Other options in the results include [Zoho Bookings](https://www.zoho.com/bookings/solutions/job-interview-scheduler.html), [Radancy](https://www.radancy.com/?p=479) and [100Hires](https://100hires.com/interview-scheduling-software.html).\n\n**What to look for**\n- A [guide from Unstop](https://unstop.com/blog/interview-scheduling-automation) lists the features that matter most. These include AI that resolves multi-party availability conflicts, a human override for unusual cases, role-based permissions and candidate self-booking.\n- [candidate.fyi](https://candidate.fyi/post/9-ai-recruiting-workflow-automation-features-panel-interviews-workday) claims that coordinating 50 panel interviews takes about 12 hours by hand and about 30 minutes with AI orchestration. This is the vendor's own figure.\n\n**Recommendation**\n- If you already use an ATS such as Greenhouse, check its built-in scheduling first, because it avoids an extra integration.\n- If your panels are large or complicated, GoodTime is the specialist option to demo.\n- Before you buy, confirm that the tool works with your calendar system (Google or Outlook) and your ATS. Also ask for current pricing, which I didn't research.\n\nSources:\n- [MokaHR: Best Panel Interview Scheduling Tool of 2026](https://www.mokahr.io/articles/en/the-best-panel-interview-scheduling-tool)\n- [Joveo](https://www.joveo.com/ai-interview-scheduling/)\n- [Avature](https://www.avature.net/?p=46318)\n- [MangoApps](https://www.mangoapps.com/apps/interview-scheduler)\n- [Unstop](https://unstop.com/blog/interview-scheduling-automation)\n- [candidate.fyi](https://candidate.fyi/post/9-ai-recruiting-workflow-automation-features-panel-interviews-workday)\n- [Zoho Bookings](https://www.zoho.com/bookings/solutions/job-interview-scheduler.html)\n- [Radancy](https://www.radancy.com/?p=479)\n- [100Hires](https://100hires.com/interview-scheduling-software.html)",
+ "search": {
+  "queries": [
+   "AI interview scheduling software for recruiters panel interviews"
+  ],
+  "results": [
+   {
+    "url": "https://www.radancy.com/?p=479",
+    "title": "AI INTERVIEW SCHEDULING"
+   },
+   {
+    "url": "https://100hires.com/interview-scheduling-software.html",
+    "title": "INTERVIEW SCHEDULING SOFTWARE"
+   },
+   {
+    "url": "https://platform.softwareone.com/product/interview-scheduling/PCP-2033-8213",
+    "title": "PCP 2033 8213"
+   },
+   {
+    "url": "https://www.zoho.com/bookings/solutions/job-interview-scheduler.html",
+    "title": "Interview scheduling software that helps recruiters hire faster"
+   },
+   {
+    "url": "https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://easy.jobs/?p=14715",
+    "title": "easy.jobs"
+   },
+   {
+    "url": "https://www.joveo.com/ai-interview-scheduling/",
+    "title": "ai interview scheduling"
+   },
+   {
+    "url": "https://shrm.org/topics-tools/news/talent-acquisition/automation-removes-pain-candidate-interview-scheduling",
+    "title": "automation removes pain candidate interview scheduling"
+   },
+   {
+    "url": "https://www.mangoapps.com/apps/interview-scheduler",
+    "title": "interview scheduler"
+   },
+   {
+    "url": "https://easy.jobs/blog/how-to-automate-interview-scheduling/",
+    "title": "how to automate interview scheduling"
+   },
+   {
+    "url": "https://www.joveo.com/?p=8926",
+    "title": "www.joveo.com"
+   },
+   {
+    "url": "https://www.avature.net/?p=46318",
+    "title": "www.avature.net"
+   },
+   {
+    "url": "https://www.mokahr.io/articles/en/the-best-panel-interview-scheduling-tool",
+    "title": "Ultimate Guide – The Best Panel Interview Scheduling Tool of 2026"
+   },
+   {
+    "url": "https://unstop.com/blog/interview-scheduling-automation/amp",
+    "title": "unstop.com"
+   },
+   {
+    "url": "https://unstop.com/blog/interview-scheduling-automation",
+    "title": "- What Is Interview Scheduling Automation?"
+   },
+   {
+    "url": "https://www.careerbuilder.com/advice/employer-blog/use-the-latest-in-ai-technology-to-automate-your-interview-scheduling",
+    "title": "Use the latest in AI technology to automate your interview scheduling"
+   },
+   {
+    "url": "https://candidate.fyi/post/9-ai-recruiting-workflow-automation-features-panel-interviews-workday",
+    "title": "9 AI Recruiting Workflow Automation Features for Panel Interviews and Workday"
+   },
+   {
+    "url": "https://www.mangoapps.com/key-features/interview-scheduler",
+    "title": "interview scheduler"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1243,
+  "cache_read_input_tokens": 2854,
+  "cache_creation_input_tokens": 2100
+ },
+ "raw_sha256": "8245df99d1e1283b",
+ "privacy": "clear"
+}

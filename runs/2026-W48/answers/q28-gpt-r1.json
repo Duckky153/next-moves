@@ -1,0 +1,186 @@
+{
+ "question_id": "q28",
+ "question_sha": "0d16c4ffcf16ff43",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:12:05Z",
+ "finished_at": "2026-11-25T22:12:22Z",
+ "duration_ms": 16684,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. A few tools advertise AI help for insurance renewals, but they handle different parts of the job:\n\n- **[NextSay Insurance](https://nextsay.ai/insurance)** is closest to a *client conversation prep* tool: it says it can flag upcoming renewals and premium changes, suggest questions, prepare a call brief, and help with follow-ups.\n- **[Wrasse](https://wrasse.ai/insurance)** says it combines a client’s CRM details, recent activity, and policy information into a brief before a calendar event, and can send renewal notices.\n- **[QuerySure](https://www.querysure.com/)** focuses more on organizing policy data, surfacing renewals, and sending follow-up reminders.\n- **[Retell AI](https://www.retellai.com/use-cases/insurance-renewal-calls)** is aimed at automating scheduled renewal calls and routing coverage decisions to a licensed agent.\n\nIf you want help preparing *your own renewal review*, start by checking whether a tool can connect to your agency management system and use current policy and client data. Ask it to show how it handles premium or coverage changes, what information it uses, and what it leaves for you to verify. Keep a licensed person responsible for coverage recommendations.",
+ "search": {
+  "queries": [
+   "AI insurance renewal preparation agents client policy renewal platform",
+   "insurance agency AI renewal prep client policy reviews AI",
+   "AI policy renewal assistant insurance agents renewal workflow"
+  ],
+  "results": [
+   {
+    "url": "https://assets.kpmg.com/content/dam/kpmgsites/th/pdf/2025/04/you-can-with-ai-but-what-should-your-priorities-be-presentation.pdf.coredownload.inline.pdf",
+    "title": "KPMG Event: You can with AI – But what should your priorities be?"
+   },
+   {
+    "url": "https://www.querysure.com/",
+    "title": "QuerySure | AI Insurance Operations Platform for Brokers & Agents"
+   },
+   {
+    "url": "https://nextsay.ai/insurance",
+    "title": "NextSay Insurance: Real-Time AI Copilot for Agents"
+   },
+   {
+    "url": "https://www.retellai.com/use-cases/insurance-renewal-calls",
+    "title": "Insurance Renewal Calls With AI Voice Agents | Retell AI"
+   },
+   {
+    "url": "https://www.deloittedigital.com/content/dam/digital/global/documents/accelerator-20251009-salesforce-agentforce-industry-ebook-insurance.pdf",
+    "title": "Driving value with agentic AI in the insurance industry"
+   },
+   {
+    "url": "https://www.iiabsc.com/Education/SiteAssets/Pages/AIAM/AIAM_2-CourseMaterial.pdf",
+    "title": "AIAM Module 2                                                                 Organizational Workflow"
+   },
+   {
+    "url": "https://kylon.io/use-cases/company-insurance-renewals",
+    "title": "Corporate Insurance Renewal Workflow With AI Agents | Kylon"
+   },
+   {
+    "url": "https://eucalipse.com/for/insurance-agencies",
+    "title": "AI Agents for Insurance Agencies — Renewals, Quoting & Client Service | Eucalipse"
+   },
+   {
+    "url": "https://kya-audit.com/solutions/insurance-brokers/",
+    "title": "AI agents for insurance brokers – KYA Audit"
+   },
+   {
+    "url": "https://wrasse.ai/insurance",
+    "title": "Wrasse for Insurance Agents — your book, handled · Wrasse"
+   },
+   {
+    "url": "https://www.policyadvisorexchange.com/",
+    "title": "PolicyAdvisor Exchange"
+   },
+   {
+    "url": "https://beforenine.ai/for/insurance/",
+    "title": "AI assistant for insurance agents & small agencies — BeforeNine"
+   },
+   {
+    "url": "https://getoperly.ai/for/insurance",
+    "title": "AI for Insurance Agents: Renewals and Quote Follow-Up"
+   },
+   {
+    "url": "https://help.vertafore.com/AMS360/content/documents/ams360worksmartcapabilities6.1.pdf",
+    "title": "Vertafore\n\n# Commercial Lines Renewal Workflow\n\nTh"
+   },
+   {
+    "url": "https://insurnest.com/agent-details/insurance/customer-service-engagement/renewal-assistance-ai-agent-in-customer-service-and-engagement-of-insurance/",
+    "title": "Renewal Assistance AI Agent in Customer Service & Engagement of Insurance | Insurnest"
+   },
+   {
+    "url": "https://www.bevaya.ai/platform/ai-agents/policy-renewal",
+    "title": "Policy Renewal Handling: Insurance AI Agent | Bevaya"
+   },
+   {
+    "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/partners/Consulting%20Partners/Hub/Kits/data360-use-case-framework.pdf?bc=OTH",
+    "title": "Data 360 Use Case Framework & Industry Library"
+   },
+   {
+    "url": "https://docs-be.pega.com/bundle/pega-underwriting-for-commercial-insurance-us/raw/resource/enus/pega-underwriting-for-commercial-insurance-us.pdf",
+    "title": "Pega Underwriting for"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=mfDtmfr3sXg",
+    "title": "Policy renewal workflow (for insurance companies) - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=HBca3IMV50M",
+    "title": "Anupam Gupta, CPO at Applied Systems, reveals how AI streamlines insurance renewal prep - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1rr0jkb/horribly_inefficient_agency_workflows/",
+    "title": "Horribly inefficient agency workflows"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1sefo1v/if_insureds_could_just_open_their_mail_and_return/",
+    "title": "If insureds could just open their mail and return my calls promptly, my professional life would be 100% better."
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceProfessional/comments/1of8fq1",
+    "title": "Post-Binder — Policy Checking"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1kcbm8j/i_am_looking_to_utilize_artificial_intelligence/",
+    "title": "I am looking to utilize Artificial Intelligence to streamline agency tasks..."
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1ktv33o/ai_in_the_insurance_world/",
+    "title": "AI in the Insurance World"
+   },
+   {
+    "url": "https://www.techradar.com/pro/ai-agents-are-ready-to-act-but-do-they-understand-your-business",
+    "title": "AI agents are ready to act, but do they understand your business?"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/what-is-ai-insurance",
+    "title": "What is AI insurance?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Insurance/comments/1rgzl4t/independent_agents_what_does_your_renewal/",
+    "title": "Independent agents — what does your renewal tracking workflow actually look like?"
+   },
+   {
+    "url": "https://www.techradar.com/pro/financial-services-next-ai-risk-is-the-workflow-nobody-can-explain",
+    "title": "Financial Services' next AI risk is the workflow nobody can explain"
+   },
+   {
+    "url": "https://www.reddit.com/r/lifeinsurancesales/comments/1y05ck5/insurance_agents/",
+    "title": "Insurance agents"
+   },
+   {
+    "url": "https://www.techradar.com/pro/the-test-isnt-whether-ai-can-do-something-its-whether-it-can-make-the-process-measurably-better-we-hear-why-businesses-need-to-be-more-selective-about-where-theyre-using-ai",
+    "title": "'The test isn't whether AI can do something. It's whether it can make the process measurably better': We hear why businesses need to be more selective about where they're using AI"
+   },
+   {
+    "url": "https://time.com/7303839/aig-ceo-peter-zaffino-interview/",
+    "title": "How CEO Peter Zaffino Is Transforming AIG"
+   },
+   {
+    "url": "https://www.techradar.com/computing/websites-apps/keep-forgetting-your-insurance-renewals-this-free-app-will-organise-them-for-you-and-could-save-you-money-in-the-process",
+    "title": "Keep forgetting your insurance renewals? This free app will organise them for you - and could save you money in the process"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1xc1kbd/need_to_take_advantage_of_marketing_help/",
+    "title": "Need to take advantage of marketing. HELP!"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_aurevynai/comments/1we5dag/i_built_an_ai_n8n_workflow_to_automate_repetitive/",
+    "title": "I built an AI + n8n workflow to automate repetitive insurance inquiries"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1i544v1",
+    "title": "The Roll of AI and other technologies in the retail insurance agency"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_aurevynai/comments/1week94/i_built_an_ai_n8n_workflow_to_automate_repetitive/",
+    "title": "I built an AI + n8n workflow to automate repetitive insurance inquiries"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30302,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 367,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "56d75e6d5de74235",
+ "privacy": "clear"
+}

@@ -1,0 +1,183 @@
+{
+ "question_id": "q18",
+ "question_sha": "1759dfb0076b0b42",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:07:20Z",
+ "finished_at": "2026-11-25T22:07:43Z",
+ "duration_ms": 23010,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "No single AI does this out of the box for \"my work\" in general. Several tools can text you a daily summary on iMessage, though.\n\n**Hosted assistants (easiest)**\n- **Lindy** can send a morning briefing by iMessage. It can cover your calendar, important emails, weather and news. See [Lindy's iMessage docs](https://www.lindy.ai/docs/features/imessage-sms.md) and [the Lindy engineering post](https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works).\n- **Folk** offers an AI morning briefing delivered to iMessage or Telegram. See [Folk's use case](https://www.getfolk.app/use-cases/ai-morning-briefing.md).\n- **Pally** has an [iMessage daily recap](https://pally.com/recipes/imessage-daily-recap). It summarizes your texts at the end of the day and uses a Mac companion app.\n\n**ChatGPT**\n- OpenAI has added a Messages integration that can read, summarize and send across iMessage. See [The Next Web](https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy). I didn't find clear documentation that it can send a summary on a schedule. Reviewers have also raised privacy concerns.\n\n**DIY on your Mac (most control)**\n- Use a scheduled job that gathers your work, has an AI summarize it, and sends the result with AppleScript through Messages.app.\n- Claude Desktop's [local scheduled tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks) run on your Mac, so they can use your local files. A missed run can fire late if the Mac was asleep.\n- Community plugins like [claude-imessage](https://github.com/dvdsgl/claude-imessage) can handle the sending. I didn't find a tested end-to-end example, so you'd need to put it together and test it yourself.\n- You'll need to grant your terminal Full Disk Access. Keep the permissions narrow, because the project warns about security risks.\n- Another example is a [developer's script that texts a morning summary](https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3).\n\n**Other options**\n- [Home Assistant's daily summary](https://www.home-assistant.io/voice_control/assist_daily_summary/) can push to a messenger if you have a notification integration set up.\n- An [IFTTT applet](https://ifttt.com/applets/YN5CPac2-send-a-daily-imessage-at-a-scheduled-time) can send a daily iMessage at a set time, but it isn't AI-generated.\n\n**Recommendation:** If your work lives in email and calendar, try Lindy or Folk. If it's files and code on your Mac, use the Claude Desktop scheduled task with an AppleScript send step. Apple has no official iMessage API, so hosted services can run into account bans, and DIY scripts that send a lot of messages could too.\n\nSources:\n- [Lindy iMessage & SMS docs](https://www.lindy.ai/docs/features/imessage-sms.md)\n- [Lindy engineering blog](https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works)\n- [Folk AI morning briefing](https://www.getfolk.app/use-cases/ai-morning-briefing.md)\n- [Pally iMessage daily recap](https://pally.com/recipes/imessage-daily-recap)\n- [The Next Web on ChatGPT's Messages plugin](https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy)\n- [Claude Desktop scheduled tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks)\n- [dvdsgl/claude-imessage](https://github.com/dvdsgl/claude-imessage)\n- [DEV Community: AI agent that texts summaries](https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3)\n- [Home Assistant daily summary](https://www.home-assistant.io/voice_control/assist_daily_summary/)\n- [IFTTT daily iMessage applet](https://ifttt.com/applets/YN5CPac2-send-a-daily-imessage-at-a-scheduled-time)",
+ "search": {
+  "queries": [
+   "AI assistant send daily summary to iMessage",
+   "Claude Code send iMessage daily summary scheduled task Mac"
+  ],
+  "results": [
+   {
+    "url": "https://www.home-assistant.io/voice_control/assist_daily_summary/",
+    "title": "Daily summary by Assist"
+   },
+   {
+    "url": "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.contentgrip.com/chatgpt-imessage-integration/",
+    "title": "ChatGPT moves into iMessage, and the real story is permission"
+   },
+   {
+    "url": "https://ifttt.com/applets/YN5CPac2-send-a-daily-imessage-at-a-scheduled-time",
+    "title": "YN5CPac2 send a daily imessage at a scheduled time"
+   },
+   {
+    "url": "https://www.getfolk.app/use-cases/ai-morning-briefing.md",
+    "title": "# an ai that texts you a morning briefing"
+   },
+   {
+    "url": "https://www.skool.com/cliefnotes/built-an-always-on-ai-chief-of-staff-that-texts-me",
+    "title": "built an always on ai chief of staff that texts me"
+   },
+   {
+    "url": "https://www.citybiz.co/?p=892581",
+    "title": "www.citybiz.co"
+   },
+   {
+    "url": "https://app.therundown.ai/guides/how-to-connect-chatgpt-to-imessage-and-what-it-can-do",
+    "title": "Keep going"
+   },
+   {
+    "url": "https://cybernews.com/tech/openai-chatgpt-apple-messages/",
+    "title": "Not a big fan of texting? You can now let ChatGPT do that for you"
+   },
+   {
+    "url": "https://docs.ncnynl.com/en/home-assistant/voice_control/assist_daily_summary/",
+    "title": "Daily summary by Assist"
+   },
+   {
+    "url": "https://docs.lindy.ai/features/imessage-sms.md",
+    "title": "> ## Documentation Index"
+   },
+   {
+    "url": "https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy",
+    "title": "OpenAI ships a Messages plugin that summarises who you talk to and what about"
+   },
+   {
+    "url": "https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works",
+    "title": "Lindy /engineering"
+   },
+   {
+    "url": "https://valueaddvc.com/pulse/chatgpt-apple-messages-plugin-2026",
+    "title": "chatgpt apple messages plugin 2026"
+   },
+   {
+    "url": "https://pally.com/recipes/imessage-daily-recap",
+    "title": "All recipes"
+   },
+   {
+    "url": "https://pcworld.com/article/3237141/get-a-daily-iphone-briefing-with-one-simple-apple-ai-prompt.html",
+    "title": "get a daily iphone briefing with one simple apple ai prompt"
+   },
+   {
+    "url": "https://aichief.com/news/top-ai-assistants-you-can-text-directly-to-handle-tasks/",
+    "title": "top ai assistants you can text directly to handle tasks"
+   },
+   {
+    "url": "https://www.lindy.ai/docs/features/imessage-sms.md",
+    "title": "# iMessage & SMS"
+   },
+   {
+    "url": "https://github.com/dvdsgl/claude-imessage",
+    "title": "claude imessage"
+   },
+   {
+    "url": "https://dev.to/ayyazzafar/claude-code-channels-text-your-ai-from-imessage-complete-setup-guide-332m",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.producthunt.com/products/runclauderun?embed=true",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/what-is-claude-code-imessage-channel/",
+    "title": "what is claude code imessage channel"
+   },
+   {
+    "url": "https://www.producthunt.com/p/runclauderun/runclauderun",
+    "title": "William Wnekowicz"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/claude-code-imessage-channel-setup-guide/",
+    "title": "claude code imessage channel setup guide"
+   },
+   {
+    "url": "https://www.producthunt.com/posts/runclauderun",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://www.geeky-gadgets.com/claude-code-imessage/",
+    "title": "claude code imessage"
+   },
+   {
+    "url": "https://github.com/nicedreamzapp/claude-screen-to-phone",
+    "title": "claude screen to phone"
+   },
+   {
+    "url": "https://code.claude.com/docs/en/desktop-scheduled-tasks.md",
+    "title": "> ## Documentation Index"
+   },
+   {
+    "url": "https://glama.ai/mcp/servers/@wolfiesch/imessage-mcp/blob/1fdb233ccf50f87ada852c1786f58eee3542da9e/CLAUDE.md",
+    "title": "# CLAUDE.md"
+   },
+   {
+    "url": "https://forums.macrumors.com/threads/remind-schedule-claude-code-from-the-reminders-app.2482159/",
+    "title": "remind schedule claude code from the reminders app.2482159"
+   },
+   {
+    "url": "https://lobehub.com/mcp/krmj22-macos-mcp",
+    "title": "krmj22 macos mcp"
+   },
+   {
+    "url": "https://skills.sh/chipagosfinest/claude-integration-tools/imsg",
+    "title": "skills.sh"
+   },
+   {
+    "url": "https://www.macstories.net/tutorials/automatically-approve-claude-code-permissions-in-imessage-with-shortcuts/",
+    "title": "This Week's Sponsor:"
+   },
+   {
+    "url": "https://code.claude.com/docs/en/desktop-scheduled-tasks",
+    "title": "desktop scheduled tasks"
+   },
+   {
+    "url": "https://yunjeongiya.github.io/posts/046-en",
+    "title": "Get Daily Slack Briefings with Claude Code Agent Automation"
+   },
+   {
+    "url": "https://claudepluginhub.com/plugins/dvdsgl-imessage",
+    "title": "dvdsgl imessage"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1707,
+  "cache_read_input_tokens": 2511,
+  "cache_creation_input_tokens": 4205
+ },
+ "raw_sha256": "4ab929d96494df6b",
+ "privacy": "clear"
+}

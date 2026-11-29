@@ -1,0 +1,98 @@
+{
+ "question_id": "q06",
+ "question_sha": "784aac6c53932e4f",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:33:18Z",
+ "finished_at": "2026-11-25T22:33:32Z",
+ "duration_ms": 13966,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, there are AI tools that can get you close to inbox zero. None of them will keep you there on their own, though. They sort, archive and draft replies. You still have to decide on and send anything that matters.\n\n**Options**\n- **Inbox Zero** ([getinboxzero.com](https://getinboxzero.com/)) is an open-source AI email assistant that works with Gmail, Google Workspace and Outlook. Its site says it categorizes mail, bulk-unsubscribes from and archives subscriptions, and pre-drafts replies using your email history and calendar. It runs alongside your existing email client instead of replacing it. See also its [AI automation page](https://getinboxzero.com/ai-automation).\n- **Zapier Agents** is a build-it-yourself route. [Zapier's guide](https://zapier.com/blog/inbox-zero-zapier-agents.md) sets up an agent that triggers on each new Gmail message, decides what to do, and then drafts a reply, archives the message or pings you in Slack.\n- **Zero Email** is another option. A writer who tried it in [this article](https://www.aol.com/articles/used-ai-become-inbox-zero-100000469.html) said it brought their unlabeled emails nearly to zero. The same piece warns that the inbox fills back up.\n\n**What to expect**\n- The search results were mostly vendor pages, so I haven't independently verified their feature, pricing or accuracy claims.\n- These tools work by reading your email. Check each vendor's data-handling terms before you connect your account.\n- Start with the tool in a draft-only or label-only mode, and don't let it auto-archive or auto-send until you trust it.\n- Pair it with a short daily routine, such as a 10-minute review of the drafts and flagged items. That routine is what keeps the inbox at zero.\n\nIf you tell me whether you use Gmail or Outlook, and whether you want a ready-made app or something you build yourself, I can narrow this down.\n\nSources:\n- [Inbox Zero](https://getinboxzero.com/)\n- [Inbox Zero AI automation](https://getinboxzero.com/ai-automation)\n- [Zapier Agents inbox zero guide](https://zapier.com/blog/inbox-zero-zapier-agents.md)\n- [How I used AI to become an inbox zero person](https://www.aol.com/articles/used-ai-become-inbox-zero-100000469.html)",
+ "search": {
+  "queries": [
+   "AI email assistant inbox zero automatically"
+  ],
+  "results": [
+   {
+    "url": "https://390emails.shenshen.mit.edu",
+    "title": "Meet your AI email assistant that actually works"
+   },
+   {
+    "url": "https://sourceforge.net/mirror/inbox-zero/",
+    "title": "inbox zero"
+   },
+   {
+    "url": "https://www.aol.com/articles/used-ai-become-inbox-zero-100000469.html",
+    "title": "How I used AI to become an inbox zero person"
+   },
+   {
+    "url": "https://zapier.com/blog/inbox-zero-zapier-agents.md",
+    "title": "inbox zero zapier agents"
+   },
+   {
+    "url": "https://sourceforge.net/projects/inbox-zero.mirror/",
+    "title": "inbox zero.mirror"
+   },
+   {
+    "url": "https://getinboxzero.com/ai-automation",
+    "title": "Automate your email with AI"
+   },
+   {
+    "url": "https://theresanaiforthat.com/ai/inbox-zero/?term=man",
+    "title": "Inbox Zero"
+   },
+   {
+    "url": "https://theresanaiforthat.com/ai/inbox-zero/?term=inbox",
+    "title": "Inbox Zero"
+   },
+   {
+    "url": "https://slack.com/blog/transformation/transform-your-email-experience-with-an-ai-email-assistant&amp",
+    "title": "Planner and calendar, symbolizing AI email assistant"
+   },
+   {
+    "url": "https://www.getinboxzero.com/ai-email-assistant",
+    "title": "AI EMAIL ASSISTANT"
+   },
+   {
+    "url": "https://slack.com/intl/en-in/blog/transformation/transform-your-email-experience-with-an-ai-email-assistant",
+    "title": "Planner and calendar, symbolizing AI email assistant"
+   },
+   {
+    "url": "https://theresanaiforthat.com/ai/inbox-zero/",
+    "title": "Inbox Zero"
+   },
+   {
+    "url": "https://getinboxzero.com/?aff=bgvvd",
+    "title": "Meet your AI email assistant that actually works"
+   },
+   {
+    "url": "https://topai.tools/t/inbox-zero",
+    "title": "What is Inbox Zero?"
+   },
+   {
+    "url": "https://getinboxzero.com/",
+    "title": "Meet your AI email assistant that actually works"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 886,
+  "cache_read_input_tokens": 2838,
+  "cache_creation_input_tokens": 1681
+ },
+ "raw_sha256": "ecd71890eed303b9",
+ "privacy": "clear"
+}

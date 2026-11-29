@@ -1,0 +1,110 @@
+{
+ "question_id": "q08",
+ "question_sha": "5c45226f6dc1233d",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:46:58Z",
+ "finished_at": "2026-11-25T22:47:15Z",
+ "duration_ms": 16360,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI or an automation tool can handle this. It comes in three levels, depending on how much control you want to keep.\n\n**1. Reminders only (you write the follow-up)**\n- Gmail can nudge you about sent emails that got no reply, but it won't send a follow-up for you. A third-party tool is needed for that ([Mixmax](https://www.mixmax.com/blog/automated-email-follow-up-tools)).\n- Boomerang offers conditional no-reply reminders in Gmail. Mailbutler works across Gmail, Outlook, and Apple Mail ([Mailbutler](https://www.mailbutler.io/?p=38059)).\n\n**2. AI drafts, you approve (good for most people)**\n- Followup Reminder scans your sent mail, flags unanswered threads, and drafts replies for you to review ([Trendhunter](https://www.trendhunter.com/trends/followup-reminder)).\n- AutoFollowUp writes polite follow-ups when someone doesn't respond ([Product Hunt](https://www.producthunt.com/products/autofollowup/reviews)).\n- Zapier has a template that creates daily Gmail draft follow-ups for unanswered threads ([Zapier](https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now)).\n- Lindy has a follow-up reminder template ([Lindy](https://www.lindy.ai/templates/sent-email-follow-up-reminder)).\n- Sai (Simular) scans your sent folder with a default 7-day no-reply window ([Simular](https://www.simular.ai/use-cases/how-to-write-a-follow-up-email)).\n\n**3. Fully automatic sending**\n- GMass, Mixmax, and similar tools can send follow-ups automatically and stop once the person replies ([Mixmax](https://www.mixmax.com/blog/automated-email-follow-up-tools)).\n- Sales platforms like [Smartlead](https://www.smartlead.ai/automated-email-follow-ups) and [Reply.io](https://reply.io/blog/ai-follow-up-emails/) run multi-step sequences. These are built for outreach at scale, so they're probably overkill for personal or occasional use.\n\n**My suggestion:** Start with level 2, where the AI drafts and you click send. Fully automatic messages can sound robotic, or nudge someone who replied on another channel. Most of the tools above are vendor pages, so check features and pricing on each product's own site.\n\nIf you tell me which email app you use and whether this is for sales, job hunting, or personal use, I can narrow it down.\n\nSources:\n- [Mixmax](https://www.mixmax.com/blog/automated-email-follow-up-tools)\n- [Mailbutler](https://www.mailbutler.io/?p=38059)\n- [Trendhunter](https://www.trendhunter.com/trends/followup-reminder)\n- [Product Hunt](https://www.producthunt.com/products/autofollowup/reviews)\n- [Zapier](https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now)\n- [Lindy](https://www.lindy.ai/templates/sent-email-follow-up-reminder)\n- [Simular](https://www.simular.ai/use-cases/how-to-write-a-follow-up-email)\n- [Smartlead](https://www.smartlead.ai/automated-email-follow-ups)\n- [Reply.io](https://reply.io/blog/ai-follow-up-emails/)",
+ "search": {
+  "queries": [
+   "AI automatic follow-up emails when no reply tools"
+  ],
+  "results": [
+   {
+    "url": "https://chrome.google.com/webstore/detail/autopest-email-follow-ups/lcjjjnbbdbpbellblghdmahjanmpggan/reviews",
+    "title": "chrome.google.com"
+   },
+   {
+    "url": "https://www.mixmax.com/blog/automated-email-follow-up-tools",
+    "title": "automated email follow up tools"
+   },
+   {
+    "url": "https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now",
+    "title": "create daily follow up drafts for unanswered prospects now"
+   },
+   {
+    "url": "https://www.trendhunter.com/trends/followup-reminder",
+    "title": "Followup Reminder Identifies Unanswered Emails And Drafts Responses"
+   },
+   {
+    "url": "https://reply.io/blog/ai-follow-up-emails/",
+    "title": "The 2026 AI Follow-up Email Guide to Get More Replies"
+   },
+   {
+    "url": "https://www.producthunt.com/products/autofollowup/reviews",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://www.attention.com/blog-posts/ai-follow-up-emails",
+    "title": "Top 10 AI-Powered Email Tools for Automated Follow-Up Emails"
+   },
+   {
+    "url": "https://clay.com/blog/ai-follow-up-email",
+    "title": "AI Follow-Up Email—Customizing Outreach at Scale"
+   },
+   {
+    "url": "https://www.autonoly.com/automate/automate-follow-up-emails-no-reply",
+    "title": "automate follow up emails no reply"
+   },
+   {
+    "url": "https://topai.tools/s/follow‑up-email-automation",
+    "title": "Follow‑Up Email Automation"
+   },
+   {
+    "url": "https://www.smartlead.ai/automated-email-follow-ups",
+    "title": "Automated email follow-up to turn cold leads into booked calls"
+   },
+   {
+    "url": "https://www.simular.ai/use-cases/cold-email-strategy",
+    "title": "Cold Email Outreach with AI: Software, Templates, and Strategy"
+   },
+   {
+    "url": "https://www.lindy.ai/templates/sent-email-follow-up-reminder",
+    "title": "Sent Email Follow-Up Reminder"
+   },
+   {
+    "url": "https://www.mailbutler.io/?p=38059",
+    "title": "www.mailbutler.io"
+   },
+   {
+    "url": "https://www.simular.ai/use-cases/how-to-write-a-follow-up-email",
+    "title": "How to Write a Follow-Up Email: With Examples and Workflow Automation"
+   },
+   {
+    "url": "https://test.reply.io/blog/ai-follow-up-emails/",
+    "title": "ai follow up emails"
+   },
+   {
+    "url": "https://saleshandy.com/follow-up-email-generator",
+    "title": "Free Follow-Up Email Generator"
+   },
+   {
+    "url": "https://topai.tools/s/auto-email-follow‑up-system",
+    "title": "Auto Email Follow‑Up System"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1317,
+  "cache_read_input_tokens": 2846,
+  "cache_creation_input_tokens": 2165
+ },
+ "raw_sha256": "5f6ac81b8d20e4e9",
+ "privacy": "clear"
+}

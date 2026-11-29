@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/content-marketers",
+  "headline": "Answer blog-to-social in marketers FAQ",
+  "detail": "In Good to know, add a first question: \"Can Sauna turn one blog post into social posts?\" Answer: \"Yes. Give it a published article and it drafts a LinkedIn carousel, a thread, a newsletter blurb and three social posts, each rewritten for the channel in your brand voice, and brings them back for your approval.\" In later weekly reads, check whether q29 answers cite this page or name Sauna as a way to do it.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Turn a published article into a LinkedIn carousel, a thread, a newsletter blurb, and three social posts — each rewritten for the channel, not just truncated.",
+   "repurposes one piece into a week of channel-native content",
+   "Show it a few published pieces or your style guide once, and its workspace memory keeps your voice so later drafts inherit it.",
+   "It reads what it needs, does the task, and comes back with the draft for your approval."
+  ],
+  "evidence": [
+   "https://planable.io/repurpose-blog-post-into-social-media-post",
+   "https://zapier.com/blog/repurpose-content-for-social-with-ai",
+   "https://copy.ai/blog/ai-for-social-media",
+   "https://semrush.com/blog/content-repurposing-tools"
+  ]
+ },
+ "input_sha": "29203b6c87edc171",
+ "candidates": [
+  "https://sauna.ai/use-cases/content-marketers",
+  "https://sauna.ai/use-cases/content-operations-managers",
+  "https://sauna.ai/use-cases/content-strategists",
+  "https://sauna.ai/use-cases/content-writers"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Turn a published article into a LinkedIn carousel, a thread, a newsletter blurb, and three social posts — each rewritten for the channel, not just truncated.",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  },
+  {
+   "fact": "repurposes one piece into a week of channel-native content",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  },
+  {
+   "fact": "Show it a few published pieces or your style guide once, and its workspace memory keeps your voice so later drafts inherit it.",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  },
+  {
+   "fact": "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q29",
+ "round": "control",
+ "rules": "start"
+}

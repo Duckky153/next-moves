@@ -1,0 +1,194 @@
+{
+ "question_id": "q22",
+ "question_sha": "6ddd08443bc1334e",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:09:13Z",
+ "finished_at": "2026-11-25T22:09:24Z",
+ "duration_ms": 11059,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. If you use Jira, install the Jira app for Slack, then choose **More actions → Create work item** on a message in the thread. If Atlassian Rovo is available, it can use the thread context to draft the ticket summary and description; review them, fill in any required fields, and submit. You can also sync the thread replies as Jira comments. [Atlassian’s setup guide](https://support.atlassian.com/jira-software-cloud/docs/create-and-update-jira-work-from-slack/)\n\nThe AI can draft the ticket, but you should check that it captured the right decision and next steps before creating it.",
+ "search": {
+  "queries": [
+   "site:slack.com AI turn Slack conversation thread into Jira ticket",
+   "Slack AI create ticket from thread Jira official",
+   "Slack Workflow Builder create ticket from message official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/why-ai-agents-misread-data-across-company-boundaries",
+    "title": "Why AI agents misread data across company boundaries"
+   },
+   {
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/create-and-update-jira-work-from-slack/",
+    "title": "Create and update Jira work from Slack | Jira Cloud | Atlassian Support"
+   },
+   {
+    "url": "https://slack.com/marketplace/A07MJ0AN4PN-skipper",
+    "title": "Skipper & Slack Integration | Slack Marketplace"
+   },
+   {
+    "url": "https://slack.com/help/articles/32843655109395-Use-AI-to-build-Slack-workflows",
+    "title": "Use AI to build Slack workflows | Slack"
+   },
+   {
+    "url": "https://slack.com/marketplace/A08B0EYMUPR-atlassian-rovo",
+    "title": "Atlassian Rovo & Slack Integration | Slack Marketplace"
+   },
+   {
+    "url": "https://confluence.atlassian.com/cloud/blog/2025/06/atlassian-cloud-changes-may-26-to-jun-2-2025",
+    "title": "Atlassian Cloud changes May 26 to Jun 2, 2025 | Atlassian Cloud | Atlassian Documentation"
+   },
+   {
+    "url": "https://confluence.atlassian.com/cloud/blog/2025/03/atlassian-cloud-changes-mar-17-to-mar-24-2025",
+    "title": "Atlassian Cloud changes Mar 17 to Mar 24, 2025 | Atlassian Cloud | Atlassian Documentation"
+   },
+   {
+    "url": "https://slack.com/marketplace/A09D6RSCH96-refinder",
+    "title": "Refinder & Slack Integration | Slack Marketplace"
+   },
+   {
+    "url": "https://join.slack.com/help/articles/360035692513-Guide-to-Slack-Workflow-Builder",
+    "title": "Guide to Slack Workflow Builder | Slack"
+   },
+   {
+    "url": "https://slack.com/help/articles/26800170438419-FAQ--Slack-Workflow-Builder",
+    "title": "FAQ: Slack Workflow Builder | Slack"
+   },
+   {
+    "url": "https://confluence.atlassian.com/cloud/blog/2025/01/atlassian-cloud-changes-jan-13-to-jan-20-2025",
+    "title": "Atlassian Cloud changes Jan 13 to Jan 20, 2025 | Atlassian Cloud | Atlassian Documentation"
+   },
+   {
+    "url": "https://slack.com/help/articles/17542172840595-Build-a-workflow--Create-a-workflow-in-Slack",
+    "title": "Build a workflow: Create a workflow in Slack | Slack"
+   },
+   {
+    "url": "https://slack.com/help/articles/43844341409811-Create-a-Slack-workflow-that-starts-with-a-keyword",
+    "title": "Create a Slack workflow that starts with a keyword | Slack"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=inKKyjvYaSM",
+    "title": "How to Turn Slack Threads into Jira Work Items with the Jira for Slack App - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zRExmi1INjs",
+    "title": "How to Create and Sync Jira Work Items from Slack Threads - YouTube"
+   },
+   {
+    "url": "https://cdn.asp.events/CLIENT_CloserSt_D86EA381_5056_B739_5482D50A1A831DDD/sites/CEEL-2020/media/theatre-12/Day2-1330-Colm-Doyle.pdf",
+    "title": "Incident Response at Slack"
+   },
+   {
+    "url": "https://assets.swoogo.com/uploads/735135-5f9f803654dc1.pdf",
+    "title": "Helping teams stay connected and work moving forward"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/24SLA0523-Workflow-Builder-eBook-EP-FIN_.en-GB.pdf",
+    "title": "Workflows for engineering"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/30-Ways-to-Automate-Work-in-Slack.pdf",
+    "title": "30 ways to automate work in Slack"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/22-ways-to-automate-work-in-Slack-FIN.pdf",
+    "title": "22 ways to automate work in Slack"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/22SLA0326-10-Ways-To-Replace-That-Meeting-With-Slack-Ebook-EP-FIN.en-GB.pdf",
+    "title": "Replace meetings with workflows"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1g9niuu/i_automated_creating_jira_tickets_from_slack/",
+    "title": "I automated creating Jira tickets from Slack"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1jvjnuo",
+    "title": "Automate message sending by Thread"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1wislcv/looking_for_a_proper_slack_jira_twoway_sync_setup/",
+    "title": "Looking for a proper Slack ↔ Jira two-way sync setup"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1inw8gz/custom_command_to_create_jira_issue/",
+    "title": "Custom command to create Jira Issue"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1rsylwi/how_does_your_team_keep_jira_in_sync_with_whats/",
+    "title": "How does your team keep Jira in sync with what's being discussed in Slack?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/szjl1r",
+    "title": "Jira integration inquiry"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1jl4sja",
+    "title": "Transcribing notes to Jira tasks"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1dj5c94/sync_slack_thread_to_jira/",
+    "title": "sync Slack thread to Jira"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1n7bdkw/is_there_any_way_for_external_users_to_be_able_to/",
+    "title": "Is there any way for external users to be able to use Slack apps in my workspace without them being multi-channel guests?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1t9wc0a/i_built_a_tool_that_automatically_updates_tasks/",
+    "title": "I built a tool that automatically updates tasks as Slack conversations continue"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1rwa2b4/how_are_you_handling_action_items_that_come_out/",
+    "title": "How are you handling action items that come out of chat conversations? (Not meetings, just random Slack/WhatsApp threads)"
+   },
+   {
+    "url": "https://www.reddit.com/r/sysadmin/comments/1vha0gq/slack_based_ticket_creation_outside_slack/",
+    "title": "Slack based ticket creation outside slack"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/ai-enabled-slackbot-generally-available-salesforce-says-it-could-save-a-days-work",
+    "title": "The AI-enabled Slackbot is now generally available - Salesforce says it could save more than a day's work per week"
+   },
+   {
+    "url": "https://www.itpro.com/software/development/claude-code-is-coming-to-slack-heres-how-to-use-it-what-it-can-do-and-how-to-get-access",
+    "title": "Claude Code is coming to Slack - here's how to use it, what it can do, and how to get access"
+   },
+   {
+    "url": "https://www.itpro.com/software/meet-claude-tag-anthropics-new-ai-teammate-that-works-in-slack",
+    "title": "Meet Claude Tag, Anthropic's new AI teammate that works in Slack"
+   },
+   {
+    "url": "https://www.axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+    "title": "Slack taps AI to summarize your long-winded co-workers"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-used-chatgpt-in-slack-to-turn-team-chats-into-weekly-status-reports",
+    "title": "I used ChatGPT in Slack to turn team chats into weekly status reports"
+   },
+   {
+    "url": "https://omni.se/a/qP2wLL",
+    "title": "Slack gör om Slackbot till personlig AI-assistent"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30157,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 241,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "bef17a5c7970fc8b",
+ "privacy": "clear"
+}

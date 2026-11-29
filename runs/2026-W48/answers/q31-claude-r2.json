@@ -1,0 +1,106 @@
+{
+ "question_id": "q31",
+ "question_sha": "443b2bfea0a47da8",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:26:12Z",
+ "finished_at": "2026-11-25T22:26:31Z",
+ "duration_ms": 19029,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI tools for real estate can keep texting and emailing a lead until they reply, opt out, or convert. I only read search-result summaries, not the vendor pages themselves. Most of the material is vendor marketing, so check the claims in a demo.\n\n**Options**\n- **Ylopo AI:** This is a [real estate AI for lead follow-up](https://www.ylopo.com/real-estate-ai-for-lead-follow-up). It texts and chats with leads until they're ready to talk to you. Its [AI product page](https://www.ylopo.com/ylopo-ai-new) describes a roughly 90-day outreach sequence.\n- **Lofty:** This is a CRM that [follows up with leads automatically](https://lofty.com/blog/is-there-a-real-estate-crm-that-automatically-follows-up-with-leads). It suits you if you want the CRM and the follow-up in one place.\n- **Luxury Presence:** It has a guide to [AI lead nurturing](https://www.luxurypresence.com/blogs/ai-lead-nurturing). It describes automated sequences that run until the lead converts or the sequence ends. Its [follow-up guide](https://www.luxurypresence.com/blogs/real-estate-follow-up/) recommends combining email drips, automated texts, and lead routing.\n- **Frontdesk:** Its [AI sales follow-up page for real estate agents](https://www.myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents) describes follow-up across email, SMS, phone, and LinkedIn. It lists email warming, DKIM/SPF setup, and opt-out handling.\n- **Build your own:** [REsimpli](https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up/) and [MindStudio](https://www.mindstudio.ai/blog/ai-real-estate-automate-lead-qualification-follow-up) cover how AI can automate follow-up. You could use their approaches to set up your own automations.\n\n**What to check before you buy**\n1. **Stopping rules:** Most tools stop at a reply, an opt-out, or the end of the sequence. \"Until they reply\" usually has a limit, often around 90 days. Ask what happens after that, such as a long-term nurture.\n2. **Handoff:** Ask how the AI alerts you when a lead replies, and whether it can book appointments.\n3. **Compliance:** Texting leads falls under consent rules (TCPA in the US). Confirm the tool handles opt-outs and consent records.\n4. **Lead sources:** Check that it connects to Zillow, Facebook, your website, and your CRM.\n\nIf you want one pick, Ylopo is the most focused on AI text follow-up. Lofty is the better choice if you also need a CRM.\n\nSources:\n- [Ylopo: real estate AI for lead follow-up](https://www.ylopo.com/real-estate-ai-for-lead-follow-up)\n- [Ylopo AI](https://www.ylopo.com/ylopo-ai-new)\n- [Lofty: CRM that follows up automatically](https://lofty.com/blog/is-there-a-real-estate-crm-that-automatically-follows-up-with-leads)\n- [Luxury Presence: AI lead nurturing](https://www.luxurypresence.com/blogs/ai-lead-nurturing)\n- [Luxury Presence: real estate follow-up guide](https://www.luxurypresence.com/blogs/real-estate-follow-up/)\n- [Frontdesk: AI sales follow-up for real estate agents](https://www.myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents)\n- [REsimpli: can AI automate lead follow-up](https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up/)\n- [MindStudio: AI for real estate lead qualification and follow-up](https://www.mindstudio.ai/blog/ai-real-estate-automate-lead-qualification-follow-up)",
+ "search": {
+  "queries": [
+   "AI lead follow-up for real estate agents automated text email until lead replies"
+  ],
+  "results": [
+   {
+    "url": "https://www.skool.com/ai-automation-society/i-built-an-automated-follow-up-system-for-real-estate-agencies-heres-exactly-how-it-works",
+    "title": "i built an automated follow up system for real estate agencies heres exactly how it works"
+   },
+   {
+    "url": "https://dev.to/automate_ai/how-a-real-estate-agent-automated-lead-follow-up-and-closed-40-more-deals-4mel",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.luxurypresence.com/?p=23836",
+    "title": "AI Lead Nurturing in 2026: Automating Real Estate Follow-Up"
+   },
+   {
+    "url": "https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up/",
+    "title": "Summarize and analyze this article with:"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/ai-real-estate-automate-lead-qualification-follow-up",
+    "title": "AI for Real Estate: Automate Lead Qualification and Follow-Up"
+   },
+   {
+    "url": "https://lofty.com/blog/is-there-a-real-estate-crm-that-automatically-follows-up-with-leads",
+    "title": "is there a real estate crm that automatically follows up with leads"
+   },
+   {
+    "url": "https://www.luxurypresence.com/?p=3916",
+    "title": "The Real Estate Agent’s Guide to Lead Follow-Up in 2026"
+   },
+   {
+    "url": "https://www.myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents",
+    "title": "NewTake a 60 second quiz to get a free AI lead audit. Scan my Website"
+   },
+   {
+    "url": "https://www.luxurypresence.com/blogs/ai-lead-nurturing",
+    "title": "AI Lead Nurturing in 2026: Automating Real Estate Follow-Up"
+   },
+   {
+    "url": "https://www.luxurypresence.com/blogs/real-estate-follow-up/",
+    "title": "The Real Estate Agent’s Guide to Lead Follow-Up in 2026"
+   },
+   {
+    "url": "https://ylopo.com:443",
+    "title": "ylopo.com"
+   },
+   {
+    "url": "https://www.ihomefinder.com/?p=55698",
+    "title": "How to Automate Lead Follow Up Real Estate"
+   },
+   {
+    "url": "https://www.ylopo.com/real-estate-ai-for-lead-follow-up",
+    "title": "real estate ai for lead follow up"
+   },
+   {
+    "url": "https://www.ylopo.com/ylopo-ai-new",
+    "title": "ylopo ai new"
+   },
+   {
+    "url": "https://www.ylopo.com/blog/using-chatgpt-for-lead-follow-up-and-conversion",
+    "title": "using chatgpt for lead follow up and conversion"
+   },
+   {
+    "url": "https://www.ylopo.com/ai-for-real-estate",
+    "title": "ai for real estate"
+   },
+   {
+    "url": "https://dialzara.com/blog/how-ai-improves-real-estate-lead-nurturing",
+    "title": "How AI Improves Real Estate Lead Nurturing"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1518,
+  "cache_read_input_tokens": 2852,
+  "cache_creation_input_tokens": 2065
+ },
+ "raw_sha256": "0c22f598702a6b7a",
+ "privacy": "clear"
+}

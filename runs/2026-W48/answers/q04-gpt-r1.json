@@ -1,0 +1,260 @@
+{
+ "question_id": "q04",
+ "question_sha": "d633f525e6defc84",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:13:23Z",
+ "finished_at": "2026-11-25T22:13:41Z",
+ "duration_ms": 18534,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you use **Gmail**, try [Gmail’s AI Inbox](https://support.google.com/mail/answer/16845247). It pulls out suggested to-dos from emails that may need your attention and groups other updates into topics to catch up on. It’s in beta, and availability is limited: personal accounts need an eligible Google AI plan; work accounts need an eligible Workspace plan with Gemini Beta access. It’s currently available in the US and in English, and it looks at messages in the Primary tab.\n\nIf you use **Outlook**, [Copilot’s email triage](https://support.microsoft.com/en-us/outlook/triage-email-with-microsoft-365-copilot-in-outlook) can flag, pin, categorize, move, or archive messages using natural-language instructions. You can ask it to find emails that need a reply or follow-up, then review the suggested actions.\n\nIf you want a separate email app, [Shortwave’s AI Assistant](https://www.shortwave.com/docs/guides/ai-assistant/) can suggest actions such as labeling or archiving groups of messages and creating to-dos.\n\nI’d start with the AI built into the email service you already use. Let it identify and suggest actions first, then review before applying bulk changes.",
+ "search": {
+  "queries": [
+   "AI email assistant inbox triage prioritize important emails official Gmail Gemini features 2026",
+   "AI email inbox triage flag needs attention official Shortwave AI email",
+   "AI email management prioritize inbox official Microsoft Copilot Outlook email triage",
+   "site:shortwave.com AI email inbox organize important emails AI official",
+   "site:support.google.com/mail AI Inbox topics to catch up tasks Google Gmail"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-reveals-how-a-hidden-software-defect-spiraled-into-a-global-outlook-outage",
+    "title": "Microsoft explains the Outlook outage that hit millions"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-office/scammers-are-using-microsofts-massive-outlook-outage-as-phishing-bait",
+    "title": "Scammers are already exploiting Microsoft's Outlook outage"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-teams/microsoft-teams-is-getting-ai-powered-voice-phishing-detection-for-calls",
+    "title": "Microsoft Teams will use AI to detect suspicious calls"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/triage-email-with-microsoft-365-copilot-in-outlook",
+    "title": "Triage email with Microsoft Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/prioritize-my-inbox?WT.mc_id=M365-MVP-9501",
+    "title": "Prioritize my inbox | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/copilot-outlook/prioritize-my-inbox?WT.mc_id=M365-MVP-9501",
+    "title": "Prioritize my inbox | Microsoft Support"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247",
+    "title": "Manage to-dos & topics with AI Inbox - Computer - Gmail Help"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/Outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "title": "Copilot in Outlook: New agentic experiences for email and calendar | Microsoft Community Hub"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247?hl=en&pubDate=20260401",
+    "title": "Manage to-dos & topics with AI Inbox - Computer - Gmail Help"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?rl_entry=a83286d5f4e2",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16831098?hl=en-GBSheets",
+    "title": "Learn about Gemini features in Gmail - Gmail Help"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?rl_entry=04408a75c060",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/QRG-Summarise-emails.pdf",
+    "title": "Copilot, Starting your Day"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dLHLNb9ZNFg",
+    "title": "How-to guide for Copilot in Outlook - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i6D6d-keRPM",
+    "title": "How to Find Important Emails in Outlook | Microsoft 365 - YouTube"
+   },
+   {
+    "url": "https://www.microsoft.com/content/dam/microsoft/msc/documents/presentations/nonprofits/pdfs/Microsoft-365-Copilot-Playbook-for-Nonprofits.pdf",
+    "title": "NFP Copilot playbook"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2019/02/Email_Triage_CHIIR19.pdf",
+    "title": "Exploring Email Triage: Challenges and Opportunities"
+   },
+   {
+    "url": "https://www.owen.org/wp-content/uploads/How-to-Set-Up-Email-Triage.pdf",
+    "title": "# Owen Barder’s Guide to Managing Email"
+   },
+   {
+    "url": "https://spscc.edu/sites/default/files/2026-05/Copilot%20Chat%20Update%204.15.26.pdf",
+    "title": "Updates to"
+   },
+   {
+    "url": "https://d2uars7xkdmztq.cloudfront.net/app_resources/119584/documentation/402627_1706490049550_en-GB.pdf",
+    "title": "The new era for productivity with AI"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rtokji/outlook_automation_for_sales/",
+    "title": "Outlook Automation for Sales"
+   },
+   {
+    "url": "https://www.axios.com/2026/01/08/google-ai-gmail-proofreader",
+    "title": "Google is adding an \"AI Inbox\" to Gmail"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-office/once-called-an-email-revolution-by-microsoft-this-outlook-feature-will-be-retired-next-week",
+    "title": "Microsoft pulls the plug on Outlook's AI inbox assistant"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1vv8xde/copilot_outlook_can_it_really_manage_your_inbox/",
+    "title": "Copilot + Outlook: can it really manage your inbox without opening emails?"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-closed-my-inbox-and-waited-to-see-how-the-afternoon-went-i-gave-chatgpt-permission-to-watch-my-inbox-then-stopped-checking-my-email",
+    "title": "'I closed my inbox and waited to see how the afternoon went' - I gave ChatGPT permission to watch my inbox, then stopped checking my email"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/i-emailed-myself-every-day-for-a-month-and-let-gemini-write-back-heres-what-happened",
+    "title": "I emailed myself every day for a month and let Gemini write back - here's how it transformed my workflow"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotPro/comments/1o8zw0z/copilot_in_outlook_inconsistent_underwhelming/",
+    "title": "CoPilot in Outlook - inconsistent, underwhelming"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1vel5fv/is_there_a_secureaccurate_way_to_accurately/",
+    "title": "Is there a secure/accurate way to accurately triage Outlook inbox and track follow-ups?"
+   },
+   {
+    "url": "https://www.reddit.com/r/businessemail/comments/1v3r9hg/best_email_client_for_ai_email_organization/",
+    "title": "Best email client for AI email organization?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1uirixp/copilot_limitation/",
+    "title": "Copilot Limitation!"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotPro/comments/1xdoce9/emailteams_management/",
+    "title": "E-mail/teams management"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xnl7vt/copilot_prioritize_my_inbox_fades_away_by_march/",
+    "title": "Copilot Prioritize My Inbox Fades Away by March 2027"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiForSmallBusiness/comments/1qvwg5j/what_al_tools_are_compatible_with_outlook_looking/",
+    "title": "What Al tools are compatible with outlook? looking for automatic email replies, folder structure and task management."
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1njdcuq",
+    "title": "Outlook Copilot: Prioritize My Inbox - Awesome!"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1ontolv",
+    "title": "How good is copilot at managing Outlook inbox?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1jtlevt/folders_or_categories_for_managing_emails_how/",
+    "title": "Folders or Categories for managing emails, how should an AI tool do it?"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247?hl=en-3",
+    "title": "Manage to-dos & topics with AI Inbox - Computer - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247?co=GENIE.Platform%3DAndroid&hl=en",
+    "title": "Manage to-dos & topics with AI Inbox - Android phone & tablet - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247?hl=en&pubDate=20260401",
+    "title": "Manage to-dos & topics with AI Inbox - Computer - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247?hl=en-pg",
+    "title": "Manage to-dos & topics with AI Inbox - Computer - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247?co=GENIE.Platform%3DAndroid&hl=en-JE",
+    "title": "Manage to-dos & topics with AI Inbox - Android phone & tablet - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247?hl=en-IQ",
+    "title": "Manage to-dos & topics with AI Inbox - Computer - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16845247?co=GENIE.Platform%3DDesktop&hl=en-TM",
+    "title": "Manage to-dos & topics with AI Inbox - Computer - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16561387?hl=en-AUHello",
+    "title": "Catch up on email threads with AI Overview conversation summaries - Computer - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/9260550?co=GENIE.Platform%3DDesktop&hl=en-EG",
+    "title": "Organize and find email - Computer - Google Workspace Learning Center"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/guides/ai-assistant/",
+    "title": "The Shortwave AI Assistant"
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/9260550?co=GENIE.Platform%3DAndroid&hl=en&rd=1",
+    "title": "Organize and find email - Android phone & tablet - Google Workspace Learning Center"
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/9260550?co=GENIE.Platform%3DAndroid&hl=en-EG",
+    "title": "Organize and find email - Android phone & tablet - Google Workspace Learning Center"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55455,
+  "cached_input_tokens": 39168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 490,
+  "reasoning_output_tokens": 33
+ },
+ "raw_sha256": "dcd04a713b2c90ac",
+ "privacy": "clear"
+}

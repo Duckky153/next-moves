@@ -1,0 +1,114 @@
+{
+ "question_id": "q26",
+ "question_sha": "66dd01df6eb69a78",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:45:28Z",
+ "finished_at": "2026-11-25T22:45:46Z",
+ "duration_ms": 18279,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You can do this today with existing tools. Treat the output as a first pass that you verify, not as something to rely on blindly.\n\n**Options**\n- **Contract-review and extraction tools.** Products such as Thomson Reuters' CoCo, Harvey, Spellbook and Juro identify clauses and pull out key terms like renewal dates, payment terms and termination provisions. See the [Thomson Reuters buyer's guide](https://legal.thomsonreuters.com/blog/buyers-guide-artificial-intelligence-in-contract-review-software/), [Harvey on automating contract analysis](https://www.harvey.ai/en-US/blog/how-to-automate-contract-analysis-with-ai) and [Spellbook on data extraction](https://spellbook.com/learn/contract-data-extraction).\n- **Practice-management tools.** Clio describes AI that extracts key dates and creates calendar events and reminders. See [Clio's guide to AI contract management](https://www.clio.com/resources/ai-for-lawyers/ai-contract-management/).\n- **Calendar-focused tools.** [LawToolBox](https://www.lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html) reads Outlook emails and attachments, including contracts and court orders. It adds the deadlines it finds to your calendar.\n- **General-purpose AI.** You can paste or upload a contract and ask for a deadline table. This works for one-off jobs, but the sources say generic models can struggle with legal language, so check the output carefully. Also consider confidentiality before uploading client documents.\n\n**Workflow tips**\n1. Ask for a table with these columns: obligation, responsible party, trigger event, time period, calculated date, and clause reference and page.\n2. Ask the tool to capture deadlines that depend on other events. Examples are \"30 days after notice\" or \"within 10 business days of closing\". Also have it check the definitions, schedules and amendments, because these often change the dates.\n3. Verify every date against the source clause. Check notice periods, auto-renewal and opt-out windows, cure periods, and how business days are defined.\n4. Put the confirmed dates in your calendar or docketing system with reminders ahead of each date.\n5. Check your jurisdiction's rules, your firm's policy and your clients' confidentiality terms before you choose a tool.\n\n**Caveats**\nMost of the sources above are vendor marketing, so their accuracy claims are unverified. Run a pilot on contracts where you already know the deadlines. The [Law Society of England and Wales](https://www.lawsociety.org.uk/topics/ai-and-lawtech/ai-use-cases-in-law-legal-contract-review) gives a more cautious, independent view of AI contract review. It also warns about hype in sales pitches. You stay professionally responsible for the final deadlines, so a lawyer should review them.\n\nSources:\n- [Thomson Reuters buyer's guide](https://legal.thomsonreuters.com/blog/buyers-guide-artificial-intelligence-in-contract-review-software/)\n- [Harvey](https://www.harvey.ai/en-US/blog/how-to-automate-contract-analysis-with-ai)\n- [Spellbook](https://spellbook.com/learn/contract-data-extraction)\n- [Clio](https://www.clio.com/resources/ai-for-lawyers/ai-contract-management/)\n- [LawNext on LawToolBox](https://www.lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html)\n- [Law Society](https://www.lawsociety.org.uk/topics/ai-and-lawtech/ai-use-cases-in-law-legal-contract-review)",
+ "search": {
+  "queries": [
+   "AI tools extract key dates deadlines obligations from contracts lawyers"
+  ],
+  "results": [
+   {
+    "url": "https://legal.thomsonreuters.com/blog/buyers-guide-artificial-intelligence-in-contract-review-software/",
+    "title": "buyers guide artificial intelligence in contract review software"
+   },
+   {
+    "url": "https://law.washu.edu/news/legal-contract-ai-software-in-academia-law-a-review/",
+    "title": "legal contract ai software in academia law a review"
+   },
+   {
+    "url": "https://www.clio.com/resources/ai-for-lawyers/ai-contract-management/",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://signeasy.com/blog/business/ai-contract-data-extraction",
+    "title": "AI Contract Data Extraction: A Complete Guide"
+   },
+   {
+    "url": "https://www.clio.com/uk/?p=15332",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://www.clio.com/en-gb/resources/ai-for-lawyers/ai-contract-management/",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://www.clio.com/uk/resources/ai-for-lawyers/ai-contract-management/",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://www.clio.com/?p=56019",
+    "title": "The Modern Law Firm’s Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://lawyerist.com/news/your-contracts-are-a-mess-let-the-ai-deal-with-it/",
+    "title": "your contracts are a mess let the ai deal with it"
+   },
+   {
+    "url": "https://www.harvey.ai/en-US/blog/how-to-automate-contract-analysis-with-ai",
+    "title": "how to automate contract analysis with ai"
+   },
+   {
+    "url": "https://legal.thomsonreuters.com/en/legal/topics/document-analysis-contract-review",
+    "title": "Trusted AI built on 175 years of Thomson Reuters knowledge. Meet The CoCo"
+   },
+   {
+    "url": "https://www.adobe.com/acrobat/business/resources/ai-contract-review.html",
+    "title": "ai contract review"
+   },
+   {
+    "url": "https://spellbook.com/learn/contract-data-extraction",
+    "title": "Demo Spellbook, get an Oura Ring 5*"
+   },
+   {
+    "url": "https://www.lawsociety.org.uk/topics/ai-and-lawtech/ai-use-cases-in-law-legal-contract-review",
+    "title": "How solicitors are using AI tools for contract review"
+   },
+   {
+    "url": "https://juro.com/learn/ai-contract-reader",
+    "title": "AI contract readers: what you need to know"
+   },
+   {
+    "url": "https://ironcladapp.com/journal/legal-ai/harnessing-ai-for-contract-analysis",
+    "title": "ironclad logo"
+   },
+   {
+    "url": "https://www.lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html",
+    "title": "with launch of new ai features lawtoolbox is first legal app approved for use with copilot for microsoft 365"
+   },
+   {
+    "url": "https://lawvu.com/news/speed-up-contract-turnaround-time-and-accelerate-business-outcomes-with-ai/",
+    "title": "LawVu logo"
+   },
+   {
+    "url": "https://www.clio.com/uk/blog/ai-legal-document-summariser/",
+    "title": "ai legal document summariser"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1411,
+  "cache_read_input_tokens": 2856,
+  "cache_creation_input_tokens": 2208
+ },
+ "raw_sha256": "bbca8edc5a7e5ead",
+ "privacy": "clear"
+}

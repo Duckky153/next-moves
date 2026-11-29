@@ -1,0 +1,102 @@
+{
+ "question_id": "q36",
+ "question_sha": "fac397e89782be90",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:29:08Z",
+ "finished_at": "2026-11-25T22:29:23Z",
+ "duration_ms": 15086,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "The right assistant depends on which apps you use most. The sources I found don't name one best choice.\n\n- **Google apps (Gmail, Calendar, Drive):** Gemini works natively across Google Workspace. Shortwave is built around Gmail. It drafts replies and books meetings using your email history. Reclaim focuses on calendars and automatically schedules and reschedules events in Google Calendar and Outlook.\n- **Slack:** Slackbot is the native option. It knows your conversations, files, and projects. It's included with Business+ and Enterprise Grid plans.\n- **Notion:** Notion AI creates and edits pages and databases. Notion Agents can also draft email, manage your calendar, and post to Slack through connectors.\n- **Several apps at once:** ChatGPT has connectors for Gmail, Calendar, and Slack. It asks for approval before sensitive actions. Claude also uses Connectors to reach other tools. The sources don't say how well Claude covers these specific apps, so check that before you commit.\n- **Microsoft 365:** Copilot is built into Outlook, Word, Excel, and Teams.\n\n**My suggestion:** Use Gemini if you live in Google apps, or Slackbot if Slack is your hub. If you want one assistant across several apps, try ChatGPT or Claude with connectors. If you tell me which apps you use, I can narrow this down.\n\nSlack and Reclaim wrote the two roundups I used, and both sell products that appear in their lists. Treat their rankings with that in mind.\n\nSources:\n- [The Best Personal AI Assistants of 2026 (Slack)](https://slack.com/blog/ai/personal-ai-assistants)\n- [Reclaim.ai Blog](https://reclaim.ai/blog/ai-assistant-apps?933567f4_page=5)",
+ "search": {
+  "queries": [
+   "best AI assistant that integrates with apps you already use (Gmail, Slack, Notion, Calendar) 2026"
+  ],
+  "results": [
+   {
+    "url": "https://slack.com/intl/en-ie/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/en-au/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/en-nz/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/en-in/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/fr-bj/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/fr-ao/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/fr-ca/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/fr-dj/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/de-ch/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://reclaim.ai/blog/ai-assistant-apps?933567f4_page=5",
+    "title": "Reclaim.ai Blog"
+   },
+   {
+    "url": "https://slack.com/intl/zh-my/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/it-it/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/zh-cn/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/zh-sg/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 770,
+  "cache_read_input_tokens": 2844,
+  "cache_creation_input_tokens": 2039
+ },
+ "raw_sha256": "c79084945e05b98d",
+ "privacy": "clear"
+}

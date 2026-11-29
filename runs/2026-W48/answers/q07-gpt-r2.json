@@ -1,0 +1,104 @@
+{
+ "question_id": "q07",
+ "question_sha": "b3c5a27d02b71efb",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:26:41Z",
+ "finished_at": "2026-11-25T22:26:51Z",
+ "duration_ms": 9198,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "An **e-signature tool** can chase unsigned contracts by automatically sending reminders. For example, **Dropbox Sign** can remind people who haven’t signed yet, and **Contractbook** says it automatically emails recipients when a contract is still waiting for signatures. ([Dropbox Sign](https://lp.dropboxbusiness.com/rs/077-ZJT-858/images/Antidotes%20to%20slow%20hiring%20for%20time-starved%20HR%20managers%20and%20teams_Final.pdf), [Contractbook](https://helpcenter.contractbook.com/kb/guide/en/track-signature-reminders-and-manage-withdrawals-ApBsNU5Kyb/Steps/5910258))",
+ "search": {
+  "queries": [
+   "tool chases people who haven't signed contracts sent contract reminders e-signature"
+  ],
+  "results": [
+   {
+    "url": "https://flowsign.app/recruitment",
+    "title": "E-signatures for recruitment and staffing agencies - Flowsign"
+   },
+   {
+    "url": "https://helpcenter.contractbook.com/kb/guide/en/track-signature-reminders-and-manage-withdrawals-ApBsNU5Kyb/Steps/5910258",
+    "title": "Track signature reminders, and manage withdrawals | Help Center"
+   },
+   {
+    "url": "https://www.turtleaicoworker.com/products/contracts-and-signatures-desk",
+    "title": "Contracts and Signatures Desk · Turtle AI Coworker"
+   },
+   {
+    "url": "https://help.spotdraft.com/articles/1708387370-signature-reminders",
+    "title": "Signature Reminders"
+   },
+   {
+    "url": "https://lp.dropboxbusiness.com/rs/077-ZJT-858/images/Antidotes%20to%20slow%20hiring%20for%20time-starved%20HR%20managers%20and%20teams_Final.pdf",
+    "title": "#3\n\nTrack candidate signing progress in real time"
+   },
+   {
+    "url": "https://www.everbird.ai/products/contract-agent",
+    "title": "Contract Agent: EverBird Chases Contracts Opened but Never Signed"
+   },
+   {
+    "url": "https://cdn.document360.io/e3626857-1fb5-4e27-b278-2d3fc5508be4/Images/Documentation/Contract%20Insight%2017.5.0%20Update%20Release%20Notes.pdf",
+    "title": "CobbleStone Software – Contract Insight Release Notes (Version 17.5.0)"
+   },
+   {
+    "url": "https://featureflight.com/esignature/",
+    "title": "eSignature for Client Contracts | FeatureFlight"
+   },
+   {
+    "url": "https://salsox.com/document-tracking",
+    "title": "Document tracking and automatic signature reminders"
+   },
+   {
+    "url": "https://ziffysign.com/use-cases/sales-contracts",
+    "title": "Digital Sales Contracts E-Signatures | Ziffysign"
+   },
+   {
+    "url": "https://aistaffo.com/guides/how-to-chase-unsigned-contracts-with-automatic-reminders/",
+    "title": "Automatic Reminders for Unsigned Contracts: Setup Guide"
+   },
+   {
+    "url": "https://fynk.com/en/features/signatures/",
+    "title": "Send Contracts for E-Signature & Track Status | fynk"
+   },
+   {
+    "url": "https://tools.growwtech.co.uk/docsign",
+    "title": "Document Signer Platform — Contracts, AI Drafter & Audit Trail | GrowwTech"
+   },
+   {
+    "url": "https://getkapsel.com/en/blog/contract-signature-reminder",
+    "title": "How to Chase an Unsigned Contract Without Sounding Pushy (and Get Notion to Help)"
+   },
+   {
+    "url": "https://images.g2crowd.com/uploads/attachment/file/174140/Legal-Ops-Contract-Automation-Engagement-Management-Buyers-Guide-2021.pdf",
+    "title": "<visual_element id=\"e1\">"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/would-you-trust-ai-to-read-a-contract-before-you-signed-docusigns-new-iris-engine-wants-to-eliminate-signer-hesitation",
+    "title": "Would you trust AI to read a contract before you signed? - Docusign's new Iris engine wants to eliminate \"signer hesitation\""
+   },
+   {
+    "url": "https://www.tomsguide.com/buying-guide/best-e-signature-software",
+    "title": "The best e-signature software in 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26190,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 235,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "5dd3a3726f3fcc44",
+ "privacy": "clear"
+}

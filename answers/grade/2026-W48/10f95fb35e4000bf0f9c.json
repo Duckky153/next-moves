@@ -1,0 +1,14 @@
+{
+ "request_sha": "10f95fb35e4000bf0f9c",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It changes one heading; the weekly-read check is part of the move.",
+  "rule_19": "It specifies a heading change and makes no contrast turn.",
+  "rule_20": "The later weekly read checks one thing: whether a q21 answer cites the page."
+ }
+}

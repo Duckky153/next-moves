@@ -1,0 +1,98 @@
+{
+ "question_id": "q30",
+ "question_sha": "7ea1da5d110fc799",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:54:08Z",
+ "finished_at": "2026-11-25T22:54:25Z",
+ "duration_ms": 17087,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several tools do this well. Which fits depends on your team size, your CRM and your budget. Most of the sources below are vendor-written roundups, so treat their rankings as directional.\n\n**Common options**\n- **ZoomInfo** suits mid-market and enterprise teams. It combines verified contact data, intent signals and AI research in one platform. Pricing is usually quote-based. ([ZoomInfo](https://pipeline.zoominfo.com/sales/ai-sales-prospecting-tools))\n- **Apollo** suits small teams and tight budgets. It's an all-in-one prospecting and outreach tool, with plans from free to about $149 a month. ([ZoomInfo roundup](https://pipeline.zoominfo.com/sales/best-ai-tools-sales-prospecting))\n- **LinkedIn Sales Navigator** is best for account research and social selling inside LinkedIn. ([Salesforce guide](https://www.salesforce.com/sales/prospecting/ai/tools/))\n- **Clay** suits technical users who want custom enrichment workflows that pull from several data providers. ([HubSpot guide](https://blog.hubspot.com/sales/best-ai-prospecting-tools))\n- **Seamless.AI** focuses on real-time contact discovery.\n- **Cirrus Insight** is suggested for teams that work mainly in Salesforce. ([Cirrus Insight](https://www.cirrusinsight.com/blog/ai-sales-prospecting?hs_amp=true))\n\n**What to check before you pick one**\n1. **CRM integration.** It should write research into Salesforce, HubSpot or whatever you use, so you don't copy and paste.\n2. **Buying signals.** Look for job changes, funding news, website visits and intent data. These give you a reason to reach out now.\n3. **Data accuracy.** Ask for a trial and test it on 20 or so of your own prospects.\n4. **Pricing model.** Some tools charge per seat and others by credits or usage.\n\n**Suggested starting point**\n- On a small team or budget, start with Apollo's free tier, and add Sales Navigator if you sell mainly through LinkedIn.\n- On a larger team that needs verified data, evaluate ZoomInfo.\n- For flexible, custom research workflows, try Clay.\n\n**A low-cost alternative:** a general AI assistant with web search can build a one-page brief for each prospect. Give it their name, company and LinkedIn URL. Ask for recent news, role priorities, likely pain points and one personalized opening line. It won't have the contact data or intent signals of the tools above. Check any facts it gives you before you use them in outreach.\n\nTell me your CRM, team size and budget, and I can narrow this to one or two picks.\n\nSources:\n- [10 Best AI Sales Prospecting Tools for 2026 (ZoomInfo)](https://pipeline.zoominfo.com/sales/ai-sales-prospecting-tools)\n- [Best AI Sales Prospecting Tools in 2026 (ZoomInfo)](https://pipeline.zoominfo.com/sales/best-ai-tools-sales-prospecting)\n- [6 best AI prospecting tools (HubSpot)](https://blog.hubspot.com/sales/best-ai-prospecting-tools)\n- [7 Top AI Sales Prospecting Tools in 2026 (Salesforce)](https://www.salesforce.com/sales/prospecting/ai/tools/)\n- [Cirrus Insight blog](https://www.cirrusinsight.com/blog/ai-sales-prospecting?hs_amp=true)",
+ "search": {
+  "queries": [
+   "best AI sales prospect research tools before outreach"
+  ],
+  "results": [
+   {
+    "url": "https://pipeline.zoominfo.com/sales/ai-sales-prospecting-tools",
+    "title": "10 Best AI Sales Prospecting Tools for 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/best-ai-tools-sales-prospecting",
+    "title": "Best AI Sales Prospecting Tools in 2026"
+   },
+   {
+    "url": "https://blog.hubspot.com/sales/best-ai-prospecting-tools",
+    "title": "6 best AI prospecting tools: Our picks for 2026"
+   },
+   {
+    "url": "https://www.salesforce.com/sales/prospecting/ai/tools/",
+    "title": "7 Top AI Sales Prospecting Tools in 2026"
+   },
+   {
+    "url": "https://www.salesforce.com/sales/prospecting/ai/tools?bc=OTH",
+    "title": "7 Top AI Sales Prospecting Tools in 2026"
+   },
+   {
+    "url": "https://rox.com/articles/ai-prospecting-tools",
+    "title": "Top 10 AI prospecting tools for sales in 2026"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/blog/ai-sales-prospecting?hs_amp=true",
+    "title": "Sales Intelligence & Automation Blog"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/sales-prospecting-tools",
+    "title": "11 Best Sales Prospecting Tools of 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/prospect-research-tools",
+    "title": "9 Best B2B Prospect Research Tools for 2026"
+   },
+   {
+    "url": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools/",
+    "title": "best ai prospecting tools"
+   },
+   {
+    "url": "https://blog.hubspot.com/sales/sales-prospecting-tools?+=undefined",
+    "title": "31 best sales prospecting tools"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/best-sales-prospecting-tools",
+    "title": "10 Best Sales Prospecting Tools for B2B Teams in 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/best-sales-prospecting-tools?method=x",
+    "title": "10 Best Sales Prospecting Tools for B2B Teams in 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/ai-sales-intelligence-tools",
+    "title": "11 Best AI Sales Intelligence and Analytics Tools for 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/generative-ai-sales-tools",
+    "title": "12 Best Generative AI Sales Tools for 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1299,
+  "cache_read_input_tokens": 2850,
+  "cache_creation_input_tokens": 1926
+ },
+ "raw_sha256": "0ae0855b275c9869",
+ "privacy": "clear"
+}

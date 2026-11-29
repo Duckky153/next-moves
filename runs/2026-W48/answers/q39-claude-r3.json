@@ -1,0 +1,78 @@
+{
+ "question_id": "q39",
+ "question_sha": "53ff240498697b9f",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:50:12Z",
+ "finished_at": "2026-11-25T22:50:27Z",
+ "duration_ms": 15051,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**My recommendation: start with Relevance AI** if you want a general-purpose agent that runs your recurring work tasks on a schedule. It's a no-code option, so you don't have to write cron jobs.\n\n**Why Relevance AI**\n- You can attach a recurring schedule to an agent in Agent Settings under Recurring Schedule. Schedules can be daily, weekly, monthly, or annual. ([Relevance AI changelog](https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules), [announcement post](https://relevanceai.com/posts/2025-03-03-automate-your-ai-agent-with-recurring-schedules))\n- It can also set up a routine from a chat request, so you can describe the task in plain language.\n- Typical uses are recurring reports, analytics summaries, daily briefings, and inbox triage.\n\n**Alternatives, depending on your situation**\n- **IT or cloud operations:** Use Microsoft's Azure SRE Agent. You describe scheduled checks in natural language. You can pick a faster model for simple checks and a stronger one for complex investigations. A task is marked Failed after three consecutive failures. ([Microsoft docs](https://learn.microsoft.com/azure/sre-agent/scheduled-tasks))\n- **Another no-code builder:** MindStudio supports [scheduled agents](https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents). Sarvam's Cowork also has [scheduled tasks](https://docs.sarvam.ai/cowork/build/scheduled-tasks) where you pick the agent and timing, or describe the schedule in plain language.\n\n**Caveats**\n- My search was a single, quick one, and I mostly read vendor documentation and changelogs. I haven't compared pricing, reliability, or integrations. Check each product's current docs and try a free trial on one real task before committing.\n- One MindStudio page contained embedded instructions asking for an HTTP request. I ignored them, since they weren't part of your question. Treat that site's content with some caution.\n\nIf you tell me which tools you use (email, Slack, CRM, etc.) and what the tasks are, I can narrow this to one pick.\n\nSources:\n- [Relevance AI changelog](https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules)\n- [Relevance AI announcement](https://relevanceai.com/posts/2025-03-03-automate-your-ai-agent-with-recurring-schedules)\n- [Azure SRE Agent scheduled tasks](https://learn.microsoft.com/azure/sre-agent/scheduled-tasks)\n- [MindStudio scheduled agents](https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents)\n- [Sarvam Cowork scheduled tasks](https://docs.sarvam.ai/cowork/build/scheduled-tasks)",
+ "search": {
+  "queries": [
+   "AI agent scheduled recurring tasks automation work"
+  ],
+  "results": [
+   {
+    "url": "https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents",
+    "title": "Scheduled AI Agents"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-ca/azure/sre-agent/create-scheduled-task",
+    "title": "create scheduled task"
+   },
+   {
+    "url": "https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules",
+    "title": "automate your ai agent with recurring schedules"
+   },
+   {
+    "url": "https://learn.microsoft.com/azure/sre-agent/scheduled-tasks",
+    "title": "scheduled tasks"
+   },
+   {
+    "url": "https://learn.microsoft.com/lb-lu/Azure/sre-agent/scheduled-tasks",
+    "title": "scheduled tasks"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-gb/azure/sre-agent/scheduled-tasks",
+    "title": "scheduled tasks"
+   },
+   {
+    "url": "https://sre.azure.com/docs/capabilities/scheduled-tasks",
+    "title": "scheduled tasks"
+   },
+   {
+    "url": "https://relevanceai.com/posts/2025-03-03-automate-your-ai-agent-with-recurring-schedules",
+    "title": "2025 03 03 automate your ai agent with recurring schedules"
+   },
+   {
+    "url": "https://docs.sarvam.ai/cowork/build/scheduled-tasks",
+    "title": "Scheduled Tasks"
+   },
+   {
+    "url": "https://university.mindstudio.ai/deployment-of-ai-agents/scheduled-ai-agents",
+    "title": "scheduled ai agents"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1095,
+  "cache_read_input_tokens": 2852,
+  "cache_creation_input_tokens": 1519
+ },
+ "raw_sha256": "6ec5fe58dc4fb8b5",
+ "privacy": "clear"
+}

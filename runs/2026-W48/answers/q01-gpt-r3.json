@@ -1,0 +1,174 @@
+{
+ "question_id": "q01",
+ "question_sha": "a8b80c8c736207a7",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:34:22Z",
+ "finished_at": "2026-11-25T22:34:31Z",
+ "duration_ms": 9076,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Calendly’s Callie** sounds like the closest match: add Callie to an email thread and it coordinates availability, finds a time that works, and handles scheduling. See [Calendly’s overview of Callie](https://calendly.com/help/callie-ai-assistant-overview).\n\nFor group meetings where guests respond through a link, **scdl.ai** says its assistant coordinates with attendees and books a time that works for the group. See [scdl.ai](https://scdl.ai/about).",
+ "search": {
+  "queries": [
+   "AI scheduling assistant finds time works for everyone books meeting calendar official",
+   "AI meeting scheduler book meeting everyone availability official Calendly",
+   "AI scheduling assistant schedule meetings on behalf official Reclaim Clockwise"
+  ],
+  "results": [
+   {
+    "url": "https://help.reclaim.ai/en/articles/17124965-reclaim-chat-overview-ai-assistant-for-your-calendar",
+    "title": "Reclaim Chat overview: AI assistant for your calendar | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://reclaim.ai/features/ai-assistant",
+    "title": "AI Assistant for Google Calendar and Outlook Calendar | Reclaim.ai"
+   },
+   {
+    "url": "https://reclaim.ai/pricing",
+    "title": "Pricing - Pick the right plan for you"
+   },
+   {
+    "url": "https://www.find-time.ai/",
+    "title": "FindTime — Scheduling that belongs to you"
+   },
+   {
+    "url": "https://scdl.ai/about",
+    "title": "scdl.ai: AI scheduling assistant that books 1:1s and 40-person meetings for you | scdl.ai"
+   },
+   {
+    "url": "https://calendly.com/scheduling/availability",
+    "title": "Availability | Calendly"
+   },
+   {
+    "url": "https://inary.ai/features/calendar/",
+    "title": "Calendar | An AI scheduling assistant that finds a time for everyone | INARY"
+   },
+   {
+    "url": "https://calendly.com/help/how-to-book-meetings-in-real-time",
+    "title": "How to book meetings in real time | Calendly Help"
+   },
+   {
+    "url": "https://help.reclaim.ai/en/articles/14846468-how-to-get-started-with-reclaim",
+    "title": "How to get started with Reclaim | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://reclaim.ai/features/smart-meetings?view=Schedule",
+    "title": "Smart Meetings app | AI Meeting Agents for Teams | Reclaim"
+   },
+   {
+    "url": "https://herokit.ai/ai-scheduling-assistant/",
+    "title": "AI Scheduling Assistant: No More Back-and-Forth | HeroKit"
+   },
+   {
+    "url": "https://calendly.com/help/callie-ai-assistant-overview",
+    "title": "AI Scheduling Assistant (Callie) overview | Calendly Help"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uWdLrmM0Fj8",
+    "title": "Introducing the New Calendly - YouTube"
+   },
+   {
+    "url": "https://academy.kronologic.ai/hubfs/How%20to%20Guides/Kronologic%20How%20To%20Guide%20-%20AI%20Time%20Scheduling.pdf",
+    "title": "Kronologic How To Guide - AI Time Scheduling"
+   },
+   {
+    "url": "https://assets.ctfassets.net/a4zep9yar86b/6sVlEIBlnVeObshuOTxvxx/3533ab2e46215aa259cac1b8e6318adb/eBook-The-ultimate-time-savings-playbook.pdf",
+    "title": "# Clockwise"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Yfcor50RewE",
+    "title": "Agentic AI for your calendar ✨ Reclaim.ai 2.0 demo - YouTube"
+   },
+   {
+    "url": "https://siteadmin.group4media.ru/storage/app/media/%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F%20Group4Media%202024%20%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2.pdf",
+    "title": "Презентация PowerPoint"
+   },
+   {
+    "url": "https://5550145.fs1.hubspotusercontent-na1.net/hubfs/5550145/Clockwise%20Quick%20Start%20Guide-1.pdf",
+    "title": "# Clockwise Quick-Start Guide"
+   },
+   {
+    "url": "https://catalogartifact.azureedge.net/publicartifacts/clockwiseinc10242023191625.clockwise-c5843218-48de-4d4d-8a0b-e3c96065f9a2/Artifacts/Documents/What_is_Clockwise.pdf",
+    "title": "What is Clockwise.pptx"
+   },
+   {
+    "url": "https://olli.unt.edu/handouts/spring26/kavi_handout_1.pdf",
+    "title": "Handout-1"
+   },
+   {
+    "url": "https://www.reddit.com/r/DigitalPlanner/comments/1vi6cjp/i_made_an_opensource_scheduling_assistant_you/",
+    "title": "I made an open-source scheduling assistant you talk to (it books meetings across all your calendars)"
+   },
+   {
+    "url": "https://www.reddit.com/r/IMadeThis/comments/1vh20c8/i_made_an_opensource_scheduling_assistant_you/",
+    "title": "I made an open-source scheduling assistant you talk to (it books meetings across all your calendars)"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1vhtsmn/i_made_an_opensource_scheduling_assistant_you/",
+    "title": "I made an open-source scheduling assistant you talk to (it books meetings across all your calendars)"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Doodle_%28website%29",
+    "title": "Doodle (website)"
+   },
+   {
+    "url": "https://www.techradar.com/pro/geminis-new-google-calendar-tool-might-finally-help-me-get-through-the-pain-of-organizing-my-meetings",
+    "title": "Gemini's new Google Calendar tool might finally help me get through the pain of organizing my meetings"
+   },
+   {
+    "url": "https://www.techradar.com/pro/googles-new-help-me-schedule-let-gemini-coordinate-your-calendar",
+    "title": "Google's new 'Help Me Schedule' lets Gemini coordinate your calendar"
+   },
+   {
+    "url": "https://time.com/5659017/google-calendar-tips-tricks/",
+    "title": "These 10 Google Calendar Tips Will Make You the Master of Your Schedule"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-calendar-apps",
+    "title": "Best calendar app of 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/calendly/comments/1rsshtd/change_log_march_13_2026/",
+    "title": "Change Log: March 13, 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/calendly/comments/1qja8rq/start_here_essential_calendly_resources_faqs/",
+    "title": "Start Here: Essential Calendly Resources & FAQs"
+   },
+   {
+    "url": "https://www.reddit.com/r/office/comments/1waqhtg/tool_to_offer_multiple_time_slots_for_individual/",
+    "title": "Tool to offer multiple time slots for individual meetings"
+   },
+   {
+    "url": "https://www.axios.com/2021/02/17/calendar-management-remote-employment",
+    "title": "It's about time for calendar management"
+   },
+   {
+    "url": "https://www.reddit.com/r/CustomerSuccess/comments/1lucrfh",
+    "title": "Is this possible with Calendly?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30270,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 222,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "cd71f6b4eb3a372f",
+ "privacy": "clear"
+}

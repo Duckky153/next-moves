@@ -1,0 +1,102 @@
+{
+ "question_id": "q16",
+ "question_sha": "f6a1d8aeaa9b1b3d",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:51:19Z",
+ "finished_at": "2026-11-25T22:51:35Z",
+ "duration_ms": 16010,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. An AI can draft a meeting agenda, and several tools do it. The sources below are mostly vendor pages, so the feature claims are the vendors' own.\n\n**How it usually works**\n- You give the AI a meeting purpose, a title, a short description, or a list of topics.\n- It returns a structured agenda. Many tools add time boxes, an owner for each item, and talking points.\n- Some tools attach the agenda to the calendar invite. Others pair it with note-taking or action-item tracking.\n\n**Tools that offer this**\n- [ClickUp Brain](https://clickup.com/features/ai/meeting-agenda-generator) builds an agenda from a meeting purpose you type in.\n- [QuillBot](https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator) is a free generator. You enter the meeting details and it returns a structured agenda.\n- [Fellow](https://fellow.ai/blog/ai-generated-meeting-agendas/) generates headings and talking points from the meeting title and calendar description.\n- [Taskade](https://www.taskade.com/generate/ai/meeting-agenda) turns a one-line description into topics, owners and time allocations. [Another Taskade agent](https://www.taskade.com/agents/business/meeting-agenda-generator) can use uploaded documents to guide the agenda.\n- [Notta](https://www.notta.ai/en/blog/best-ai-meeting-agenda-creators) pitches decision-first agendas and bundles transcription and follow-up.\n- [Onboard](https://www.onboardmeetings.com/blog/ai-meeting-agenda-builder/) covers agenda building with Microsoft 365 and Teams integration.\n- [Agenda Runner](https://topai.tools/s/ai-meeting-agenda-creator) creates agendas from a short purpose and key topics.\n\n**Using a general chatbot**\nYou can also paste the same information into a general AI assistant such as Claude or ChatGPT. Include these details:\n- the goal of the meeting\n- the attendees\n- the length of the meeting\n- the decisions you need\n- any background material\n\nThen ask for a time-boxed agenda.\n\n**Tips**\n- Treat the output as a first draft. The AI doesn't know your team's politics or priorities unless you tell it.\n- Name the decisions you want made. Agendas built around decisions tend to work better than lists of topics.\n- Send the agenda ahead of the meeting so attendees can prepare.\n\nI didn't verify current pricing or plans, so check each vendor's site before choosing.\n\nSources:\n- [ClickUp](https://clickup.com/features/ai/meeting-agenda-generator)\n- [QuillBot](https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator)\n- [Fellow](https://fellow.ai/blog/ai-generated-meeting-agendas/)\n- [Taskade generator](https://www.taskade.com/generate/ai/meeting-agenda)\n- [Taskade agent](https://www.taskade.com/agents/business/meeting-agenda-generator)\n- [Notta](https://www.notta.ai/en/blog/best-ai-meeting-agenda-creators)\n- [Onboard](https://www.onboardmeetings.com/blog/ai-meeting-agenda-builder/)\n- [topai.tools](https://topai.tools/s/ai-meeting-agenda-creator)",
+ "search": {
+  "queries": [
+   "AI meeting agenda generator draft agendas tools"
+  ],
+  "results": [
+   {
+    "url": "https://clickup.com/features/ai/meeting-agenda-generator",
+    "title": "AI Meeting Productivity"
+   },
+   {
+    "url": "https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator",
+    "title": "ai meeting agenda generator"
+   },
+   {
+    "url": "https://www.adobe.com/acrobat/resources/ai-meeting-agenda.html",
+    "title": "ai meeting agenda"
+   },
+   {
+    "url": "https://feedough.com/meeting-agenda-generator",
+    "title": "AI Meeting Agenda Generator"
+   },
+   {
+    "url": "https://www.notta.ai/en/blog/best-ai-meeting-agenda-creators",
+    "title": "AI meeting agenda creator tools comparison chart showing various software interfaces and features for 2026"
+   },
+   {
+    "url": "https://fellow.app/blog/meetings/ai-generated-meeting-agendas",
+    "title": "Exploring AI Generated Meeting Agendas"
+   },
+   {
+    "url": "https://topai.tools/s/ai-meeting-agenda-generator",
+    "title": "AI Meeting Agenda Generator"
+   },
+   {
+    "url": "https://www.taskade.com/generate/ai-meeting?page=3",
+    "title": "download dots"
+   },
+   {
+    "url": "https://www.taskade.com/agents/business/meeting-agenda-generator",
+    "title": "download dots"
+   },
+   {
+    "url": "https://dev.to/writegenic/how-to-create-a-meeting-agenda-with-ai-complete-guide-for-2025-2n1a",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://topai.tools/s/ai-meeting-agenda-creator",
+    "title": "AI Meeting Agenda Creator"
+   },
+   {
+    "url": "https://www.taskade.com/generate/ai-meeting?page=2",
+    "title": "download dots"
+   },
+   {
+    "url": "https://www.onboardmeetings.com/blog/ai-meeting-agenda-builder/",
+    "title": "ai meeting agenda builder"
+   },
+   {
+    "url": "https://fellow.ai/blog/ai-generated-meeting-agendas/",
+    "title": "How to Build a Meeting Agenda with AI"
+   },
+   {
+    "url": "https://www.taskade.com/a/ai-meeting-agenda-generator-agent-01JXYX6346VMH9QZV7CB6MWABK",
+    "title": "AI Meeting Agenda Generator Agent"
+   },
+   {
+    "url": "https://www.taskade.com/generate/ai/meeting-agenda",
+    "title": "meeting agenda"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1236,
+  "cache_read_input_tokens": 2832,
+  "cache_creation_input_tokens": 1996
+ },
+ "raw_sha256": "0c1afddda4e28028",
+ "privacy": "clear"
+}

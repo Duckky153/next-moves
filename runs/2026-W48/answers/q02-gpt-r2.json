@@ -1,0 +1,202 @@
+{
+ "question_id": "q02",
+ "question_sha": "c2b83eb2acdeb103",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:19:51Z",
+ "finished_at": "2026-11-25T22:20:03Z",
+ "duration_ms": 12098,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can review your calendar and help **recommend** which meetings to accept, decline, delegate, or handle asynchronously. For example, Microsoft says Copilot can review your schedule and suggest ways to reduce meeting load while maintaining work quality. Availability may depend on your account and license. [Microsoft’s Outlook Copilot announcement](https://techcommunity.microsoft.com/blog/Outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601)\n\nYou can also use an AI assistant to assess invites against rules you choose, such as whether you’re needed to make a decision, whether there’s a clear agenda, or whether someone can send you notes instead. Treat its output as a recommendation: it may not know the unstated importance or politics of a meeting, so review before responding. In Outlook, Microsoft’s current guidance notes that AI-generated content should be reviewed and verified. [Microsoft’s Copilot FAQ](https://support.microsoft.com/en-us/outlook/frequently-asked-questions-about-copilot-in-outlook)\n\nA useful prompt is: *“Review these invitations. For each, tell me why I’m needed, whether there’s an agenda or decision, and recommend accept, decline, delegate, or ask for notes. Don’t send responses.”*",
+ "search": {
+  "queries": [
+   "AI assistant prioritize meeting invites accept decline calendar invitations AI official",
+   "Google Calendar Gemini meeting invite scheduling help official",
+   "Microsoft Outlook Copilot meeting invitations prioritize AI official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-teams/microsoft-teams-is-getting-ai-powered-voice-phishing-detection-for-calls",
+    "title": "Microsoft Teams will use AI to detect suspicious calls"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/create-a-meeting-agenda-with-copilot-in-outlook",
+    "title": "Create a meeting agenda with Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/prioritize-my-inbox?WT.mc_id=M365-MVP-9501",
+    "title": "Prioritize my inbox | Microsoft Support"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
+    "title": "Copilot in Outlook: New agentic experiences for email and calendar | Microsoft Community Hub"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot",
+    "title": "Calendar Instructions in Outlook and Copilot | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/prepare-for-your-meeting-with-copilot",
+    "title": "Prepare for your meeting with Copilot | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2026/01/improved-meeting-suggestions-gemini-calendar.html",
+    "title": "Google Workspace Updates: Better time suggestions for meeting with your colleagues using Gemini in Google Calendar"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/what%E2%80%99s-new-in-microsoft-365-copilot--february-2026/4496489",
+    "title": "What’s New in Microsoft 365 Copilot | February 2026 | Microsoft Community Hub"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/Outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "title": "Copilot in Outlook: New agentic experiences for email and calendar | Microsoft Community Hub"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9QP-QEUf00o",
+    "title": "Making an Agenda for a Meeting Using Copilot in Outlook | Microsoft 365 - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=wzAdsETcmAI",
+    "title": "How to schedule a Google Meet meeting using Google Calendar - YouTube"
+   },
+   {
+    "url": "https://academy.kronologic.ai/hubfs/How%20to%20Guides/Kronologic%20How%20To%20Guide%20-%20AI%20Time%20Scheduling.pdf",
+    "title": "Kronologic How To Guide - AI Time Scheduling"
+   },
+   {
+    "url": "https://aldridge.com/wp-content/uploads/2025/07/20250724-Copilot-in-Outlook-Teams-Handout.pdf",
+    "title": "Microsoft copilot in outlook & teams"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/QRG-Summarise-emails.pdf",
+    "title": "Copilot, Starting your Day"
+   },
+   {
+    "url": "https://sfh-tr.nhs.uk/media/trwft5y1/co-pilot-getting-started-use-cases-for-co-pilot.pdf",
+    "title": "A day in the life | Leadership"
+   },
+   {
+    "url": "https://adm.be/assets/img/activities/2024/202411-CopilotReeks/Copilot-for-M365-Introduction-ADM-EN.pdf",
+    "title": "PowerPoint Presentation"
+   },
+   {
+    "url": "https://cloud.tdsynnex.dk/media/3665/copilot-cloud-partner-day-kjeld-readiness.pdf",
+    "title": "WIFI: MSFTGUEST"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1swdgqq/auto_accept_and_decline_meetings_with_copilot_in/",
+    "title": "Auto Accept and Decline Meetings with Copilot in New Outlook"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1gb9g9l",
+    "title": "Why can't M365 Outlook Copilot create a meeting invite (that's ready to send)"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rtokji/outlook_automation_for_sales/",
+    "title": "Outlook Automation for Sales"
+   },
+   {
+    "url": "https://www.reddit.com/r/sysadmin/comments/1ow852q",
+    "title": "Microsoft Issue - Workaround? Buy Copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1tv8r9z/help_with_autoprocessing_of_meeting_acceptances/",
+    "title": "Help with auto-processing of meeting acceptances (New Outlook)"
+   },
+   {
+    "url": "https://www.techradar.com/pro/geminis-new-google-calendar-tool-might-finally-help-me-get-through-the-pain-of-organizing-my-meetings",
+    "title": "Gemini's new Google Calendar tool might finally help me get through the pain of organizing my meetings"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters",
+    "title": "Microsoft AI can now fix your meeting conflicts - and finally prioritize the work that matters"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/anthropics-claude-cowork-tool-is-coming-to-microsoft-copilot",
+    "title": "Anthropic's Claude Cowork tool is coming to Microsoft Copilot"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft365/comments/1xgic3h/is_copilot_actually_any_good_at_managing_outlook/",
+    "title": "Is Copilot Actually Any Good at Managing Outlook Calendars? My Experience Has Been Frustrating."
+   },
+   {
+    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-09-15/5-trucos-para-sacarle-todo-el-partido-a-gemini-en-gmail.html",
+    "title": "5 trucos para sacarle todo el partido a Gemini en Gmail"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xgicaf/is_copilot_actually_any_good_at_managing_outlook/",
+    "title": "Is Copilot Actually Any Good at Managing Outlook Calendars? My Experience Has Been Frustrating."
+   },
+   {
+    "url": "https://www.reddit.com/r/GooglePixel/comments/1gpodm0",
+    "title": "Can't use Gemini to create calender events or reminders?"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleCalendar/comments/1q7oaci/scheduling_why_cant_ai_do_this/",
+    "title": "Scheduling: Why can't AI do this?"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1inykhu/how_do_i_get_my_gemini_to_automatically_takes/",
+    "title": "How do I get my Gemini to automatically takes notes for my teams weekly meeting?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1uxwjrk/copilot_chat_upgraded_outlook_notebooks_and/",
+    "title": "Copilot Chat Upgraded: Outlook, Notebooks and access to M365 data"
+   },
+   {
+    "url": "https://www.reddit.com/r/googleworkspace/comments/1y0di6d/gemini_in_workspace_not_working_calendar_and_gmail/",
+    "title": "Gemini in workspace not working - calendar and gmail"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30156,
+  "cached_input_tokens": 10880,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 369,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "e0dd6a3c903220fa",
+ "privacy": "clear"
+}

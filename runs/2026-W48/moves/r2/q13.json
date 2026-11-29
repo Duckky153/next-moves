@@ -1,0 +1,53 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/microsoft-365",
+  "headline": "Reword meeting prep line as pre-call brief",
+  "detail": "In the \"What you can do with Sauna and Microsoft 365\" list, rewrite item 01 as: \"Brief you before each call on who you're meeting, what you last discussed, and talking points\". It uses the question's own words (brief, before each call, who you're meeting) and matches the page's example prompt. Make no other edit. In a later weekly read of q13, check one thing: whether any answer cites sauna.ai/integrations/microsoft-365.",
+  "current_line": "Prep you for each meeting with who they are and what to expect",
+  "note": null,
+  "sauna_facts": [
+   "Prep you for each meeting with who they are and what to expect",
+   "Prep me for my next meeting on Microsoft 365: who they are, what we last discussed, and talking points."
+  ],
+  "evidence": [
+   "https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting",
+   "https://lindy.ai/docs/features/meeting-assistant/meeting-prep",
+   "https://multiplayer.work/features/meetings",
+   "https://chilipiper.com/products/features/meeting-prep"
+  ]
+ },
+ "input_sha": "81f5d896251f2ce4",
+ "candidates": [
+  "https://sauna.ai/integrations/microsoft-365",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Prep you for each meeting with who they are and what to expect",
+   "page": "https://sauna.ai/integrations/microsoft-365"
+  },
+  {
+   "fact": "Prep me for my next meeting on Microsoft 365: who they are, what we last discussed, and talking points.",
+   "page": "https://sauna.ai/integrations/microsoft-365"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q13",
+ "round": 2,
+ "rules": "start+added"
+}

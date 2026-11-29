@@ -1,0 +1,110 @@
+{
+ "question_id": "q07",
+ "question_sha": "b3c5a27d02b71efb",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:39:25Z",
+ "finished_at": "2026-11-25T22:39:47Z",
+ "duration_ms": 21933,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Most e-signature tools do this with automatic reminders. You turn them on, and the tool emails signers who haven't signed yet. I don't know which tool you sent your contracts with. If you tell me, I can give you exact steps. In the meantime, check for a reminder setting in whatever you already use.\n\nExamples of how the main tools handle it:\n\n- **DocuSign:** It has reminder and expiration settings. [DocuSign](https://www.docusign.com/blog/quick-tip-reminders-and-expirations) suggests more frequent reminders for time-sensitive documents like sales contracts. It suggests longer intervals for agreements that need legal review or several approvals.\n- **PandaDoc:** It has an [automated document reminders](https://www.pandadoc.com/recipes/automated-document-reminders/) recipe.\n- **SignNow:** It offers [automated email reminders](https://www.signnow.com/features/e-sign-and-set-up-automated-email-reminders).\n- **SpotDraft:** You can [configure signature reminders](https://help.spotdraft.com/hc/en-us/articles/33380861466397-Configuring-Signature-Reminders). The intervals are adjustable, and it can skip weekends and non-business days. The first reminder defaults to 3 days after sending.\n- **Contractbook:** It [reminds only the signers who haven't signed](https://contractbook.freshdesk.com/support/solutions/articles/206000046117) on multi-signer contracts. People who have already signed aren't nagged.\n- **ShareFile / Citrix e-signature:** [Reminders](https://docs.sharefile.com/en-us/electronic-signature/help/reminders) are off by default. You can set them to daily or weekly. ShareFile caps them at 30 per signer per document.\n- **Zapier:** If your signing tool lacks reminders, Zapier has a [template that sends a missing e-signature notice](https://zapier.com/templates/details/send-missing-e-signature-notice-to-outstanding-account-contacts-6e80d25dbf1f) to outstanding contacts.\n\nMost of these sources are vendor help pages, so check the exact options in your own product. When you set it up, decide on these:\n\n1. How long to wait before the first reminder.\n2. How often to repeat it.\n3. Whether to set a cap or a deadline.\n4. Whether people who have already signed are excluded.\n\nSources:\n- [DocuSign: quick tip, reminders and expirations](https://www.docusign.com/blog/quick-tip-reminders-and-expirations)\n- [PandaDoc: automated document reminders](https://www.pandadoc.com/recipes/automated-document-reminders/)\n- [SignNow: automated email reminders](https://www.signnow.com/features/e-sign-and-set-up-automated-email-reminders)\n- [SpotDraft: Configuring Signature Reminders](https://help.spotdraft.com/hc/en-us/articles/33380861466397-Configuring-Signature-Reminders)\n- [Contractbook: contract not signed](https://contractbook.freshdesk.com/support/solutions/articles/206000046117)\n- [ShareFile: Reminder emails](https://docs.sharefile.com/en-us/electronic-signature/help/reminders)\n- [Zapier: missing e-signature notice](https://zapier.com/templates/details/send-missing-e-signature-notice-to-outstanding-account-contacts-6e80d25dbf1f)",
+ "search": {
+  "queries": [
+   "e-signature tool automatic reminders unsigned contracts"
+  ],
+  "results": [
+   {
+    "url": "https://docs.citrix.com/en-us/electronic-signature/help/reminders.html",
+    "title": "Reminder emails"
+   },
+   {
+    "url": "https://www.docusign.com/blog/quick-tip-reminders-and-expirations",
+    "title": "quick tip reminders and expirations"
+   },
+   {
+    "url": "https://docs.sharefile.com/en-us/electronic-signature/help/reminders",
+    "title": "Reminder emails"
+   },
+   {
+    "url": "https://docs.sharefile.com/en-us/sharefile/electronic-signature/help/reminders",
+    "title": "Is this article helpful?"
+   },
+   {
+    "url": "https://goodsign.io/blog/automatic-signing-reminders-get-contracts-signed-faster.md",
+    "title": "automatic signing reminders get contracts signed faster"
+   },
+   {
+    "url": "https://goodsign.io/blog/automatic-signing-reminders-get-contracts-signed-faster",
+    "title": "All articles"
+   },
+   {
+    "url": "https://help-docs.citrix.com/en-us/electronic-signature/reminders",
+    "title": "Reminder emails"
+   },
+   {
+    "url": "https://intercom.help/enrollsy/en/articles/5380304-how-to-send-email-reminders-for-e-signature-documents",
+    "title": "5380304 how to send email reminders for e signature documents"
+   },
+   {
+    "url": "https://contractbook.freshdesk.com/support/solutions/articles/206000046117",
+    "title": "What happens if a contract I sent for signatures is not signed?"
+   },
+   {
+    "url": "https://www.pandadoc.com/recipes/automated-document-reminders/",
+    "title": "automated document reminders"
+   },
+   {
+    "url": "https://zapier.com/templates/details/send-missing-e-signature-notice-to-outstanding-account-contacts-6e80d25dbf1f",
+    "title": "Send missing e-signature notice to outstanding account contacts"
+   },
+   {
+    "url": "https://www.fillhq.com/?p=34493",
+    "title": "www.fillhq.com"
+   },
+   {
+    "url": "https://zapier.com/templates/details/send-client-e-sign-reminders-and-subscribe-contacts-to-nurture-list-20ab6ac967bc",
+    "title": "Send client e-sign reminders and subscribe contacts to nurture list"
+   },
+   {
+    "url": "https://help.bushelpowered.com/emodal",
+    "title": "Acquire More Esign Contract Signatures with Esign Reminders"
+   },
+   {
+    "url": "https://help.spotdraft.com/hc/en-us/articles/33380861466397-Configuring-Signature-Reminders",
+    "title": "Configuring Signature Reminders"
+   },
+   {
+    "url": "https://help.spotdraft.com/articles/1708387370-signature-reminders",
+    "title": "Signature Reminders"
+   },
+   {
+    "url": "https://helpx.adobe.com/il_he/sign/web/kb/why-is-the-reminder-sent-to-signers-even-after-they-have-signed-the-document.html",
+    "title": "- Adobe Acrobat Sign User's Guide"
+   },
+   {
+    "url": "https://www.signnow.com/features/e-sign-and-set-up-automated-email-reminders",
+    "title": "E Sign and Set Up Automated Email Reminders with SignNow"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1249,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 2115
+ },
+ "raw_sha256": "34447c61a50b3b51",
+ "privacy": "clear"
+}

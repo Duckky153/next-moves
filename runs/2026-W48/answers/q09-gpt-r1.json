@@ -1,0 +1,129 @@
+{
+ "question_id": "q09",
+ "question_sha": "3d4428f8bfc94d9f",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:12:47Z",
+ "finished_at": "2026-11-25T22:13:01Z",
+ "duration_ms": 13844,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft personalized reminder emails using details such as the client’s name, invoice number, amount, and due date. You can ask it to adjust the tone for a friendly first nudge or a firmer follow-up.\n\nFor example:\n\n> **Subject:** Quick reminder: Invoice [number]  \n> Hi [Name],  \n> Just a quick note that invoice [number] for [amount] was due on [date]. You can pay here: [link]. Please let me know if you’ve already sent payment or have any questions.  \n> Thanks,  \n> [Your name]\n\nCheck the invoice and payment terms before sending, and verify every detail—especially any late fee—so the message is accurate. The UK Small Business Commissioner recommends confirming the payment terms and starting with a polite reminder for an unpaid invoice. [Guidance on unpaid invoices](https://www.smallbusinesscommissioner.gov.uk/help-and-guidance/all-advice/help-with-unpaid-invoices/)\n\nAI can write the email; whether it can send reminders automatically depends on the tools you use. For instance, QuickBooks describes AI-generated reminders that business owners can review and send. [QuickBooks announcement](https://investors.intuit.com/_assets/_88236e3a71dce010f305e798af24f6d1/intuit/news/2024-11-20_Intuit_Launches_AI_Powered_Intuit_Assist_for_1222.pdf)",
+ "search": {
+  "queries": [
+   "AI write email reminders late invoices small business AI email assistant",
+   "late invoice payment reminder email best practices official small business"
+  ],
+  "results": [
+   {
+    "url": "https://www.smallbusinesscommissioner.gov.uk/help-and-guidance/all-advice/help-with-unpaid-invoices/",
+    "title": "Help with unpaid invoices - Small Business Commissioner"
+   },
+   {
+    "url": "https://www.simpleai.community/c/email/",
+    "title": "Email: the best AI tools and prompts | Simple AI"
+   },
+   {
+    "url": "https://overduedesk.com/",
+    "title": "OverdueDesk — AI payment assistant: stay on top of unpaid invoices"
+   },
+   {
+    "url": "https://withhuck.com/unpaid-invoices/",
+    "title": "AI Assistant for Unpaid Invoices and Payment Reminders | Huck"
+   },
+   {
+    "url": "https://www.usework.app/",
+    "title": "Work: stop chasing invoices"
+   },
+   {
+    "url": "https://www.solido.ai/",
+    "title": "Solido | Automated Invoice Reminders"
+   },
+   {
+    "url": "https://clickruntime.com/templates/overdue-invoice-reminder-emails-with-a-slack-summary",
+    "title": "Chase overdue invoices automatically (Gmail + Slack)"
+   },
+   {
+    "url": "https://email.midday.ai/assistant/",
+    "title": "AI Assistant for Small Business | Midday"
+   },
+   {
+    "url": "https://arpilot.ai/small-business/",
+    "title": "Get paid without chasing — ARPilot for small business"
+   },
+   {
+    "url": "https://lightershift.beehiiv.com/p/get-paid-on-time-without-the-awkward-chase",
+    "title": "Get paid on time (without the awkward chase)"
+   },
+   {
+    "url": "https://showcase.synapex.io/agents/f4448a866a1b41d697de.html",
+    "title": "Invoice Payment Reminder – AI agent | Synapex"
+   },
+   {
+    "url": "https://invoicito.com/",
+    "title": "Invoicito — You Do the Work. We Follow Up."
+   },
+   {
+    "url": "https://investors.intuit.com/_assets/_88236e3a71dce010f305e798af24f6d1/intuit/news/2024-11-20_Intuit_Launches_AI_Powered_Intuit_Assist_for_1222.pdf",
+    "title": "Intuit Launches AI-Powered Intuit Assist for QuickBooks, Giving Millions of Businesses a Competitive Edge"
+   },
+   {
+    "url": "https://www.jimdo.com/blog/wp-content/uploads/2021/07/Jimdo-Email-templates-from-small-business-owners-Payment.pdf",
+    "title": "Jimdo - Email templates from small business owners - Payment"
+   },
+   {
+    "url": "https://ubtiinc.com/wp-content/uploads/2026/06/CS-UBTI-Helped-a-Client-Streamline-Overdue-Invoices-and-Reminders-Using-Automation-1.pdf",
+    "title": "CS - UBTI Helped a Client Streamline Overdue Invoices and Reminders Using Automation"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1y54od1/i_got_tired_of_writing_just_following_up_emails/",
+    "title": "I got tired of writing \"just following up…\" emails, so I built a tool that chases unpaid invoices for me"
+   },
+   {
+    "url": "https://quickbooks.intuit.com/oidam/intuit/sbseg/en_us/Blog/Downloadable-assset/Ebook/b2b-payments-checklist-ebook-us.pdf",
+    "title": "# Regularly follow up on past-due payments"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-sent-an-email-without-opening-gmail-thanks-to-chatgpts-new-feature-then-i-found-the-catch",
+    "title": "I sent an email without opening Gmail thanks to ChatGPT's new feature - then I found the catch"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/gmail/gmails-help-me-write-can-now-mimic-how-you-speak-to-create-emails-for-you",
+    "title": "Gmail's 'Help me write' can now mimic how you speak to create emails for you"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/slashy-is-the-ai-email-app-replacing-notion-mail-heres-why",
+    "title": "Slashy is the AI email app replacing Notion Mail - here's why"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.techradar.com/pro/software-services/neo-email-review",
+    "title": "Neo Mail review"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25979,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 390,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "1b7051977da33275",
+ "privacy": "clear"
+}

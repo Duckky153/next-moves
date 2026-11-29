@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/lawyers",
+  "headline": "Name contract deadlines in lawyers item 01",
+  "detail": "In 'What Sauna does for lawyers', rename item 01 from 'Read the long document' to 'Pull key deadlines from long contracts'. Replace its sentence with: 'Forward a long contract and Sauna lists every date, deadline and obligation (renewal, termination, notice) in a checklist, citing the clause each came from so you can check it.' In later weekly reads for q26, check whether this page shows up among the cited pages.",
+  "current_line": "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on.",
+  "note": null,
+  "sauna_facts": [
+   "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on.",
+   "It cites what it found so you can check it.",
+   "Forward a contract or a thread and Sauna reads it, surfaces the risks, and drafts the reply",
+   "Read this contract, list the unusual clauses and every date or obligation"
+  ],
+  "evidence": [
+   "https://spellbook.com/learn/contract-data-extraction",
+   "https://clio.com/resources/ai-for-lawyers/ai-contract-management",
+   "https://dotlegal.com/en/product/ai-features/contract-obligations",
+   "https://help.lawvu.com/en/articles/10455026-workspace-intelligence-standard"
+  ]
+ },
+ "input_sha": "78ff26ae4cc5c7ef",
+ "candidates": [
+  "https://sauna.ai/use-cases/lawyers",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on.",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  },
+  {
+   "fact": "It cites what it found so you can check it.",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  },
+  {
+   "fact": "Forward a contract or a thread and Sauna reads it, surfaces the risks, and drafts the reply",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  },
+  {
+   "fact": "Read this contract, list the unusual clauses and every date or obligation",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q26",
+ "round": 1,
+ "rules": "start"
+}

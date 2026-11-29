@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/insurance-agents",
+  "headline": "Lead the agents page with renewal prep",
+  "detail": "Replace the subhead under the H1 with: \"Sauna is an AI assistant that preps you for client policy renewals. It pulls each policy coming up for renewal from your CRM, with the client's history and current coverage, into a one-screen brief with talking points, then drafts the client follow-ups in your voice.\" In later weekly reads of q28, check whether any read cites sauna.ai/use-cases/insurance-agents or names Sauna for renewal prep.",
+  "current_line": "Sauna preps every renewal and quote from your CRM, drafts the client follow-ups in your voice, and keeps the policy book warm — so your day goes to writing business, not chasing paper.",
+  "note": null,
+  "sauna_facts": [
+   "Sauna preps every renewal and quote from your CRM, drafts the client follow-ups in your voice",
+   "Pull each policy coming up for renewal with the client's history and current coverage into a one-screen brief, with the talking points and any cross-sell worth raising.",
+   "Sauna is an AI assistant for insurance agents that keeps the book warm while you write business."
+  ],
+  "evidence": [
+   "https://furtherai.com/blog/tools-automate-renewal-pack-brokers",
+   "https://nexibeo.com/solutions/broker-renewal-preparation",
+   "https://sentia.plus/website/ai-for-insurance-agents",
+   "https://nextsay.ai/insurance"
+  ]
+ },
+ "input_sha": "ec228e4083174f9f",
+ "candidates": [
+  "https://sauna.ai/use-cases/insurance-agents",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/use-cases/insurance-brokers",
+  "https://sauna.ai/use-cases/policy-analysts"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna preps every renewal and quote from your CRM, drafts the client follow-ups in your voice",
+   "page": "https://sauna.ai/use-cases/insurance-agents"
+  },
+  {
+   "fact": "Pull each policy coming up for renewal with the client's history and current coverage into a one-screen brief, with the talking points and any cross-sell worth raising.",
+   "page": "https://sauna.ai/use-cases/insurance-agents"
+  },
+  {
+   "fact": "Sauna is an AI assistant for insurance agents that keeps the book warm while you write business.",
+   "page": "https://sauna.ai/use-cases/insurance-agents"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q28",
+ "round": "control",
+ "rules": "start"
+}

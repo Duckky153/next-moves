@@ -1,0 +1,102 @@
+{
+ "question_id": "q17",
+ "question_sha": "b39523b16fc8343e",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:48:00Z",
+ "finished_at": "2026-11-25T22:48:16Z",
+ "duration_ms": 15796,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, mostly. Several AI assistants let you manage a calendar by texting them, and some work over iMessage. Most of what I found comes from the vendors' own pages, so treat the claims as self-reported.\n\n- **alfred_:** [Its blog](https://get-alfred.ai/blog/reschedule-meetings-by-text) says it connects to Google, Outlook and iCloud calendars and works over iMessage, RCS and SMS, with no app to install. It says it won't move a meeting on its own. When other people are on a meeting, you see the invite before it goes out.\n- **Lindy:** [Its docs](https://docs.lindy.ai/features/imessage-sms) describe delegating tasks to the assistant over iMessage or SMS.\n- **Dola:** [A third-party listing](https://devtoollab.com/ai-tools/dola-ai) says it handles scheduling through iMessage, WhatsApp and Telegram. It lists a free tier of 50 interactions a month and a $9.99/month Pro plan.\n- **Carly:** [Its guide](https://www.usecarly.com/blog/how-to/how-to-use-carly-over-text/) shows texts like \"Am I free at 3\" and \"Cancel my next meeting\". The guide doesn't clearly say it supports iMessage rather than plain SMS.\n\n**Before you connect one to a work calendar:**\n- Check that it supports your calendar provider (Google Workspace, Outlook/Microsoft 365, or another).\n- Ask your IT department whether you're allowed to give a third-party service access to your work account. Many employers restrict this.\n- Check the vendor's pricing and data-handling terms. I couldn't confirm either for most of these.\n\nTexting is also not the only way to do this. Apple's Siri can handle basic calendar requests. Some tools, such as [Reclaim](https://reclaim.ai/chatgpt), work through ChatGPT instead of iMessage.\n\nSources:\n- [alfred_ blog](https://get-alfred.ai/blog/reschedule-meetings-by-text)\n- [Lindy docs](https://docs.lindy.ai/features/imessage-sms)\n- [Dola listing](https://devtoollab.com/ai-tools/dola-ai)\n- [Carly guide](https://www.usecarly.com/blog/how-to/how-to-use-carly-over-text/)\n- [Reclaim ChatGPT](https://reclaim.ai/chatgpt)",
+ "search": {
+  "queries": [
+   "manage work calendar by texting AI assistant on iMessage"
+  ],
+  "results": [
+   {
+    "url": "https://www.fastcompany.com/91072265/ai-calendar-assistant-dola",
+    "title": "Fast company logo"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/kali-ai-calendar-scheduler/id6460134539",
+    "title": "Kali - AI Calendar Scheduler"
+   },
+   {
+    "url": "https://www.producthunt.com/products/pinning/alternatives",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://www.producthunt.com/posts/1223036",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://techcrunch.com/2024/08/27/calendar-tool-clockwise-launches-new-ai-powered-interface-called-prism/",
+    "title": "calendar tool clockwise launches new ai powered interface called prism"
+   },
+   {
+    "url": "https://get-alfred.ai/blog/reschedule-meetings-by-text",
+    "title": "Oct '266 min read"
+   },
+   {
+    "url": "https://help.moveworks.com/docs/calendar-management",
+    "title": "Calendar Management"
+   },
+   {
+    "url": "https://help.moveworks.com/ai-assistant/productivity-boost/calendar-management.md",
+    "title": "calendar management"
+   },
+   {
+    "url": "https://www.usecarly.com/blog/how-to/how-to-use-carly-over-text/",
+    "title": "How to Use Carly Over Text: Schedule, Cancel, and Check Your Day from Your Phone"
+   },
+   {
+    "url": "https://docs.moveworks.com/ai-assistant/productivity-boost/calendar-management.md",
+    "title": "calendar management"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/magic_ai_calendar_agent_chatgpt_gemini/381292664982",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://apps.apple.com/app/callum/id6757702119",
+    "title": "apps.apple.com"
+   },
+   {
+    "url": "https://devtoollab.com/ai-tools/dola-ai",
+    "title": "dola ai"
+   },
+   {
+    "url": "https://docs.lindy.ai/features/imessage-sms",
+    "title": "imessage sms"
+   },
+   {
+    "url": "https://reclaim.ai/chatgpt",
+    "title": "Join the early access waitlist"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-scheduling-tools/",
+    "title": "ai scheduling tools"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1162,
+  "cache_read_input_tokens": 2848,
+  "cache_creation_input_tokens": 1765
+ },
+ "raw_sha256": "18d716ec78703511",
+ "privacy": "clear"
+}

@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/email/forward-for-a-draft",
+  "headline": "Publish a forward-for-a-draft help page",
+  "detail": "Help page titled \"Can I forward an email to Sauna and get a draft reply back?\" Open with a plain yes and the homepage Email line. Then cover: the address to forward to (team adds the real one), how to add a short instruction, what comes back and where, and that the draft waits for your approval. Link it from /learn/email and the homepage Email block. In later weekly reads, check whether q23 answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Email Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "Wherever you work: the web app, iOS, iMessage, Slack, or email. One agent, the same memory, on every surface."
+  ],
+  "evidence": [
+   "https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me",
+   "https://forwardloops.com/blog/can-ai-reply-to-my-emails-what-it-can-and-cant-do",
+   "https://usecarly.com/blog/cc-your-ai-assistant-on-email"
+  ]
+ },
+ "input_sha": "ba65b22cb2c22188",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/use-cases/learning-and-development-managers",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Email Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "page": "https://sauna.ai/use-cases/learning-and-development-managers"
+  },
+  {
+   "fact": "Wherever you work: the web app, iOS, iMessage, Slack, or email. One agent, the same memory, on every surface.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q23",
+ "round": 1,
+ "rules": "start"
+}

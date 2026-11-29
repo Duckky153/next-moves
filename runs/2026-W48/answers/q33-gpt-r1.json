@@ -1,0 +1,130 @@
+{
+ "question_id": "q33",
+ "question_sha": "760b09936bcdad63",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:13:06Z",
+ "finished_at": "2026-11-25T22:13:18Z",
+ "duration_ms": 12049,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft a front-desk schedule from information such as staff availability, office hours, expected workload, and required coverage. Treat its result as a **draft for a manager to review and approve**.\n\nA useful workflow is to give the tool de-identified inputs, ask it to account for coverage and staff constraints, then check the draft for errors before sharing it. Avoid entering patient names, appointment details, or other protected health information into a public AI tool. If a vendor will handle PHI, confirm that your privacy and security requirements are met and that any required business associate agreement is in place; healthcare AI guidance emphasizes protecting patient information and limiting access.[Joint Commission’s responsible AI guidance](https://digitalassets.jointcommission.org/api/public/content/dcfcf4f1a0cc45cdb526b3cb034c68c2?v=3edb8a95)\n\nAlso check that the schedule is fair and respects accommodations, leave, and applicable workplace rules. Federal employment discrimination laws apply when employers use AI in employment practices, and seemingly neutral tools can still have discriminatory effects.[EEOC overview of AI and employment](https://www.eeoc.gov/sites/default/files/2024-04/20240429_What%20is%20the%20EEOCs%20role%20in%20AI.pdf)",
+ "search": {
+  "queries": [
+   "AI employee scheduling healthcare workforce privacy guidance official",
+   "EEOC AI employment decisions scheduling official guidance",
+   "HHS HIPAA workforce scheduling employee data AI guidance"
+  ],
+  "results": [
+   {
+    "url": "https://data.aclum.org/storage/2025/01/EOCC_www_eeoc_gov_laws_guidance_select-issues-assessing-adverse-impact-software-algorithms-and-artificial.pdf",
+    "title": "Select Issues: Assessing Adverse Impact in Software, Algorithms, and Artificial Intelligence Used in Employment Selection Procedures Under Title VII of the Civil Rights Act of 1964 | U.S. Equal Employment Opportunity Commission"
+   },
+   {
+    "url": "https://www.eeoc.gov/sites/default/files/2024-04/20240429_What%20is%20the%20EEOCs%20role%20in%20AI.pdf?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "What is the EEOC’s role in AI?"
+   },
+   {
+    "url": "https://www.ada.gov/assets/pdfs/ai-guidance.pdf",
+    "title": "Guidance Document:  Algorithms, Artificial Intelligence, and Disability Discrimination in Hiring"
+   },
+   {
+    "url": "https://www.ada.gov/resources/ai-guidance/",
+    "title": "Algorithms, Artificial Intelligence, and Disability Discrimination in Hiring | ADA.gov"
+   },
+   {
+    "url": "https://oipc.ab.ca/resource/ai-guidance-for-small-custodians-on-the-use-of-artificial-intelligence/",
+    "title": "AI: Guidance for Small Custodians on the use of Artificial Intelligence – Office of the Information and Privacy Commissioner of Alberta"
+   },
+   {
+    "url": "https://securitytest.cms.gov/policy-guidance/guidance-responsible-use-artificial-intelligence-ai-cms",
+    "title": "Guidance for Responsible Use of Artificial Intelligence (AI) at CMS | CMS Information Security and Privacy Program"
+   },
+   {
+    "url": "https://digitalassets.jointcommission.org/api/public/content/dcfcf4f1a0cc45cdb526b3cb034c68c2?v=3edb8a95",
+    "title": "Joint Commission | CHAI"
+   },
+   {
+    "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/artificial-intelligence/guidance-for-ig-professionals",
+    "title": "Artificial intelligence guidance for IG professionals - NHS England Digital"
+   },
+   {
+    "url": "https://www.eeoc.gov/newsroom/us-eeoc-and-us-department-justice-warn-against-disability-discrimination?authuser=0",
+    "title": "U.S. EEOC and U.S. Department of Justice Warn against Disability Discrimination | U.S. Equal Employment Opportunity Commission"
+   },
+   {
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers/?search=example",
+    "title": "Data protection and monitoring workers"
+   },
+   {
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/information-about-workers-health/data-protection-and-workers-health-information/",
+    "title": "Data protection and workers’ health information"
+   },
+   {
+    "url": "https://www.eeoc.gov/sites/default/files/2025-01/24-126_EEOC_2024_APR_508_1.16.25_508.pdf",
+    "title": "Annual Performance Report FY 2024"
+   },
+   {
+    "url": "https://www.americanbar.org/content/aba-cms-dotorg/en/groups/business_law/resources/business-law-today/2024-april/navigating-ai-employment-bias-maze/",
+    "title": "Navigating the AI Employment Bias Maze: Legal Compliance Guidelines and Strategies"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AC_202602154",
+    "title": "EUR-Lex - 52025IP0337 - EN - EUR-Lex"
+   },
+   {
+    "url": "https://aci.health.nsw.gov.au/statewide-programs/critical-intelligence-unit/ai-system-implementation-issues-risks",
+    "title": "AI system implementation issues and risk mitigation: Living evidence | Agency for Clinical Innovation"
+   },
+   {
+    "url": "https://aci.health.nsw.gov.au/ai-framework/privacy-security",
+    "title": "Priority area 3: Privacy and security | AI Framework | Agency for Clinical Innovation"
+   },
+   {
+    "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products/_nocache",
+    "title": "Guidance on privacy and the use of commercially available AI products | OAIC"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=mwM4FLv3KVc",
+    "title": "Algorithms, AI, and Disability Discrimination in Hiring: Complying with the ADA - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rfMRLestj6s",
+    "title": "Navigating Employment Discrimination in AI and Automated Systems: A New Civil Rights Frontier - YouTube"
+   },
+   {
+    "url": "https://apnews.com/article/4b4e2dd2e26105310c58c75c6df17b08",
+    "title": "US health department unveils strategy to expand its adoption of AI technology"
+   },
+   {
+    "url": "https://apnews.com/article/7d61e74242b872457bbfcf2223f9ebd5",
+    "title": "As workplace surveillance grows, experts say it's good to know the ways your employer is watching"
+   },
+   {
+    "url": "https://apnews.com/article/019fb9c7fdc09167e91547546bce5be8",
+    "title": "26 Meta employees sue, alleging AI-driven layoff picks hit workers on medical and parental leave"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/the-claims-in-the-suit-are-false-workday-hits-back-amid-lawsuit-claiming-ai-recruitment-discrimination",
+    "title": "'The claims in the suit are false': Workday hits back amid lawsuit claiming AI recruitment discrimination"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29948,
+  "cached_input_tokens": 10880,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 380,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "b42fc91bbade1766",
+ "privacy": "clear"
+}

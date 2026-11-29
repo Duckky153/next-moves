@@ -1,0 +1,126 @@
+{
+ "question_id": "q32",
+ "question_sha": "bebe785782935b1d",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:10:29Z",
+ "finished_at": "2026-11-25T22:10:44Z",
+ "duration_ms": 14658,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "For tracking regulatory deadlines, look for **regulatory change management** or **horizon scanning** software. These tools monitor relevant regulators, flag changes, and turn them into assigned actions with due dates and reminders.\n\n- **[Compliance Horizon Scanner](https://openai.com/business/plugins/lecg-compliance-horizon-scanner/)** can build a sourced calendar of upcoming deadlines and produce obligation register entries. It links claims to primary sources and flags gaps in its coverage.\n- **[NAVEX One Regulatory Change Management](https://www.navex.com/en-us/platform/risk-governance/regulatory-change-management/)** filters regulatory alerts by your jurisdictions and helps create change plans with owners, next steps, and deadlines.\n- **[PwC Horizon Scanning Portal](https://www.pwc.co.uk/services/consulting/risk-and-regulation/governance-risk-and-compliance/horizon-scanning-portal.html)** uses AI to prioritize updates relevant to your business and includes workflow for owners, timelines, and follow-up actions.\n\nIf you want a starting point, try the Scanner for a sourced deadline calendar, or evaluate NAVEX or PwC if you need a team workflow and audit trail. Before choosing, check that a tool covers your jurisdictions and regulators, sends reminders, and lets your team verify each deadline against the underlying rule.",
+ "search": {
+  "queries": [
+   "AI regulatory change management compliance deadlines tracking platform official",
+   "AI compliance regulatory horizon scanning deadline tracking official platform",
+   "regulatory change management software AI compliance deadlines official"
+  ],
+  "results": [
+   {
+    "url": "https://openai.com/business/plugins/lecg-compliance-horizon-scanner/",
+    "title": "Compliance Horizon Scanner plugin for ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://www.pwc.co.uk/services/consulting/risk-and-regulation/governance-risk-and-compliance/horizon-scanning-portal.html",
+    "title": "Horizon Scanning Portal - PwC UK"
+   },
+   {
+    "url": "https://zapier.com/automations/legal/compliance-management/regulatory-change-monitoring",
+    "title": "Regulatory Change Monitoring Automations & AI Workflows | Zapier"
+   },
+   {
+    "url": "https://www.ibm.com/new/announcements/accelerate-ai-compliance-with-regulatory-horizon-scanning",
+    "title": "Accelerate AI compliance with Regulatory Horizon Scanning"
+   },
+   {
+    "url": "https://www.navex.com/en-us/platform/risk-governance/regulatory-change-management/",
+    "title": "Regulatory Change Management Software  | NAVEX"
+   },
+   {
+    "url": "https://www.corporatesolutions.euronext.com/blog/regulatory-horizon-scanning/",
+    "title": "Regulatory Horizon Scanning: EU Process and Best Practices"
+   },
+   {
+    "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20210927-7-EN/20210927-7-EN.pdf",
+    "title": "Regtech Adoption Practice Guide\r\n\r\nEnclosure: Third Issue of Regtech Adoption Practice Guide"
+   },
+   {
+    "url": "https://www.turing.ac.uk/sites/default/files/2026-01/the_ai_regulatory_capability_framework_and_self-assessment_tool_report.pdf",
+    "title": "Regulatory engagement and uptake"
+   },
+   {
+    "url": "https://www.compliance.ai/",
+    "title": "Financial and Regulatory Compliance Software"
+   },
+   {
+    "url": "https://legalaispace.com/solutions/regulatory-and-compliance",
+    "title": "Compliance and regulatory | LegalAI Space | LegalAI Space"
+   },
+   {
+    "url": "https://regnext.io/horizon-scanning",
+    "title": "Regulatory Horizon Scanning & Monitoring | RegNext"
+   },
+   {
+    "url": "https://www.uno.ai/regulatory-change-management.html",
+    "title": "Regulatory Change Management - uno.ai"
+   },
+   {
+    "url": "https://www.ruleguard.com/solutions/regulatory-change-management-software",
+    "title": "AI Regulatory Change Management Software | Ruleguard"
+   },
+   {
+    "url": "https://www.harvey.ai/platform/horizon-scanning",
+    "title": "Harvey Horizon Scanning | Regulatory Change Management"
+   },
+   {
+    "url": "https://www.ropesgray.com/en/-/media/files/Articles/2024/08/EU-AI-Act-Timeline.pdf",
+    "title": "# ROPES & GRAY"
+   },
+   {
+    "url": "https://platform.softwareone.com/files/product-media-files/PCP-6884-0102/aa81a6063290f86e8f3f83bff6855066e052323737c9f796263dd95019b673e3.pdf",
+    "title": "RegEd\n\nREGULATORY CHANGE MANAGEMENT\n\nTECH-ENABLED"
+   },
+   {
+    "url": "https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2025/kpmg-risk-hub-factsheet-regulatory-compliance-management.pdf",
+    "title": "KPMG Risk Hub – Regulatory Compliance Management"
+   },
+   {
+    "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gr/technical/tax/tax-alerts/2026/regulation-eu-2026-1744-digital-omnibus-on-ai.pdf",
+    "title": "# 6. Support for innovation"
+   },
+   {
+    "url": "https://www.itpro.com/business/policy-and-legislation/this-closes-a-gap-that-has-caused-real-uncertainty-in-the-market-changes-to-eu-ai-act-implementation-deadlines-welcomed-by-industry",
+    "title": "'This closes a gap that has caused real uncertainty in the market': Changes to EU AI Act implementation deadlines welcomed by industry"
+   },
+   {
+    "url": "https://www.itpro.com/business/policy-and-legislation/the-second-enforcement-deadline-for-the-eu-ai-act-is-approaching-heres-what-businesses-need-to-know-about-the-general-purpose-ai-code-of-practice",
+    "title": "The second enforcement deadline for the EU AI Act is approaching - here's what businesses need to know about the General-Purpose AI Code of Practice"
+   },
+   {
+    "url": "https://theweek.com/tech/why-the-eu-is-rolling-back-ai-restrictions",
+    "title": "Why the EU is rolling back AI restrictions"
+   },
+   {
+    "url": "https://www.techradar.com/pro/the-eu-ai-act-deadline-has-moved-but-data-lineage-cant-wait",
+    "title": "The EU AI Act deadline has moved, but data lineage can't wait"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29766,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 377,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "6707985e8e2b048a",
+ "privacy": "clear"
+}

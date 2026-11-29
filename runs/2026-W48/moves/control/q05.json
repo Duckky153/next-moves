@@ -1,0 +1,61 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://geekflare.com/guides/best-ai-email-assistants",
+  "headline": "Ask Geekflare to consider Sauna",
+  "detail": "Send the note to Geekflare's editorial contact for the AI email assistants guide. The ask is for the editors to consider Sauna as an entry, with the Outlook integration page as the source. In later weekly reads of q05, check two things: whether the Geekflare guide still gets cited, and whether Sauna appears in that guide or in the answers that cite it. The guide may not change, and that's fine.",
+  "current_line": null,
+  "note": "Hello Geekflare editors, this note is from the Sauna team at Wordware. Would you consider Sauna for your guide to the best AI email assistants? Sauna is an assistant that connects to Outlook and Gmail. It drafts replies in your voice, grounded in the thread's history, and you review and approve before anything goes out. Our Outlook page has the details: sauna.ai/integrations/outlook. Thank you for considering it.",
+  "sauna_facts": [
+   "Draft replies in your voice, grounded in the thread's history",
+   "you review and approve before anything goes out",
+   "Sauna + Gmail",
+   "Sauna works your Outlook: it triages what needs you, drafts replies in your voice, and runs the recurring sends"
+  ],
+  "evidence": [
+   "https://geekflare.com/guides/best-ai-email-assistants",
+   "https://geekflare.com/best/best-ai-email-assistants"
+  ]
+ },
+ "input_sha": "425f5e77501d4e6a",
+ "candidates": [
+  "https://sauna.ai/integrations/outlook",
+  "https://sauna.ai/learn/email/replies",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/learn/email"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Draft replies in your voice, grounded in the thread's history",
+   "page": "https://sauna.ai/integrations/outlook"
+  },
+  {
+   "fact": "you review and approve before anything goes out",
+   "page": "https://sauna.ai/integrations/outlook"
+  },
+  {
+   "fact": "Sauna + Gmail",
+   "page": "https://sauna.ai/integrations/outlook"
+  },
+  {
+   "fact": "Sauna works your Outlook: it triages what needs you, drafts replies in your voice, and runs the recurring sends",
+   "page": "https://sauna.ai/integrations/outlook"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q05",
+ "round": "control",
+ "rules": "start"
+}

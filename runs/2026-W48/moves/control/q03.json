@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/reschedule-meetings",
+  "headline": "Publish a page on rescheduling meetings",
+  "detail": "Title the page with the question: \"An assistant that reschedules your meetings when plans change.\" Open with the answer: Sauna can schedule and reschedule by connecting your calendar. Show the steps: connect a calendar, message Sauna on iMessage, Slack or email, then approve the move. End with a short FAQ on approvals and surfaces. In later weekly reads, check whether q03 answers cite this address or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Sauna can schedule and reschedule by connecting your calendar, but its real job is doing the work, not auto-planning your day.",
+   "anything that writes waits for your approval",
+   "Wherever you work: the web app, iOS, iMessage, Slack, or email. One agent, the same memory, on every surface.",
+   "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice."
+  ],
+  "evidence": [
+   "https://support.microsoft.com/en-us/office/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams",
+   "https://zapier.com/blog/ai-scheduling-tools",
+   "https://reclaim.ai/features/ai-assistant",
+   "https://help.claralabs.com/en/articles/16162635-best-practices"
+  ]
+ },
+ "input_sha": "9713fa016c62a684",
+ "candidates": [
+  "https://sauna.ai/compare/motion",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna can schedule and reschedule by connecting your calendar, but its real job is doing the work, not auto-planning your day.",
+   "page": "https://sauna.ai/compare/motion"
+  },
+  {
+   "fact": "anything that writes waits for your approval",
+   "page": "https://sauna.ai/compare/motion"
+  },
+  {
+   "fact": "Wherever you work: the web app, iOS, iMessage, Slack, or email. One agent, the same memory, on every surface.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q03",
+ "round": "control",
+ "rules": "start"
+}

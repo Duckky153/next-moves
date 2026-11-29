@@ -1,0 +1,114 @@
+{
+ "question_id": "q27",
+ "question_sha": "cb4127d5d2bf9227",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:46:11Z",
+ "finished_at": "2026-11-25T22:46:28Z",
+ "duration_ms": 16291,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Yes, an AI can draft your monthly variance commentary, but it shouldn't finish it.** The sources I found describe a \"draft, then review\" workflow. They are mostly vendor material, so treat their claims with some caution.\n\n**What AI does well**\n- It can produce a first-pass narrative from actuals versus budget or forecast. The analyst then reviews and edits it, and the role shifts toward judgment ([Tellius](https://www.tellius.com/resources/blog/what-is-ai-powered-financial-analytics-2026-guide)).\n- It handles routine, repetitive line items best. Vendors claim about 91% first-pass accuracy on routine cost-center variances and 50–70% shorter close cycles. I found no independent evidence for either figure.\n\n**Where it falls short**\n- The prose can read well while the numbers are wrong. It also lacks institutional context, such as a delayed contract, a one-off accrual, or a decision made in a meeting ([practitioner post](https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis)).\n- It tends to restate the variance rather than explain it. A line like \"marketing was $40k over plan\" adds nothing, and one guide says to reject it ([Aleph](https://www.getaleph.com/answers/automate-month-end-close-commentary-ai)).\n\n**How to use it safely**\n1. **Compute the numbers outside the AI.** Calculate variances in Excel or your FP&A system, then give the AI the results. Ask which calculations are deterministic and which are AI-generated. Every output should trace back to source data ([Solver](https://www.solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production)).\n2. **Supply the context.** Include drivers, price/volume/mix splits, and business notes, and ask for likely causes you can confirm.\n3. **Keep people on cause and decisions.** Review the flagged exceptions, such as high-materiality or low-confidence items, rather than every line ([Aleph](https://www.getaleph.com/answers/automated-fpa-reporting-software), [ChatFin](https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026/)).\n4. **Tick and tie before you send.** Check every figure and sign (favorable or unfavorable) against the source.\n\n**Data and policy**\nCheck your company's policy before pasting financials into a public AI tool. Use an approved enterprise tool if one exists.\n\nGartner published an \"AI Implementation Guide: Variance Analysis and Commentary\" in February 2026. My search returned only the title, so I can't say what it recommends ([Gartner](https://www.gartner.com/en/documents/7407830)).\n\nSources:\n- [Tellius](https://www.tellius.com/resources/blog/what-is-ai-powered-financial-analytics-2026-guide)\n- [LLM variance analysis post](https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis)\n- [Aleph: month-end commentary](https://www.getaleph.com/answers/automate-month-end-close-commentary-ai)\n- [Aleph: automated FP&A reporting](https://www.getaleph.com/answers/automated-fpa-reporting-software)\n- [ChatFin](https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026/)\n- [Solver](https://www.solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production)\n- [Gartner](https://www.gartner.com/en/documents/7407830)",
+ "search": {
+  "queries": [
+   "AI generated variance commentary financial analysis FP&A"
+  ],
+  "results": [
+   {
+    "url": "https://www.getaleph.com/answers/automate-month-end-close-commentary-ai",
+    "title": "automate month end close commentary ai"
+   },
+   {
+    "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+    "title": "llm variance analysis"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis",
+    "title": "AI Variance Analysis and Management Commentary"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-numbers-to-narrative-ai-driven-board-deck-explanations-for-solo-fractional-cfos-1ioc",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.gartner.com/en/documents/7407830",
+    "title": "Gartner Insights Abstract"
+   },
+   {
+    "url": "https://www.fathomhq.com/blog/ai-for-fp-a-the-best-tools-for-efficient-planning-and-reporting",
+    "title": "AI for FP&A: The Best Tools for Efficient Planning and Reporting"
+   },
+   {
+    "url": "https://blog.camonk.com/?p=17468",
+    "title": "AI Variance Analysis Automate FP&A Insights with Prompts"
+   },
+   {
+    "url": "https://www.getaleph.com/answers/automated-fpa-reporting-software",
+    "title": "automated fpa reporting software"
+   },
+   {
+    "url": "https://www.tellius.com/finance/management-reporting",
+    "title": "From Manual Slide-Writing to Automated Executive Narratives"
+   },
+   {
+    "url": "https://www.tellius.com/finance/variance-analysis-root-cause",
+    "title": "AI-Powered Financial Variance & Root Cause Analysis"
+   },
+   {
+    "url": "https://www.getaleph.com/answers/live-drillable-bva-excel-ai",
+    "title": "live drillable bva excel ai"
+   },
+   {
+    "url": "https://www.tellius.com/resources/blog/what-is-ai-powered-financial-analytics-2026-guide",
+    "title": "What Is AI-Powered Financial Analytics? 2026 Guide"
+   },
+   {
+    "url": "https://tellius.com/?p=26529",
+    "title": "How AI Variance Analysis Transforms FP&A"
+   },
+   {
+    "url": "https://tellius.com/how-ai-variance-analysis-transforms-fpa",
+    "title": "How AI Variance Analysis Transforms FP&A"
+   },
+   {
+    "url": "https://www.datarails.com/?p=36016",
+    "title": "www.datarails.com"
+   },
+   {
+    "url": "https://www.solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production",
+    "title": "Why Most AI-FP&A Demos Look Impressive, and Fall Apart in Production"
+   },
+   {
+    "url": "https://www.tellius.com/resources/blog/how-ai-variance-analysis-transforms-fpa",
+    "title": "How AI Variance Analysis Transforms FP&A"
+   },
+   {
+    "url": "https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026/",
+    "title": "ai variance analysis commentary automation finance 2026"
+   },
+   {
+    "url": "https://chatfin.ai/blog/budget-variance-analysis-with-ai-explaining-deviations-and-enabling-faster-decisions/",
+    "title": "budget variance analysis with ai explaining deviations and enabling faster decisions"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1348,
+  "cache_read_input_tokens": 2854,
+  "cache_creation_input_tokens": 2332
+ },
+ "raw_sha256": "fc3dc8d3ae43fc89",
+ "privacy": "clear"
+}

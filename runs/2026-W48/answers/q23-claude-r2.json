@@ -1,0 +1,102 @@
+{
+ "question_id": "q23",
+ "question_sha": "7248a6865c2179e7",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:25:09Z",
+ "finished_at": "2026-11-25T22:25:21Z",
+ "duration_ms": 11837,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, a few tools work this way. The details below come from search snippets, so check each product's own page before you rely on it.\n\n- **Fyxer AI** is the closest match. Its help center says you can forward an email to its assistant address (ai@fyxer.com) and ask for a draft reply, for example \"Please draft me a reply to the email I forwarded.\" Forward each email only once, because repeat forwards can create duplicate drafts. One version of the article shows the address obfuscated, so confirm it on [Fyxer's support page](https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me).\n- **Carly** describes a flow where you [CC or forward emails to your AI assistant](https://www.usecarly.com/blog/cc-your-ai-assistant-on-email/). It can draft in your voice and check your calendar. Some of its flows may send the reply instead of leaving a draft, so check the settings first if you want to review replies before they go out.\n- **Superhuman's [Email Assistant](https://superhuman.com/agents/email-assistant)** writes draft replies and leaves them in the thread for you. It works inside the Superhuman mail client, so you don't forward anything to it.\n\nIf you only want drafts inside your own inbox, built-in tools like Gemini in Gmail can do that without forwarding. For the forward-and-get-a-draft workflow, Fyxer is the one to try first.\n\nSources:\n- [Fyxer: can I prompt Fyxer AI to create a draft reply](https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me)\n- [Carly: CC your AI assistant on email](https://www.usecarly.com/blog/cc-your-ai-assistant-on-email/)\n- [Superhuman Email Assistant](https://superhuman.com/agents/email-assistant)",
+ "search": {
+  "queries": [
+   "AI assistant forward emails to get draft reply back email address"
+  ],
+  "results": [
+   {
+    "url": "https://intercom.help/fyxerai-helpcenter/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me",
+    "title": "10766869 can i prompt fyxer ai to create a draft reply for me"
+   },
+   {
+    "url": "https://intercom.help/submittalapp/en/articles/14423006-ai-draft-replies",
+    "title": "14423006 ai draft replies"
+   },
+   {
+    "url": "https://academy.creatio.com/documents?id=2765",
+    "title": "academy.creatio.com"
+   },
+   {
+    "url": "https://academy.creatio.com/guides/creatio-apps/products/crm-tools/inbound-communications/communication-workflows/review-and-send-ai-email-replies",
+    "title": "review and send ai email replies"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "Email Assistant by Superhuman Mail"
+   },
+   {
+    "url": "https://gotranscript.com/public/fireflies-shows-its-ai-powered-email-assistant",
+    "title": "Fireflies Shows Its AI-Powered Email Assistant (Full Transcript)"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/ai_email_writer_draft_agent_for_gmail/612270272347",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://www.jotform.com/help/how-to-review-ai-generated-email-drafts-before-sending-them",
+    "title": "How to Review AI-Generated Email Drafts Before Sending Them"
+   },
+   {
+    "url": "https://www.servicenow.com/docs/r/xanadu/intelligent-experiences/enable-ai-experiences/email-recommendations-nacm.html",
+    "title": "Email recommendations using the Now Assist context menu"
+   },
+   {
+    "url": "https://community.intercom.com/ideas/fin-ai-draft-email-replies-for-human-review-14419",
+    "title": "Fin AI: draft email replies for human review | Community"
+   },
+   {
+    "url": "https://www.genspark.ai/tools/ai-email-assistant",
+    "title": "Meet GenMail"
+   },
+   {
+    "url": "https://www.usecarly.com/blog/can-gemini-reply-to-emails/",
+    "title": "A desk with a laptop, coffee, and a phone at the start of the workday, an inbox on screen"
+   },
+   {
+    "url": "https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me",
+    "title": "10766869 can i prompt fyxer ai to create a draft reply for me"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/13384326?hl=de",
+    "title": "support.google.com"
+   },
+   {
+    "url": "https://www.usecarly.com/blog/cc-your-ai-assistant-on-email/",
+    "title": "cc your ai assistant on email"
+   },
+   {
+    "url": "https://www.usecarly.com/blog/best-ai-assistant-for-writing-emails/",
+    "title": "Email composer window with an AI assistant suggesting drafts, replies, and tone improvements"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 741,
+  "cache_read_input_tokens": 2850,
+  "cache_creation_input_tokens": 1729
+ },
+ "raw_sha256": "f4984a7037d510ea",
+ "privacy": "clear"
+}

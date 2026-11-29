@@ -1,0 +1,14 @@
+{
+ "request_sha": "e17c3288b407bb46e8fc",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It rewrites one line and adds no FAQ.",
+  "rule_19": "The draft describes Sauna’s behavior without a contrast turn.",
+  "rule_20": "The weekly read names two things to check: cited pages and emailing a PDF for a summary."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/use-cases",
+  "headline": "Reword the calendar invite triage card",
+  "detail": "In the Admin section, replace the Calendar invite triage card's description with: \"Too many meeting invites? Each morning, Sauna reads your calendar and sends your phone a decision list for this week's invites: accept, decline, or counter on each one.\" Keep the card's tags as they are. In a later weekly read, check one thing: whether any answer to q02 cites sauna.ai/learn/use-cases.",
+  "current_line": "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+  "note": null,
+  "sauna_facts": [
+   "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+   "Calendar Email Scheduled · daily",
+   "Sauna connects to over 3,000 tools and apps — Linear, GitHub, Notion, Gmail, Google Calendar, Jira, HubSpot, Stripe, and more."
+  ],
+  "evidence": [
+   "https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot",
+   "https://workclaw.com/blog/silent-calendar-policy-use-ai-to-auto-decline-invites",
+   "https://paradime.io/guides/auto-decline-meetings-openclaw-paradime"
+  ]
+ },
+ "input_sha": "939ec8afa6ce519e",
+ "candidates": [
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/integrations/help-scout",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Calendar Email Scheduled · daily",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Sauna connects to over 3,000 tools and apps — Linear, GitHub, Notion, Gmail, Google Calendar, Jira, HubSpot, Stripe, and more.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q02",
+ "round": 2,
+ "rules": "start+added"
+}

@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/executive-assistants",
+  "headline": "Add a no-reply follow-up FAQ",
+  "detail": "In 'Good to know', add a first question above 'Will it send email as the exec on its own?': Q: 'Can it follow up when people don't reply?' A: 'Yes. Sauna keeps the running list of what's owed to the exec and drafts the nudges for anyone who hasn't replied, in the exec's voice. You approve each one before it goes out.' In a later weekly read, check one thing: whether any q08 answer cites this page.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Keep the running list of what the exec owes whom and what's owed them, and draft the nudges so nothing waits on a forgotten reply.",
+   "chase the one attendee who hasn't responded.",
+   "Sauna drafts the replies, the invites, and the nudges in the exec's voice; nothing sends until you approve it."
+  ],
+  "evidence": [
+   "https://help.gmelius.com/ai-draft/ai-follow-up",
+   "https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail",
+   "https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now"
+  ]
+ },
+ "input_sha": "2bb19ca33043136a",
+ "candidates": [
+  "https://sauna.ai/use-cases/executive-assistants",
+  "https://sauna.ai/integrations/follow-up-boss",
+  "https://sauna.ai/integrations/people-data-labs",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Keep the running list of what the exec owes whom and what's owed them, and draft the nudges so nothing waits on a forgotten reply.",
+   "page": "https://sauna.ai/use-cases/executive-assistants"
+  },
+  {
+   "fact": "chase the one attendee who hasn't responded.",
+   "page": "https://sauna.ai/use-cases/executive-assistants"
+  },
+  {
+   "fact": "Sauna drafts the replies, the invites, and the nudges in the exec's voice; nothing sends until you approve it.",
+   "page": "https://sauna.ai/use-cases/executive-assistants"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q08",
+ "round": 2,
+ "rules": "start+added"
+}

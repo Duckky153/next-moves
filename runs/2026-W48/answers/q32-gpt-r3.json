@@ -1,0 +1,134 @@
+{
+ "question_id": "q32",
+ "question_sha": "bebe785782935b1d",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:31:26Z",
+ "finished_at": "2026-11-25T22:31:37Z",
+ "duration_ms": 10742,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "For a compliance officer, **NAVEX One Regulatory Change Management** is a good place to start. It uses AI-enabled alerts to surface relevant regulatory updates, then lets your team assess impact, assign owners, set deadlines, and document the response in an audit trail. [NAVEX One](https://www.navex.com/en-us/platform/risk-governance/regulatory-change-management/)\n\nOther options to consider:\n\n- **Foresight** focuses on monitoring regulators and official sources, extracting effective dates, and showing upcoming compliance deadlines. [Foresight](https://www.useforesight.io/solutions/regulatory-monitoring)\n- **MetricStream** supports regulatory change tracking, impact analysis, and managing obligations against your organization’s compliance profile. [MetricStream](https://www.metricstream.com/products/regulatory-change-management.htm)\n- **Compliance.ai** offers personalized regulatory alerts and dashboards, including alerts intended to help teams prioritize upcoming deadlines. [Compliance.ai](https://www.compliance.ai/solution/regulatory-intelligence/)\n\nThese tools can help surface and organize deadlines, but you’ll want to check how each covers your jurisdictions and industry, and have your team verify dates and applicability against the official rule.",
+ "search": {
+  "queries": [
+   "AI regulatory change management compliance deadlines platform official",
+   "AI compliance regulatory tracking deadlines software official regulatory intelligence",
+   "regulatory change management software AI compliance deadlines official"
+  ],
+  "results": [
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/why-ai-governance-could-prove-to-be-a-big-opportunity-for-channel-partners",
+    "title": "Why AI governance could prove to be a big opportunity for channel partners"
+   },
+   {
+    "url": "https://www.navex.com/en-us/platform/risk-governance/regulatory-change-management/",
+    "title": "Regulatory Change Management Software  | NAVEX"
+   },
+   {
+    "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act",
+    "title": "Navigating the AI Act | Shaping Europe’s digital future"
+   },
+   {
+    "url": "https://securityportal.it/en/scadenze",
+    "title": "Regulatory deadlines — Security Portal"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf",
+    "title": "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI) (Text with EEA relevance)"
+   },
+   {
+    "url": "https://fedil.lu/de/publications/ai-act-update-enforcement-begins-as-the-digital-omnibus-reshapes-the-timeline/?pdf=1",
+    "title": "AI Act update: Enforcement begins as the Digital Omnibus reshapes the timeline - FEDIL"
+   },
+   {
+    "url": "https://pithlab.app/best/regulatory-change-management-tools",
+    "title": "Regulatory Change Management Software: 7 Options (2026)"
+   },
+   {
+    "url": "https://www.managementsolutions.com/sites/default/files/publicaciones/eng/3Q26-regulation-outlook.pdf",
+    "title": "Regulation Outlook 3Q26"
+   },
+   {
+    "url": "https://www.edf-feph.org/content/uploads/2026/11/FINAL-v3-EDF-Updated-Guide-on-the-Artificial-Intelligence-Act-1.pdf",
+    "title": "A disability-inclusive Artificial Intelligence Act: : a guide to monitor implementation in your country - Updated toolkit - November 2026"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng/pdf",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act)Text with EEA relevance."
+   },
+   {
+    "url": "https://www.modulos.ai/eu-ai-act",
+    "title": "Prepare for EU AI Act Compliance | Modulos"
+   },
+   {
+    "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gr/technical/tax/tax-alerts/2026/regulation-eu-2026-1744-digital-omnibus-on-ai.pdf",
+    "title": "# 6. Support for innovation"
+   },
+   {
+    "url": "https://aicompliancevendors.com/",
+    "title": "AI Compliance Vendors: Compare AI Compliance Software"
+   },
+   {
+    "url": "https://www.useforesight.io/solutions/regulatory-monitoring",
+    "title": "Regulatory Monitoring Software | Regulatory Intelligence Platform | Foresight"
+   },
+   {
+    "url": "https://www.metricstream.com/products/regulatory-change-management.htm?Channel=ms-home-download&WHB=1&field_insight_category_target_id=3",
+    "title": "Regulatory Change Management Software for Risk & Compliance"
+   },
+   {
+    "url": "https://belto.ai/",
+    "title": "Belto AI — AI Compliance Intelligence Platform"
+   },
+   {
+    "url": "https://www.legisgate.com/",
+    "title": "Regulatory Platform for Enterprise AI | LegisGate"
+   },
+   {
+    "url": "https://www.complipath.io/eu-ai-act-compliance-software-sme/",
+    "title": "EU AI Act compliance software for SMEs — Complipath"
+   },
+   {
+    "url": "https://www.compliance.ai/solution/regulatory-intelligence/",
+    "title": "Regulatory Intelligence Tools | Compliance Regulatory Software"
+   },
+   {
+    "url": "https://www.itpro.com/business/policy-and-legislation/this-closes-a-gap-that-has-caused-real-uncertainty-in-the-market-changes-to-eu-ai-act-implementation-deadlines-welcomed-by-industry",
+    "title": "'This closes a gap that has caused real uncertainty in the market': Changes to EU AI Act implementation deadlines welcomed by industry"
+   },
+   {
+    "url": "https://www.itpro.com/business/policy-and-legislation/the-second-enforcement-deadline-for-the-eu-ai-act-is-approaching-heres-what-businesses-need-to-know-about-the-general-purpose-ai-code-of-practice",
+    "title": "The second enforcement deadline for the EU AI Act is approaching - here's what businesses need to know about the General-Purpose AI Code of Practice"
+   },
+   {
+    "url": "https://theweek.com/tech/why-the-eu-is-rolling-back-ai-restrictions",
+    "title": "Why the EU is rolling back AI restrictions"
+   },
+   {
+    "url": "https://www.techradar.com/pro/the-ai-acts-longer-runway-is-an-opportunity-to-build-governance-that-lasts",
+    "title": "The AI Act's longer runway is an opportunity to build governance that lasts"
+   },
+   {
+    "url": "https://www.lemonde.fr/en/economy/article/2025/08/02/eu-artificial-intelligence-regulation-takes-effect-sparking-new-europe-us-clash_6744002_19.html",
+    "title": "EU's AI Act takes effect, sparking new Europe-US clash"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30163,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 354,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "01697f7e4fe82fd2",
+ "privacy": "clear"
+}

@@ -1,0 +1,210 @@
+{
+ "question_id": "q10",
+ "question_sha": "349f8ca21e3093bd",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:07:04Z",
+ "finished_at": "2026-11-25T22:07:15Z",
+ "duration_ms": 11462,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You can set up a daily briefing in **ChatGPT** with a scheduled task, or use **Gemini’s Daily Brief** if you want it centered on your Google Calendar and Gmail.\n\nIn ChatGPT, ask: “Every morning at 7:00, give me a concise briefing on my calendar, priorities, and important news.” You can adjust the time and details afterward in **Scheduled**. Availability and exact scheduling options depend on your account and app; calendar or email details require the relevant app to be connected. See [Scheduled tasks in ChatGPT](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt).\n\nGemini offers **Daily Brief**, which can summarize your priorities using connected Google services for eligible accounts. Availability depends on your account and region. See [Gemini Daily Brief](https://gemini.google/overview/daily-brief/).\n\nTo make the briefing useful, specify what to include—such as today’s meetings, deadlines, tasks, weather, or selected news—and how concise you want it.",
+ "search": {
+  "queries": [
+   "AI daily morning briefing personalized schedule assistant official recurring briefing",
+   "ChatGPT tasks scheduled daily briefing official",
+   "Google Gemini scheduled actions daily briefing official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-gemini-can-now-take-control-of-your-mac-but-you-might-not-want-to-give-it-full-access-to-everything",
+    "title": "Google Gemini can now perform agentic tasks on your Mac"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/google-gemini-ai-gets-a-token-saving-update-that-anyone-can-appreciate-and-better-native-file-support",
+    "title": "Google Gemini AI gets a token saving update that anyone can appreciate - and better native file support"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-gemini-can-now-see-where-your-money-goes-analyze-your-spending-and-even-find-your-tickets-so-i-connected-my-bank-account-to-see-how-useful-it-really-is",
+    "title": "Gemini can now analyze your spending through Google Wallet"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/google-gemini-ai-pro-for-just-usd100-a-year-is-an-actually-intelligent-early-black-friday-deal",
+    "title": "Google Gemini AI Pro for just $100 a year is an 'actually intelligent' early Black Friday deal"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "title": "Scheduled tasks in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/am-et/articles/6825453-chatgpt-release-notes",
+    "title": "ChatGPT release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/tasks",
+    "title": "Tasks - Resource | OpenAI Academy"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "title": "Scheduled tasks in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://gemini.google/overview/daily-brief/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Gemini Daily Brief – Smart summaries for busy minds"
+   },
+   {
+    "url": "https://support.google.com/gemini/answer/17094710?hl=en-EN",
+    "title": "Create & manage schedules for tasks in Gemini - Computer - Gemini Apps Help"
+   },
+   {
+    "url": "https://support.google.com/gemini/answer/16316416?hl=en-al",
+    "title": "Schedule actions in Gemini Apps - Computer - Gemini Apps Help"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CToxp125mhc",
+    "title": "Schedule tasks with ChatGPT - YouTube"
+   },
+   {
+    "url": "https://www.lindy.ai/docs/features/meeting-assistant/daily-brief",
+    "title": "Daily Brief - Lindy Documentation"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001540-creating-and-managing-team-tasks-in-chatgpt",
+    "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://threadreaderapp.com/thread/1879267274185756896.html",
+    "title": "Thread by @OpenAI on Thread Reader App – Thread Reader App"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/m365-agent-templates/main/Plan%20My%20Day/Plan%20My%20Day%20Agent%20-%20Setup%20Guide.pdf",
+    "title": "Plan My Day Agent – Setup Guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=OMxEUdIgsQc",
+    "title": "Put ChatGPT to work on shared team tasks - YouTube"
+   },
+   {
+    "url": "https://alumlc.org/downloads/64198.pdf",
+    "title": "The AI Prompt Kit"
+   },
+   {
+    "url": "https://25488428.fs1.hubspotusercontent-eu1.net/hubfs/25488428/Event%20Assets/Transcript%20_%20Hacks%20for%20Working%20with%20Gemini.pdf",
+    "title": "Transcript | Hacks for Working with Gemini"
+   },
+   {
+    "url": "https://www.dprg.org/wp-content/uploads/2025/08/RBNV_Chat_Record-20250708.pdf",
+    "title": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/12/AI-powered-reminders-CSCW-2024.pdf",
+    "title": "AI-Powered Reminders for Collaborative Tasks: Experiences and Futures"
+   },
+   {
+    "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Jun/02/Alphabet-Investor-Presentation-June-2026.pdf",
+    "title": "# Making Search and Gemini app more personal and proactive"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1i1hxz3/tasks_beta_rolling_out_today/",
+    "title": "Tasks beta - rolling out today"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1wg0edy/what_are_people_actually_using_chatgpt_scheduled/",
+    "title": "What are people actually using ChatGPT scheduled tasks for?"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1sje9wf/this_morning_news_task_has_been_amazing_for_me/",
+    "title": "This Morning News Task has been amazing for me, Gemini seems to execute it best!"
+   },
+   {
+    "url": "https://www.reddit.com/r/GeminiAI/comments/1vqjjex/gemini_cannot_access_my_calendar/",
+    "title": "Gemini cannot access my calendar"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1i1x09z",
+    "title": "Official ChatGPT Tasks System Prompt"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1xv5jxg/if_chatgpt_ever_messages_you_first_check/",
+    "title": "If ChatGPT ever messages you first, check Scheduled. A normal sentence can create a task, it keeps using your allowance even when it posts nothing, and your data export leaves it out"
+   },
+   {
+    "url": "https://www.reddit.com/r/GeminiAI/comments/1w316mw/my_initial_thoughts_on_gemini_spark_beta_after_a/",
+    "title": "My initial thoughts on Gemini Spark beta after a few weeks of daily use"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTPro/comments/1u8yd0l/chatgpt_pulse_ending_soon/",
+    "title": "ChatGPT Pulse ending soon"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1osnc3p",
+    "title": "Scheduled Actions"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1xgcu2h/chatgpt_scheduled_tasks_why_is_this_so_stupid/",
+    "title": "ChatGPT Scheduled Tasks - Why is this so stupid?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1lunx72/does_anyone_use_chatgpts_scheduled_task_if_so/",
+    "title": "Does anyone use ChatGPT's scheduled task? If so, what do you use it for?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1wukx7s/what_are_your_most_used_scheduled_tasks_here_are/",
+    "title": "What are your most used scheduled tasks? Here are mine."
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/geminis-daily-brief-drops-its-subscription-fee-heres-what-you-get",
+    "title": "Gemini's Daily Brief drops its subscription fee - here's what you get"
+   },
+   {
+    "url": "https://www.axios.com/2025/01/14/chatgpt-tasks-openai-ai-assistant",
+    "title": "ChatGPT can remind you to do stuff now"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/gemini-app-scheduled-actions-automated-tasks-rollout",
+    "title": "Gemini app 'Scheduled Actions' are official, rollout begins for automated tasks"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-replaced-my-morning-news-scroll-with-a-20-minute-ceo-brief-power-prompt-and-im-never-going-back",
+    "title": "I swapped my aimless morning news scroll for a 20-minute AI-generated 'CEO brief' using a specific power prompt, and it has completely changed how I start my day for the better"
+   },
+   {
+    "url": "https://time.com/7294142/time-ai-audio-brief/",
+    "title": "How the TIME AI Audio Brief Was Built"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30285,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 315,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "d638600248d4f945",
+ "privacy": "clear"
+}

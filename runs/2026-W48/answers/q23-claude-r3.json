@@ -1,0 +1,106 @@
+{
+ "question_id": "q23",
+ "question_sha": "7248a6865c2179e7",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:51:40Z",
+ "finished_at": "2026-11-25T22:51:56Z",
+ "duration_ms": 15719,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several tools work this way. You forward an email to a dedicated address, and a draft reply comes back for you to review and send. I haven't opened the pages, so the details below come from the search results. Check each product's current docs before you rely on it.\n\n- **Fyxer AI:** You forward the email to its assistant address and add a note asking for a draft. Its help page covers [prompting Fyxer for a draft reply](https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me). The draft should show up in your mail account a few minutes later.\n- **2siq:** Its [Product Hunt reviews](https://www.producthunt.com/products/2siq-effortless-ai-email-replies/reviews) describe forwarding an email to get a reply back.\n- **MyAskAI:** Its [email assistant feature](https://support.myaskai.com/features/email-assistant) gives you a unique address to forward emails to. I couldn't confirm whether it returns drafts or sends replies directly, so check that first.\n- **Carly:** Its post on [CC'ing your AI assistant on email](https://www.usecarly.com/blog/cc-your-ai-assistant-on-email/) describes copying the assistant on a thread so it can help with replies.\n- **Nylas:** This is a developer option. Its guide to a [personal assistant agent account](https://cli.nylas.com/guides/personal-assistant-agent-account) is for building your own email agent.\n\nI didn't find a general-purpose address from Claude or ChatGPT that drafts replies from forwarded mail. If you'd rather not forward mail to a third party, Gmail and Outlook add-ons such as [Superhuman's email assistant](https://superhuman.com/agents/email-assistant) draft replies inside your inbox.\n\nForwarding sends the full email content to a third party. Review the privacy terms before you forward anything sensitive.\n\nSources:\n- [Fyxer: can I prompt Fyxer AI to create a draft reply](https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me)\n- [2siq reviews on Product Hunt](https://www.producthunt.com/products/2siq-effortless-ai-email-replies/reviews)\n- [MyAskAI email assistant](https://support.myaskai.com/features/email-assistant)\n- [Carly: CC your AI assistant on email](https://www.usecarly.com/blog/cc-your-ai-assistant-on-email/)\n- [Nylas personal assistant agent account](https://cli.nylas.com/guides/personal-assistant-agent-account)\n- [Superhuman Email Assistant](https://superhuman.com/agents/email-assistant)",
+ "search": {
+  "queries": [
+   "AI assistant forward emails to get draft reply back email address"
+  ],
+  "results": [
+   {
+    "url": "https://intercom.help/fyxerai-helpcenter/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me",
+    "title": "10766869 can i prompt fyxer ai to create a draft reply for me"
+   },
+   {
+    "url": "https://zapier.com/apps/gmail/integrations/gmail/1562782/send-emails-with-personal-ai",
+    "title": "Gmail + Personal AI"
+   },
+   {
+    "url": "https://www.producthunt.com/products/2siq-effortless-ai-email-replies/reviews",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://cli.nylas.com/guides/personal-assistant-agent-account",
+    "title": "personal assistant agent account"
+   },
+   {
+    "url": "https://intercom.help/submittalapp/en/articles/14423006-ai-draft-replies",
+    "title": "14423006 ai draft replies"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/ai_email_writer_draft_agent_for_gmail/612270272347",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/ai_email_writer_draft_agent_for_gmail/612270272347?flow_type=2",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/ai_email_writer_draft_agent_for_gmail/612270272347?hl=fil",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/9316912917-connect-fireflies-email-assistant-to-your-inbox",
+    "title": "Connect Fireflies Email Assistant to Your Inbox"
+   },
+   {
+    "url": "https://support.myaskai.com/features/email-assistant",
+    "title": "# Email assistant"
+   },
+   {
+    "url": "https://academy.creatio.com/documents?id=2765",
+    "title": "academy.creatio.com"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/replai_email_assistant/959123561573",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "Email Assistant by Superhuman Mail"
+   },
+   {
+    "url": "https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me",
+    "title": "10766869 can i prompt fyxer ai to create a draft reply for me"
+   },
+   {
+    "url": "https://www.usecarly.com/blog/cc-your-ai-assistant-on-email/",
+    "title": "cc your ai assistant on email"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/sensbot_ai_email_assistant/754251005171",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://www.ionos.com/help/ai/ai-frontdesk/summaries-and-notifications/ai-frontdesk-checking-and-approving-email-drafts/",
+    "title": "AI Frontdesk: Checking and approving email drafts"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1200,
+  "cache_read_input_tokens": 2850,
+  "cache_creation_input_tokens": 1922
+ },
+ "raw_sha256": "c0305171b8859a00",
+ "privacy": "clear"
+}

@@ -1,0 +1,166 @@
+{
+ "question_id": "q08",
+ "question_sha": "5c45226f6dc1233d",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:09:50Z",
+ "finished_at": "2026-11-25T22:10:04Z",
+ "duration_ms": 13895,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Yes.** AI email assistants can spot messages you’ve sent that haven’t received a reply, remind you when it’s time to follow up, and sometimes draft a personalized nudge for you. For example, [Superhuman’s Email Assistant](https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail) can resurface unanswered threads and draft follow-ups; its drafts wait for you to review and send. [Fireflies Email Assistant](https://guide.fireflies.ai/articles/9316912917-connect-fireflies-email-assistant?lang=en) can also create follow-up drafts after a waiting period, which you choose.\n\nSome tools can send follow-ups automatically. That’s handy for routine sales outreach, but for personal or sensitive messages, a reminder and draft for you to approve is usually a safer fit. Check the tool’s settings before connecting your inbox, especially how it handles your email data and whether it can send messages on its own.",
+ "search": {
+  "queries": [
+   "AI email assistant automatically follow up when no reply official feature",
+   "CRM AI automatically follow up if no response email official",
+   "Gmail schedule follow up no reply AI assistant official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/9316912917-connect-fireflies-email-assistant-to-your-inbox?lang=en",
+    "title": "Connect Fireflies Email Assistant to Your Inbox"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail",
+    "title": "Email Assistant by Superhuman Mail (Gmail) – Superhuman Help Center"
+   },
+   {
+    "url": "https://cynlie.ai/product/ai-email-agent/",
+    "title": "AI Email Agent for Gmail & Outlook | Cynlie"
+   },
+   {
+    "url": "https://www.shortwave.com/?trk=public_profile__reactions-text",
+    "title": "Shortwave — Automate your email with AI"
+   },
+   {
+    "url": "https://sluak.com/ai-email-assistant",
+    "title": "AI Email Assistant for Outlook and Gmail, Set Up for You"
+   },
+   {
+    "url": "https://help.salesmessage.com/en/articles/9675140-salesmsg-ai-agent",
+    "title": "Salesmsg AI Agent | Salesmsg Help Center"
+   },
+   {
+    "url": "https://snoooz.ai/ai-email",
+    "title": "AI Email Assistant: Reply, Route, Triage | Snoooz"
+   },
+   {
+    "url": "https://hirekai.ai/email",
+    "title": "AI Email Assistant: Smart Triage, Drafted Replies & Action Items | Kai"
+   },
+   {
+    "url": "https://actordo.com/ai-email-assistant/",
+    "title": "AI Email Assistant Features"
+   },
+   {
+    "url": "https://addons.mozilla.org/en-US/firefox/addon/mail2follow-gmail-follow-up/",
+    "title": "Mail2Follow. Follow-Up Reminders for Gmail – Get this Extension for 🦊 Firefox (en-US)"
+   },
+   {
+    "url": "https://canary.superhuman.com/agents/email-assistant",
+    "title": "AI Email Assistant | Superhuman Mail"
+   },
+   {
+    "url": "https://centerfy.freshdesk.com/support/solutions/articles/51000495134-how-to-get-the-ai-to-follow-up-by-sms-automatically",
+    "title": "How to get the AI to Follow up by SMS Automatically : Centerfy Help Center"
+   },
+   {
+    "url": "https://storage.googleapis.com/support-kms-prod/GA0pxnTJl6sH38mv7cjZDviqn0VLCVCbeDxg",
+    "title": "G Suite\n\n<visual_element id=\"e1\">\nGmail message vi"
+   },
+   {
+    "url": "https://documentation.siesta.ai/sai-prod-org/Siesta_AI_Product_Specification_en.pdf",
+    "title": "18.2.2 2. SendEmailAsync"
+   },
+   {
+    "url": "https://storage.googleapis.com/email-assets.superhuman.com/Superhuman-AI-2026-Checklist-1.pdf",
+    "title": "SUPERHUMAN MAIL"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jJkLX8N4axI",
+    "title": "Reclaiming your time with Gemini in Gmail - YouTube"
+   },
+   {
+    "url": "https://www.salesforce.com/wbin/sfdc-www/autodownloadpdf/?bc=OTH&path=%2F%2Fwww.salesforce.com%2Fcontent%2Fdam%2Fweb%2Fen_in%2Fwww%2Fdocuments%2Fpdf%2FAI-for-CRM.pdf",
+    "title": "AI for CRM:"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fTnyPby4Zzo",
+    "title": "Turn your inbox into a command center. Summarize, draft, and schedule emails with Gemini. - YouTube"
+   },
+   {
+    "url": "https://www.zoho.com/sites/default/files/Become-a-smarter-sales-rep-with-zoho-crm.pdf",
+    "title": "How to become a smarter sales rep with Zoho CRM"
+   },
+   {
+    "url": "https://www.zoho.com/sites/default/files/crm/help/workflow-for-emails.pdf",
+    "title": "Workflow for emails"
+   },
+   {
+    "url": "https://www.reddit.com/r/EmailOutreach/comments/1xvch3j/im_thinking_of_building_a_chrome_extension_to/",
+    "title": "I'm thinking of building a Chrome extension to manage unanswered emails and follow-ups. Would you use it?"
+   },
+   {
+    "url": "https://www.axios.com/2026/01/08/google-ai-gmail-proofreader",
+    "title": "Google is adding an \"AI Inbox\" to Gmail"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt-tasks-now-feels-like-a-real-assistant-7-ways-im-using-it-including-snagging-the-best-prime-day-deals",
+    "title": "ChatGPT Tasks now feels like a real assistant - 7 ways I'm using it, including snagging the best Prime Day deals"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-closed-my-inbox-and-waited-to-see-how-the-afternoon-went-i-gave-chatgpt-permission-to-watch-my-inbox-then-stopped-checking-my-email",
+    "title": "'I closed my inbox and waited to see how the afternoon went' - I gave ChatGPT permission to watch my inbox, then stopped checking my email"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mailbird",
+    "title": "Mailbird"
+   },
+   {
+    "url": "https://www.reddit.com/r/CRM/comments/1hdd01j/best_crm_that_allows_automatic_email_followup/",
+    "title": "Best CRM that allows automatic email followup"
+   },
+   {
+    "url": "https://www.reddit.com/r/automation/comments/1vx96qn/any_good_opensource_automation_for_gmail_triage/",
+    "title": "Any good open-source automation for Gmail triage and follow-ups?"
+   },
+   {
+    "url": "https://www.reddit.com/r/productivity/comments/1eym8s0",
+    "title": "Best AI for email ?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30258,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 312,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "01a1af892903e7aa",
+ "privacy": "clear"
+}

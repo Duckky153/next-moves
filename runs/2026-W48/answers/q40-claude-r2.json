@@ -1,0 +1,106 @@
+{
+ "question_id": "q40",
+ "question_sha": "c2ad0a3bd7689a87",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:30:41Z",
+ "finished_at": "2026-11-25T22:30:55Z",
+ "duration_ms": 14592,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Claude** is probably the best match. Its Gmail integration can reply to and send email for you. By default, it asks for your approval before each send. You can change that setting. On Team and Enterprise plans, the owner decides whether members can let actions run without asking.\n\nOther options:\n- **Mistral's Work** shows you what it plans to do, including recipients and content, before you click Continue. It also often asks follow-up questions first.\n- **Draft-based tools** such as AgentMail and Nexudus's AI Inbox write messages for you. A person then edits, approves or dismisses them before anything goes out.\n\nAn instruction like \"ask before sending\" in a prompt isn't reliable. PCWorld found that agents sometimes sent emails anyway after a simple \"continue.\" Look for approval that the product itself enforces, and check your settings.\n\nSources:\n- [Claude can now reply to and send Gmail messages on your behalf (Digital Trends)](https://www.digitaltrends.com/computing/claude-can-now-reply-to-and-send-gmail-messages-on-your-behalf/)\n- [Claude can now send emails in Gmail even without your approval (9to5Google)](https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval/)\n- [Safety and approvals (Mistral)](https://docs.mistral.ai/vibe/work/safety-and-approvals)\n- [Human in the loop (AgentMail)](https://www.agentmail.to/docs/knowledge-base/human-in-the-loop)\n- [Reviewing actions (Nexudus)](https://learn.nexudus.com/platform/ai/reviewing-actions)\n- [My AI agents sent emails without my OK (PCWorld)](https://www.pcworld.com/article/3276905/my-ai-agents-sent-emails-without-my-ok-this-simple-prompt-stops-it.html)",
+ "search": {
+  "queries": [
+   "AI assistant that does tasks for you and asks for approval before sending emails or messages"
+  ],
+  "results": [
+   {
+    "url": "https://www.pcworld.com/article/3276905/my-ai-agents-sent-emails-without-my-ok-this-simple-prompt-stops-it.html",
+    "title": "my ai agents sent emails without my ok this simple prompt stops it"
+   },
+   {
+    "url": "https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval/",
+    "title": "claude can now send emails in gmail even without your approval"
+   },
+   {
+    "url": "https://www.zoho.com/agentinbox/articles/human-approval-loops-ai-email-agents.html",
+    "title": "human approval loops ai email agents"
+   },
+   {
+    "url": "https://www.taskade.com/automate/gmail/approve-then-send",
+    "title": "What does this automation do?"
+   },
+   {
+    "url": "https://9to5google.com/?p=727271",
+    "title": "9to5google.com"
+   },
+   {
+    "url": "https://www.digitaltrends.com/computing/claude-can-now-reply-to-and-send-gmail-messages-on-your-behalf/",
+    "title": "claude can now reply to and send gmail messages on your behalf"
+   },
+   {
+    "url": "https://dev.to/sekeraradim/approve-emails-before-your-ai-agent-sends-them-3ij3",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://docs.mistral.ai/vibe/work/safety-and-approvals",
+    "title": "Safety and approvals"
+   },
+   {
+    "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course/tool-approval-fjpd0",
+    "title": "tool approval fjpd0"
+   },
+   {
+    "url": "https://www.bluehost.com/help/article/bh-ai-agent-permissions",
+    "title": "AI Agent Permissions & Approval Prompts"
+   },
+   {
+    "url": "https://dev.to/mqasimca/require-human-approval-before-your-agent-sends-email-30ki",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.agentmail.to/docs/knowledge-base/human-in-the-loop",
+    "title": "human in the loop"
+   },
+   {
+    "url": "https://learn.nexudus.com/platform/ai/inbox",
+    "title": "learn.nexudus.com"
+   },
+   {
+    "url": "https://learn.nexudus.com/platform/ai/reviewing-actions",
+    "title": "reviewing actions"
+   },
+   {
+    "url": "https://www.nylas.com/?p=49371",
+    "title": "AI-assisted vs. autonomous email workflows: Architecture, risk, and governance"
+   },
+   {
+    "url": "https://learn.nexudus.com/platform/ai/reviewing-actions.md",
+    "title": "> ## Documentation Index"
+   },
+   {
+    "url": "https://www.skool.com/ai-automation-society/human-in-the-loop-sending-emails-with-the-ai-agent-army",
+    "title": "Human in the loop sending emails with the AI agent army"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 735,
+  "cache_read_input_tokens": 2848,
+  "cache_creation_input_tokens": 2078
+ },
+ "raw_sha256": "2a15a32aee69ffbf",
+ "privacy": "clear"
+}

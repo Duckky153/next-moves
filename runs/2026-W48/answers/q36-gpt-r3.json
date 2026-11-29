@@ -1,0 +1,207 @@
+{
+ "question_id": "q36",
+ "question_sha": "fac397e89782be90",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:43:06Z",
+ "finished_at": "2026-11-25T22:43:17Z",
+ "duration_ms": 10846,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want one assistant that can work with apps you already use, **ChatGPT and Claude both offer app connections**. ChatGPT connects to services such as Google Drive and Slack, where it can search or summarize information and, for some apps, take supported actions. [ChatGPT’s connected apps guide](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)\n\nClaude’s connector directory lists apps including Google Drive, Gmail, Calendar, Slack, Notion, and Microsoft 365. [Claude’s connector directory](https://claude.com/marketplace/connectors-plugins)\n\nThe best fit depends on your actual apps and account: check that they’re listed and available for your plan and region before choosing. Which apps you can connect—and what the assistant can do with them—varies by service.",
+ "search": {
+  "queries": [
+   "AI assistant connects apps integrations ChatGPT connectors official",
+   "Microsoft Copilot connect apps integrations official",
+   "Google Gemini extensions connected apps official",
+   "Claude integrations apps connectors official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-gemini-can-now-see-where-your-money-goes-analyze-your-spending-and-even-find-your-tickets-so-i-connected-my-bank-account-to-see-how-useful-it-really-is",
+    "title": "Gemini can now analyze your spending through Google Wallet"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/claude-can-now-write-review-and-approve-its-own-code-heres-why-thats-a-big-deal",
+    "title": "Claude can now write, review and approve its own code - here's why that's a big deal"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+    "title": "Connected apps in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins?_sp=a5a7849e-26c2-4871-b137-65d81490a0ad",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins?via=web_sidebar_products",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins?activity_id=5134298",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/11487775-connectors-in-chatgpt%2A%2A",
+    "title": "Apps in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins?tracking_id=claude_1781222400115",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins?sort=popular",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins?categories=productivity&li_fat_id=0d7836fe-0ca0-4994-8ff2-ed0ad6a2b76b",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://claude.com/marketplace/plugins?works_with=claude",
+    "title": "Plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins?categories=productivity",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://claude.com/marketplace/connectors-plugins?source=read_next_recirc---------1---------------------62ef09c7_ab4c_41d7_9a23_57fbb72913ce-------",
+    "title": "Connectors and plugins | Claude Marketplace | Claude by Anthropic"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+    "title": "Your apps have moved into Claude - YouTube"
+   },
+   {
+    "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/34783bca828d7fa331f515ced26f1c9232151b2c.pdf",
+    "title": "Customizing Claude: connectors, skills, and plugins"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
+    "title": "Five brand new ways to use Claude at work - YouTube"
+   },
+   {
+    "url": "https://assets.claude.com/ea738626e8e62361b11c53310fcbe4067e34f314.pdf",
+    "title": "Claude-eBook-Claude-Cowork-product-guide-06052026"
+   },
+   {
+    "url": "https://www-cdn.anthropic.com/d0636f72a9493d279ed36b33987da3430bcb5911/claudes-constitution_webPDF_26-02.02a.pdf?939688b5_page=2",
+    "title": "extended context management."
+   },
+   {
+    "url": "https://assets.claude.com/7519a7c0a7b22f3de381f68da5eea3ecb9916e34.pdf",
+    "title": "Claude-eBook-The-AI-investment-firm-10052026"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1kccvzo",
+    "title": "Announcing Claude Integrations and Expanded Research capabilities."
+   },
+   {
+    "url": "https://www.reddit.com/r/GeminiAI/comments/1r2g5og/missing_connected_apps_in_google_workspace_in/",
+    "title": "Missing Connected Apps in Google Workspace in Android for 1 Account only"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xybzhp/what_are_the_must_have_connectors_nowadays/",
+    "title": "What are the must have connectors nowadays?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xt7krc/claude_can_now_open_apps_like_asana_canva_and/",
+    "title": "Claude can now open apps like Asana, Canva and Vercel inside the chat and work in them (rolling out, all plans)"
+   },
+   {
+    "url": "https://www.reddit.com/r/claude/comments/1xe6w1g/best_claude_connectors_for_marketers_in_2026/",
+    "title": "Best Claude connectors for marketers in 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1t49qwh/has_anybody_tried_connecting_github_with_claude/",
+    "title": "Has anybody tried connecting github with claude mobile app ?"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1y4ffzk/claude_merged_skills_connectors_and_plugins_into/",
+    "title": "Claude merged skills, connectors and plugins into one page. Removing a plugin leaves its connector connected"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1lzw81g",
+    "title": "Introducing a directory of apps and tools that connect to Claude"
+   },
+   {
+    "url": "https://www.reddit.com/r/Anthropic/comments/1lzwcgr",
+    "title": "Introducing a directory of apps and tools that connect to Claude"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xrfhc1/what_are_some_usefull_claude_connectors/",
+    "title": "What are some usefull claude connectors?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1sc24s3/todoist_connector_no_longer_available_in_claude/",
+    "title": "Todoist connector no longer available in Claude. Here's how to get around it."
+   },
+   {
+    "url": "https://www.reddit.com/r/GeminiAI/comments/1xl7flu/youtube_extension_missing_in_gemini_connected_apps/",
+    "title": "YouTube extension missing in Gemini \"Connected Apps\""
+   },
+   {
+    "url": "https://www.techradar.com/pro/claude-can-now-join-your-weekly-meeting-to-take-notes-and-even-start-work-for-you-and-thats-not-all-with-new-spreadsheet-whiteboard-tools-and-more-helping-conquer-the-world-of-frontier-work",
+    "title": "Claude can now join your weekly meeting to take notes and even start work for you - and that's not all, with new spreadsheet, whiteboard tools and more helping conquer the world of \"Frontier Work\""
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude-just-landed-in-google-docs-sheets-and-slides-here-are-7-things-you-should-try-with-it-right-now",
+    "title": "Claude just landed in Google Docs, Sheets and Slides - here are 7 things you should try with it right now"
+   },
+   {
+    "url": "https://www.axios.com/2026/02/24/anthropic-plugins-claude-cowork",
+    "title": "Anthropic launches job-specific tools"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/windows-11/how-to-set-up-connectors-in-copilot-for-windows-11",
+    "title": "How to set up Connectors in Copilot for Windows 11 - search across Microsoft and Google services with natural language"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Claude_%28AI%29",
+    "title": "Claude (AI)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Copilot",
+    "title": "Microsoft Copilot"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30159,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 284,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "cb9c845e718bb227",
+ "privacy": "clear"
+}

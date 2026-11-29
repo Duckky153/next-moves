@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "The answer cites it as \"Followup Reminder (Trend Hunter)\": trendhunter.com is a publication writing about the product, not the maker's own site. It is a news/magazine page."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

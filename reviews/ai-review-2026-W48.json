@@ -1,0 +1,99 @@
+{
+ "reviewer": "AI reviewer (fresh Claude agent)",
+ "standard": "rules/review-standard.md",
+ "decisions": [
+  {
+   "q": "q01",
+   "decision": "approve",
+   "checks_failed": [],
+   "why": "All four quoted facts are on the Google Calendar page word for word, including \"Find times and book meetings across calendars\" and \"Find three slots this week on Google Calendar and draft the invite.\", and the FAQ answer uses only those lines. One FAQ added to the named \"Good to know\" section answers the question as asked, and the detail gives one signal (an answer naming Sauna or citing this page) without promising it. All ten checks hold."
+  },
+  {
+   "q": "q07",
+   "decision": "changes",
+   "rule": "Make one edit per move and don't add an FAQ that repeats the line you rewrote.",
+   "applies_to": "kind",
+   "checks_failed": [
+    3,
+    10
+   ],
+   "why": "The facts are on the DocuSign page, such as \"03 Track who hasn't signed and draft the chase\" (the quoted prompt differs only in quote-mark style), and the new item answers the question. But the move makes two edits, replacing item 03 and adding an FAQ answered \"with the same lines\", so the page would say the same thing twice. It also asks for two checks, \"whether this page appears among the cited pages and whether any answer names Sauna\", where check 10 asks for one thing."
+  },
+  {
+   "q": "q15",
+   "decision": "approve",
+   "checks_failed": [],
+   "why": "The FAQ answer comes from the project managers page word for word: \"Turn a meeting transcript into assigned tickets and a clean recap email to attendees.\" and \"nothing sends until you approve it.\" It's one addition to the named \"Good to know\" section, it answers the question honestly by saying Sauna works from the transcript, and it gives one signal (a read citing this page or naming Sauna) with no promise. All ten checks hold."
+  },
+  {
+   "q": "q17",
+   "decision": "changes",
+   "rule": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+   "applies_to": "kind",
+   "checks_failed": [
+    4,
+    9
+   ],
+   "why": "The facts check out, including \"Text the number Home shows\" on /learn/imessage, but a new page isn't needed: the Google Calendar page already says \"Once Google Calendar is connected, Sauna reads and acts on it from plain language\" on surfaces that include iMessage, so one FAQ there would answer the question. A setup guide for each app on each surface, done for every question, would repeat the connect steps /learn/imessage already has and turn into near-copy pages."
+  },
+  {
+   "q": "q18",
+   "decision": "changes",
+   "rule": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+   "applies_to": "kind",
+   "checks_failed": [
+    4,
+    9
+   ],
+   "why": "The quoted lines are on the iMessage learn pages, but /learn/imessage/sessions already says \"Scheduled tasks can fire here. Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session.\" One added example there, a daily summary task, would answer the question without a new page. A guide per task and surface, done for every question, would repeat the Scheduled steps on many near-identical pages."
+  },
+  {
+   "q": "q22",
+   "decision": "changes",
+   "rule": "Leave out contrast turns such as 'not just the last one' and say only what Sauna does.",
+   "applies_to": "all",
+   "checks_failed": [
+    3,
+    8
+   ],
+   "why": "The facts are on /for-slack word for word, such as \"Nothing is filed until you click create.\", and the new line answers the question. But the move makes two edits (item 04 plus an FAQ with \"the same answer\"), and the replacement drops \"a doc, or a scheduled task\" from the current line. Its new copy, \"Sauna reads every reply, not just the last one\", is the kind of contrast turn check 8 rules out."
+  },
+  {
+   "q": "q23",
+   "decision": "changes",
+   "rule": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+   "applies_to": "kind",
+   "checks_failed": [
+    4,
+    9
+   ],
+   "why": "The home page line \"Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.\" is quoted correctly, but /learn/email already opens with \"Forward to hey@sauna.ai or CC Sauna into a thread.\", so one added line there about getting a draft reply back would answer the question. The proposed page would repeat that page, and it leaves the forwarding address for the team to fill in although /learn/email already gives it."
+  },
+  {
+   "q": "q25",
+   "decision": "approve",
+   "checks_failed": [],
+   "why": "The current title matches the page word for word, and the new title is backed by the page's own lines \"coordinates interviews across the panel\" and \"Find the interview slot across the panel's calendars, draft the invite and the candidate prep email, and chase the feedback after each round.\" It's one change at a named place (the page title) that leaves step 04 as it is, and it gives one signal to look for with no promise. All ten checks hold."
+  },
+  {
+   "q": "q34",
+   "decision": "changes",
+   "rule": "Name only one thing to look for in a later weekly read.",
+   "applies_to": "all",
+   "checks_failed": [
+    10
+   ],
+   "why": "The FAQ answer is backed by the page's \"Turn a delay, a forecast change, or an expedite into the supplier email or escalation, grounded in the data, ready to send.\" and \"acts only after you approve\", and it's one addition that answers the question. The only fault is the landing test: it asks \"whether this page appears among the cited pages and whether answers about drafting delay emails name Sauna\", two checks where check 10 asks for one thing."
+  },
+  {
+   "q": "q35",
+   "decision": "changes",
+   "rule": "Name only one thing to look for in a later weekly read.",
+   "applies_to": "all",
+   "checks_failed": [
+    10
+   ],
+   "why": "The note passes check 5: its first sentence is \"Hello from the Sauna team at sauna.ai.\", it speaks to the editors, asks one thing and offers nothing, and its facts match the home page and /for-slack. But the detail asks for three checks (\"whether this page is still cited, and whether its text now includes Sauna. Also check whether any answer names Sauna\"), and the second one needs the outside page reopened, which a weekly read doesn't do."
+  }
+ ]
+}

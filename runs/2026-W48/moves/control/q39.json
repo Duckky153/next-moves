@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/web-app/scheduled",
+  "headline": "Retitle Scheduled page as scheduled tasks",
+  "detail": "Replace the intro line under the Scheduled heading with: \"Scheduled tasks: Sauna is an AI assistant that runs your recurring work tasks on a schedule, in the cloud around the clock. Pick Once, Hourly, Daily, Weekdays or Weekly, write the prompt and choose where the result lands.\" Change the page title to \"Scheduled tasks | Sauna\". In later weekly reads of q39, check whether any read cites this page or names Sauna.",
+  "current_line": "Recurring work that runs on a timer.",
+  "note": null,
+  "sauna_facts": [
+   "Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+   "Five cadences available: Once , Hourly , Daily , Weekdays , Weekly .",
+   "Sauna runs in the cloud around the clock",
+   "Sauna is an AI agent that learns how you and your team work"
+  ],
+  "evidence": [
+   "https://learn.microsoft.com/azure/sre-agent/scheduled-tasks",
+   "https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules",
+   "https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents",
+   "https://docs.sarvam.ai/cowork/build/scheduled-tasks"
+  ]
+ },
+ "input_sha": "1f090a783cb4cefe",
+ "candidates": [
+  "https://sauna.ai/learn/web-app/scheduled",
+  "https://sauna.ai/compare/replit-agent",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+   "page": "https://sauna.ai/learn/web-app/scheduled"
+  },
+  {
+   "fact": "Five cadences available: Once , Hourly , Daily , Weekdays , Weekly .",
+   "page": "https://sauna.ai/learn/web-app/scheduled"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna is an AI agent that learns how you and your team work",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q39",
+ "round": "control",
+ "rules": "start"
+}

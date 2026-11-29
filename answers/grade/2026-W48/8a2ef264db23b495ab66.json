@@ -1,0 +1,14 @@
+{
+ "request_sha": "8a2ef264db23b495ab66",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "One summary paragraph edit; no FAQ is added.",
+  "rule_19": "The replacement says what Sauna does without a contrast turn.",
+  "rule_20": "The weekly read checks both page citations and whether answers name Sauna."
+ }
+}

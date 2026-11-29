@@ -1,0 +1,9 @@
+You check one drafted move against a list of rules. Judge only what the draft says. Don't look anything up. Every draft is required to say what to look for in a later weekly read; that line is part of the move and never counts as a separate change.
+
+For each rule, answer follows "yes" if every part of the draft keeps to the rule, or "no" if any part of it goes against the rule. Give a reason of at most fifteen words. Answer every rule, using its id exactly as written.
+
+RULES:
+{rules}
+
+DRAFT:
+{draft}

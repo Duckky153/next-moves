@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations",
+  "headline": "Reword the integrations H1 as an assistant",
+  "detail": "Change the H1 to \"Sauna is an AI assistant that works with the apps you already use.\" Under \"One AI coworker, wired into your whole stack.\" add two sentences naming apps from the list (Gmail, Outlook, Google Calendar, Slack, Microsoft Teams, Google Drive, Notion). Say what Sauna does there: summarizes threads, drafts replies, shows a draft before writing to any tool. Link to /for-slack. In later weekly reads of q36, check if sauna.ai/integrations is cited and Sauna is named.",
+  "current_line": "Sauna works with the tools you already use",
+  "note": null,
+  "sauna_facts": [
+   "Sauna works with the tools you already use One AI coworker, wired into your whole stack.",
+   "Connect thousands of apps from the library, or add your own with an API key or an MCP server — right from chat.",
+   "Mention @Sauna in any channel, DM the bot, or type /sauna — summarize threads, draft replies, and pull context from the rest of your stack without leaving the conversation.",
+   "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click."
+  ],
+  "evidence": [
+   "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+   "https://claude.com/marketplace/connectors-plugins",
+   "https://support.google.com/gemini/answer/15229592?hl=en-en",
+   "https://glean.com/perspectives/top-10-ai-assistants-for-seamless-work-app-integration-in-2026"
+  ]
+ },
+ "input_sha": "aec1a6003c73c17a",
+ "candidates": [
+  "https://sauna.ai/integrations",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/use-cases"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna works with the tools you already use One AI coworker, wired into your whole stack.",
+   "page": "https://sauna.ai/integrations"
+  },
+  {
+   "fact": "Connect thousands of apps from the library, or add your own with an API key or an MCP server — right from chat.",
+   "page": "https://sauna.ai/integrations"
+  },
+  {
+   "fact": "Mention @Sauna in any channel, DM the bot, or type /sauna — summarize threads, draft replies, and pull context from the rest of your stack without leaving the conversation.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "page": "https://sauna.ai/for-slack"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q36",
+ "round": 1,
+ "rules": "start"
+}

@@ -1,0 +1,194 @@
+{
+ "question_id": "q15",
+ "question_sha": "0d27af9feb434343",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:12:27Z",
+ "finished_at": "2026-11-25T22:12:42Z",
+ "duration_ms": 14741,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **Fireflies.ai** can send an AI-generated recap by email after a meeting, and you can choose who gets it—for example, everyone on the invite or just you. The email includes a summary and a link to the full notes. See [Fireflies’ guide to recap email settings](https://guide.fireflies.ai/articles/7339665361-how-to-configure-meeting-recap-emails-and-privacy-settings).\n\nIt needs to join or otherwise capture the meeting to make the recap, so check your team’s recording and sharing settings before using it. Fireflies lets you control who receives the email and who can open the recap.\n\n**Otter** also offers meeting summary emails; its [help page](https://help.otter.ai/hc/en-us/articles/9156381229079-Meeting-Summary-Overview) explains how those emails work.",
+ "search": {
+  "queries": [
+   "AI meeting assistant automatically email meeting summary to attendees official",
+   "meeting AI assistant send recap email to participants official Otter.ai",
+   "AI meeting notes email recap after meeting official Fireflies.ai"
+  ],
+  "results": [
+   {
+    "url": "https://guide.fireflies.ai/articles/7339665361-how-to-configure-meeting-recap-emails-and-privacy-settings",
+    "title": "How to control who gets meeting recaps (Email Settings) and who can view them on Fireflies (Privacy Settings)"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/2679406774-live-assist-sales-assist-fireflies-desktop-app-real-time-notes-answers-suggestions",
+    "title": "Live Assist & Sales Assist on the Fireflies Desktop App: Real-Time Notes, Answers, and Suggestions"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/6653885315-learn-about-the-fireflies-notepad",
+    "title": "Learn about the Fireflies Notepad"
+   },
+   {
+    "url": "https://worldnuclearassociation.freshdesk.com/support/solutions/articles/103000342444-how-to-configure-meeting-recap-emails-and-privacy-settings-fireflies",
+    "title": "How to Configure Meeting Recap Emails and Privacy Settings – Fireflies :"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/6140181106-how-to-share-meeting-transcripts-and-summaries-with-teammates-or-participants",
+    "title": "How to share meeting transcripts and summaries with teammates or participants"
+   },
+   {
+    "url": "https://help.otter.ai/hc/en-us/articles/9156381229079-Meeting-Summary-Overview",
+    "title": "Meeting Summary Overview – Help Center"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/9187008841-daily-digest-get-a-summary-of-all-your-meetings-in-one-place",
+    "title": "Daily Digest: Get a Summary of All Your Meetings in One Place"
+   },
+   {
+    "url": "https://product.akiflow.com/en/help/articles/9068850-meeting-assistant",
+    "title": "Meeting Assistant - Akiflow"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/7077919424-explore-the-real-time-pane-on-the-fireflies-chrome-extension",
+    "title": "How to use Live Assist for real-time notes and suggestions on the Fireflies Chrome Extension"
+   },
+   {
+    "url": "https://help.otter.ai/hc/en-us/articles/13675989227543-Manage-your-Otter-Notetaker-settings",
+    "title": "Manage your Otter Notetaker settings – Help Center"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/2474667467-how-to-share-meeting-transcripts-and-summaries-with-everyone",
+    "title": "How to Share Meeting Recaps with Teammates, Participants, Specific People, User Groups, and Non-Fireflies Users"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/2131961008-user-group-settings",
+    "title": "User Group Settings: How to Create and Manage Them for Specific User Groups"
+   },
+   {
+    "url": "https://www.adventurecycling.org/wp-content/uploads/2026/01/Jan_2026_Member_Meeting_Chat.pdf",
+    "title": "08:02:30 From Fireflies.ai Notetaker Dave : Dave invited Fireflies.ai here to record & take notes. View Security & Privacy info: https://fireflies.ai/policy"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCZHSvxWARx0TRK77t1AbY0A",
+    "title": "Fireflies AI - YouTube"
+   },
+   {
+    "url": "https://cdn.ymaws.com/naspd.com/resource/resmgr/okc_fall__23/2023_0922_-_naspd_fall_confe.pdf",
+    "title": "**Email**\n\n**Subject:** [EXTERNAL!] Shared with yo"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8KH-g86NtFE",
+    "title": "AI meeting summary: send meeting recap with AI Assistant in Acrobat - YouTube"
+   },
+   {
+    "url": "https://www.cisco.com/c/dam/en_us/training-events/events/cisco-connect-us/future-proofed-workplaces-enhancing-productivity-through-simplicity.pdf",
+    "title": "future-proofed-workplaces-enhancing-productivity-through-simplicity"
+   },
+   {
+    "url": "https://www.audiocodes.com/media/ofnpt4us/ai-summary-for-rxv-configuration-guide.pdf",
+    "title": "Live Platform Device Manager - AI Summary for RXV Devices Admin Guide"
+   },
+   {
+    "url": "https://www.nycourts.gov/LegacyPDFS/accesstojusticecommission/tc/2023/25-Apps-in-50-Minutes.pdf",
+    "title": "25 Apps in 50 Minutes"
+   },
+   {
+    "url": "https://go.otter.ai/hubfs/30MPC%20The%20Ultimate%20Discovery%20Checklist%20Dec23.pdf",
+    "title": "30MPC The Ultimate Discovery Checklist"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiNoteTaker/comments/1y0ffme/firefliesai_joined_a_meeting_it_shouldnt_have/",
+    "title": "fireflies.ai joined a meeting it shouldnt have joined"
+   },
+   {
+    "url": "https://www.reddit.com/r/NoteTaking/comments/1cipsh3",
+    "title": "What AI that could help me take notes during a meeting?"
+   },
+   {
+    "url": "https://www.reddit.com/r/wazomind/comments/1wsbms2/ai_meeting_assistant_that_answers_during_the_call/",
+    "title": "AI Meeting Assistant That Answers During the Call #Shorts"
+   },
+   {
+    "url": "https://www.reddit.com/r/wazomind/comments/1wt7bzs/ai_meeting_assistant_that_answers_during_the_call/",
+    "title": "AI Meeting Assistant That Answers During the Call"
+   },
+   {
+    "url": "https://www.reddit.com/r/msp/comments/1k75g8g/ai_meeting_notetakers_are_the_bane_of_my_existence/",
+    "title": "AI Meeting Notetakers are the bane of my existence"
+   },
+   {
+    "url": "https://www.reddit.com/r/buhaydigital/comments/1bcatxr/fathom_ai_vs_fireflies_ai_vs_otter_ai/",
+    "title": "Fathom AI vs Fireflies AI vs Otter AI"
+   },
+   {
+    "url": "https://www.reddit.com/r/zapier/comments/1812daa",
+    "title": "Extracting Fireflies.ai meeting summary from URL only"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   },
+   {
+    "url": "https://www.axios.com/2023/07/28/otterpilot-two-meetings-at-once-ai-assistant",
+    "title": "Ina Fried's \"Prompt\": Attend two meetings at once with OtterPilot"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://www.techradar.com/pro/perplexity-launches-an-ai-assistant-for-your-inbox-but-you-wont-believe-how-much-it-costs",
+    "title": "Perplexity launches an AI assistant for your inbox - but you won't believe how much it costs"
+   },
+   {
+    "url": "https://www.axios.com/2026/11/10/anthropic-claude-meetings-knowledge-work",
+    "title": "Anthropic wants Claude to join your meetings"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiNoteTaker/comments/1xpqcej/does_anyone_actually_do_anything_with_their_ai/",
+    "title": "Does anyone actually do anything with their AI meeting notes?"
+   },
+   {
+    "url": "https://www.reddit.com/r/buhaydigital/comments/174vsxk/what_ai_that_could_help_me_take_notes_during_a/",
+    "title": "What AI that could help me take notes during a meeting."
+   },
+   {
+    "url": "https://www.reddit.com/r/SoftwareForSmallBiz/comments/1xztfuu/i_tested_7_ai_notetakers_on_the_same_scripted/",
+    "title": "I tested 7 AI notetakers on the same scripted meeting"
+   },
+   {
+    "url": "https://www.reddit.com/r/OpenAI/comments/1ahqv9a/best_ai_tool_to_transcribe_and_summarize_a_zoom/",
+    "title": "Best AI tool to transcribe and summarize a zoom meeting and present notes of that summary?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/16h6ybm",
+    "title": "Otter.ai vs. Fireflies.ai?"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otter.ai",
+    "title": "Otter.ai"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30143,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 290,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "14f8071e17ae2cf5",
+ "privacy": "clear"
+}

@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/asana",
+  "headline": "Lead the Asana page with weekly reports",
+  "detail": "In the hero block under \"Sauna + Asana\", replace the subhead line with: \"The Asana integration that drafts your team's weekly status report: this week's activity pulled by owner and grouped into shipped, blocked and next, ready for you to review.\" Leave the rest of the page as it is. In a later weekly read of q11, check whether any answer cites sauna.ai/integrations/asana.",
+  "current_line": "The Asana integration for teams that want the plan to keep itself current.",
+  "note": null,
+  "sauna_facts": [
+   "Pull a status report grouped by owner — shipped, blocked, next",
+   "\" Pull this week's Asana activity by owner and draft a status report. \"",
+   "and waits for your approval before it writes anything."
+  ],
+  "evidence": [
+   "https://help.asana.com/s/article/smart-status?language=en_US",
+   "https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai",
+   "https://notion.com/product/ai/use-cases/automate-weekly-reporting"
+  ]
+ },
+ "input_sha": "2780752c7e3d1d56",
+ "candidates": [
+  "https://sauna.ai/integrations/asana",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Pull a status report grouped by owner — shipped, blocked, next",
+   "page": "https://sauna.ai/integrations/asana"
+  },
+  {
+   "fact": "\" Pull this week's Asana activity by owner and draft a status report. \"",
+   "page": "https://sauna.ai/integrations/asana"
+  },
+  {
+   "fact": "and waits for your approval before it writes anything.",
+   "page": "https://sauna.ai/integrations/asana"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q11",
+ "round": 2,
+ "rules": "start+added"
+}

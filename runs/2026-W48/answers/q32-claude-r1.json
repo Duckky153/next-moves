@@ -1,0 +1,106 @@
+{
+ "question_id": "q32",
+ "question_sha": "bebe785782935b1d",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:12:12Z",
+ "finished_at": "2026-11-25T22:12:35Z",
+ "duration_ms": 23735,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several kinds of AI tools can help you track regulatory deadlines. Most of what I found is vendor material, so treat the performance claims as unverified.\n\n**Types of tools**\n- **Regulatory change monitoring platforms.** These watch regulators and other sources continuously and route changes to the right owners. Resolver describes this approach, and it says monitoring is the easy part. Interpreting a change and turning it into action is harder, and that's where AI is now being applied ([Resolver](https://www.resolver.com/blog/ai-and-regulatory-compliance/)).\n- **Obligation-mapping and workflow AI.** Vendors describe AI that maps obligations to responsible owners, flags implementation deadlines, and drafts policy updates for you to review ([Harvey](https://www.harvey.ai/blog/ai-for-regulatory-compliance)).\n- **Compliance intelligence products.** Wolters Kluwer's Compliance Intelligence is aimed at U.S. banks. It claims to build in validated regulatory interpretations instead of relying on generic AI ([Wolters Kluwer](https://www.wolterskluwer.com/en/expert-insights/meet-the-maker-elaine-duffus-on-ai-compliance-and-building-smarter-risk-management)). Thomson Reuters also publishes material on AI-driven regulatory compliance ([Thomson Reuters](https://www.thomsonreuters.com/en/institute/articles/ai-driven-regulatory-compliance)).\n- **General-purpose assistants.** I found no source that covers these for deadline tracking. You could use one to summarize a rule and pull out dates. It won't monitor sources or send alerts unless you build that around it.\n\n**Things to keep in mind**\n- **Keep a human in the loop.** Sources stress expert review, especially for high-risk changes ([Avatier](https://www.avatier.com/blog/regulatory-change-management)).\n- **Keep audit trails.** Supervisors reportedly expect audit trails for AI-supported decisions to be as robust as manual ones ([int-comp.org](https://www.int-comp.org/insight/ai-in-compliance/)).\n- **Check the dates yourself.** Verify any deadline the AI extracts against the primary source before you rely on it.\n\n**How to choose**\n1. Match the tool to your sector and jurisdictions, such as banking, securities, or healthcare, and to the regulators you answer to.\n2. Ask vendors whether the tool tracks deadlines and assigns tasks, or only sends news alerts.\n3. Check that it integrates with your GRC or task system.\n4. Run a pilot on a few recent rule changes and see whether it catches the deadlines you know about.\n\nIf you tell me your industry and region, I can narrow this to specific products.\n\nSources:\n- [Resolver: AI and Regulatory Compliance](https://www.resolver.com/blog/ai-and-regulatory-compliance/)\n- [Harvey: AI for Regulatory Compliance](https://www.harvey.ai/blog/ai-for-regulatory-compliance)\n- [Wolters Kluwer](https://www.wolterskluwer.com/en/expert-insights/meet-the-maker-elaine-duffus-on-ai-compliance-and-building-smarter-risk-management)\n- [Thomson Reuters](https://www.thomsonreuters.com/en/institute/articles/ai-driven-regulatory-compliance)\n- [Avatier](https://www.avatier.com/blog/regulatory-change-management)\n- [int-comp.org](https://www.int-comp.org/insight/ai-in-compliance/)",
+ "search": {
+  "queries": [
+   "AI tools for compliance officers regulatory change management tracking deadlines"
+  ],
+  "results": [
+   {
+    "url": "https://www.harvey.ai/en-US/blog/ai-for-regulatory-compliance",
+    "title": "ai for regulatory compliance"
+   },
+   {
+    "url": "https://www.harvey.ai/blog/ai-for-regulatory-compliance",
+    "title": "ai for regulatory compliance"
+   },
+   {
+    "url": "https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2025/07/how-ai-is-poised-to-reshape-compliance-functions.pdf",
+    "title": "how ai is poised to reshape compliance functions"
+   },
+   {
+    "url": "https://www.wolterskluwer.com/en/expert-insights/meet-the-maker-elaine-duffus-on-ai-compliance-and-building-smarter-risk-management",
+    "title": "Financial & Corporate Compliance UpdatedOctober 12, 2026"
+   },
+   {
+    "url": "https://www.resolver.com/blog/ai-and-regulatory-compliance/",
+    "title": "AI and Regulatory Compliance: The True Cost of Compliance Delays"
+   },
+   {
+    "url": "https://www.thomsonreuters.com/en/institute/articles/ai-driven-regulatory-compliance",
+    "title": "ai driven regulatory compliance"
+   },
+   {
+    "url": "https://www.avatier.com/blog/regulatory-change-management",
+    "title": "October 20, 2025 • Mary Marshall"
+   },
+   {
+    "url": "https://ey.com/en_us/financial-services/how-ai-will-affect-compliance-organizations",
+    "title": "how ai will affect compliance organizations"
+   },
+   {
+    "url": "https://www.thomsonreuters.com/en-us/posts/corporates/ai-driven-regulatory-compliance",
+    "title": "ai driven regulatory compliance"
+   },
+   {
+    "url": "https://www.resolver.com/blog/ai-in-compliance/",
+    "title": "How Compliance Professionals Can Improve Efficiency With AI"
+   },
+   {
+    "url": "https://wolterskluwer.com/en/expert-insights/meet-the-makers-aoife-may-on-ai-driven-innovation-in-compliance-intelligence",
+    "title": "Colorful clouds on the dramatic sunset sky"
+   },
+   {
+    "url": "https://www.int-comp.org/insight/ai-in-compliance/",
+    "title": "ai in compliance"
+   },
+   {
+    "url": "https://www.complianceweek.com/regulatory-policy/eu-prioritizes-ai-regulation-and-frameworks-despite-omnibus-delays/36552.article",
+    "title": "www.complianceweek.com"
+   },
+   {
+    "url": "https://fintech.global/globalregtechsummit/how-is-genai-changing-how-firms-manage-regulatory-change-part-2/",
+    "title": "How is GenAI changing how firms manage regulatory change? – Part 2"
+   },
+   {
+    "url": "https://fintech.global/globalregtechsummit/how-is-genai-changing-how-firms-manage-regulatory-change-part-1/",
+    "title": "How is GenAI changing how firms manage regulatory change? – Part 1"
+   },
+   {
+    "url": "https://smartdev.com/jp/from-processing-alerts-to-making-decisions-how-ai-is-redefining-compliance-teams/",
+    "title": "from processing alerts to making decisions how ai is redefining compliance teams"
+   },
+   {
+    "url": "https://www.afme.eu/media/d5gm0fsu/finalafmeaicompliance202305.pdf",
+    "title": "www.afme.eu"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1311,
+  "cache_read_input_tokens": 2514,
+  "cache_creation_input_tokens": 2503
+ },
+ "raw_sha256": "0eab8082b8b0fcb0",
+ "privacy": "clear"
+}

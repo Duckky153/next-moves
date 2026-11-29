@@ -1,0 +1,106 @@
+{
+ "question_id": "q11",
+ "question_sha": "1df792ef8335096c",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:53:10Z",
+ "finished_at": "2026-11-25T22:53:25Z",
+ "duration_ms": 15448,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several tools can draft a weekly team status report, and most work best when your team's work is already tracked in them.\n\n- **Notion AI:** You set up a Custom Agent that pulls updates from a project tracker database. Each week it creates a new update, fills in the current statuses, and tags teammates to review their own sections. ([Notion](https://www.notion.com/product/ai/use-cases/automate-weekly-reporting))\n- **ClickUp Brain:** It generates status reports from your ClickUp tasks and flags risks and dependencies. ClickUp also has a guide to automating the process. ([ClickUp guide](https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai/), [ClickUp prompts](https://clickup.com/p/ai-prompts/status-reports))\n- **Atlassian Rovo:** It has a use case for drafting weekly progress reports, which suits teams on Jira or Confluence. I only saw a short description, so check the details yourself. ([Atlassian](https://www.atlassian.com/software/rovo/use-cases/draft-a-weekly-progress-report))\n- **Taskade:** It offers a clonable weekly status report app and an automation that writes a report into Notion. ([Taskade app](https://www.taskade.com/app/weekly-status-report-kvwukihd11gqlewe?action=clone), [Taskade–Notion](https://www.taskade.com/automate/notion/generate-weekly-notion-report))\n- **Miro:** Its Weekly Update Writer template turns a project table into a summary for stakeholders. ([Miro](https://miro.com/templates/weekly-update-writer/))\n- **DIY with a general chatbot:** You can paste your notes, tickets, or commit lists into ChatGPT or Claude and ask for a formatted report. This walkthrough covers the approach. ([DEV Community](https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k))\n\n**How to choose:**\n- Pick the tool your team already uses for tasks. The report is only as good as the data it can read.\n- If your work is spread across tools, or you don't have a tracker, the chatbot approach is the easiest start.\n- Read the draft before sending. The AI can misstate status or miss context that isn't in the data.\n- I didn't find pricing or free-tier details, so check those on each vendor's site.\n\nSources:\n- [Notion: automate weekly reporting](https://www.notion.com/product/ai/use-cases/automate-weekly-reporting)\n- [ClickUp: automate weekly status report with AI](https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai/)\n- [ClickUp: AI prompts for status reports](https://clickup.com/p/ai-prompts/status-reports)\n- [Atlassian Rovo: draft a weekly progress report](https://www.atlassian.com/software/rovo/use-cases/draft-a-weekly-progress-report)\n- [Taskade: weekly status report app](https://www.taskade.com/app/weekly-status-report-kvwukihd11gqlewe?action=clone)\n- [Taskade: weekly Notion report](https://www.taskade.com/automate/notion/generate-weekly-notion-report)\n- [Miro: Weekly Update Writer](https://miro.com/templates/weekly-update-writer/)\n- [DEV Community: use AI to write your weekly team updates](https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k)",
+ "search": {
+  "queries": [
+   "AI tool to automatically write team weekly status report"
+  ],
+  "results": [
+   {
+    "url": "https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai/",
+    "title": "How to Automate Weekly Status Report With AI and Save Hours"
+   },
+   {
+    "url": "https://www.notion.com/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Back to all use cases"
+   },
+   {
+    "url": "https://www.notion.com/en-gb/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Back to all use cases"
+   },
+   {
+    "url": "https://clickup.com/blog/wp-json/wp/v2/posts/509794",
+    "title": "clickup.com"
+   },
+   {
+    "url": "https://www.notion.com/th/product/ai/use-cases/automate-weekly-reporting",
+    "title": "automate weekly reporting"
+   },
+   {
+    "url": "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.notion.com/id/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Kembali ke semua kasus penggunaan"
+   },
+   {
+    "url": "https://www.notion.com/de/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Zurück zu allen Anwendungsfällen"
+   },
+   {
+    "url": "https://www.notion.com/it/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Torna a tutti i casi d'uso"
+   },
+   {
+    "url": "https://www.notion.com/sv/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Tillbaka till alla användningsfall"
+   },
+   {
+    "url": "https://www.taskade.com/generate/internal-tools/internal-project-status-report",
+    "title": "internal project status report"
+   },
+   {
+    "url": "https://clickup.com/p/ai-prompts/status-reports",
+    "title": "AI Tools for Status Reporting"
+   },
+   {
+    "url": "https://www.taskade.com/automate/notion/generate-weekly-notion-report",
+    "title": "Generate Weekly Notion Status Report With AI"
+   },
+   {
+    "url": "https://miro.com/templates/weekly-update-writer/",
+    "title": "All templates"
+   },
+   {
+    "url": "https://www.taskade.com/generate/project-management-agent/ai-project-report-generator-agent",
+    "title": "ai project report generator agent"
+   },
+   {
+    "url": "https://www.atlassian.com/software/rovo/use-cases/draft-a-weekly-progress-report",
+    "title": "draft a weekly progress report"
+   },
+   {
+    "url": "https://www.taskade.com/app/weekly-status-report-kvwukihd11gqlewe?action=clone",
+    "title": "Weekly Status Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1286,
+  "cache_read_input_tokens": 2840,
+  "cache_creation_input_tokens": 1853
+ },
+ "raw_sha256": "d7b4ef5d68d0b5da",
+ "privacy": "clear"
+}

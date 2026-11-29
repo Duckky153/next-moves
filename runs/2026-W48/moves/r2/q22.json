@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/slack",
+  "headline": "Rewrite the ticket line on the Slack page",
+  "detail": "In the \"What you can do with Sauna and Slack\" list, replace item 04 with: \"Turn a long Slack thread into a ticket: mention Sauna in the thread and it reads the whole thing, drafts the ticket, and files it only after you click create.\" Leave the rest of the page as it is. In a later weekly read, check one thing: whether any q22 answer cites sauna.ai/integrations/slack.",
+  "current_line": "04 Turn a conversation into a ticket, a doc, or a scheduled task",
+  "note": null,
+  "sauna_facts": [
+   "Turn a conversation into a ticket, a doc, or a scheduled task",
+   "Mention Sauna inside a thread and it reads the whole thing",
+   "Nothing is filed until you click create.",
+   "Sauna drafts. You send."
+  ],
+  "evidence": [
+   "https://support.atlassian.com/jira-software-cloud/docs/create-and-update-jira-work-from-slack",
+   "https://atlassian.com/blog/jira/jira-for-slack-app",
+   "https://n8n.io/workflows/16893"
+  ]
+ },
+ "input_sha": "9e98f592b7d2931f",
+ "candidates": [
+  "https://sauna.ai/integrations/slack",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/learn/slack",
+  "https://sauna.ai/learn/slack/different"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Turn a conversation into a ticket, a doc, or a scheduled task",
+   "page": "https://sauna.ai/integrations/slack"
+  },
+  {
+   "fact": "Mention Sauna inside a thread and it reads the whole thing",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Nothing is filed until you click create.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Sauna drafts. You send.",
+   "page": "https://sauna.ai/for-slack"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q22",
+ "round": 2,
+ "rules": "start+added"
+}

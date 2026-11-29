@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://jotform.com/ai/best-ai-email-assistant",
+  "headline": "Ask a cited email roundup to review Sauna",
+  "detail": "Send the note to the editors of this roundup, which two reads cited for routine admin help. The note asks them to consider reviewing Sauna for the guide and points to sauna.ai and sauna.ai/learn/email. In later weekly reads of q35, check two things: whether this page is still cited, and whether its text now includes Sauna. Also check whether any answer names Sauna next to email triage and follow-ups.",
+  "current_line": null,
+  "note": "Hello from the Sauna team at sauna.ai. We'd like to ask your editors to consider Sauna for your guide to the best AI email assistants. Sauna is an AI assistant: you forward emails to it, and it'll triage, draft replies and book follow-ups in your voice. Any action that writes to Gmail or another tool shows you the draft first and waits for your click. If you'd like to review it, sauna.ai and sauna.ai/learn/email have the details.",
+  "sauna_facts": [
+   "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "Sauna is the AI assistant that learns how you work, remembers what matters, and builds you software to do it."
+  ],
+  "evidence": [
+   "https://jotform.com/ai/best-ai-email-assistant",
+   "https://zapier.com/blog/best-ai-email-assistant",
+   "https://vellum.ai/blog/best-ai-assistant-for-email-calendar-slack"
+  ]
+ },
+ "input_sha": "3a38dcdb9db8f25e",
+ "candidates": [
+  "https://sauna.ai/solutions",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Sauna is the AI assistant that learns how you work, remembers what matters, and builds you software to do it.",
+   "page": "https://sauna.ai/brand"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q35",
+ "round": 1,
+ "rules": "start"
+}

@@ -1,0 +1,191 @@
+{
+ "question_id": "q30",
+ "question_sha": "7ea1da5d110fc799",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:14:42Z",
+ "finished_at": "2026-11-25T22:14:58Z",
+ "duration_ms": 15717,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You’re looking for **AI assisted prospect research**: give it a prospect or account, and it gathers useful context and prepares a brief before you reach out.\n\n- **If you use Apollo:** try its [AI Research](https://knowledge.apollo.io/hc/en-us/articles/29436100461837-Use-AI-Research-to-Qualify-and-Understand-Prospects). You can research people and companies, qualify prospects, and save findings to records for use in personalized emails.\n- **If you use HubSpot:** look at [Breeze Prospecting Agent](https://www.hubspot.com/products/sales/ai-sales-prospecting). It researches prospects using CRM context and current signals, then drafts outreach for you to review.\n- **If you need custom research across many accounts:** [Claygent](https://university.clay.com/docs/claygent-builder) lets you build research agents for tasks like account research, lead scoring, and outbound copy.\n\nI’d start with the tool that fits your existing CRM or prospecting workflow. Have it produce a short brief with the prospect’s role, company priorities, recent relevant news, likely business needs, and sources—then check the facts before using them in outreach.",
+ "search": {
+  "queries": [
+   "AI sales prospect research tools account research official AI sales prospecting 2026",
+   "HubSpot AI prospect research sales prospecting official Breeze intelligence",
+   "Apollo AI account research prospecting official",
+   "Claygent AI research prospects official"
+  ],
+  "results": [
+   {
+    "url": "https://www.hubspot.com/products/sales/ai-sales-prospecting",
+    "title": "AI Sales Prospecting: A Complete Guide | HubSpot"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/29436100461837-Use-AI-Research-to-Qualify-and-Understand-Prospects",
+    "title": "Use AI Research to Qualify and Understand Prospects – Apollo"
+   },
+   {
+    "url": "https://knowledge.hubspot.com/get-started-with-ai-powered-prospecting",
+    "title": "Get started with AI-powered prospecting"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/43512338043789-Find-Prospects-with-the-AI-Assistant",
+    "title": "Find Prospects with the AI Assistant – Apollo"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/27155177775885-Research-and-Prioritize-Prospects-with-Apollo",
+    "title": "Research and Prioritize Prospects with Apollo – Apollo"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/37242880230541-Apollo-AI-Overview",
+    "title": "Apollo AI Overview – Apollo"
+   },
+   {
+    "url": "https://www.apollo.io/onboarding",
+    "title": "Onboarding | Apollo"
+   },
+   {
+    "url": "https://university.clay.com/docs/claygent-builder",
+    "title": "Claygent Builder - Clay Docs"
+   },
+   {
+    "url": "https://aigotools.com/scenarios/sales/ai-sales-prospecting",
+    "title": "Best AI Tools for Sales Prospecting in 2026 — aigotools"
+   },
+   {
+    "url": "https://openai.com/index/clay/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Achieving 10x growth with agentic sales prospecting | OpenAI"
+   },
+   {
+    "url": "https://www.getswan.com/blog/best-ai-tools-for-sales-prospecting",
+    "title": "We Compared the 5 Best AI Tools for Sales Prospecting in 2026 · Swan"
+   },
+   {
+    "url": "https://www.clay.com/changelog/new-open-weight-models-for-claygent",
+    "title": "New Open Weight Models for Claygent"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=suF6nHjUvT8",
+    "title": "Apollo Launches the World’s First AI Assistant for Go-to-Market Teams - YouTube"
+   },
+   {
+    "url": "https://26921880.fs1.hubspotusercontent-eu1.net/hubfs/26921880/insights/2025%20HubSpot%20Product%20Updates%20M%C3%A1jus%20%28aprilis%29.pdf",
+    "title": "05 - May (April) 2025 Product Updates másolata"
+   },
+   {
+    "url": "https://academy.hubspot.com/hubfs/%28Academy%29/GROW_Signal-Led%20Selling_%20Optimizing%20Your%20Prospecting%20Outreach%20%5BAdvanced%5D.pptx%20%281%29.pdf",
+    "title": "GROW_Signal-Led Selling_ Optimizing Your Prospecting Outreach [Advanced].pptx"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NPd2RnwrABs",
+    "title": "Introducing Sales Workspace | HubSpot Spotlight - YouTube"
+   },
+   {
+    "url": "https://staticassets.goldcast.io/public_images/organization/6fc7f35c-3688-4030-992d-c173f716fd34/RgNKIMRrQx2iRh9Bd234_March_2026_What-s_New_%283%29.pdf",
+    "title": "March 2026_What's New (3)"
+   },
+   {
+    "url": "https://8136385.fs1.hubspotusercontent-na1.net/hubfs/8136385/Breeze%20Intelligence%20Overview.pdf",
+    "title": "Breeze Intelligence"
+   },
+   {
+    "url": "https://www.hubspot.com/hubfs/_APAC/2024%20AI%20Research%20Report/The%20AI%20Advantage%20-%20Strategy%20and%20Adoption%20Trends%20in%20APAC.pdf?hubs_signup-cta=Submit&hubs_signup-url=www.hubspot.com%2Fapac%2Fresources%2Fai-apac-trends",
+    "title": "# Breeze\n\n## Experience the power of AI for market"
+   },
+   {
+    "url": "https://www.apollo.io/files/quick-start-guide.pdf",
+    "title": "Apollo’s Prospecting Features"
+   },
+   {
+    "url": "https://www.reddit.com/r/hubspot/comments/1rj6zp6/ama_march_4th_with_caitlin_juliano_product/",
+    "title": "AMA March 4th with Caitlin Juliano, Product Marketer @ HubSpot"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1ss0leg/21_prompts_that_run_the_full_apollo_outbound_loop/",
+    "title": "21 prompts that run the full Apollo outbound loop inside Claude (copy and paste ready)"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/hubspot-crm-review",
+    "title": "HubSpot CRM review"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1pifi8p/what_ai_workflows_inside_apollo_are_you_actually/",
+    "title": "what ai workflows inside apollo are you actually using day-to-day?"
+   },
+   {
+    "url": "https://www.reddit.com/r/hubspot/comments/1jjzf6e",
+    "title": "Any Marketplace apps that do contact research for people?"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1vzuoob/cool_thing_you_can_do_in_apollo_prospect_enrich/",
+    "title": "Cool thing you can do in Apollo: prospect, enrich, and enroll contacts without ever opening Apollo"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1rpzy5l/how_to_use_apollo_inside_claude/",
+    "title": "how to use apollo inside claude"
+   },
+   {
+    "url": "https://www.reddit.com/r/hubspot/comments/1urr9ii/icymi_hubspots_june_products/",
+    "title": "ICYMI: HubSpot's June Products 🚀"
+   },
+   {
+    "url": "https://www.reddit.com/r/hubspot/comments/1kltkhs",
+    "title": "Ask Us Anything about Prospecting Agent"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1td0lha/all_21_apollo_x_chatgpt_prompts_for_the_full/",
+    "title": "All 21 Apollo x ChatGPT prompts for the full outbound loop (copy and paste ready!)"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/linkedin-jobs",
+    "title": "LinkedIn (2026) review"
+   },
+   {
+    "url": "https://www.techradar.com/pro/hubspot-increased-leads-by-1850-percent-and-we-asked-them-how-the-aeo-playbook",
+    "title": "HubSpot increased leads by 1850%, and we asked them how: The AEO playbook"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1s1i6ie/apollo_claude_workflows_that_are_actually_working/",
+    "title": "Apollo + Claude workflows that are actually working (prompts included)"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1vh4ie4/cool_thing_you_can_do_in_apollo_find_prospects/",
+    "title": "Cool thing you can do in Apollo: find prospects already using your competitor's tech"
+   },
+   {
+    "url": "https://www.techradar.com/pro/can-you-make-money-online-with-lead-generation",
+    "title": "Can you make money online with lead generation?"
+   },
+   {
+    "url": "https://www.reddit.com/r/hubspot/comments/1l1ovui/ama_with_kyle_jepson_principal_evangelist_at/",
+    "title": "AMA with Kyle Jepson, Principal Evangelist at HubSpot and creator of the HubSpot Tips & Tricks channel"
+   },
+   {
+    "url": "https://www.techradar.com/pro/experts-to-rent-for-usd1-per-month-hostinger-debuts-7-person-ai-team-to-help-smb-save-thousands-on-consultant-fees",
+    "title": "'Experts' to rent for $1 per month: Hostinger debuts 7-person AI team to help SMBs save thousands on consultant fees"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/how-can-resellers-use-ai-to-enhance-not-risk-their-trusted-advisor-status",
+    "title": "How can resellers use AI to enhance, not risk, their trusted advisor status"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30090,
+  "cached_input_tokens": 9344,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 371,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "baa909ae36ee5332",
+ "privacy": "clear"
+}

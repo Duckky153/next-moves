@@ -1,0 +1,22 @@
+{
+ "request_fingerprint": "887cdc3263a3e741",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "is_product_site": {
+    "type": "noul",
+    "noul": 0.66
+   }
+  },
+  "input_tokens": 762
+ },
+ "b": {
+  "answers": {
+   "is_product_site": {
+    "type": "noul",
+    "noul": 0.55
+   }
+  },
+  "input_tokens": 762
+ }
+}

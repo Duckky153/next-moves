@@ -1,0 +1,14 @@
+{
+ "request_sha": "da0d388d638aeca15660",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "Replaces one intro sentence and adds no FAQ.",
+  "rule_19": "The rewrite describes Sauna’s renewal-prep function without a contrast turn.",
+  "rule_20": "Names one thing to check: whether any q28 answer names Sauna."
+ }
+}

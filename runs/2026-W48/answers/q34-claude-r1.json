@@ -1,0 +1,118 @@
+{
+ "question_id": "q34",
+ "question_sha": "ee1cdb7ac407a763",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:06:24Z",
+ "finished_at": "2026-11-25T22:06:48Z",
+ "duration_ms": 23484,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, AI can write these emails well. You should still review each one before it goes out.\n\n**What AI does well**\n- It drafts delay-related messages, such as escalations, status chasers, and requests for a revised delivery date. One vendor source lists drafting escalation messages among the generative AI tasks it covers, alongside summarizing supplier threads and flagging problem purchase orders ([SysGenPro](https://sysgenpro.com/ai/manufacturing-ai-automation-for-procurement-delays-and-supplier-coordination)).\n- It can set the tone you ask for, such as firm, collaborative, or urgent. It can also work from a template.\n- Some tools go further than drafting. Microsoft's Dynamics 365 Supplier Communications agent handles supplier email inside the ERP. It sorts incoming replies into confirmations, change requests, delay notices, and documents, and it pulls out the order numbers ([Microsoft Learn](https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/supplier-com-agent-overview), [Sikich](https://www.sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent/)). Gmelius ([article](https://gmelius.com/blog/agentic-email-in-supply-chains)) and Mandel AI ([launch post](https://www.ycombinator.com/launches/LXP-mandel-ai-never-chase-suppliers-for-updates-again)) describe similar tools for chasing suppliers.\n\n**Where to be careful**\n- **Facts.** The AI only knows the PO numbers, dates, quantities, and contract terms you give it, or that it can read from your system. Check them before sending.\n- **Commitments.** The AI could accidentally accept a delay, waive penalties, or promise something to the supplier. Keep a person in charge of those decisions. The sources I found recommend approval rules, confidence thresholds, and audit trails around AI outputs.\n- **Relationships.** For a strategic supplier or a sensitive situation, write it yourself or heavily edit the draft. One source argues AI shouldn't replace supplier management expertise.\n- **Confidentiality.** Don't paste sensitive pricing or contract details into a public AI tool unless your company's policy allows it.\n- **Source quality.** Most of what I found comes from vendors selling these tools, so treat the benefit claims as marketing. The Microsoft documentation is the most neutral source.\n\n**A simple way to start**\n1. Give a general-purpose AI assistant the context: supplier, PO, original and new dates, impact, and what you need from them. Ask for a short, specific email.\n2. Ask it to include a clear request, such as a confirmed new date, a recovery plan, or partial shipment options, and a deadline for the reply.\n3. Read it, fix any facts, and send it.\n4. Save the versions that work as reusable templates.\n\nIf you send many of these every week, an ERP-integrated tool may be worth evaluating. For occasional emails, a general assistant and a quick review is enough.\n\nSources:\n- [Microsoft Learn: Supplier Communications agent overview](https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/supplier-com-agent-overview)\n- [Sikich: D365 Supplier Communications agent](https://www.sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent/)\n- [SysGenPro: AI automation for procurement delays](https://sysgenpro.com/ai/manufacturing-ai-automation-for-procurement-delays-and-supplier-coordination)\n- [Gmelius: Agentic email in supply chains](https://gmelius.com/blog/agentic-email-in-supply-chains)\n- [Mandel AI on Y Combinator](https://www.ycombinator.com/launches/LXP-mandel-ai-never-chase-suppliers-for-updates-again)",
+ "search": {
+  "queries": [
+   "using AI to write supplier delay emails supply chain procurement communication"
+  ],
+  "results": [
+   {
+    "url": "https://ru.linkedin.com/in/natalia-markova-34a9448a",
+    "title": "natalia markova 34a9448a"
+   },
+   {
+    "url": "https://www.sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent/",
+    "title": "from inbox chaos to proactive procurement meet the d365 finance supply chain management supplier communications agent"
+   },
+   {
+    "url": "https://sysgenpro.com/ai/manufacturing-ai-automation-for-procurement-delays-and-supplier-coordination",
+    "title": "Manufacturing AI Automation for Procurement Delays and Supplier Coordination"
+   },
+   {
+    "url": "https://www.sikich.com/?p=35956",
+    "title": "www.sikich.com"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/logistics-procurement-process-automation-to-reduce-supplier-communication-delays",
+    "title": "Logistics Procurement Process Automation to Reduce Supplier Communication Delays"
+   },
+   {
+    "url": "https://gmelius.com/blog/agentic-email-in-supply-chains",
+    "title": "Table of contents"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/manufacturing-procurement-automation-to-reduce-supplier-delays-and-manual-follow-ups",
+    "title": "Manufacturing Procurement Automation to Reduce Supplier Delays and Manual Follow-Ups"
+   },
+   {
+    "url": "https://gmelius.com/ja/blog/agentic-email-in-supply-chains",
+    "title": "agentic email in supply chains"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/manufacturing-procurement-automation-to-reduce-supplier-response-delays-and-expedite-requests",
+    "title": "Manufacturing Procurement Automation to Reduce Supplier Response Delays and Expedite Requests"
+   },
+   {
+    "url": "https://gmelius.com/de/blog/agentic-email-in-supply-chains",
+    "title": "agentic email in supply chains"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/supplier-com-agent-overview",
+    "title": "supplier com agent overview"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/retail-procurement-automation-for-reducing-supplier-communication-delays",
+    "title": "Retail Procurement Automation for Reducing Supplier Communication Delays"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/manufacturing-procurement-automation-to-reduce-supplier-communication-delays",
+    "title": "Manufacturing Procurement Automation to Reduce Supplier Communication Delays"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/distribution-procurement-workflow-automation-to-reduce-supplier-communication-delays",
+    "title": "Distribution Procurement Workflow Automation to Reduce Supplier Communication Delays"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/manufacturing-procurement-automation-for-reducing-supplier-delays-in-production-operations",
+    "title": "Manufacturing Procurement Automation for Reducing Supplier Delays in Production Operations"
+   },
+   {
+    "url": "https://www.ycombinator.com/launches/LXP-mandel-ai-never-chase-suppliers-for-updates-again",
+    "title": "LXP mandel ai never chase suppliers for updates again"
+   },
+   {
+    "url": "https://azbigmedia.com/business/how-smart-logistics-is-eliminating-the-where-is-my-order-problem-for-b2b-companies",
+    "title": "how smart logistics is eliminating the where is my order problem for b2b companies"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/manufacturing-procurement-automation-to-reduce-supplier-delays-and-material-shortages",
+    "title": "Manufacturing Procurement Automation to Reduce Supplier Delays and Material Shortages"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/construction-workflow-automation-for-procurement-operations-facing-vendor-communication-delays",
+    "title": "Construction Workflow Automation for Procurement Operations Facing Vendor Communication Delays"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/distribution-procurement-workflow-design-for-reducing-supplier-communication-delays",
+    "title": "Distribution Procurement Workflow Design for Reducing Supplier Communication Delays"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1463,
+  "cache_read_input_tokens": 2519,
+  "cache_creation_input_tokens": 2901
+ },
+ "raw_sha256": "e6ae86020d3c838d",
+ "privacy": "clear"
+}

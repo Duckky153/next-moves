@@ -1,0 +1,90 @@
+{
+ "question_id": "q01",
+ "question_sha": "a8b80c8c736207a7",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:17:38Z",
+ "finished_at": "2026-11-25T22:17:55Z",
+ "duration_ms": 16806,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI scheduling tools do this. Which one fits depends on who the attendees are.\n\n- **Calendly** is the pick in [Zapier's roundup](https://zapier.com/blog/best-ai-scheduling) for automating meetings end to end. It suits meetings with people outside your organization.\n- **Skej** is [described](https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d) as finding a time that works for everyone, for 1:1 and team meetings. It books automatically when the people involved are also Skej users.\n- **Clara** is email-based. You cc the assistant on an email thread, and it handles the back-and-forth until a time is booked.\n- **Reclaim** uses smart scheduling links to find the best mutual time and reschedules recurring 1:1s automatically. It also protects your focus time. It's strongest for your own calendar.\n- **Cal.com** includes an AI scheduling agent, Cal AI. It's API-first, so it suits businesses that want to build scheduling into their own workflow. See [Cal.com's guide](https://cal.com/blog/best-ai-scheduling-assistant).\n- **Clockwise** focuses on team calendars. It's also covered in the Cal.com guide.\n\n**Which to choose**\n- **Internal team, shared calendars:** Clockwise or Reclaim.\n- **External guests:** Calendly, or Clara if you want an assistant to handle the emails.\n- **Customizable or developer-led setups:** Cal.com.\n\nMost of these rankings come from the vendors' own blogs, so they may be biased. Before you commit, check current pricing. Also check that the tool works with your calendar (Google or Outlook) and that it can see everyone's availability. Tools can only see the calendars people have connected. For people outside your organization, they usually rely on the guests picking from offered slots.\n\nSources:\n- [Zapier: best AI scheduling](https://zapier.com/blog/best-ai-scheduling)\n- [DEV Community: Best AI scheduling assistants for busy teams](https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d)\n- [Cal.com: best AI scheduling assistant](https://cal.com/blog/best-ai-scheduling-assistant)",
+ "search": {
+  "queries": [
+   "best AI scheduling assistant finds time for everyone and books meeting"
+  ],
+  "results": [
+   {
+    "url": "https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling",
+    "title": "best ai scheduling"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling.",
+    "title": "best ai scheduling"
+   },
+   {
+    "url": "https://sourceforge.net/software/ai-scheduling-assistants",
+    "title": "Compare the Top AI Scheduling Assistants in 2026"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-scheduling-tools/",
+    "title": "ai scheduling tools"
+   },
+   {
+    "url": "https://fellow.app/blog/productivity/ai-for-scheduling",
+    "title": "8 Best AI for Scheduling: Tools & Apps for Teams"
+   },
+   {
+    "url": "https://cal.com/blog/best-ai-scheduling-assistant",
+    "title": "best ai scheduling assistant"
+   },
+   {
+    "url": "https://blog.hubspot.com/sales/ai-scheduling-assistant",
+    "title": "I Tested 2025’s 7 Best AI Scheduling Assistants, Here’s What I Found"
+   },
+   {
+    "url": "https://salesforce.com/au/artificial-intelligence/ai-scheduling-assistant",
+    "title": "ai scheduling assistant"
+   },
+   {
+    "url": "https://www.salesmate.io/blog/ai-scheduling-assistants/",
+    "title": "ai scheduling assistants"
+   },
+   {
+    "url": "https://www.shopify.com/il/blog/ai-scheduling-assistant",
+    "title": "ai scheduling assistant"
+   },
+   {
+    "url": "https://cal.com/fr/blog/best-ai-scheduling-assistant",
+    "title": "best ai scheduling assistant"
+   },
+   {
+    "url": "https://cal.com/it/blog/best-ai-scheduling-assistant",
+    "title": "best ai scheduling assistant"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 858,
+  "cache_read_input_tokens": 2514,
+  "cache_creation_input_tokens": 1914
+ },
+ "raw_sha256": "a2cc801410dfd712",
+ "privacy": "clear"
+}

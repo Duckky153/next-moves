@@ -1,0 +1,102 @@
+{
+ "question_id": "q01",
+ "question_sha": "a8b80c8c736207a7",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:33:00Z",
+ "finished_at": "2026-11-25T22:33:13Z",
+ "duration_ms": 13441,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI scheduling tools can find a time that works for a group and book it. Which one fits depends on who is attending.\n\n**Good options**\n- **Calendly** automates meetings end to end. Zapier picks it as the best for that. It suits meetings with outside people, where invitees choose from times that already account for everyone's availability.\n- **Clockwise** is built for team calendars. Its AI moves flexible meetings around, resolves conflicts, and \"finds time where there is none.\" It suits internal teams who share a calendar system.\n- **Reclaim** looks at the calendars of the people involved to find mutual free time. It reschedules automatically if a conflict comes up. It works best for recurring one-on-ones.\n- **Cal.com** is aimed at businesses booking external contacts. Its agent books, confirms, and follows up. The source ranking it first is Cal.com's own blog, so treat that ranking with caution.\n- **Clara** works through email. You cc it on a thread and it handles the scheduling. It suits people who don't want to adopt a new app.\n- **Motion** is stronger for scheduling project tasks than for pure meeting booking.\n\n**How to choose**\n- **Everyone is on your team and shares a calendar system:** Clockwise or Reclaim.\n- **Some attendees are external:** Calendly or Cal.com.\n- **You'd rather stay in email:** Clara.\n\nMost of the comparison articles I found come from vendors or affiliate sites, and their rankings disagree. Before committing, check current pricing, calendar integrations (Google or Outlook), and whether group scheduling is included in the plan you'd pay for.\n\nSources:\n- [Zapier: best AI scheduling](https://zapier.com/blog/best-ai-scheduling)\n- [Cal.com: best AI scheduling assistant](https://cal.com/blog/best-ai-scheduling-assistant)\n- [HubSpot: 7 best AI scheduling assistants](https://blog.hubspot.com/sales/ai-scheduling-assistant)\n- [eesel.ai: 7 best AI scheduling assistants in 2026](https://www.eesel.ai/blog/ai-scheduling-assistants)",
+ "search": {
+  "queries": [
+   "best AI scheduling assistant finds time for everyone and books meeting"
+  ],
+  "results": [
+   {
+    "url": "https://blog.hubspot.com/sales/ai-scheduling-assistant",
+    "title": "I Tested 2025’s 7 Best AI Scheduling Assistants, Here’s What I Found"
+   },
+   {
+    "url": "https://cal.com/blog/best-ai-scheduling-assistant",
+    "title": "best ai scheduling assistant"
+   },
+   {
+    "url": "https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://sourceforge.net/software/ai-scheduling-assistants",
+    "title": "Compare the Top AI Scheduling Assistants in 2026"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling/\\",
+    "title": "zapier.com"
+   },
+   {
+    "url": "https://www.salesmate.io/blog/ai-scheduling-assistants/",
+    "title": "ai scheduling assistants"
+   },
+   {
+    "url": "https://cal.com/fr/blog/best-ai-scheduling-assistant",
+    "title": "best ai scheduling assistant"
+   },
+   {
+    "url": "https://cal.com/es/blog/best-ai-scheduling-assistant",
+    "title": "best ai scheduling assistant"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling.",
+    "title": "best ai scheduling"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling",
+    "title": "best ai scheduling"
+   },
+   {
+    "url": "https://thedigitalprojectmanager.com/tools/ai-scheduling-assistant/",
+    "title": "ai scheduling assistant"
+   },
+   {
+    "url": "https://cal.com/it/blog/best-ai-scheduling-assistant",
+    "title": "best ai scheduling assistant"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/ai-scheduling-assistants",
+    "title": "7 best AI scheduling assistants in 2026 (we tested them)"
+   },
+   {
+    "url": "https://cal.com/pl/blog/best-ai-scheduling-assistant",
+    "title": "9 Best AI Scheduling Assistants for Businesses"
+   },
+   {
+    "url": "https://www.voiceflow.com/blog/ai-scheduling-assistant",
+    "title": "3 Best AI Scheduling Assistants In 2026 [Tried & Tested]"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling/%5C",
+    "title": "zapier.com"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 816,
+  "cache_read_input_tokens": 2846,
+  "cache_creation_input_tokens": 1793
+ },
+ "raw_sha256": "dd4029ae9b64f99a",
+ "privacy": "clear"
+}

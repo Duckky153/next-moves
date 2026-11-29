@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations",
+  "headline": "Call Sauna an AI assistant on Integrations",
+  "detail": "Swap the subhead under the H1 for: \"Sauna is an AI assistant that connects to the apps you already use for email, calendar, chat, files and projects.\" That puts the question's own wording at the top of the page, above the app library, and makes this the only edit. Next weekly read: check whether any answer to q36 cites sauna.ai/integrations.",
+  "current_line": "One AI coworker, wired into your whole stack.",
+  "note": null,
+  "sauna_facts": [
+   "Sauna works with the tools you already use",
+   "Connect thousands of apps from the library, or add your own with an API key or an MCP server — right from chat.",
+   "Email & messaging",
+   "Calendar & scheduling"
+  ],
+  "evidence": [
+   "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+   "https://claude.com/marketplace/connectors-plugins",
+   "https://glean.com/perspectives/top-10-ai-assistants-for-seamless-work-app-integration-in-2026"
+  ]
+ },
+ "input_sha": "c70f8b3bd477b7eb",
+ "candidates": [
+  "https://sauna.ai/integrations",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/use-cases"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna works with the tools you already use",
+   "page": "https://sauna.ai/integrations"
+  },
+  {
+   "fact": "Connect thousands of apps from the library, or add your own with an API key or an MCP server — right from chat.",
+   "page": "https://sauna.ai/integrations"
+  },
+  {
+   "fact": "Email & messaging",
+   "page": "https://sauna.ai/integrations"
+  },
+  {
+   "fact": "Calendar & scheduling",
+   "page": "https://sauna.ai/integrations"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q36",
+ "round": 2,
+ "rules": "start+added"
+}

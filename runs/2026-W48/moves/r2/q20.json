@@ -1,0 +1,56 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/whatsapp-business",
+  "headline": "Add an FAQ on catching up in WhatsApp",
+  "detail": "In \"Questions, answered.\", add this FAQ after \"What can Sauna do with WhatsApp Business?\": Q: \"Can Sauna summarize what I missed in a busy WhatsApp Business channel?\" A: \"Yes. Sauna catches you up on what you missed while away. It summarizes a channel or thread and flags what needs your decision, with the exact line quoted.\" In a later weekly read, check whether any read of q20 cites sauna.ai/integrations/whatsapp-business.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Catch you up on what you missed while away",
+   "Summarize a channel or thread and flag what needs your decision, with the exact line quoted",
+   "Summarize the last 24 hours in our busiest WhatsApp Business channel and flag anything I need to weigh in on."
+  ],
+  "evidence": [
+   "https://macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai",
+   "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries"
+  ]
+ },
+ "input_sha": "63dd31842be53bca",
+ "candidates": [
+  "https://sauna.ai/integrations/whatsapp-business",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Catch you up on what you missed while away",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  },
+  {
+   "fact": "Summarize a channel or thread and flag what needs your decision, with the exact line quoted",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  },
+  {
+   "fact": "Summarize the last 24 hours in our busiest WhatsApp Business channel and flag anything I need to weigh in on.",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q20",
+ "round": 2,
+ "rules": "start+added"
+}

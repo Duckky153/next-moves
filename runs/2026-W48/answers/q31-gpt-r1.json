@@ -1,0 +1,190 @@
+{
+ "question_id": "q31",
+ "question_sha": "443b2bfea0a47da8",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:06:26Z",
+ "finished_at": "2026-11-25T22:06:39Z",
+ "duration_ms": 12483,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **TextQuinn** looks like a direct fit: its AI follows up with real estate leads automatically, with different schedules for hot, warm, and cold leads, and can continue for up to 12 months. The company says it can connect Quinn to your CRM and configure the follow-up sequences. [TextQuinn](https://www.textquinn.com/)\n\nAnother option is **ohelloo**, which says it can respond to new leads, keep following up for months, book showings, and log conversations in your CRM. [ohelloo for real estate agents](https://ohelloo.com/ai-for-real-estate-agents)\n\nWhen comparing them, confirm that follow-ups stop as soon as a lead replies, which channels and CRMs are supported, and whether the AI alerts you or hands the conversation over when someone is ready to talk.",
+ "search": {
+  "queries": [
+   "AI real estate lead follow up until reply agent official",
+   "real estate AI lead response follow up conversations official platform",
+   "AI assistant real estate CRM follow up leads until they respond"
+  ],
+  "results": [
+   {
+    "url": "https://www.textquinn.com/",
+    "title": "Quinn - AI for Real Estate"
+   },
+   {
+    "url": "https://qubehub.ai/features/ai-crm",
+    "title": "QubeHub — AI Sales Assistant for Real Estate"
+   },
+   {
+    "url": "https://ohelloo.com/ai-for-real-estate-agents",
+    "title": "AI for real estate agents: every lead answered in a minute | ohelloo"
+   },
+   {
+    "url": "https://my5thstar.com/",
+    "title": "Voice-Controlled AI CRM for Real Estate | My 5th Star"
+   },
+   {
+    "url": "https://jelliu.co/ai-agents/real-estate",
+    "title": "AI Agent for Real Estate: Lead Follow-Up & Showings 24/7"
+   },
+   {
+    "url": "https://relign.co/systems/lead-response/",
+    "title": "AI Lead Response for Estate Agents: Answer Every Enquiry in a Minute | Relign"
+   },
+   {
+    "url": "https://opsbrainai.com/ai-employees/realestate",
+    "title": "AI Real Estate Assistant for Listing Leads | OpsBrain AI"
+   },
+   {
+    "url": "https://www.thinklylabs.com/ai-agents-for-real-estate",
+    "title": "AI Agents for Real Estate | Thinkly AI"
+   },
+   {
+    "url": "https://persuadioai.com/",
+    "title": "PersuadioAI | AI Follow-Up for Real Estate Investors"
+   },
+   {
+    "url": "https://sharrk.io/real-estate-lead-response",
+    "title": "Real Estate Lead Response in Under 30 Seconds | Sharrk"
+   },
+   {
+    "url": "https://www.flozic.ai/agents/conversational/real-estate-ai-agent",
+    "title": "AI Agent Builder for Real Estate: Follow Up Leads 24/7 | Flozic"
+   },
+   {
+    "url": "https://pixelnest.ai/real-estate-lead-follow-up",
+    "title": "Improving Conversion From New Leads | PixelNest AI"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dF-vlo2oQrA",
+    "title": "7 Ways Claude Runs Your Real Estate CRM to Get More Closings (Full System) - YouTube"
+   },
+   {
+    "url": "https://media.placester.com/image/upload/v1653488857/marketing/How%20to%20capture%20and%20convert%20leads%20-%20Placester%20Cloze%20Ebook.pdf",
+    "title": "Cloze can also find any action items in messages, such as walkthrough dates or a promise to send a follow-up email after some research, and will set reminders to help ensure you stay on top of your tasks and get everything done."
+   },
+   {
+    "url": "https://www.360labs.ai/case-studies.pdf",
+    "title": "360 Labs - Private AI - Company Brief & Case Studies"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kTiNZ42ZqBs",
+    "title": "How To Build Complex AI Voice Agents | JustCall - YouTube"
+   },
+   {
+    "url": "https://go.buildout.com/hubfs/Buildout%20Gated%20Resources/Q2%20Whitepaper%20-%20AI%20the%20Right%20Way/BO-AI_The_Right_Way-Tier1-Rev01-2025.pdf",
+    "title": "RELATIONSHIP MANAGEMENT"
+   },
+   {
+    "url": "https://optima-crm.com/assets/CEPI-AI_voor_vastgoed.pdf",
+    "title": "# Referenties AI Chatbot Solutions"
+   },
+   {
+    "url": "https://www.realtor.com/marketing/wp-content/uploads/2025/07/realtor.com_AI-for-real-estate-checklist-.pdf",
+    "title": "realtor.com_AI for real estate checklist"
+   },
+   {
+    "url": "https://www.sierrainteractive.com/wp-content/uploads/2025/03/The-Ultimate-Guide-to-AI-Powered-Lead-Nurturing-with-Lead-Engage.pdf",
+    "title": "Sierrainteractive-Lead Engage eBook_1600x2400px-MNR_20-Mar-2025_V1_R3"
+   },
+   {
+    "url": "https://www.reddit.com/r/MyAIAssistant/comments/1y3o2d1/can_an_ai_assistant_follow_up_with_your_leads_yes/",
+    "title": "Can an AI assistant follow up with your leads? Yes, if you approve every message first"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiAutomations/comments/1uhup2k/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.reddit.com/r/n8nbusinessautomation/comments/1uhurak/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.reddit.com/r/aiagents/comments/1uhus5x/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.reddit.com/r/n8n_ai_agents/comments/1uhumb8/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.reddit.com/r/RealEstateTechnology/comments/18b2y4j",
+    "title": "Update: Launched AI SMS for engaging/qualifying leads"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_assistiq/comments/1y26zzr/what_a_real_estate_virtual_assistant_actually/",
+    "title": "What a real estate virtual assistant actually does, and where the licensed line sits"
+   },
+   {
+    "url": "https://www.reddit.com/r/realtors/comments/1oq7yxb/has_anyone_here_actually_adopted_an_ai_lead/",
+    "title": "Has Anyone Here Actually Adopted an AI Lead Management Agent/Bot?"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_Seyreon/comments/1shnxir/i_built_an_ai_lead_response_system_for_a_real/",
+    "title": "I built an AI lead response system for a real estate agency — 5 second response time, 78% conversion lift, here's how it works"
+   },
+   {
+    "url": "https://www.reddit.com/r/RealEstateTechnology/comments/1knknb0/i_built_an_ai_voice_agent_that_calls_real_estate/",
+    "title": "I Built an AI Voice Agent That Calls Real Estate Leads From Paid Ads Within Seconds"
+   },
+   {
+    "url": "https://www.reddit.com/r/realtors/comments/1qnfouw/trying_to_become_more_organised_in_2026_and_close/",
+    "title": "Trying to become more organised in 2026 and close more deals..."
+   },
+   {
+    "url": "https://www.reddit.com/r/realtors/comments/119n5se",
+    "title": "chatGPT/AI as a follow up tool"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/zoho-crm-review",
+    "title": "Zoho CRM review 2026"
+   },
+   {
+    "url": "https://www.techradar.com/best/the-best-crm-for-real-estate",
+    "title": "Best CRM for real estate of 2026"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/freshsales-crm-review",
+    "title": "Freshsales CRM review"
+   },
+   {
+    "url": "https://www.techradar.com/pro/software-services/7-ways-ai-is-being-used-in-crms",
+    "title": "7 ways AI is being used in CRMs"
+   },
+   {
+    "url": "https://www.techradar.com/pro/how-to-automate-workflows-using-open-source-ai-agents",
+    "title": "How to automate workflows using open-source AI agents"
+   },
+   {
+    "url": "https://www.axios.com/2024/02/20/ai-home-search-tools-tomo",
+    "title": "Exclusive: Ex Zillow exec launches AI-powered home search platform"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30180,
+  "cached_input_tokens": 10880,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 294,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "f13c21c7c42b7bb1",
+ "privacy": "clear"
+}

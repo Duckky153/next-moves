@@ -1,0 +1,179 @@
+{
+ "question_id": "q19",
+ "question_sha": "be6b4170a4d7b1ce",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:32:35Z",
+ "finished_at": "2026-11-25T22:32:55Z",
+ "duration_ms": 19398,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "There are a few ways to do this. Which one fits depends on whether the messages come through a business number or your personal WhatsApp.\n\n**1. You have a business or customer-facing WhatsApp number**\n- Meta has an AI agent built into the WhatsApp Business app. You turn it on under Tools, then Meta Business Agent. It's trained on your business content. See [WhatsApp Business: Business App AI Agent](https://whatsappbusiness.com/products/business-app-ai-agent/).\n- Third-party platforms build agents on the official WhatsApp API. Examples are [respond.io](https://respond.io/fr/blog/whatsapp-ai-agent), [Spoki](https://spoki.com/en/features/ai-automatic-replies) and WATI. Spoki offers confidence thresholds and \"never auto-reply\" topics. WATI recommends clear rules for handing a chat to a human. See the [Sleekflow comparison](https://sleekflow.io/en-us/blog/best-whatsapp-auto-reply) and [Jestor's tool roundup](https://blog.jestor.com/tools-to-automate-whatsapp-responses-with-ai-2026-2/).\n- You can also build a simple flow yourself. [Zapier has a template](https://zapier.com/templates/details/send-ai-first-reply-to-incoming-whats-app-messages-ecbcf6ac1ee3) that sends an AI first reply to incoming WhatsApp messages.\n\n**2. You want it on your personal number**\n- [TimelinesAI](https://timelines.ai/whatsapp-auto-responder) connects any WhatsApp number, personal or business, by QR code.\n- Unofficial tools like this carry a risk. Sleekflow's comparison says unofficial apps can get your number banned, while the official API is compliant. Test with a non-critical number first.\n\n**Policy risk**\n- Meta changed the WhatsApp Business API terms to bar general-purpose AI assistants, effective January 15, 2026. Support and sales bots that use AI are still allowed. See [TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform) and [respond.io's explainer](https://respond.io/blog/whatsapp-general-purpose-chatbots-ban).\n- A bot that answers messages for you or your business is more likely to count as customer service. A \"do anything\" assistant is not. Meta decides what counts, so read its current terms. I didn't find reports on how enforcement has gone since January.\n\n**Practical tips**\n- Start in draft or suggest mode, or limit the AI to routine questions like hours, status updates and scheduling.\n- Set escalation rules so anything sensitive, such as money, HR matters or conflict, goes to you.\n- Tell colleagues and clients when an AI is replying.\n- Most of what I found is vendor marketing, so check features and pricing yourself.\n\nIf you tell me whether it's a business or personal number, and what kinds of messages you get, I can suggest a specific setup.\n\nSources:\n- [WhatsApp Business: Business App AI Agent](https://whatsappbusiness.com/products/business-app-ai-agent/)\n- [respond.io: WhatsApp AI agent](https://respond.io/fr/blog/whatsapp-ai-agent)\n- [Spoki](https://spoki.com/en/features/ai-automatic-replies)\n- [TimelinesAI](https://timelines.ai/whatsapp-auto-responder)\n- [Sleekflow comparison](https://sleekflow.io/en-us/blog/best-whatsapp-auto-reply)\n- [Jestor tools roundup](https://blog.jestor.com/tools-to-automate-whatsapp-responses-with-ai-2026-2/)\n- [Zapier template](https://zapier.com/templates/details/send-ai-first-reply-to-incoming-whats-app-messages-ecbcf6ac1ee3)\n- [TechCrunch on the policy change](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform)\n- [respond.io on the ban](https://respond.io/blog/whatsapp-general-purpose-chatbots-ban)",
+ "search": {
+  "queries": [
+   "AI auto-reply WhatsApp Business AI agent answer messages for me",
+   "WhatsApp Business API chatbot policy general-purpose AI chatbots ban 2026"
+  ],
+  "results": [
+   {
+    "url": "https://respond.io/fr/blog/whatsapp-ai-agent",
+    "title": "whatsapp ai agent"
+   },
+   {
+    "url": "https://timelines.ai/whatsapp-auto-responder",
+    "title": "Never Miss a WhatsApp Message Again"
+   },
+   {
+    "url": "https://www.aitrillion.com/whats-new-on-aitrillion/ai-chatbot-handles-whatsapp-conversations-24-7",
+    "title": "AI Chatbot Handles WhatsApp Conversations 24/7"
+   },
+   {
+    "url": "https://www.aitrillion.com/?p=55365",
+    "title": "AI Chatbot Handles WhatsApp Conversations 24/7"
+   },
+   {
+    "url": "https://spoki.com/en/features/ai-automatic-replies",
+    "title": "Artificial Intelligence"
+   },
+   {
+    "url": "https://zapier.com/templates/details/send-ai-first-reply-to-incoming-whats-app-messages-ecbcf6ac1ee3",
+    "title": "Send AI first reply to incoming WhatsApp messages"
+   },
+   {
+    "url": "https://sleekflow.io/blog/whatsapp-auto-reply-bot.md",
+    "title": "whatsapp auto reply bot"
+   },
+   {
+    "url": "https://zapier.com/automations/customer-service-success/conversational-support/ai-customer-support/send-concise-ai-replies-to-incoming-customer-messages",
+    "title": "send concise ai replies to incoming customer messages"
+   },
+   {
+    "url": "https://www.wati.io/geo/blog/implementation-guide/how-to-automate-ai-replies-to-customer-voice-messages-on-whatsapp",
+    "title": "how to automate ai replies to customer voice messages on whatsapp"
+   },
+   {
+    "url": "https://whatsappbusiness.com/products/business-app-ai-agent/",
+    "title": "business app ai agent"
+   },
+   {
+    "url": "https://blog.jestor.com/smart-auto-replies-whatsapp-business-2026/",
+    "title": "How to create smart automatic replies in WhatsApp Business"
+   },
+   {
+    "url": "https://www.sidetool.co/post/whatsapp-auto-responder-ai-features-business-2025",
+    "title": "Blog post image"
+   },
+   {
+    "url": "https://blog.jestor.com/tools-to-automate-whatsapp-responses-with-ai-2026-2/",
+    "title": "Tools to Automate WhatsApp Responses with AI"
+   },
+   {
+    "url": "https://sleekflow.io/en-us/blog/best-whatsapp-auto-reply",
+    "title": "Table of contents"
+   },
+   {
+    "url": "https://www.brevo.com/blog/automatic-replies-on-whatsapp/",
+    "title": "automatic replies on whatsapp"
+   },
+   {
+    "url": "https://respond.io/blog/whatsapp-auto-reply",
+    "title": "whatsapp auto reply"
+   },
+   {
+    "url": "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/?rand=324",
+    "title": "WhatsApp logo"
+   },
+   {
+    "url": "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/?source_type=web",
+    "title": "WhatsApp logo"
+   },
+   {
+    "url": "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform",
+    "title": "WhatsApp logo"
+   },
+   {
+    "url": "https://tech.yahoo.com/ai/meta-ai/articles/whatssapp-changes-terms-bar-general-141214399.html",
+    "title": "New on Yahoo"
+   },
+   {
+    "url": "https://9to5mac.com/2025/10/20/whatsapp-bans-ai-chatbots-from-using-its-business-api/",
+    "title": "whatsapp bans ai chatbots from using its business api"
+   },
+   {
+    "url": "https://gulfnews.com/technology/no-more-chatgpt-and-perplexity-on-whatsapp-meta-bans-major-ai-chatbots-from-2026-1.500316016",
+    "title": "No more ChatGPT and Perplexity on WhatsApp? Meta bans major AI chatbots from 2026"
+   },
+   {
+    "url": "https://9to5mac.com/?p=1024514",
+    "title": "9to5mac.com"
+   },
+   {
+    "url": "https://www.business-standard.com/technology/tech-news/meta-bans-ai-chatbots-from-whatsapp-business-api-chatgpt-to-shut-down-jan-2026-125102200335_1.html",
+    "title": "Monday, April 27, 2026 | 06:37 PM ISTहिंदी में पढें"
+   },
+   {
+    "url": "https://techradar.com/ai-platforms-assistants/meta-will-ban-rival-ai-chatbots-from-whatsapp",
+    "title": "Meta will ban rival AI chatbots from WhatsApp"
+   },
+   {
+    "url": "https://online91.thedailystar.net/tech-startup/news/whatsapp-plans-ban-chatgpt-ai-chatbots-2026-4018461",
+    "title": "WhatsApp plans to ban ChatGPT-like AI chatbots in 2026"
+   },
+   {
+    "url": "https://respond.io/blog/whatsapp-general-purpose-chatbots-ban",
+    "title": "whatsapp general purpose chatbots ban"
+   },
+   {
+    "url": "https://respond.io/blog/whatsapp-ai-chatbot-policy",
+    "title": "whatsapp ai chatbot policy"
+   },
+   {
+    "url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-booting-chatgpt-other-non-030000056.html",
+    "title": "New on Yahoo"
+   },
+   {
+    "url": "https://dig.watch/?p=231821",
+    "title": "Meta changes WhatsApp terms to block third-party AI assistants"
+   },
+   {
+    "url": "https://www.alibabacloud.com/help/en/chatapp/use-cases/whatsapp-ai-policy-2026-guide",
+    "title": "All Products"
+   },
+   {
+    "url": "https://bgr.com/2003091/meta-bans-ai-chatbots-chatgpt-from-whatsapp",
+    "title": "Meta Wants AIs Like ChatGPT Gone From Your WhatsApp Chats"
+   },
+   {
+    "url": "https://jang.com.pk/en/50273-whatsapp-brings-new-policy-to-bar-general-purpose-chatbots-from-its-platform-news",
+    "title": "WhatsApp brings new policy to bar general purpose chatbots from its platform"
+   },
+   {
+    "url": "https://arynews.tv/whatsapp-business-api-update-to-impact-chatbots",
+    "title": "WhatsApp to ban general purpose chatbots from its platform"
+   },
+   {
+    "url": "https://respond.io/pt/blog/whatsapp-general-purpose-chatbots-ban",
+    "title": "whatsapp general purpose chatbots ban"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1648,
+  "cache_read_input_tokens": 2844,
+  "cache_creation_input_tokens": 4131
+ },
+ "raw_sha256": "c7fc12cb680e1329",
+ "privacy": "clear"
+}

@@ -1,0 +1,14 @@
+{
+ "request_sha": "72d619aec67b1bf949e5",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "no",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It rewrites the hero sentence and separately instructs leaving the matching FAQ answer unchanged.",
+  "rule_19": "The draft says Sauna chases unsigned contracts and also contrasts the tasks with approval before sending.",
+  "rule_20": "The later weekly read checks one thing: whether any q07 answer cites the DocuSign page."
+ }
+}

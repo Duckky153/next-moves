@@ -1,0 +1,110 @@
+{
+ "question_id": "q28",
+ "question_sha": "0d16c4ffcf16ff43",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:35:00Z",
+ "finished_at": "2026-11-25T22:35:17Z",
+ "duration_ms": 17057,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several kinds of AI tools can help with renewal prep. Most of what I found is vendor marketing, so treat the capability claims as unverified until you've seen a demo.\n\n**Tools built for insurance**\n- **Applied Epic AI** is for agencies already on Applied Epic. It's described as starting renewal prep tasks, building coverage comparison documents and sending client renewal packages.\n- **Exdion** compares your client's current policy forms with the renewal forms and flags changes. It connects to your agency management system. The evidence is one agency's case study: [AI in action: How AI reduced our agency's renewal processing time from hours to minutes](https://www.agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time/).\n- **FurtherAI** reads policy PDFs, flags discrepancies and assembles renewal packs. See [tools automate renewal pack brokers](https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers).\n- **Quandri** is aimed at personal-lines brokerages. It offers policy analysis, automatic requotes and AI-drafted renewal emails. It's covered in the [best AI for insurance agents](https://www.lowcode.agency/blog/best-ai-for-insurance-agents) roundup.\n- **Salesforce Einstein** suits you if you already run Salesforce as your CRM. It adds renewal opportunity detection and next-best-action suggestions. See [AI for insurance agents](https://clickup.com/blog/ai-for-insurance-agents/).\n\n**General-purpose assistants (ChatGPT, Claude)**\n- These cost little and need no integration. You paste in the policy and client details, and they draft renewal emails or a \"what changed\" summary. A sample prompt is here: [Draft an annual renewal review summary](https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary/).\n- Don't paste sensitive client data into them until you've checked your agency's privacy and compliance rules.\n\n**How to choose**\n1. Start with your agency management system (Epic, AMS360, HawkSoft and so on). Tools that integrate with it save the most time.\n2. If you're a solo agent, a general assistant with a good prompt template is the cheapest way to start.\n3. Ask any vendor about pricing, data security and accuracy on policy comparisons. Always check the AI's flagged changes against the actual policy documents before you send anything to a client.\n\nIf you tell me your line of business (personal, commercial or benefits) and which system you use, I can narrow this down.\n\nSources:\n- [AI in action: How AI reduced our agency's renewal processing time from hours to minutes](https://www.agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time/)\n- [FurtherAI: tools automate renewal pack brokers](https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers)\n- [Best AI for insurance agents (LowCode Agency)](https://www.lowcode.agency/blog/best-ai-for-insurance-agents)\n- [AI for insurance agents (ClickUp)](https://clickup.com/blog/ai-for-insurance-agents/)\n- [Draft an annual renewal review summary (Complete AI Training)](https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary/)",
+ "search": {
+  "queries": [
+   "AI tool for insurance agents policy renewal preparation"
+  ],
+  "results": [
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-automating-your-first-renewal-drafts-with-ai-3ag9",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://apprepo.service-now.com/store/app/96021d1cc3f63ad428305230a001313f",
+    "title": "apprepo.service-now.com"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-ai-generated-narratives-for-renewals-15ci",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.v7labs.com/automations/automate-policy-renewals-with-ai",
+    "title": "automate policy renewals with ai"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/title-20l",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-ai-generated-narratives-for-client-renewals-24mc",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers",
+    "title": "tools automate renewal pack brokers"
+   },
+   {
+    "url": "https://www.lowcode.agency/blog/best-ai-for-insurance-agents",
+    "title": "best ai for insurance agents"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-for-insurance-agents/",
+    "title": "ai for insurance agents"
+   },
+   {
+    "url": "https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary/",
+    "title": "Complete AI Training"
+   },
+   {
+    "url": "https://datagrid.com/blog/ai-agents-automate-insurance-renewal-documentation-for-insurance-brokers",
+    "title": "Datagrid, a Procore Company"
+   },
+   {
+    "url": "https://topai.tools/s/insurance-renewal-automation",
+    "title": "Insurance Renewal Automation"
+   },
+   {
+    "url": "https://www.agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time/",
+    "title": "AI in action: How AI reduced our agency’s renewal processing time from hours to minutes"
+   },
+   {
+    "url": "https://hellotars.com/ai-agents/insurance-policy-renewal-ai-agent",
+    "title": "AI Agents >"
+   },
+   {
+    "url": "https://completeaitraining.com/ai-agents/agent/insurance-renewal-retention/",
+    "title": "Complete AI Training"
+   },
+   {
+    "url": "https://www.getguru.com/pl/reference/ai-for-insurance-agents",
+    "title": "Back to Reference"
+   },
+   {
+    "url": "https://www.hourly.io/post/using-chatgpt-to-write-insurance-policy-renewal-emails",
+    "title": "Remembering Shay Litvak Our Co-Founder and CTO"
+   },
+   {
+    "url": "https://www.insurancethoughtleadership.com/agent-broker/3-ways-ai-can-help-insurance-agents-sell-more",
+    "title": "3 Ways AI Can Help Insurance Agents Sell More"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1229,
+  "cache_read_input_tokens": 2850,
+  "cache_creation_input_tokens": 2169
+ },
+ "raw_sha256": "9209d6159f171962",
+ "privacy": "clear"
+}

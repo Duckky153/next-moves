@@ -1,0 +1,14 @@
+{
+ "request_sha": "86252517a8cdde896d8e",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It changes both the item name and its sentence.",
+  "rule_19": "The draft describes what Sauna does without using a contrast turn.",
+  "rule_20": "The later weekly read checks one thing: whether the page appears among cited pages."
+ }
+}

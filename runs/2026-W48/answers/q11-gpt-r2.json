@@ -1,0 +1,154 @@
+{
+ "question_id": "q11",
+ "question_sha": "1df792ef8335096c",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:27:12Z",
+ "finished_at": "2026-11-25T22:27:25Z",
+ "duration_ms": 12108,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. The best fit depends on where your team already keeps its updates:\n\n- **Slack:** Slack says you can build an AI workflow that summarizes a project channel’s messages. That works well if your team posts progress there. [Slack’s guide to AI workflows](https://slack.com/help/articles/32843655109395-Use-AI-to-build-Slack-workflows)\n- **Microsoft 365:** Copilot can draft a weekly update from your emails, chats, and files, organized into progress, risks, and next week’s priorities. [Microsoft’s example](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/web/fy27/documents/en-in_aiodyssey/mcaps-Create-status-update-scenario.pdf)\n- **Project tools:** Products such as [Sistava](https://sistava.com/en/ai-employee/executive-assistant/status-reports) advertise recurring drafts compiled from tools like Linear, Asana, Notion, and GitHub.\n\nFor a simple trial, have your team post brief updates in one shared channel or project, then ask the AI to draft a weekly report with **wins, in-progress work, blockers, and next week’s priorities**. Review it before sending so the report doesn’t treat missing or ambiguous updates as facts.",
+ "search": {
+  "queries": [
+   "AI weekly status report generator team updates official",
+   "AI project status report from Slack updates official product",
+   "AI weekly report writing team status Microsoft Copilot official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.techradar.com/pro/listening-to-the-people-doing-the-work-matters-alongside-the-numbers-dropbox-head-tells-us-why-your-business-needs-to-be-bold-in-taking-the-next-steps-in-its-ai-journey",
+    "title": "'Listening to the people doing the work matters alongside the numbers': Dropbox head tells us why your business needs to be bold in taking the next steps in its AI journey"
+   },
+   {
+    "url": "https://www.itpro.com/security/data-protection/inforcer-report-finds-major-data-governance-gap-among-businesses-deploying-ai",
+    "title": "Inforcer report finds major data governance gap among businesses deploying AI"
+   },
+   {
+    "url": "https://www.itpro.com/cybersecurity/looking-for-workarounds-why-some-employees-turn-to-shadow-ai-when-outages-hit-and-how-it-leaders-can-stop-it",
+    "title": "Why some employees turn to shadow AI when outages hit"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/skills_in_gemini_101_handbook_v4.pdf",
+    "title": "27987 Gemini Skills Handbook"
+   },
+   {
+    "url": "https://aiskillpod.com/skills/weekly-client-report",
+    "title": "Weekly client status report"
+   },
+   {
+    "url": "https://sistava.com/en/ai-employee/executive-assistant/status-reports",
+    "title": "AI Status Reports for Teams and Leaders | Sistava"
+   },
+   {
+    "url": "https://timeglass.ai/product/reports",
+    "title": "Scheduled Team Reports and Daily Work Summaries | Timeglass"
+   },
+   {
+    "url": "https://www.taskade.com/app/weekly-status-report-kvwukihd11gqlewe?action=clone",
+    "title": "Weekly Status Report: free dashboards app template | Taskade"
+   },
+   {
+    "url": "https://showcase.synapex.io/agents/d55bf235d9d0b1a2a39d.html",
+    "title": "Weekly Status Report Compiler – AI agent | Synapex"
+   },
+   {
+    "url": "https://github.com/leaninnovationlabs/weekly-status-ai",
+    "title": "GitHub - leaninnovationlabs/weekly-status-ai: AI enabled app to generate weekly status reports and team metrics · GitHub"
+   },
+   {
+    "url": "https://bytesagain.com/skill/report-generator-en",
+    "title": "Report Generator EN — AI Agent Skill | BytesAgain | BytesAgain"
+   },
+   {
+    "url": "https://murage.ai/use-cases/weekly-report",
+    "title": "Weekly report with an AI team | Murage"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/web/fy27/documents/en-in_aiodyssey/mcaps-Create-status-update-scenario.pdf",
+    "title": "Write the update nobody has time to write — Copilot Skilling Hub"
+   },
+   {
+    "url": "https://marketplace.atlassian.com/apps/3773881473/%26",
+    "title": "Stakeholder Update Generator | Atlassian Marketplace"
+   },
+   {
+    "url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes",
+    "title": "Slack updates and changes | Slack"
+   },
+   {
+    "url": "https://www.makeform.ai/tools/ai-weekly-report-form-generator",
+    "title": "Free AI Weekly Report Form Generator"
+   },
+   {
+    "url": "https://slack.com/help/articles/32843655109395-Use-AI-to-build-Slack-workflows",
+    "title": "Use AI to build Slack workflows | Slack"
+   },
+   {
+    "url": "https://adoption.microsoft.com/files/windows11/How-Windows-11-brings-AI-into-everyday-work.pdf",
+    "title": "Frontier firms aren’t adding"
+   },
+   {
+    "url": "https://files.ourcommunity.com.au/general/2026/Guide-to-enable-NFP-mission-delivery-with-gen-AI_Team-members.pdf",
+    "title": "This is an interactive document, please click to navigate."
+   },
+   {
+    "url": "https://people.lattice.com/rs/372-AAD-485/images/Weekly%20Team%20Update%20Template.pdf",
+    "title": "Weekly Team Update Template"
+   },
+   {
+    "url": "https://marketingassets.microsoft.com/gdc/gdcYgibMP/original?ocid=eml_pg497534_gdc_comm_mw",
+    "title": "Microsoft Copilot Experience Guide"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-used-chatgpt-in-slack-to-turn-team-chats-into-weekly-status-reports",
+    "title": "I used ChatGPT in Slack to turn team chats into weekly status reports"
+   },
+   {
+    "url": "https://www.itpro.com/software/meet-claude-tag-anthropics-new-ai-teammate-that-works-in-slack",
+    "title": "Meet Claude Tag, Anthropic's new AI teammate that works in Slack"
+   },
+   {
+    "url": "https://www.techradar.com/pro/microsoft-is-mixing-up-its-copilot-ai-leadership-so-suleyman-can-build-enterprise-tuned-lineages",
+    "title": "Microsoft is mixing up its Copilot AI leadership, so Suleyman can 'build enterprise tuned lineages'"
+   },
+   {
+    "url": "https://apnews.com/article/6376045281feb430c0b923e3a4b251c2",
+    "title": "Is Outlook down? Widespread outage hits Microsoft email and other apps"
+   },
+   {
+    "url": "https://apnews.com/article/e2330e733db280805dbf7e3eb29ee0e1",
+    "title": "The Latest: Microsoft says recovery efforts are making progress on worldwide outage"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YiuB06wDf5I",
+    "title": "Slack AI | AI that works where you do - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductManagement/comments/1qj5m3a/does_anyone_actually_enjoy_writing_status_updates/",
+    "title": "Does anyone actually enjoy writing status updates?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30145,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 377,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "def6776549f3f203",
+ "privacy": "clear"
+}

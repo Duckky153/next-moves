@@ -1,0 +1,12 @@
+{
+ "request_sha": "4487878f4c00528fe2f8",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_19": "It compares other cited pages and calls this page the clearest independent opening.",
+  "rule_20": "It asks weekly reads to check whether the page lists Sauna and whether citing reads name Sauna."
+ }
+}

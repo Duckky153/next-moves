@@ -1,0 +1,106 @@
+{
+ "question_id": "q04",
+ "question_sha": "d633f525e6defc84",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:37:52Z",
+ "finished_at": "2026-11-25T22:38:08Z",
+ "duration_ms": 15901,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI tools can sort your inbox and flag what needs you. Which one fits depends on your email setup and how hands-off you want to be.\n\n**Good options**\n- **SaneBox** works in the background. It learns from your behavior and moves low-priority mail out of the way. Roundups often rank it first for inbox organization.\n- **Fyxer AI** connects to Gmail or Outlook. It sorts messages into categories and drafts replies in your normal inbox.\n- **Shortwave** is a Gmail-based email client. It has AI search, smart grouping and summaries, and one guide calls it best for Inbox Zero.\n- **Superhuman** is a premium, fast, keyboard-driven client. It also has an AI assistant that works inside Gmail or Outlook.\n- **Clean Email** is better for bulk cleanup of years of backlog than for ongoing triage.\n- **Built-in tools:** Gmail has free summaries and writing help, and Copilot in Outlook can help triage. Try these first, since they cost nothing extra.\n\n**How to choose**\n- If you want something you set once and forget, try SaneBox.\n- If you want help replying as well as sorting, try Fyxer.\n- If you're willing to switch email apps for a better workflow, try Shortwave or Superhuman.\n- If the problem is a huge backlog, run Clean Email once, then use a lighter tool to keep up.\n\n**Caveats**\n- Many of the comparison articles are written by the vendors, so treat the rankings with caution.\n- Prices and features change often, so check current pricing before you sign up.\n- These tools need access to your mailbox, so read their privacy terms first. Most offer free trials, so test one for a week before you commit.\n\nSources:\n- [The 9 best AI email assistants of 2026 (Jotform)](https://www.jotform.com/ai/best-ai-email-assistant/)\n- [Best AI email assistant tools in 2026 (Superhuman)](https://blog.superhuman.com/best-ai-email-assistant/)\n- [Best AI email assistant (Zapier)](https://zapier.com/blog/best-ai-email-assistant/)\n- [The 9 best AI email assistants in 2026 (Missive)](https://missiveapp.com/blog/ai-email-assistant)\n- [12 Best AI Email Assistants in 2026 (Geekflare)](https://geekflare.com/guides/best-ai-email-assistants/)",
+ "search": {
+  "queries": [
+   "best AI email assistant to sort inbox and prioritize important emails 2026"
+  ],
+  "results": [
+   {
+    "url": "https://zapier.com/es/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/pt-br/blog/best-ai-email-assistant/",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-email-assistant/",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/de/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/ja/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://www.jotform.com/ai/best-ai-email-assistant/",
+    "title": "The 9 best AI email assistants of 2026"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-email-assistants/",
+    "title": "best ai email assistants"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-email-assistant/",
+    "title": "ai email assistant"
+   },
+   {
+    "url": "https://dev.to/aristoaistack/6-best-ai-email-assistants-2026-tested-ranked-24fi",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://blog.superhuman.com/best-ai-email-assistant/",
+    "title": "Best AI email assistant tools in 2026"
+   },
+   {
+    "url": "https://www.jotform.com/ai/agents/gmail-ai-assistant/",
+    "title": "My honest review of the 8 best Gmail AI assistants in 2026"
+   },
+   {
+    "url": "https://www.unite.ai/?p=353340",
+    "title": "www.unite.ai"
+   },
+   {
+    "url": "https://missiveapp.com/blog/ai-email-assistant",
+    "title": "The 9 best AI email assistants in 2026: from inbox helpers to autonomous agents"
+   },
+   {
+    "url": "https://geekflare.com/guides/best-ai-email-assistants/",
+    "title": "12 Best AI Email Assistants in 2026"
+   },
+   {
+    "url": "https://blog.superhuman.com/using-ai-to-manage-emails/",
+    "title": "AI email assistant: The complete guide to inbox control in 2026"
+   },
+   {
+    "url": "https://www.shopify.com/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://mailmeteor.com/blog/best-ai-email-assistant",
+    "title": "12 Best AI Email Assistants in 2026 (Tested & Reviewed)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 902,
+  "cache_read_input_tokens": 2848,
+  "cache_creation_input_tokens": 1764
+ },
+ "raw_sha256": "4bb661401365021f",
+ "privacy": "clear"
+}

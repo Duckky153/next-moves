@@ -1,0 +1,12 @@
+{
+ "request_sha": "cebd4c809085af4462a3",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_19": "The note describes Sauna’s capabilities without using a contrast turn.",
+  "rule_20": "The later read checks two things: whether Sauna is listed and whether cited reads name Sauna."
+ }
+}

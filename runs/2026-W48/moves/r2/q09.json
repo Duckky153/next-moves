@@ -1,0 +1,52 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/billing-specialists",
+  "headline": "Rename dunning emails as invoice reminders",
+  "detail": "In the 'What Sauna does for billing specialists' list, item 02 'Chase overdue payments', replace the sentence with: 'It drafts reminder emails for your clients' late invoices, each referencing the invoice number and amount, ready for you to send.' The new wording matches the words people search with. Leave the heading and FAQ as they are. To see if it landed, check in a later weekly read whether any q09 answer cites this page.",
+  "current_line": "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send.",
+  "note": null,
+  "sauna_facts": [
+   "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send.",
+   "No. Invoices and payment chasers are drafted and held; you approve every one before it reaches a client."
+  ],
+  "evidence": [
+   "https://jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business",
+   "https://lilachbullock.com/ai-chase-late-invoices-script",
+   "https://smallbusinesscommissioner.gov.uk/help-and-guidance/all-advice/using-ai-to-outrun-late-payments"
+  ]
+ },
+ "input_sha": "2969b26e2fc49c2f",
+ "candidates": [
+  "https://sauna.ai/use-cases/billing-specialists",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send.",
+   "page": "https://sauna.ai/use-cases/billing-specialists"
+  },
+  {
+   "fact": "No. Invoices and payment chasers are drafted and held; you approve every one before it reaches a client.",
+   "page": "https://sauna.ai/use-cases/billing-specialists"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q09",
+ "round": 2,
+ "rules": "start+added"
+}

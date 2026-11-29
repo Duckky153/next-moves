@@ -1,0 +1,98 @@
+{
+ "question_id": "q30",
+ "question_sha": "7ea1da5d110fc799",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:35:22Z",
+ "finished_at": "2026-11-25T22:35:41Z",
+ "duration_ms": 18860,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You have two routes: buy a prospecting tool with AI research built in, or build your own research step with a general AI assistant. The 2026 roundups I found mostly agree on the same short list. Most of them are written by vendors, so treat the rankings with caution.\n\n**Tools to consider**\n- **ZoomInfo** suits mid-market and enterprise teams. Its AI agents research accounts, map buying committees and draft openers. It also bundles verified contact data and intent signals. ([ZoomInfo roundup](https://pipeline.zoominfo.com/sales/ai-sales-prospecting-tools))\n- **Apollo** is the budget and SMB pick. It has an AI assistant for finding and researching prospects, plus sequencing, so you can research and send from one place.\n- **Clay** suits technical users who want custom workflows. Its AI research can pull specific data points from the web for each prospect.\n- **LinkedIn Sales Navigator** is strongest for researching people inside LinkedIn. It is less AI-focused than the others.\n- **Cirrus Insight** is aimed at Salesforce-first teams and offers pre-call research and briefings. ([Cirrus Insight](https://www.cirrusinsight.com/blog/ai-sales-prospecting?hs_amp=true))\n- **Persana AI** is listed for automated account research.\n- **6sense** is built for marketing-led account-based marketing and predictive intent. It is probably more than an individual rep needs.\n- **Seamless.AI** focuses on fast contact discovery and fresher data.\n\nOther roundups: [HubSpot](https://blog.hubspot.com/sales/best-ai-prospecting-tools), [Salesforce](https://www.salesforce.com/sales/prospecting/ai/tools/), [Rox](https://rox.com/articles/ai-prospecting-tools).\n\n**How to choose**\n1. **Check your CRM first.** If your company already pays for Salesforce or HubSpot, start with their built-in AI features.\n2. **Match the tool to your volume.** For a few dozen high-value accounts, a general AI assistant with web search and a good prompt may be enough. For hundreds of prospects, a tool like Clay or Apollo that automates the research makes more sense.\n3. **Look for these features:** CRM integration, buying-signal tracking (funding, hiring, leadership changes), and whether it covers the whole workflow rather than one step.\n4. **Trial before you buy.** Run 10 prospects you already know well and check the AI's facts against what you know.\n\n**A simple DIY brief per prospect**\nAsk the AI for:\n- a two-line company summary\n- recent news or trigger events\n- the prospect's role and likely priorities\n- a possible pain point tied to your product\n- one personalized opening line, with source links\n\nAlways check the sources it cites. AI research can contain errors, and a wrong \"personal\" detail in an email hurts more than a generic opener.\n\nPricing wasn't covered reliably in what I found, so confirm current plans on each vendor's site.\n\nSources:\n- [10 Best AI Sales Prospecting Tools for 2026 (ZoomInfo)](https://pipeline.zoominfo.com/sales/ai-sales-prospecting-tools)\n- [6 best AI prospecting tools (HubSpot)](https://blog.hubspot.com/sales/best-ai-prospecting-tools)\n- [7 Top AI Sales Prospecting Tools in 2026 (Salesforce)](https://www.salesforce.com/sales/prospecting/ai/tools/)\n- [Top 10 AI prospecting tools (Rox)](https://rox.com/articles/ai-prospecting-tools)\n- [Cirrus Insight blog](https://www.cirrusinsight.com/blog/ai-sales-prospecting?hs_amp=true)",
+ "search": {
+  "queries": [
+   "best AI sales prospect research tools before outreach"
+  ],
+  "results": [
+   {
+    "url": "https://pipeline.zoominfo.com/sales/ai-sales-prospecting-tools",
+    "title": "10 Best AI Sales Prospecting Tools for 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/best-ai-tools-sales-prospecting",
+    "title": "Best AI Sales Prospecting Tools in 2026"
+   },
+   {
+    "url": "https://blog.hubspot.com/sales/best-ai-prospecting-tools",
+    "title": "6 best AI prospecting tools: Our picks for 2026"
+   },
+   {
+    "url": "https://www.salesforce.com/sales/prospecting/ai/tools/",
+    "title": "7 Top AI Sales Prospecting Tools in 2026"
+   },
+   {
+    "url": "https://www.salesforce.com/sales/prospecting/ai/tools?bc=OTH",
+    "title": "7 Top AI Sales Prospecting Tools in 2026"
+   },
+   {
+    "url": "https://rox.com/articles/ai-prospecting-tools",
+    "title": "Top 10 AI prospecting tools for sales in 2026"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/blog/ai-sales-prospecting?hs_amp=true",
+    "title": "Sales Intelligence & Automation Blog"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/sales-prospecting-tools",
+    "title": "11 Best Sales Prospecting Tools of 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/prospect-research-tools",
+    "title": "9 Best B2B Prospect Research Tools for 2026"
+   },
+   {
+    "url": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools/",
+    "title": "best ai prospecting tools"
+   },
+   {
+    "url": "https://blog.hubspot.com/sales/sales-prospecting-tools?+=undefined",
+    "title": "31 best sales prospecting tools"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/best-sales-prospecting-tools",
+    "title": "10 Best Sales Prospecting Tools for B2B Teams in 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/best-sales-prospecting-tools?method=x",
+    "title": "10 Best Sales Prospecting Tools for B2B Teams in 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/ai-sales-intelligence-tools",
+    "title": "11 Best AI Sales Intelligence and Analytics Tools for 2026"
+   },
+   {
+    "url": "https://pipeline.zoominfo.com/sales/generative-ai-sales-tools",
+    "title": "12 Best Generative AI Sales Tools for 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1363,
+  "cache_read_input_tokens": 2850,
+  "cache_creation_input_tokens": 2060
+ },
+ "raw_sha256": "594d1582965d20b6",
+ "privacy": "clear"
+}

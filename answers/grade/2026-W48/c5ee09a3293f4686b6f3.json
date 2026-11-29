@@ -1,0 +1,14 @@
+{
+ "request_sha": "c5ee09a3293f4686b6f3",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ, but no current line is supplied to rewrite; the move is not one edit.",
+  "rule_19": "The draft describes Sauna's output and approval process without a contrast turn.",
+  "rule_20": "The later weekly read names one thing to check: whether this page appears in q29's cited pages."
+ }
+}

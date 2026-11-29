@@ -1,0 +1,279 @@
+{
+ "question_id": "q04",
+ "question_sha": "d633f525e6defc84",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:31:06Z",
+ "finished_at": "2026-11-25T22:31:21Z",
+ "duration_ms": 14943,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you use **Gmail or Outlook**, try **[Superhuman Email Assistant](https://superhuman.com/agents/email-assistant)**. It works inside your existing inbox, labels messages that need a reply, separates FYIs and promotions, can archive clutter, and brings back conversations that need a follow‑up. It costs **$12/month billed annually or $15 month to month**. You can review its settings and drafts, and it won’t send email without your permission.\n\nIf you use **Gmail**, **[Gmail’s AI Inbox](https://support.google.com/mail/answer/16831098?hl=en-S)** is another option: it pulls out suggested to‑dos and key topics. Availability depends on your plan and location; Google currently lists it for eligible Google AI or Workspace plans, in English in the U.S.\n\n**Quick pick:** Superhuman if you want incoming mail labeled and clutter cleared automatically; Gmail AI Inbox if you mainly want a briefing of what needs attention. Keep auto-archive settings conservative at first, and review what gets sorted until you trust the results.",
+ "search": {
+  "queries": [
+   "AI email assistant inbox triage prioritize emails official Gmail Gemini inbox",
+   "AI email inbox sorting flag needs attention official Shortwave AI",
+   "AI email assistant inbox triage official Superhuman AI",
+   "Microsoft Outlook Copilot prioritize email inbox official",
+   "site:blog.google Gmail AI Inbox Gemini 2026 official",
+   "site:shortwave.com AI email inbox triage prioritize official",
+   "site:superhuman.com email assistant auto labels Gmail Outlook pricing",
+   "site:support.google.com Gmail AI inbox overview Gemini"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-reveals-how-a-hidden-software-defect-spiraled-into-a-global-outlook-outage",
+    "title": "Microsoft explains the Outlook outage that hit millions"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-office/scammers-are-using-microsofts-massive-outlook-outage-as-phishing-bait",
+    "title": "Scammers are already exploiting Microsoft's Outlook outage"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/prioritize-my-inbox?WT.mc_id=M365-MVP-9501",
+    "title": "Prioritize my inbox | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/triage-email-with-microsoft-365-copilot-in-outlook",
+    "title": "Triage email with Microsoft Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005676610829-Ask-AI",
+    "title": "Ask AI – Superhuman Help Center"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/create-and-view-outlook-rules-with-microsoft-365-copilot",
+    "title": "Create, view, update, and delete Outlook rules with Microsoft Copilot | Microsoft Support"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail",
+    "title": "Email Assistant by Superhuman Mail (Gmail) – Superhuman Help Center"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "AI Email Assistant for Gmail and Outlook"
+   },
+   {
+    "url": "https://openai.com/business/plugins/superhuman-mail/",
+    "title": "Superhuman Mail plugin for ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://support.microsoft.com/en-au/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accessibility/copilot/copilot-with-classic-outlook-tutorial-for-screen-reader-users",
+    "title": "Microsoft Copilot in Classic Outlook for Microsoft 365 - A tutorial for screen reader users | Microsoft Support"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005696690317-Superhuman-Mail-MCP-Server",
+    "title": "Superhuman Mail MCP Server – Superhuman Help Center"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i6D6d-keRPM",
+    "title": "How to Find Important Emails in Outlook | Microsoft 365 - YouTube"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/QRG-Summarise-emails.pdf",
+    "title": "Copilot, Starting your Day"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dLHLNb9ZNFg",
+    "title": "How-to guide for Copilot in Outlook - YouTube"
+   },
+   {
+    "url": "https://adm.be/assets/img/activities/2024/202411-CopilotReeks/Copilot-for-M365-Introduction-ADM-EN.pdf",
+    "title": "PowerPoint Presentation"
+   },
+   {
+    "url": "https://www.techriver.com/wp-content/uploads/2025/07/Microsoft-O365-June-2025-Updates.pdf",
+    "title": "Microsoft Word - Microsoft O365 June 2025 Updates"
+   },
+   {
+    "url": "https://storage.googleapis.com/email-assets.superhuman.com/Superhuman-AI-2026-Checklist-1.pdf",
+    "title": "SUPERHUMAN MAIL"
+   },
+   {
+    "url": "https://info.microsoft.com/rs/157-GQE-382/images/EN-WBNR-eBook-SREVM44455.pdf?version=0",
+    "title": "Microsoft Cloud  Partner Program"
+   },
+   {
+    "url": "https://cdn.allbound.com/grammarly-ab/2026/02/17222305/Superhuman-Mail-Partner-FAQ.pdf",
+    "title": "Superhuman Mail - Partner FAQ"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rtokji/outlook_automation_for_sales/",
+    "title": "Outlook Automation for Sales"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1vv8xde/copilot_outlook_can_it_really_manage_your_inbox/",
+    "title": "Copilot + Outlook: can it really manage your inbox without opening emails?"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftOutlook/comments/1stci6q/disable_new_copilot_prompt_need_a_hand_with_this/",
+    "title": "Disable new copilot prompt \"need a hand with this email?\" at top of messages in Oultook Desktop"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1ontolv",
+    "title": "How good is copilot at managing Outlook inbox?"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotPro/comments/1o8zw0z/copilot_in_outlook_inconsistent_underwhelming/",
+    "title": "CoPilot in Outlook - inconsistent, underwhelming"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xnl7vt/copilot_prioritize_my_inbox_fades_away_by_march/",
+    "title": "Copilot Prioritize My Inbox Fades Away by March 2027"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1vel5fv/is_there_a_secureaccurate_way_to_accurately/",
+    "title": "Is there a secure/accurate way to accurately triage Outlook inbox and track follow-ups?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1njdcuq",
+    "title": "Outlook Copilot: Prioritize My Inbox - Awesome!"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1psaoeb/ai_for_daily_summary_review_of_all_email/",
+    "title": "AI for Daily summary review of all email"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1uirixp/copilot_limitation/",
+    "title": "Copilot Limitation!"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1lvd5fx/building_a_personal_assistent_with_copilot_advice/",
+    "title": "Building a personal assistent with Copilot. Advice needed"
+   },
+   {
+    "url": "https://www.reddit.com/r/Copilot/comments/1vzu23k/copilot_ability_to_identify_email_in_outlook/",
+    "title": "CoPilot Ability to identify email in Outlook"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-office/once-called-an-email-revolution-by-microsoft-this-outlook-feature-will-be-retired-next-week",
+    "title": "Microsoft pulls the plug on Outlook's AI inbox assistant"
+   },
+   {
+    "url": "https://www.axios.com/2026/01/08/google-ai-gmail-proofreader",
+    "title": "Google is adding an \"AI Inbox\" to Gmail"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-closed-my-inbox-and-waited-to-see-how-the-afternoon-went-i-gave-chatgpt-permission-to-watch-my-inbox-then-stopped-checking-my-email",
+    "title": "'I closed my inbox and waited to see how the afternoon went' - I gave ChatGPT permission to watch my inbox, then stopped checking my email"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/superhuman-email-can-generate-emails-send-reminders-and-more-heres-how-to-sign-up",
+    "title": "I ditched Gmail for an email app that replies for me and shows when messages are read - here's how to try it"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Superhuman_%28email_client%29",
+    "title": "Superhuman (email client)"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16831098?hl=en-S",
+    "title": "Learn about Gemini features in Gmail - Gmail Help"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Gmail launches AI features like AI Overviews and more, made possible by Gemini 3"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail",
+    "title": "Email Assistant by Superhuman Mail (Gmail) – Superhuman Help Center"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46183302401933-Email-Assistant-by-Superhuman-Mail-Outlook",
+    "title": "Email Assistant by Superhuman Mail (Outlook) – Superhuman Help Center"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/gmail/privacy-in-gmail-with-gemini/",
+    "title": "Gemini in Gmail: How Google keeps user emails private"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/workspace/workspace-updates/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "New ways to create and get stuff done in Google Workspace"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "AI Email Assistant for Gmail and Outlook"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/google-one/fall-2026-ai-plan-updates/",
+    "title": "Get more done with the latest Google AI plan updates"
+   },
+   {
+    "url": "https://superhuman.com/mail",
+    "title": "Superhuman Mail | Get Ahead of Your Inbox"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/workspace/gemini-google-workspace-back-to-school/",
+    "title": "7 Google Workspace with Gemini tools to use this semester"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/workspace/voice-features-gmail-docs-keep/",
+    "title": "Use your voice to get more done in Gmail, Docs, and Keep"
+   },
+   {
+    "url": "https://blog.superhuman.com/introducing-email-assistant/",
+    "title": "Introducing: Email Assistant by Superhuman Mail"
+   },
+   {
+    "url": "https://superhuman.com/mail/shortcuts",
+    "title": "# Superhuman Mail Keyboard Shortcuts"
+   },
+   {
+    "url": "https://download.superhuman.com/Superhuman_Keyboard_Shortcuts.pdf",
+    "title": "Superhuman Mail Keyboard Shortcuts"
+   },
+   {
+    "url": "https://blog.superhuman.com/content/files/2022/05/The-Definitive-Guide---Communication-for-Hybrid-Teams---Superhuman-2.pdf",
+    "title": "Mailing list guidelines"
+   },
+   {
+    "url": "https://superhuman.com/media-resources/workaround-economy",
+    "title": "# SUPERHUMAN"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57354,
+  "cached_input_tokens": 39168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 484,
+  "reasoning_output_tokens": 42
+ },
+ "raw_sha256": "dbb11426c94cf9fd",
+ "privacy": "clear"
+}

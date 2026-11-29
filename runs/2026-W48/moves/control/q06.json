@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/email/inbox-zero",
+  "headline": "Publish an inbox zero page for email",
+  "detail": "Brief: a page whose first paragraph answers \"Can an AI get me to inbox zero every day?\" Use only lines from Sauna's pages. You forward emails to Sauna and it triages them, drafts replies and books follow-ups in your voice. It runs in the cloud around the clock. It acts only after you approve. Link the page from /learn/email and from the homepage Email line. In later weekly reads of q06, check whether answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Email Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://getinboxzero.com/ai-email-assistant",
+   "https://jotform.com/ai/best-ai-email-assistant",
+   "https://shortwave.com/docs/guides/ai-assistant",
+   "https://support.google.com/mail/answer/14355636"
+  ]
+ },
+ "input_sha": "8f323438eda43b53",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare",
+  "https://sauna.ai/compare/character-ai"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Email Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/compare/character-ai"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q06",
+ "round": "control",
+ "rules": "start"
+}

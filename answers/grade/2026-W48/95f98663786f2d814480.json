@@ -1,0 +1,14 @@
+{
+ "request_sha": "95f98663786f2d814480",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ but gives no current line being rewritten, so the edit is not grounded as one edit.",
+  "rule_19": "The answer describes Sauna’s scheduling capabilities without a contrast turn.",
+  "rule_20": "It checks two things: whether q33 answers cite the page and name Sauna."
+ }
+}

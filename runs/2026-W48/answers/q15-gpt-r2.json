@@ -1,0 +1,166 @@
+{
+ "question_id": "q15",
+ "question_sha": "0d27af9feb434343",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:20:44Z",
+ "finished_at": "2026-11-25T22:20:57Z",
+ "duration_ms": 12658,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **Fellow** automatically emails an AI recap to internal meeting attendees after a meeting. **Krisp** lets you choose whether to auto-share notes with all invitees, team invitees, or nobody automatically. ([Fellow](https://help.fellow.ai/en/articles/8589106-meet-the-fellow-ai-note-taker), [Krisp](https://help.krisp.ai/hc/en-us/articles/30558484794780-Summarize-your-meetings-with-Krisp))\n\nIf you already use **Zoom**, its meeting summary settings can automatically share summaries with selected people. In **Microsoft Teams**, you can generate a recap email to invited participants, but someone reviews and sends it. ([Zoom](https://support.zoom.com/hc/en/article?ampDeviceId=3f7d701c-4e0a-4490-b62f-25053fffd5db&ampSessionId=undefined&id=zm_kb&sysparm_article=KB0057960), [Microsoft Teams](https://support.microsoft.com/en-us/teams/meetings/recap-in-microsoft-teams?trk=public_post_comment-text))\n\nSo the answer is yes; whether it sends automatically to *everyone* depends on the tool and its sharing settings.",
+ "search": {
+  "queries": [
+   "AI meeting assistant automatically email meeting recap all attendees official",
+   "site:help.* AI meeting notes email recap attendees automatically meeting assistant",
+   "AI meeting recap automatically send email participants official product"
+  ],
+  "results": [
+   {
+    "url": "https://support.microsoft.com/en-us/teams/meetings/recap-in-microsoft-teams?trk=public_post_comment-text",
+    "title": "Recap in Microsoft Teams | Microsoft Support"
+   },
+   {
+    "url": "https://help.fellow.ai/en/articles/8589106-meet-the-fellow-ai-note-taker",
+    "title": "Meet the Fellow AI Note Taker 👋 | Fellow Help Center"
+   },
+   {
+    "url": "https://help.krisp.ai/hc/en-us/articles/30558484794780-Summarize-your-meetings-with-Krisp",
+    "title": "Summarize your meetings with Krisp – Krisp Help"
+   },
+   {
+    "url": "https://www.zoom.com/en/products/ai-assistant/features/ai-note-taking/?itm_content=mynotes",
+    "title": "AI note taker: Your AI Meeting Assistant | Zoom"
+   },
+   {
+    "url": "https://help.dialpad.com/hc/en-us/articles/55515169916955-Dialpad-Meetings-Dialpad-AI",
+    "title": "Dialpad Meetings + Dialpad AI – Dialpad"
+   },
+   {
+    "url": "https://calendly.com/blog/what-is-notetaker",
+    "title": "What is Calendly Notetaker and how does it work? | Calendly"
+   },
+   {
+    "url": "https://support.zoom.com/hc/en/article?ampDeviceId=3f7d701c-4e0a-4490-b62f-25053fffd5db&ampSessionId=undefined&id=zm_kb&sysparm_article=KB0057960",
+    "title": "Enabling or disabling meeting summary with AI"
+   },
+   {
+    "url": "https://product.akiflow.com/en/help/articles/9068850-meeting-assistant",
+    "title": "Meeting Assistant - Akiflow"
+   },
+   {
+    "url": "https://flots.app/meeting-assistant/en",
+    "title": "AI meeting assistant: summaries and tasks · Flots"
+   },
+   {
+    "url": "https://www.usemotion.com/help/knowledge-management/ai-notetaker",
+    "title": "AI Notetaker | Help Center"
+   },
+   {
+    "url": "https://www.usemotion.com/features/ai-meeting-notetaker",
+    "title": "The #1 Rated AI Meeting Notetaker | Motion"
+   },
+   {
+    "url": "https://mia.corsair.com/",
+    "title": "Meeting Intelligence Assistant | MIA"
+   },
+   {
+    "url": "https://media.trustradius.com/product-downloadables/T3/BT/4G34I50FXMCH.pdf",
+    "title": "10 Ways to Get Started Using AI Companion"
+   },
+   {
+    "url": "https://www.ciscolive.com/c/dam/r/ciscolive/global-event/docs/2025/pdf/BRKCOL-2083.pdf",
+    "title": "BRKCOL-2083"
+   },
+   {
+    "url": "https://www.sandiego.edu/its/documents/media/Zoom_AI_Meeting_Summary_KB1.pdf",
+    "title": "Zoom AI Meeting Summary KB1"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/education/Microsoft-Education-AI-Toolkit1.pdf",
+    "title": "Microsoft Education AI Toolkit"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8KH-g86NtFE",
+    "title": "AI meeting summary: send meeting recap with AI Assistant in Acrobat - YouTube"
+   },
+   {
+    "url": "https://cdn.azeusconvene.com/wp-content/uploads/brochures/Convene-AI-Brochure.pdf",
+    "title": "CONVENE AI\n\n# For Administrators\n\n## Automated Sum"
+   },
+   {
+    "url": "https://trustportal.cisco.com/c/dam/r/ctp/docs/transparency/ai-transparency-in-meeting-summaries-ask-me-anything-technical-note.pdf",
+    "title": "In-Meeting Summaries and Ask Me Anything - AI Transparency Technical Note"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=cVmUFzMySOw",
+    "title": "How to Record, Transcribe, and Share Meeting Recaps on Mobile with Decisions AI - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/MeetGeek/comments/1mj1qcu",
+    "title": "[July Product Recap] Smarter Summaries, Claude & Cursor Integration, and More"
+   },
+   {
+    "url": "https://www.reddit.com/r/MeetGeek/comments/1wu0tmi/september_product_recap_desktop_app_20_new/",
+    "title": "[September Product Recap] Desktop App 2.0, New Speech-to-Text Models, OneNote Integration & More"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiNoteTaker/comments/1xzmvzo/what_should_ai_meeting_assistants_actually_be/",
+    "title": "What should AI meeting assistants actually be able to do in 2026?"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://www.wallpaper.com/tech/all-hearing-agent-driven-workplace-ai-gets-a-boost-thanks-to-the-new-plaud-one-earbuds",
+    "title": "All-hearing, agent-driven workplace AI gets a boost thanks to the new Plaud One earbuds"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/7-gemini-features-that-can-save-you-hours-and-most-people-overlook-them",
+    "title": "7 Gemini features that can save you hours - and most people overlook them"
+   },
+   {
+    "url": "https://www.techradar.com/pro/perplexity-launches-an-ai-assistant-for-your-inbox-but-you-wont-believe-how-much-it-costs",
+    "title": "Perplexity launches an AI assistant for your inbox - but you won't believe how much it costs"
+   },
+   {
+    "url": "https://www.axios.com/2026/11/10/anthropic-claude-meetings-knowledge-work",
+    "title": "Anthropic wants Claude to join your meetings"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1xx2z2s/12_claude_meetings_workflows_that_turn_a_30minute/",
+    "title": "12 Claude Meetings workflows that turn a 30-minute call into finished work.  Claude Meetings + Whiteboards + Dashboards + Sheets + Slack: the stack that ends post-meeting busywork. It's not a note taker, it gets things done."
+   },
+   {
+    "url": "https://www.reddit.com/r/semblyai/comments/1vmfkl2/how_to_use_ai_to_take_meeting_notes_and_what_to/",
+    "title": "How to use AI to take meeting notes (and what to do with them after)"
+   },
+   {
+    "url": "https://www.reddit.com/r/fellowai/comments/1xg7iv6/best_ai_meeting_assistant_for_building_a_company/",
+    "title": "Best AI meeting assistant for building a company brain (one shared record per meeting)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30113,
+  "cached_input_tokens": 9344,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 370,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "653b3945a235302e",
+ "privacy": "clear"
+}

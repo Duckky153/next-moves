@@ -1,0 +1,174 @@
+{
+ "question_id": "q28",
+ "question_sha": "0d16c4ffcf16ff43",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:33:34Z",
+ "finished_at": "2026-11-25T22:33:45Z",
+ "duration_ms": 10533,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. A few tools advertise AI help with renewals, though they differ in whether they **prepare you for a review** or mainly **track dates and send reminders**:\n\n- [Sentia+](https://www.sentia.plus/website/ai-for-insurance-agents) offers client briefings with policy history, renewal timing, and talking points for meetings.\n- [Applied Book Builder](https://www.youtube.com/watch?v=g1NgJ0nZxMk) describes AI-generated coverage insights to support renewal or quoting discussions.\n- [KYA Audit](https://kya-audit.com/solutions/insurance-brokers/) says it tracks upcoming renewals, requests missing client information, and compares quotes side by side.\n- [Insuorg](https://insuorg.com/) focuses more on scanning policy PDFs and tracking renewal dates and reminders.\n\nSo yes: you can find tools that help gather client context, surface renewal tasks, or compare policy details. Before choosing one, check whether it connects to the system where you keep client and policy records, and whether it prepares a usable meeting brief versus just managing reminders. Treat AI summaries and comparisons as drafts to verify before advising a client.",
+ "search": {
+  "queries": [
+   "AI insurance agent renewal prep client policy renewals software",
+   "insurance renewal preparation AI client account summaries broker platform",
+   "AI renewal review insurance agency software renewal insights"
+  ],
+  "results": [
+   {
+    "url": "https://insuorg.com/",
+    "title": "Insuorg | CRM for insurance agents and brokers"
+   },
+   {
+    "url": "https://zen.software/solutions/renewals",
+    "title": "Policy renewals and retention: a system we build for insurers – Zen Software"
+   },
+   {
+    "url": "https://www.retellai.com/use-cases/insurance-renewal-calls",
+    "title": "Insurance Renewal Calls With AI Voice Agents | Retell AI"
+   },
+   {
+    "url": "https://kya-audit.com/solutions/insurance-brokers/",
+    "title": "AI agents for insurance brokers – KYA Audit"
+   },
+   {
+    "url": "https://eucalipse.com/for/insurance-agencies",
+    "title": "AI Agents for Insurance Agencies — Renewals, Quoting & Client Service | Eucalipse"
+   },
+   {
+    "url": "https://xebia.com/solutions/agentic-renewal-and-retention/",
+    "title": "Insurance Renewal Automation: Xebia Agentic Renewal & Retention"
+   },
+   {
+    "url": "https://www.sentia.plus/website/ai-for-insurance-agents",
+    "title": "AI for Insurance Agents — Sentia+ | Personal Operator for Insurance Professionals"
+   },
+   {
+    "url": "https://resources.nice.com/wp-content/uploads/2024/03/contactengine-leavebehind-generic-2023.pdf",
+    "title": "Proactive AI Agent in action for insurance"
+   },
+   {
+    "url": "https://herokit.ai/solutions/insurance-agents/",
+    "title": "AI Assistant for Insurance Agents | HeroKit"
+   },
+   {
+    "url": "https://www.merlin.computer/ai-for/insurance-agents",
+    "title": "AI for Insurance Agents (2026): Renewals, COIs and E&O · Merlin"
+   },
+   {
+    "url": "https://wrasse.ai/insurance",
+    "title": "Wrasse for Insurance Agents — your book, handled · Wrasse"
+   },
+   {
+    "url": "https://getflow.fluxosuite.com/agents/policy-renewal-check-in",
+    "title": "Insurance Renewal Check-In Emails for Agencies · Fluxo Flow"
+   },
+   {
+    "url": "https://beforenine.ai/for/insurance/",
+    "title": "AI assistant for insurance agents & small agencies — BeforeNine"
+   },
+   {
+    "url": "https://www.publicissapient.com/content/dam/ps-reinvent/us/en/2025/07/insights-lp/insurance-broker-experience-ai/docs/How-AI-Powered-Insights.pdf",
+    "title": "How AI-Powered Insights are Transforming the Insurance Broker Experience | Publicis Sapient"
+   },
+   {
+    "url": "https://www.vertafore.com/sites/default/files/documents/Ebook-Consumer%20Survey%20Report-2025.pdf",
+    "title": "# Agent insights"
+   },
+   {
+    "url": "https://www.iiat.org/uploads/files/general/Agency-Operations/2023_TC_Hard-Market_Toolkit_FINAL-compressed.pdf",
+    "title": "RENEWAL REVIEWS  Section 8"
+   },
+   {
+    "url": "https://fractal.ai/docs/Investor-Relations/Financial-Statements-and-Annual-Reports/2027/Q2/Fractal-Investor-Presentation-Q2-27-Print-friendly.pdf",
+    "title": "CASE STUDY\n\n**AI policy review for a global insura"
+   },
+   {
+    "url": "https://www.iiabsc.com/Education/SiteAssets/Pages/AIAM/AIAM_2-CourseMaterial.pdf",
+    "title": "AIAM Module 2                                                                 Organizational Workflow"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=BdJSSXooXE8",
+    "title": "EZLynx Makes Life Easy! Why Insurance Agents Love this Management System - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=g1NgJ0nZxMk",
+    "title": "AI to help insurance agents grow their book of business | Applied Book Builder for Applied Epic - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1rr0jkb/horribly_inefficient_agency_workflows/",
+    "title": "Horribly inefficient agency workflows"
+   },
+   {
+    "url": "https://www.reddit.com/r/SaaSPlaybook/comments/1wht3kn/how_are_you_keeping_track_of_everything_before/",
+    "title": "how are you keeping track of everything before renewal season hits (insurance)"
+   },
+   {
+    "url": "https://www.reddit.com/r/lifeinsurancesales/comments/1y05ck5/insurance_agents/",
+    "title": "Insurance agents"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1ivodmm/anyone_elses_agency_assign_you_renewals_via/",
+    "title": "Anyone else's agency assign you renewals via spreadsheet?"
+   },
+   {
+    "url": "https://www.techradar.com/pro/why-transaction-data-may-be-the-missing-link-to-ai-roi",
+    "title": "Why transaction data may be the missing link to AI ROI"
+   },
+   {
+    "url": "https://www.itpro.com/business/business-strategy/how-vendor-consolidization-is-reshaping-partner-strategy-in-2026",
+    "title": "How vendor consolidation is reshaping partner strategy in 2026"
+   },
+   {
+    "url": "https://www.itpro.com/software/why-enterprise-software-is-becoming-harder-not-easier-to-buy",
+    "title": "Why enterprise software is becoming harder - not easier - to buy"
+   },
+   {
+    "url": "https://www.itpro.com/business/business-strategy/sugarcrm-rebrands-in-ai-driven-crm-and-channel-push",
+    "title": "SugarCRM rebrands in AI-driven CRM and channel push"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/how-can-resellers-use-ai-to-enhance-not-risk-their-trusted-advisor-status",
+    "title": "How can resellers use AI to enhance, not risk, their trusted advisor status"
+   },
+   {
+    "url": "https://www.techradar.com/computing/websites-apps/keep-forgetting-your-insurance-renewals-this-free-app-will-organise-them-for-you-and-could-save-you-money-in-the-process",
+    "title": "Keep forgetting your insurance renewals? This free app will organise them for you - and could save you money in the process"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1xnkw5x/built_a_saas_to_help_independent_insurance_agents/",
+    "title": "Built a SaaS to help independent insurance agents stop losing clients to missed renewals 🛡️ (Flutter + Firebase)"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1r625w1/best_crm_to_use_for_an_insurance_brokerage/",
+    "title": "Best CRM to use for an Insurance Brokerage"
+   },
+   {
+    "url": "https://www.reddit.com/r/Insurance_Companies/comments/1t6g0ic/common_reasons_renewals_get_delayed_in_insurance/",
+    "title": "Common reasons renewals get delayed in insurance agencies — and how proper follow-up systems prevent them."
+   },
+   {
+    "url": "https://www.reddit.com/r/InsurTech/comments/1vfp5z1/i_sold_policies_before_i_built_insurance_tech_ask/",
+    "title": "I sold policies before I built insurance tech. Ask me which tools are real and which are demos."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30094,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 343,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "4067f5ea857907bc",
+ "privacy": "clear"
+}

@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/real-estate-agents",
+  "headline": "Lead the agent page summary with follow-up",
+  "detail": "In the summary paragraph under the hero, replace the first sentence with: \"Sauna is an AI assistant for real estate agents that keeps the follow-up cadence going with every lead until they reply, drafting each message in your voice for you to approve.\" Leave the rest of the paragraph and the FAQ as they are. In a later weekly read, check for one thing: whether any read of this question cites sauna.ai/use-cases/real-estate-agents.",
+  "current_line": "Sauna is an AI assistant for real estate agents that keeps every lead warm while you're showing property.",
+  "note": null,
+  "sauna_facts": [
+   "Draft the response to every new inquiry in your voice and keep the cadence going until they reply.",
+   "No. Sauna drafts the replies and follow-ups; you decide what sends.",
+   "It drafts follow-ups in your voice, writes listing copy, chases disclosures and signatures, and preps you for showings"
+  ],
+  "evidence": [
+   "https://lofty.com/blog/is-there-a-real-estate-crm-that-automatically-follows-up-with-leads",
+   "https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up",
+   "https://myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents",
+   "https://luxurypresence.com/blogs/ai-lead-nurturing"
+  ]
+ },
+ "input_sha": "f4b262a5ce457453",
+ "candidates": [
+  "https://sauna.ai/use-cases/real-estate-agents",
+  "https://sauna.ai/use-cases/commercial-real-estate-brokers",
+  "https://sauna.ai/use-cases/real-estate-acquisitions-associates",
+  "https://sauna.ai/use-cases/real-estate-analysts"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Draft the response to every new inquiry in your voice and keep the cadence going until they reply.",
+   "page": "https://sauna.ai/use-cases/real-estate-agents"
+  },
+  {
+   "fact": "No. Sauna drafts the replies and follow-ups; you decide what sends.",
+   "page": "https://sauna.ai/use-cases/real-estate-agents"
+  },
+  {
+   "fact": "It drafts follow-ups in your voice, writes listing copy, chases disclosures and signatures, and preps you for showings",
+   "page": "https://sauna.ai/use-cases/real-estate-agents"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q31",
+ "round": 2,
+ "rules": "start+added"
+}

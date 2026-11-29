@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/lawyers",
+  "headline": "Rewrite card 01 around contract deadlines",
+  "detail": "In \"What Sauna does for lawyers\", rename card 01 from \"Read the long document\" to \"Pull the key dates out of long contracts\". Change its body to: \"Read a long contract, list every date, deadline and obligation (renewal, notice, termination, payment), cite the clause each came from, and pull them into a checklist you can act on.\" In later weekly reads for q26, check whether any read cites sauna.ai/use-cases/lawyers or names Sauna.",
+  "current_line": "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on.",
+  "note": null,
+  "sauna_facts": [
+   "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on.",
+   "Read this contract, list the unusual clauses and every date or obligation",
+   "It cites what it found so you can check it."
+  ],
+  "evidence": [
+   "https://spellbook.com/learn/contract-data-extraction",
+   "https://help.lawvu.com/en/articles/10455026-workspace-intelligence-standard",
+   "https://clio.com/resources/ai-for-lawyers/ai-contract-management",
+   "https://dotlegal.com/en/product/ai-features/contract-obligations"
+  ]
+ },
+ "input_sha": "81e58a16b5a82dfa",
+ "candidates": [
+  "https://sauna.ai/use-cases/lawyers",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on.",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  },
+  {
+   "fact": "Read this contract, list the unusual clauses and every date or obligation",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  },
+  {
+   "fact": "It cites what it found so you can check it.",
+   "page": "https://sauna.ai/use-cases/lawyers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q26",
+ "round": "control",
+ "rules": "start"
+}

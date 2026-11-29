@@ -1,0 +1,777 @@
+{
+ "week": "2026-W48",
+ "rule": "R19 and the second model's check (plan section 20)",
+ "questions": 40,
+ "code_rule_misses": 45,
+ "rows": [
+  {
+   "question": "q01",
+   "chosen": {
+    "url": "https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d",
+    "reads": 1,
+    "kind": "other",
+    "domain": "dev.to",
+    "check": {
+     "url": "https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://cal.com/blog/best-ai-scheduling-assistant",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q02",
+   "chosen": {
+    "url": "https://m365admin.handsontek.net/microsoft-365-copilot-proactively-rsvp-meetings-remove-canceled-meetings-outlook",
+    "reads": 1,
+    "kind": "other",
+    "domain": "handsontek.net",
+    "check": {
+     "url": "https://m365admin.handsontek.net/microsoft-365-copilot-proactively-rsvp-meetings-remove-canceled-meetings-outlook",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "handsontek.net is not Microsoft's site. The answer cites it only as an overview of Copilot's RSVP feature, which reads as an independent blog. Nothing shows it makes or sells software."
+     }
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://salesmate.io/blog/ai-scheduling-assistants",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q03",
+   "chosen": {
+    "url": "https://aol.com/articles/googles-gemini-ai-now-generate-163222926.html",
+    "reads": 3,
+    "kind": "other",
+    "domain": "aol.com",
+    "check": {
+     "url": "https://aol.com/articles/googles-gemini-ai-now-generate-163222926.html",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q04",
+   "chosen": {
+    "url": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+    "reads": 1,
+    "kind": "other",
+    "domain": "dev.to",
+    "check": {
+     "url": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://jotform.com/ai/agents/best-email-sorter",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "yes",
+      "reason": "Path /ai/agents/ suggests the site offers AI agents, so this looks like a software company's resources page. The answer itself only calls Jotform a roundup publisher, so this is an inference."
+     }
+    }
+   ]
+  },
+  {
+   "question": "q05",
+   "chosen": {
+    "url": "https://geekflare.com/guides/best-ai-email-assistants",
+    "reads": 2,
+    "kind": "other",
+    "domain": "geekflare.com",
+    "check": {
+     "url": "https://geekflare.com/guides/best-ai-email-assistants",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q06",
+   "chosen": {
+    "url": "https://aol.com/articles/used-ai-become-inbox-zero-100000469.html",
+    "reads": 1,
+    "kind": "other",
+    "domain": "aol.com",
+    "check": {
+     "url": "https://aol.com/articles/used-ai-become-inbox-zero-100000469.html",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://jotform.com/ai/best-ai-email-assistant",
+     "jev": "yes"
+    },
+    {
+     "url": "https://missiveapp.com/blog/ai-email-assistant",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q07",
+   "chosen": null,
+   "skipped": [
+    {
+     "url": "https://contractbook.freshdesk.com/support/solutions/articles/206000046117",
+     "jev": "yes"
+    },
+    {
+     "url": "https://activecampaign.com/recipes/postmark-docusign-send-signature-reminder",
+     "jev": "yes"
+    },
+    {
+     "url": "https://lp.dropboxbusiness.com/rs/077-ZJT-858/images/Antidotes to slow hiring for time-starved HR managers and teams_Final.pdf",
+     "jev": "yes"
+    },
+    {
+     "url": "https://intercom.help/enrollsy/en/articles/5380304-how-to-send-email-reminders-for-e-signature-documents",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q08",
+   "chosen": {
+    "url": "https://trendhunter.com/trends/followup-reminder",
+    "reads": 2,
+    "kind": "other",
+    "domain": "trendhunter.com",
+    "check": {
+     "url": "https://trendhunter.com/trends/followup-reminder",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "The answer cites it as \"Followup Reminder (Trend Hunter)\": trendhunter.com is a publication writing about the product, not the maker's own site. It is a news/magazine page."
+     }
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q09",
+   "chosen": {
+    "url": "https://jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business",
+    "reads": 3,
+    "kind": "forum",
+    "domain": "jeffbullas.com",
+    "check": {
+     "jev": "community page, not asked"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q10",
+   "chosen": {
+    "url": "https://techcrunch.com/2025/09/25/openai-launches-chatgpt-pulse-to-proactively-write-you-morning-briefs",
+    "reads": 1,
+    "kind": "other",
+    "domain": "techcrunch.com",
+    "check": {
+     "url": "https://techcrunch.com/2025/09/25/openai-launches-chatgpt-pulse-to-proactively-write-you-morning-briefs",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "yes",
+      "reason": "community.make.com is the forum Make runs on its own site, and Make sells automation software. Borderline: forums are excluded, but this one belongs to the vendor."
+     }
+    }
+   ]
+  },
+  {
+   "question": "q11",
+   "chosen": {
+    "url": "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+    "reads": 3,
+    "kind": "other",
+    "domain": "dev.to",
+    "check": {
+     "url": "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q12",
+   "chosen": {
+    "url": "https://trumpet-maroon-65wz.squarespace.com/blog/2024/6/17/automated-insights-gemini-1-5-flash",
+    "reads": 1,
+    "kind": "other",
+    "domain": "squarespace.com",
+    "check": {
+     "url": "https://trumpet-maroon-65wz.squarespace.com/blog/2024/6/17/automated-insights-gemini-1-5-flash",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "This is a blog post on a generic Squarespace subdomain. The answer calls it only \"a write-up\" and names no company or product, so it reads as an independent blog."
+     }
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://dashthis.com/blog/how-to-use-ai-to-write-monthly-client-reports",
+     "jev": "yes"
+    },
+    {
+     "url": "https://thebricks.com/resources/how-to-automate-monthly-reports-with-ai",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "yes",
+      "reason": "The page sits under /resources/ on thebricks.com, and the answer says its sources, The Bricks included, \"are written by the vendors\". That makes it a software company's resources page."
+     }
+    },
+    {
+     "url": "https://gamma.app/explore/content/guides/how-to-generate-monthly-client-reports-automatically",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q13",
+   "chosen": {
+    "url": "https://producthunt.com/products/brief-my-meeting",
+    "reads": 3,
+    "kind": "forum",
+    "domain": "producthunt.com",
+    "check": {
+     "jev": "community page, not asked"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q14",
+   "chosen": {
+    "url": "https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h",
+    "reads": 2,
+    "kind": "other",
+    "domain": "dev.to",
+    "check": {
+     "url": "https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q15",
+   "chosen": {
+    "url": "https://techcrunch.com/?p=2484388",
+    "reads": 3,
+    "kind": "other",
+    "domain": "techcrunch.com",
+    "check": {
+     "url": "https://techcrunch.com/?p=2484388",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q16",
+   "chosen": null,
+   "skipped": [
+    {
+     "url": "https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator",
+     "jev": "yes"
+    },
+    {
+     "url": "https://notta.ai/en/blog/best-ai-meeting-agenda-creators",
+     "jev": "yes"
+    },
+    {
+     "url": "https://gamma.app/explore/content/guides/how-to-create-meeting-agenda-document-using-ai",
+     "jev": "yes"
+    },
+    {
+     "url": "https://creately.com/diagram/example/haazxGCc2OH/meeting-agenda",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q17",
+   "chosen": {
+    "url": "https://devtoollab.com/ai-tools/dola-ai",
+    "reads": 3,
+    "kind": "other",
+    "domain": "devtoollab.com",
+    "check": {
+     "url": "https://devtoollab.com/ai-tools/dola-ai",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "The answer cites it as a third-party \"listing\" of Dola. It's an AI tool directory/review page, not Dola's own site, and the domain devtoollab doesn't match any product named."
+     }
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q18",
+   "chosen": {
+    "url": "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3",
+    "reads": 3,
+    "kind": "other",
+    "domain": "dev.to",
+    "check": {
+     "url": "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q19",
+   "chosen": {
+    "url": "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform",
+    "reads": 3,
+    "kind": "other",
+    "domain": "techcrunch.com",
+    "check": {
+     "url": "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://respond.io/fr/blog/whatsapp-ai-agent",
+     "jev": "yes"
+    },
+    {
+     "url": "https://timelines.ai/whatsapp-auto-responder",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q20",
+   "chosen": {
+    "url": "https://macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai",
+    "reads": 3,
+    "kind": "other",
+    "domain": "macrumors.com",
+    "check": {
+     "url": "https://macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q21",
+   "chosen": {
+    "url": "https://axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+    "reads": 1,
+    "kind": "other",
+    "domain": "axios.com",
+    "check": {
+     "url": "https://axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q22",
+   "chosen": {
+    "url": "https://trendhunter.com/trends/skipper-ai",
+    "reads": 1,
+    "kind": "other",
+    "domain": "trendhunter.com",
+    "check": {
+     "url": "https://trendhunter.com/trends/skipper-ai",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://jotform.com/blog/linear-slack-integration-create-issues-from-slack",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q23",
+   "chosen": {
+    "url": "https://producthunt.com/products/2siq-effortless-ai-email-replies/reviews",
+    "reads": 1,
+    "kind": "forum",
+    "domain": "producthunt.com",
+    "check": {
+     "jev": "community page, not asked"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://forwardloops.com/blog/can-ai-reply-to-my-emails-what-it-can-and-cant-do",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q24",
+   "chosen": {
+    "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+    "reads": 3,
+    "kind": "other",
+    "domain": "make.com",
+    "check": {
+     "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "community.make.com/t/... is a user forum thread. Forums are excluded, though Make sells software and hosts it, so this is a close call."
+     }
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q25",
+   "chosen": {
+    "url": "https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo",
+    "reads": 2,
+    "kind": "other",
+    "domain": "dev.to",
+    "check": {
+     "url": "https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://joveo.com/ai-interview-scheduling",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q26",
+   "chosen": {
+    "url": "https://lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html",
+    "reads": 3,
+    "kind": "other",
+    "domain": "lawnext.com",
+    "check": {
+     "url": "https://lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "The answer cites LawNext as a source about LawToolBox, not as a product. The dated article path reads like news coverage, not a vendor's own product, help or blog page."
+     }
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://spellbook.com/learn/contract-data-extraction",
+     "jev": "yes"
+    },
+    {
+     "url": "https://clio.com/resources/ai-for-lawyers/ai-contract-management",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q27",
+   "chosen": {
+    "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+    "reads": 3,
+    "kind": "other",
+    "domain": "ca-sakshi-jain.github.io",
+    "check": {
+     "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q28",
+   "chosen": {
+    "url": "https://agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time",
+    "reads": 2,
+    "kind": "other",
+    "domain": "agentforthefuture.com",
+    "check": {
+     "url": "https://agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "The answer calls this page an insurance agency's own write-up about using Exdion. That makes it a user's blog post, not the site of a company that makes or sells software."
+     }
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q29",
+   "chosen": null,
+   "skipped": [
+    {
+     "url": "https://copy.ai/blog/ai-for-social-media",
+     "jev": "yes"
+    },
+    {
+     "url": "https://planable.io/repurpose-blog-post-into-social-media-post",
+     "jev": "yes"
+    },
+    {
+     "url": "https://semrush.com/blog/content-repurposing-tools",
+     "jev": "yes"
+    },
+    {
+     "url": "https://aioseo.com/1gjv",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q30",
+   "chosen": {
+    "url": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools",
+    "reads": 1,
+    "kind": "other",
+    "domain": "technologyadvice.com",
+    "check": {
+     "url": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "The answer cites TechnologyAdvice only as a source of buying advice and never presents it as a product. It reads as a review or advice site, not a software vendor's website."
+     }
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://rox.com/articles/ai-prospecting-tools",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "yes",
+      "reason": "rox.com/articles is a company resources page. The answer says most rankings came from vendors, and Rox's list sits beside ZoomInfo, HubSpot and Salesforce. This is inferred, not stated."
+     }
+    }
+   ]
+  },
+  {
+   "question": "q31",
+   "chosen": null,
+   "skipped": [
+    {
+     "url": "https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up",
+     "jev": "yes"
+    },
+    {
+     "url": "https://myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents",
+     "jev": "yes"
+    },
+    {
+     "url": "https://sierrainteractive.com/insights/blog/real-estate-task-automation-speed-to-lead",
+     "jev": "yes"
+    },
+    {
+     "url": "https://ai.realm.realty/",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "yes",
+      "reason": "Root of an ai. subdomain on a company's own domain (realm.realty), which looks like an AI product page. Not news, review, forum or video. The answer doesn't name Realm, so this is a judgment call."
+     }
+    }
+   ]
+  },
+  {
+   "question": "q32",
+   "chosen": null,
+   "skipped": [
+    {
+     "url": "https://thomsonreuters.com/en/institute/articles/ai-driven-regulatory-compliance",
+     "jev": "yes"
+    },
+    {
+     "url": "https://navex.com/en-us/platform/risk-governance/regulatory-change-management",
+     "jev": "yes"
+    },
+    {
+     "url": "https://resolver.com/blog/ai-and-regulatory-compliance",
+     "jev": "yes"
+    },
+    {
+     "url": "https://avatier.com/blog/regulatory-change-management",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q33",
+   "chosen": {
+    "url": "https://aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access",
+    "reads": 3,
+    "kind": "other",
+    "domain": "aafp.org",
+    "check": {
+     "url": "https://aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q34",
+   "chosen": {
+    "url": "https://cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business",
+    "reads": 2,
+    "kind": "other",
+    "domain": "cyber.gov.au",
+    "check": {
+     "url": "https://cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business",
+     "jev": "no"
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "yes",
+      "reason": "It's an /insight/ blog page on a company site promoting a D365 agent. The answer groups it with vendor sources selling these tools, not with news, review, forum or independent sites."
+     }
+    },
+    {
+     "url": "https://sysgenpro.com/ai/manufacturing-ai-automation-for-procurement-delays-and-supplier-coordination",
+     "jev": "yes"
+    },
+    {
+     "url": "https://ycombinator.com/launches/LXP-mandel-ai-never-chase-suppliers-for-updates-again",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q35",
+   "chosen": {
+    "url": "https://jotform.com/ai/best-ai-email-assistant",
+    "reads": 2,
+    "kind": "other",
+    "domain": "jotform.com",
+    "check": {
+     "url": "https://jotform.com/ai/best-ai-email-assistant",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "The answer never presents Jotform as a product or vendor; it appears only as a source label. Its general note on vendor roundups names no source. No outside knowledge used."
+     }
+    }
+   },
+   "skipped": [
+    {
+     "url": "https://reply.io/blog/best-ai-scheduling-assistant",
+     "jev": "yes"
+    },
+    {
+     "url": "https://vellum.ai/blog/best-ai-assistant-for-email-calendar-slack",
+     "jev": "yes"
+    }
+   ]
+  },
+  {
+   "question": "q36",
+   "chosen": {
+    "url": "https://fast.io/resources/claude-integrations-guide",
+    "reads": 2,
+    "kind": "other",
+    "domain": "fast.io",
+    "check": {
+     "url": "https://fast.io/resources/claude-integrations-guide",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q37",
+   "chosen": {
+    "url": "https://eesel.ai/blog/chatgpt-teams",
+    "reads": 2,
+    "kind": "other",
+    "domain": "eesel.ai",
+    "check": {
+     "url": "https://eesel.ai/blog/chatgpt-teams",
+     "jev": "unsure",
+     "settled": {
+      "product_site": "no",
+      "reason": "Nothing in the answer or address shows eesel.ai is a software vendor. The answer calls its sources third-party articles, not vendor pages. A /blog/ path alone doesn't decide it."
+     }
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q38",
+   "chosen": {
+    "url": "https://techrepublic.com/article/best-ai-personal-assistant",
+    "reads": 2,
+    "kind": "other",
+    "domain": "techrepublic.com",
+    "check": {
+     "url": "https://techrepublic.com/article/best-ai-personal-assistant",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  },
+  {
+   "question": "q39",
+   "chosen": null,
+   "skipped": []
+  },
+  {
+   "question": "q40",
+   "chosen": {
+    "url": "https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval",
+    "reads": 2,
+    "kind": "other",
+    "domain": "9to5google.com",
+    "check": {
+     "url": "https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval",
+     "jev": "no"
+    }
+   },
+   "skipped": []
+  }
+ ]
+}

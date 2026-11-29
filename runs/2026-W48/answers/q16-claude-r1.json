@@ -1,0 +1,102 @@
+{
+ "question_id": "q16",
+ "question_sha": "f6a1d8aeaa9b1b3d",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:08:56Z",
+ "finished_at": "2026-11-25T22:09:15Z",
+ "duration_ms": 18435,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. An AI can draft a meeting agenda, and many tools now do it. General chatbots like Claude or ChatGPT can do it too if you give them a prompt.\n\n**How it usually works**\n- You give the AI the meeting's purpose, attendees, length, and any notes from earlier meetings.\n- It returns a structured draft with topics, time blocks, and sometimes talking points.\n- You edit the draft and share it.\n\n**Tools that offer this**\n- [ClickUp Brain](https://clickup.com/features/ai/meeting-agenda-generator) drafts an agenda from a short description of the meeting's purpose.\n- [Adobe Acrobat AI Assistant](https://www.adobe.com/acrobat/resources/ai-meeting-agenda.html) builds an agenda from files you upload.\n- [Fellow](https://fellow.app/blog/meetings/ai-generated-meeting-agendas) creates headings and talking points from the meeting title and calendar description.\n- [Gamma](https://gamma.app/explore/content/guides/how-to-create-meeting-agenda-document-using-ai) turns rough topics or previous notes into a designed agenda.\n- [Creately](https://creately.com/diagram/example/haazxGCc2OH/meeting-agenda) has AI agenda templates with time blocks.\n- [QuillBot](https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator), [Taskade](https://www.taskade.com/agents/business/meeting-agenda-generator), and [Notta](https://www.notta.ai/en/blog/best-ai-meeting-agenda-creators) have generators too. Notta's comparison also covers tools that add transcription and follow-up summaries.\n- [Zapier](https://zapier.com/automation/use-case/using-ai-automate-meeting-agenda-creation-and-sharing) can automate recurring agendas and post them to Slack or create tasks.\n\n**Tips**\n- Give the AI a clear goal, the decisions you need, and the time limit. Specific input produces a better agenda.\n- Feed it notes or action items from the last meeting so the agenda follows on from them.\n- Review the draft. The AI can't know your team's politics or priorities.\n\nMost of these sources are vendor pages, so the claims are promotional and I haven't verified them. I also didn't compare pricing or output quality. To try it without signing up for anything, paste this into any AI chatbot: \"Draft a 30-minute agenda for a [type] meeting with [attendees]. Goal: [goal]. Include time allocations and desired outcomes.\"\n\nSources:\n- [ClickUp](https://clickup.com/features/ai/meeting-agenda-generator)\n- [Adobe Acrobat](https://www.adobe.com/acrobat/resources/ai-meeting-agenda.html)\n- [Fellow](https://fellow.app/blog/meetings/ai-generated-meeting-agendas)\n- [Gamma](https://gamma.app/explore/content/guides/how-to-create-meeting-agenda-document-using-ai)\n- [Creately](https://creately.com/diagram/example/haazxGCc2OH/meeting-agenda)\n- [QuillBot](https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator)\n- [Taskade](https://www.taskade.com/agents/business/meeting-agenda-generator)\n- [Notta](https://www.notta.ai/en/blog/best-ai-meeting-agenda-creators)\n- [Zapier](https://zapier.com/automation/use-case/using-ai-automate-meeting-agenda-creation-and-sharing)",
+ "search": {
+  "queries": [
+   "AI generate meeting agenda tools"
+  ],
+  "results": [
+   {
+    "url": "https://clickup.com/features/ai/meeting-agenda-generator",
+    "title": "AI Meeting Productivity"
+   },
+   {
+    "url": "https://www.adobe.com/acrobat/resources/ai-meeting-agenda.html",
+    "title": "ai meeting agenda"
+   },
+   {
+    "url": "https://www.adobe.com/in/acrobat/roc/blog/write-meeting-agenda-ai.html",
+    "title": "write meeting agenda ai"
+   },
+   {
+    "url": "https://fellow.app/blog/meetings/ai-generated-meeting-agendas",
+    "title": "Exploring AI Generated Meeting Agendas"
+   },
+   {
+    "url": "https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator",
+    "title": "ai meeting agenda generator"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-life-hacks/?p=5864",
+    "title": "microsoft 365 life hacks"
+   },
+   {
+    "url": "https://fellow.ai/blog/meetings/ai-generated-meeting-agendas/",
+    "title": "How to Build a Meeting Agenda with AI"
+   },
+   {
+    "url": "https://fellow.ai/blog/ai-generated-meeting-agendas/",
+    "title": "How to Build a Meeting Agenda with AI"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-automate-meeting-agenda-creation-and-sharing",
+    "title": "- Meeting Automation"
+   },
+   {
+    "url": "https://feedough.com/meeting-agenda-generator",
+    "title": "AI Meeting Agenda Generator"
+   },
+   {
+    "url": "https://dev.to/writegenic/how-to-create-a-meeting-agenda-with-ai-complete-guide-for-2025-2n1a",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.taskade.com/agents/business/meeting-agenda-generator",
+    "title": "download dots"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-life-hacks/?p=9895",
+    "title": "Try Microsoft 365 for free"
+   },
+   {
+    "url": "https://www.notta.ai/en/blog/best-ai-meeting-agenda-creators",
+    "title": "AI meeting agenda creator tools comparison chart showing various software interfaces and features for 2026"
+   },
+   {
+    "url": "https://gamma.app/explore/content/guides/how-to-create-meeting-agenda-document-using-ai",
+    "title": "how to create meeting agenda document using ai"
+   },
+   {
+    "url": "https://creately.com/diagram/example/haazxGCc2OH/meeting-agenda",
+    "title": "AI Meeting Agenda Template"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1312,
+  "cache_read_input_tokens": 2507,
+  "cache_creation_input_tokens": 2368
+ },
+ "raw_sha256": "12561b070e5adf51",
+ "privacy": "clear"
+}

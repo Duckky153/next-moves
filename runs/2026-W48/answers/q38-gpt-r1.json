@@ -1,0 +1,211 @@
+{
+ "question_id": "q38",
+ "question_sha": "1193d9f880f332cc",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:08:53Z",
+ "finished_at": "2026-11-25T22:09:07Z",
+ "duration_ms": 14414,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you’re not technical, start with the AI that’s built into the apps you already use:\n\n- **Microsoft 365? Try Microsoft Copilot.** It can help with tasks in apps such as Word, Excel, Outlook, and Teams. [Microsoft’s Copilot overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-overview)\n- **Google Workspace? Try Gemini.** It works in Gmail, Docs, Sheets, Slides, and Drive, so you can ask for help where you’re already working. [Google’s Gemini guide](https://support.google.com/a/users/answer/15146419?hl=en)\n- **Not sure, or want a general helper? Try ChatGPT.** You can ask it to draft or improve emails, summarize documents, brainstorm, or explain information in a spreadsheet. [ChatGPT overview](https://chatgpt.com/overview/) · [What ChatGPT can do with files and data](https://help-lb.openai.com/en/articles/9260256-chatgpt-capabilities-overview)\n- **Another general option is Claude.** It can help with writing, research, and working with documents and files. [Claude overview](https://claude.com/product/overview?lang=us)\n\nYou don’t need special technical skills. Describe what you need in plain language, include the relevant text or file if appropriate, and say what the finished result should look like. For example: “Turn these notes into a short, friendly email with three action items.”\n\nTreat the result as a draft: check names, dates, and numbers before using it. For confidential work information, use only a tool your employer has approved.",
+ "search": {
+  "queries": [
+   "official ChatGPT work tasks writing summarizing data analysis features",
+   "official Microsoft Copilot work apps Word Excel Outlook Teams features",
+   "official Google Gemini for Workspace Gmail Docs Sheets features",
+   "official Claude for work writing analysis artifacts features"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/claude-can-now-write-review-and-approve-its-own-code-heres-why-thats-a-big-deal",
+    "title": "Claude can now write, review and approve its own code - here's why that's a big deal"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude-vs-chatgpt-5-differences-that-could-change-which-ai-you-use",
+    "title": "Claude vs. ChatGPT: 5 key differences that could change which AI you use"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-is-giving-plus-users-a-google-docs-style-workspace-for-interactive-pages-and-presentations-and-some-pages-can-even-update-themselves",
+    "title": "ChatGPT is giving Plus users a Google Docs-style workspace"
+   },
+   {
+    "url": "https://www.itpro.com/software-engineering/anthropics-new-claude-ship-service-hands-the-reins-to-agents-to-fix-and-review-code-changes-but-the-company-warns-it-may-miss-bugs-security-vulnerabilities-or-other-issues",
+    "title": "Anthropic's new Claude Ship service hands the reins to agents to fix and review code changes"
+   },
+   {
+    "url": "https://www.techradar.com/pro/good-news-for-ai-coders-anthropics-claude-ship-is-now-able-to-review-pull-requests-and-even-ship-code-fixes-all-on-its-own",
+    "title": "Good news for AI coders - Anthropic's Claude Ship is now able to review pull requests and even ship code fixes all on its own"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/google-gemini-ai-gets-a-token-saving-update-that-anyone-can-appreciate-and-better-native-file-support",
+    "title": "Google Gemini AI gets a token saving update that anyone can appreciate - and better native file support"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/get-started-with-work",
+    "title": "Get started with ChatGPT Work | ChatGPT Learn"
+   },
+   {
+    "url": "https://claude.com/product/overview?lang=us",
+    "title": "Claude | The AI assistant for work"
+   },
+   {
+    "url": "https://chatgpt.com/overview/",
+    "title": "Overview | ChatGPT"
+   },
+   {
+    "url": "https://claude.com/resources/guides/claude-cowork-product-guide/product-overview",
+    "title": "Product overview - Claude Cowork product guide | Claude by Anthropic"
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/15146419?hl=en",
+    "title": "Using Google Workspace with Gemini - Google Workspace Learning Center"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final.pdf?li_ed=CwEAAAGTEbN3fjJEl3FPDpBrKF_Uq6Et_HjESatbe4UvcN-Smrn_ZrpWIjdRnVK7z62AwBRWpkGErTSnYt2svtmfsU3kp30yTbzrEg",
+    "title": "# Introduction"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "title": "ChatGPT capabilities overview | OpenAI Help Center"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-overview?trk=public_post_comment-text",
+    "title": "What is Microsoft Copilot? | Microsoft Learn"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+    "title": "Create and edit files with Claude | Claude Help Center"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "What are artifacts and how do I use them? | Claude Help Center"
+   },
+   {
+    "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/google-workspace-with-gemini?rd=2&visit_id=639175303402119315-78151366",
+    "title": "Google Workspace with Gemini  |  Generative AI  |  Google Workspace Help"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/en_gemini_enterprise_guide.pdf",
+    "title": "# Gemini Enterprise and Google Workspace"
+   },
+   {
+    "url": "https://chatgpt.com/work/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "ChatGPT Work: AI for Projects, Tasks, and Teams"
+   },
+   {
+    "url": "https://assets.claude.com/ea738626e8e62361b11c53310fcbe4067e34f314.pdf",
+    "title": "Claude-eBook-Claude-Cowork-product-guide-06052026"
+   },
+   {
+    "url": "https://www.anthropic.com/news/projects",
+    "title": "Collaborate with Claude on Projects \\ Anthropic"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yRc5HcGJ-Cs",
+    "title": "Meet ChatGPT Work - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=kuGjypoJKwk",
+    "title": "ChatGPT Work, now powered by GPT-6 Astra - YouTube"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/quick_start_guide_to_google_ai.pdf",
+    "title": "A Quick-Start Guide"
+   },
+   {
+    "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/34783bca828d7fa331f515ced26f1c9232151b2c.pdf",
+    "title": "Chapter 1\n\n# Product overview\n\nClaude shows up to"
+   },
+   {
+    "url": "https://www.evalcommunity.com/wp-content/uploads/2026/11/EvalCommunity-Guide-to-Claude.pdf",
+    "title": "The Evaluator’s & Development Professional’s Guide to Claude"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_NewsFromGoogle/comments/1wbsc8e/tackle_your_todo_list_with_new_features_in_our/",
+    "title": "Tackle your to-do list with new features in our Google AI plans"
+   },
+   {
+    "url": "https://www.reddit.com/r/AIGuild/comments/1rqd3sp/from_blank_page_to_finished_work_gemini_becomes/",
+    "title": "From Blank Page to Finished Work: Gemini Becomes Your Google Workspace Teammate"
+   },
+   {
+    "url": "https://www.reddit.com/r/k12sysadmin/comments/1sz73ah/google_workspace_gemini_bottom_bar/",
+    "title": "Google Workspace Gemini Bottom Bar"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xq8b1u/recently_got_access_to_claude_at_work_what_are/",
+    "title": "Recently got access to Claude at work - what are some interesting ways you're actually using it?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Bard/comments/1w6caer/google_rolling_out_gmail_live_docs_live_and_keep/",
+    "title": "Google rolling out Gmail Live, Docs Live, and Keep Live"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1whi0ow/how_good_is_gemini_with_sheets/",
+    "title": "How good is Gemini with Sheets?"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/google-workspace-just-got-a-huge-gemini-update-heres-what-to-expect-with-new-ai-features-in-docs-slides-sheets-and-drive",
+    "title": "Google Workspace just got a huge Gemini update: Here's what to expect with new AI features in Docs, Slides, Sheets, and Drive"
+   },
+   {
+    "url": "https://www.reddit.com/r/gsuite/comments/1ikv4a2",
+    "title": "Gemini extension are enabled but do not work with Workspace"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1fjsnn5",
+    "title": "Google WorkSpaceLabs Gemini:(AiRelatedFeatures)by:@Google"
+   },
+   {
+    "url": "https://www.reddit.com/r/GeminiAI/comments/1qwir6s/can_i_use_gemini_in_google_doc_with_google_one_ai/",
+    "title": "can I use gemini in google doc with google one ai plus subscription?"
+   },
+   {
+    "url": "https://www.reddit.com/r/googledocs/comments/1wfsoof/clippy_is_back/",
+    "title": "Clippy is back"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xfbu3d/just_got_claude_for_work/",
+    "title": "Just Got Claude for Work"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1u899dw/best_way_to_use_claude_for_research_and_writing/",
+    "title": "Best way to use Claude for research and writing."
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ChatGPT",
+    "title": "ChatGPT"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Google",
+    "title": "Google"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Claude_%28AI%29",
+    "title": "Claude (AI)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30306,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 473,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "3832b481198844d5",
+ "privacy": "clear"
+}

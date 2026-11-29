@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/whatsapp",
+  "headline": "Publish a WhatsApp catch-up guide",
+  "detail": "Add /learn/whatsapp in the same layout as /learn/imessage. Open with the question in plain words: can Sauna catch me up on busy WhatsApp groups? Answer with the lines in sauna_facts (it reads WhatsApp, catches you up on what you missed, acts only after you approve) and add one example prompt. Before publishing, ask product which WhatsApp chats Sauna reads. In later weekly reads, check whether any q20 answer cites sauna.ai/learn/whatsapp.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "It reads your email, LinkedIn, Instagram and WhatsApp, and replies in your voice.",
+   "Catch you up on what you missed while away",
+   "It's the same Sauna everywhere, and it remembers everything. Tell it something on WhatsApp, and it knows it in Slack too.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai",
+   "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries",
+   "https://businesstoday.in/technology/news/story/whatsapp-is-using-meta-ai-to-read-your-group-chats-but-your-messages-are-still-private-481906-2025-06-26"
+  ]
+ },
+ "input_sha": "f790db5fe6342f23",
+ "candidates": [
+  "https://sauna.ai/integrations/whatsapp-business",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "It reads your email, LinkedIn, Instagram and WhatsApp, and replies in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Catch you up on what you missed while away",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  },
+  {
+   "fact": "It's the same Sauna everywhere, and it remembers everything. Tell it something on WhatsApp, and it knows it in Slack too.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q20",
+ "round": 1,
+ "rules": "start"
+}

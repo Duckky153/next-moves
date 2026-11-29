@@ -1,0 +1,6251 @@
+{
+ "week": "2026-W48",
+ "week_label": "Week of Nov 23",
+ "dates": "Nov 25",
+ "tools": [
+  {
+   "name": "Claude Code",
+   "model": "claude-sonnet-5-5",
+   "note": ""
+  },
+  {
+   "name": "Codex",
+   "model": "gpt-6-luna",
+   "note": "set to"
+  }
+ ],
+ "questions": 40,
+ "reads_each": 3,
+ "count": {
+  "named": 0,
+  "good": 240,
+  "failed": 0,
+  "not_named": 240,
+  "wordware": 0
+ },
+ "near_zero": true,
+ "split": {
+  "review": 10,
+  "held": 30
+ },
+ "review": {
+  "approved": 3,
+  "changes": 7
+ },
+ "decided_by": "ai-reviewer",
+ "moves": [
+  {
+   "id": "q07",
+   "n": 7,
+   "question": "What tool chases people who still haven't signed the contracts I sent?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": null,
+   "status": "Waiting",
+   "reach": {
+    "answers": 0,
+    "questions": 0,
+    "here": 0
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:13 pm",
+     "domains": [
+      "spotdraft.com",
+      "citrix.com",
+      "sharefile.com",
+      "freshdesk.com"
+     ],
+     "more": 6,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You don't need a separate tool for this. Most e-signature platforms can automatically remind people who haven't signed.…",
+     "answer": "q07-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:31 pm",
+     "domains": [
+      "pandadoc.com",
+      "spotdraft.com",
+      "freshdesk.com",
+      "sharefile.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You probably don't need a separate tool. Most e-signature platforms can send automatic reminders to people who haven't…",
+     "answer": "q07-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:39 pm",
+     "domains": [
+      "docusign.com",
+      "pandadoc.com",
+      "signnow.com",
+      "spotdraft.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Most e-signature tools do this with automatic reminders. You turn them on, and the tool emails signers who haven't…",
+     "answer": "q07-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:11 pm",
+     "domains": [
+      "dropboxbusiness.com",
+      "contractbook.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "An e-signature tool can automatically remind people who haven’t signed. For example, Dropbox Sign sends reminders to…",
+     "answer": "q07-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:26 pm",
+     "domains": [
+      "dropboxbusiness.com",
+      "contractbook.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "An e-signature tool can chase unsigned contracts by automatically sending reminders. For example, Dropbox Sign can…",
+     "answer": "q07-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:32 pm",
+     "domains": [
+      "flowsign.app"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Flowsign automatically reminds candidates and clients who haven’t signed the contracts you sent. Flowsign’s recruitment…",
+     "answer": "q07-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Lead DocuSign page with contract chasing",
+    "target": "https://sauna.ai/integrations/docusign",
+    "detail": "In the hero, under \"AI Agent for DocuSign\", replace the first sentence with: \"Sauna chases people who still haven't signed the contracts you sent in DocuSign: it lists who hasn't signed, drafts a polite follow-up to each, and waits for your approval before it sends.\" Leave the matching FAQ answer as it is. In a later weekly read, check whether any q07 answer cites sauna.ai/integrations/docusign.",
+    "current_line": "Sauna handles the document work in DocuSign: it drafts, reads, and chases — turning a request into a finished doc or tracking a signature until it's done.",
+    "note": null,
+    "facts": [
+     "Track who hasn't signed and draft the chase",
+     "List who hasn't signed in DocuSign and draft a polite follow-up to each.",
+     "waits for your approval before it writes anything"
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/docusign"
+    ]
+   },
+   "earlier": {
+    "title": "Reword chase line to match the question",
+    "detail": "In 'What you can do', replace item 03 with: 'Chase people who still haven't signed the contracts you sent: Sauna lists who hasn't signed, drafts a polite follow-up to each, and waits for your approval before sending.' Add an FAQ entry, 'Can Sauna chase unsigned contracts?', and answer it with the same lines. In later weekly reads for q07, check whether this page appears among the cited pages and whether any answer names Sauna.",
+    "note": null,
+    "kind_words": "Change a Sauna page",
+    "target": "https://sauna.ai/integrations/docusign"
+   },
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "changes",
+     "at": "Nov 28",
+     "rule": "Make one edit per move and don't add an FAQ that repeats the line you rewrote.",
+     "number": 17
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q17",
+   "n": 17,
+   "question": "Can I manage my work calendar just by texting an assistant on iMessage?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://devtoollab.com/ai-tools/dola-ai",
+    "domain": "devtoollab.com",
+    "kind": "other"
+   },
+   "status": "Waiting",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:05 pm",
+     "domains": [
+      "fastcompany.com",
+      "devtoollab.com",
+      "lindy.ai",
+      "pally.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, you can. Several AI assistants let you manage a calendar by texting them, and some work over iMessage. Most of…",
+     "answer": "q17-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:33 pm",
+     "domains": [
+      "lindy.ai",
+      "fastcompany.com",
+      "devtoollab.com",
+      "get-alfred.ai"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several third-party assistants let you manage a calendar by texting over iMessage. Apple doesn't offer this…",
+     "answer": "q17-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:48 pm",
+     "domains": [
+      "get-alfred.ai",
+      "lindy.ai",
+      "devtoollab.com",
+      "usecarly.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, mostly. Several AI assistants let you manage a calendar by texting them, and some work over iMessage. Most of what…",
+     "answer": "q17-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:18 pm",
+     "domains": [
+      "tryarden.io",
+      "apple.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, with the right assistant—but check which calendar it connects to and what it can actually do. Some services you…",
+     "answer": "q17-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:28 pm",
+     "domains": [
+      "cal.com",
+      "tryarden.io",
+      "apple.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes—if your calendar is supported by an assistant that can edit it. For example, Cal.ai says you can text it in…",
+     "answer": "q17-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:37 pm",
+     "domains": [
+      "textarden.com",
+      "apple.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, if you use an assistant that connects to your calendar. For example, Arden says you can text it in iMessage to…",
+     "answer": "q17-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a calendar line to the iMessage page",
+    "target": "https://sauna.ai/learn/imessage",
+    "detail": "Right after 'Send a question, leave a voice note, drop a screenshot, Sauna replies in the thread.', add one sentence: 'With Google Calendar connected, you can text Sauna to find times, book meetings and triage invites, and it waits for your approval before it writes anything.' Link 'Google Calendar' to /integrations/google-calendar. In a later weekly read, look for whether any q17 answer cites sauna.ai/learn/imessage.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Sauna you can text. Same agent, reached from the Messages app on your phone.",
+     "Once Google Calendar is connected, Sauna reads and acts on it from plain language — across the web app, Slack, email, iMessage, and Superhuman — and waits for your approval before it writes anything.",
+     "03 Find times and book meetings across calendars",
+     "02 Triage invites — accept, decline, or counter — with one-line reasoning"
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/calendly",
+     "sauna.ai/integrations/google-calendar",
+     "sauna.ai/learn/imessage"
+    ]
+   },
+   "earlier": {
+    "title": "Publish a guide to calendar by iMessage",
+    "detail": "Add a Learn page titled \"Manage your work calendar by texting Sauna on iMessage\". Steps: text the number Home shows, connect Google Calendar, then sample texts (find slots, triage an invite, prep for the next meeting). Say Sauna waits for approval before it writes, and that work and personal accounts both link. Link to it from /learn/imessage and /integrations/google-calendar. In later q17 reads, check whether this page is cited or Sauna is named.",
+    "note": null,
+    "kind_words": "New Sauna page",
+    "target": "https://sauna.ai/learn/imessage/calendar"
+   },
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "changes",
+     "at": "Nov 28",
+     "rule": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+     "number": 18
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q18",
+   "n": 18,
+   "question": "What AI can send a daily summary of my work to my iMessage?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3",
+    "domain": "dev.to",
+    "kind": "other"
+   },
+   "status": "Waiting",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:07 pm",
+     "domains": [
+      "lindy.ai",
+      "getfolk.app",
+      "pally.com",
+      "thenextweb.com"
+     ],
+     "more": 5,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "No single AI does this out of the box for \"my work\" in general. Several tools can text you a daily summary on iMessage…",
+     "answer": "q18-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:22 pm",
+     "domains": [
+      "lindy.ai",
+      "getfolk.app",
+      "pally.com",
+      "clawhub.ai"
+     ],
+     "more": 4,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "No single AI does this out of the box. Several tools can, though, and the best fit depends on how much setup you want.",
+     "answer": "q18-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:50 pm",
+     "domains": [
+      "getfolk.app",
+      "lindy.ai",
+      "pally.com",
+      "thenextweb.com"
+     ],
+     "more": 4,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "No single AI does this by default, but several options can text you a daily summary on iMessage. I didn't test any of…",
+     "answer": "q18-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:06 pm",
+     "domains": [
+      "fieldy.ai",
+      "arlo.sh",
+      "apple.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Fieldy Sidekick looks like the closest fit: Fieldy says it can send a daily recap of your captured conversations to…",
+     "answer": "q18-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:19 pm",
+     "domains": [
+      "fieldy.ai",
+      "withorbit.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Fieldy Sidekick looks like a direct fit: it can send a scheduled daily recap to iMessage. You can ask it to set one…",
+     "answer": "q18-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:40 pm",
+     "domains": [
+      "withorbit.ai",
+      "zo.computer",
+      "apple.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "For an out-of-the-box option, Orbit says it works over iMessage and can send a morning brief using connected email and…",
+     "answer": "q18-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Name work summaries in the scheduled line",
+    "target": "https://sauna.ai/learn/imessage/sessions",
+    "detail": "In the 'Scheduled tasks can fire here.' bullet, change the line to: \"Get a summary of your work in iMessage on a schedule. Create a scheduled task from the Scheduled page in the web app (for example, \"summarize what I worked on today\"), set its Send to option to iMessage, and each run delivers into your thread as a fresh session.\" In a later weekly read of q18, check whether any answer cites sauna.ai/learn/imessage/sessions.",
+    "current_line": "Scheduled tasks can fire here. Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session.",
+    "note": null,
+    "facts": [
+     "Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session.",
+     "scheduled tasks are created from the Scheduled page in the web app, regardless of surface.",
+     "Ask anything. Research, draft, summarize, analyze, look things up."
+    ],
+    "quoted_from": [
+     "sauna.ai/learn/imessage/different",
+     "sauna.ai/learn/imessage/sessions"
+    ]
+   },
+   "earlier": {
+    "title": "Publish an iMessage daily summary guide",
+    "detail": "Page titled \"Get a daily summary of your work in iMessage\". Steps: connect iMessage, connect your work apps, then go to the web app's Scheduled page, create a daily task and set Send to iMessage. Say that texting Sauna can't create a schedule, and that long recaps arrive as PDFs. Link the page from /learn/imessage/sessions and /learn/web-app/scheduled. In later weekly reads for q18, check whether this page shows up among the cited pages.",
+    "note": null,
+    "kind_words": "New Sauna page",
+    "target": "https://sauna.ai/learn/imessage/daily-summary"
+   },
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "changes",
+     "at": "Nov 28",
+     "rule": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+     "number": 18
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q22",
+   "n": 22,
+   "question": "Can an AI turn a long Slack thread into a ticket for me?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://trendhunter.com/trends/skipper-ai",
+    "domain": "trendhunter.com",
+    "kind": "other"
+   },
+   "status": "Waiting",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:10 pm",
+     "domains": [
+      "atlassian.com",
+      "jotform.com",
+      "zapier.com",
+      "taskade.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several tools can turn a long Slack thread into a ticket. The AI reads the thread and drafts the title…",
+     "answer": "q22-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:27 pm",
+     "domains": [
+      "atlassian.com",
+      "trendhunter.com",
+      "linear.app",
+      "zapier.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can do this. Several tools will summarize a long Slack thread and turn it into a ticket with a title…",
+     "answer": "q22-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:37 pm",
+     "domains": [
+      "atlassian.com",
+      "taskade.com",
+      "aws.com",
+      "n8n.io"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can do this. Several tools will turn a Slack thread into a ticket, and which one fits depends on your…",
+     "answer": "q22-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:09 pm",
+     "domains": [
+      "atlassian.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. If you use Jira, install the Jira app for Slack, then choose More actions → Create work item on a message in the…",
+     "answer": "q22-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:23 pm",
+     "domains": [
+      "atlassian.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. If you use Jira, install the Jira Cloud app for Slack. From a message in a thread, choose More actions → Create…",
+     "answer": "q22-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:30 pm",
+     "domains": [
+      "atlassian.com",
+      "slack.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. An AI can turn a long Slack thread into a ticket, though the exact steps depend on your ticketing system and what…",
+     "answer": "q22-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Rewrite the ticket line on the Slack page",
+    "target": "https://sauna.ai/integrations/slack",
+    "detail": "In the \"What you can do with Sauna and Slack\" list, replace item 04 with: \"Turn a long Slack thread into a ticket: mention Sauna in the thread and it reads the whole thing, drafts the ticket, and files it only after you click create.\" Leave the rest of the page as it is. In a later weekly read, check one thing: whether any q22 answer cites sauna.ai/integrations/slack.",
+    "current_line": "04 Turn a conversation into a ticket, a doc, or a scheduled task",
+    "note": null,
+    "facts": [
+     "Turn a conversation into a ticket, a doc, or a scheduled task",
+     "Mention Sauna inside a thread and it reads the whole thing",
+     "Nothing is filed until you click create.",
+     "Sauna drafts. You send."
+    ],
+    "quoted_from": [
+     "sauna.ai/for-slack",
+     "sauna.ai/integrations/slack"
+    ]
+   },
+   "earlier": {
+    "title": "Spell out thread-to-ticket on Slack page",
+    "detail": "In the 'What you can do with Sauna and Slack' list, replace item 04 with: 'Turn a long thread into a ticket: Sauna reads every reply, not just the last one, drafts the ticket from the thread, and files nothing until you click create.' Add a FAQ entry, 'Can Sauna turn a long Slack thread into a ticket?', that gives the same answer and links to /for-slack. In later weekly reads of q22, check whether answers cite sauna.ai/integrations/slack or name Sauna for thread to ticket.",
+    "note": null,
+    "kind_words": "Change a Sauna page",
+    "target": "https://sauna.ai/integrations/slack"
+   },
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "changes",
+     "at": "Nov 28",
+     "rule": "Leave out contrast turns such as 'not just the last one' and say only what Sauna does.",
+     "number": 19
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q34",
+   "n": 34,
+   "question": "I'm a supply chain manager. Can AI write the emails to suppliers about delays?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business",
+    "domain": "cyber.gov.au",
+    "kind": "other"
+   },
+   "status": "Waiting",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:06 pm",
+     "domains": [
+      "sysgenpro.com",
+      "microsoft.com",
+      "sikich.com",
+      "gmelius.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can write these emails well. You should still review each one before it goes out.",
+     "answer": "q34-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:29 pm",
+     "domains": [
+      "gmelius.com",
+      "microsoft.com",
+      "sikich.com",
+      "ycombinator.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can write supplier delay emails, and it does this well. A person should still review each one before it goes…",
+     "answer": "q34-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:52 pm",
+     "domains": [
+      "techtarget.com",
+      "eazystock.com",
+      "microsoft.com",
+      "cofactr.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can write supplier delay emails, and drafting them is one of its more established uses in procurement. Most of…",
+     "answer": "q34-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:06 pm",
+     "domains": [
+      "supplychain247.com",
+      "nist.gov",
+      "cnil.fr"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft routine supplier emails about delays, including asking for the reason, a confirmed delivery date, and…",
+     "answer": "q34-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:25 pm",
+     "domains": [
+      "microsoft.com",
+      "cyber.gov.au"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI is well suited to drafting supplier emails about delays: it can turn your facts into a clear, professional…",
+     "answer": "q34-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:41 pm",
+     "domains": [
+      "cyber.gov.au"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft supplier emails about delays and help you make them clear, professional, and consistent. Give it the…",
+     "answer": "q34-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a supplier delay email FAQ",
+    "target": "https://sauna.ai/use-cases/supply-chain-managers",
+    "detail": "Add a first question to the \"Questions, answered.\" block: \"Can it write the emails to suppliers about delays? Yes. Sauna reads the order data in your connected sheets and Gmail and turns a delay into the supplier email or escalation. It comes back with the draft for your approval, so you check the dates and commitments before it's sent.\" Later weekly read: check whether any q34 answer cites this page.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Turn a delay, a forecast change, or an expedite into the supplier email or escalation, grounded in the data, ready to send.",
+     "Reading Google Sheets and Gmail.",
+     "It reads what it needs, does the task, and comes back with the draft for your approval.",
+     "No. Sauna flags shortages, builds the scorecards, and drafts the orders and comms; placing them waits for your approval."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/supply-chain-managers"
+    ]
+   },
+   "earlier": {
+    "title": "Add a supplier delay email FAQ",
+    "detail": "Add a first question to the Good to know FAQ: 'Can Sauna write the emails to suppliers about delays?' Answer: 'Yes. Sauna turns a delay into the supplier email or escalation, using the order and stock data you connect. You review it, and nothing goes out until you approve it.' Use the page's existing FAQ markup. In later weekly reads of q34, check whether this page appears among the cited pages and whether answers about drafting delay emails name Sauna.",
+    "note": null,
+    "kind_words": "Change a Sauna page",
+    "target": "https://sauna.ai/use-cases/supply-chain-managers"
+   },
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "changes",
+     "at": "Nov 28",
+     "rule": "Name only one thing to look for in a later weekly read.",
+     "number": 20
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q35",
+   "n": 35,
+   "question": "What's a good AI assistant for taking routine admin off my plate?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://jotform.com/ai/best-ai-email-assistant",
+    "domain": "jotform.com",
+    "kind": "other"
+   },
+   "status": "Waiting",
+   "reach": {
+    "answers": 6,
+    "questions": 4,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:08 pm",
+     "domains": [
+      "fyxer.com",
+      "reply.io",
+      "vellum.ai",
+      "zapier.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Short answer: Start with the assistant built into the email system you already use. That's Gemini for Gmail or Copilot…",
+     "answer": "q35-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:23 pm",
+     "domains": [
+      "jotform.com",
+      "vellum.ai",
+      "fyxer.com",
+      "reply.io"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Short answer: Start with the assistant built into the suite you already use: Gemini for Google Workspace, or Microsoft…",
+     "answer": "q35-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:38 pm",
+     "domains": [
+      "jotform.com",
+      "zapier.com",
+      "fyxer.com",
+      "vellum.ai"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Short answer: pick based on the mail system you use. If you use Gmail, start with Gemini. If you use Outlook, start…",
+     "answer": "q35-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:07 pm",
+     "domains": [
+      "google.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "For routine email, calendar, and scheduling admin, a good place to start is the AI assistant built into the tools you…",
+     "answer": "q35-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:20 pm",
+     "domains": [
+      "google.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "A good starting point is the AI assistant built into the tools you already use:",
+     "answer": "q35-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:31 pm",
+     "domains": [
+      "gemini.google",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "For everyday admin, Gemini’s Tasks is a good place to start if you use Google apps. It can handle scheduled or…",
+     "answer": "q35-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "outside_page",
+    "kind_words": "Note to a publication",
+    "title": "Ask Jotform to consider Sauna for its guide",
+    "target": "https://jotform.com/ai/best-ai-email-assistant",
+    "detail": "Send the note to the editors of the Jotform AI email assistant guide through the site's editorial or contact channel. It asks them to consider adding Sauna, and it describes Sauna only with lines from Sauna's own pages. To see if it landed, check one thing in a later weekly read: whether the cited jotform.com/ai/best-ai-email-assistant page lists Sauna.",
+    "current_line": null,
+    "note": "Hello from the Sauna team. We'd like to ask your editors to consider adding Sauna to your guide to the best AI email assistants. Sauna is an AI assistant. You can forward emails to it and it'll triage, draft replies, and book follow-ups in your voice. Any action that writes to email or another tool shows you the draft first and waits for your click. Thanks for considering it.",
+    "facts": [
+     "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+     "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+     "Triage the inbox, draft replies in your voice, chase what's owed."
+    ],
+    "quoted_from": [
+     "sauna.ai",
+     "sauna.ai/for-slack",
+     "sauna.ai/solutions"
+    ]
+   },
+   "earlier": {
+    "title": "Ask a cited email roundup to review Sauna",
+    "detail": "Send the note to the editors of this roundup, which two reads cited for routine admin help. The note asks them to consider reviewing Sauna for the guide and points to sauna.ai and sauna.ai/learn/email. In later weekly reads of q35, check two things: whether this page is still cited, and whether its text now includes Sauna. Also check whether any answer names Sauna next to email triage and follow-ups.",
+    "note": "Hello from the Sauna team at sauna.ai. We'd like to ask your editors to consider Sauna for your guide to the best AI email assistants. Sauna is an AI assistant: you forward emails to it, and it'll triage, draft replies and book follow-ups in your voice. Any action that writes to Gmail or another tool shows you the draft first and waits for your click. If you'd like to review it, sauna.ai and sauna.ai/learn/email have the details.",
+    "kind_words": "Note to a publication",
+    "target": "https://jotform.com/ai/best-ai-email-assistant"
+   },
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "changes",
+     "at": "Nov 28",
+     "rule": "Name only one thing to look for in a later weekly read.",
+     "number": 20
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q01",
+   "n": 1,
+   "question": "I need an AI that finds a time that works for everyone and books the meeting.",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d",
+    "domain": "dev.to",
+    "kind": "other"
+   },
+   "status": "Approved",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:17 pm",
+     "domains": [
+      "zapier.com",
+      "dev.to",
+      "cal.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI scheduling tools do this. Which one fits depends on who the attendees are.",
+     "answer": "q01-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:33 pm",
+     "domains": [
+      "zapier.com",
+      "cal.com",
+      "hubspot.com",
+      "eesel.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI scheduling tools can find a time that works for a group and book it. Which one fits depends on who is…",
+     "answer": "q01-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:45 pm",
+     "domains": [
+      "zapier.com",
+      "jotform.com",
+      "reclaim.ai",
+      "retellai.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI scheduling tools can find a time that suits a group and book it. The best one depends on where your…",
+     "answer": "q01-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:15 pm",
+     "domains": [
+      "calendly.com",
+      "reclaim.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Calendly’s Callie sounds like the closest match: you can add it to an email thread, and it coordinates a time with the…",
+     "answer": "q01-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:27 pm",
+     "domains": [
+      "useparker.co",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want an AI to handle the email back-and-forth and book the meeting, try Parker: you CC it on the scheduling…",
+     "answer": "q01-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:34 pm",
+     "domains": [
+      "calendly.com",
+      "scdl.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Calendly’s Callie sounds like the closest match: add Callie to an email thread and it coordinates availability, finds a…",
+     "answer": "q01-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a find-a-time FAQ to the Calendar page",
+    "target": "https://sauna.ai/integrations/google-calendar",
+    "detail": "Under 'Good to know Questions, answered.', add this as the first FAQ: 'Can Sauna find a time that works for everyone and book the meeting?' Answer: 'Yes. Sauna finds times and books meetings across calendars, drafts the invite and the agenda, and waits for your approval before it writes anything.' In later weekly reads of q01, check whether any answer names Sauna or cites this page for finding a shared time and booking it.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Find times and book meetings across calendars",
+     "Find three slots this week on Google Calendar and draft the invite.",
+     "Draft the agenda and the follow-up",
+     "and waits for your approval before it writes anything"
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/google-calendar"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "approved",
+     "at": "Nov 28"
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q15",
+   "n": 15,
+   "question": "Is there an AI that emails everyone a recap after our meetings?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://techcrunch.com/?p=2484388",
+    "domain": "techcrunch.com",
+    "kind": "other"
+   },
+   "status": "Approved",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:14 pm",
+     "domains": [
+      "dialpad.com",
+      "webex.com",
+      "techcrunch.com",
+      "mixmax.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI tools can send a recap to everyone after a meeting. They differ in who receives it.",
+     "answer": "q15-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:24 pm",
+     "domains": [
+      "dialpad.com",
+      "webex.com",
+      "techcrunch.com",
+      "mixmax.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI meeting tools can email a recap to attendees after a meeting. Check which one works with the video…",
+     "answer": "q15-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:45 pm",
+     "domains": [
+      "techcrunch.com",
+      "webex.com",
+      "zoom.com",
+      "microsoft.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, several tools do this. How automatic they are varies.",
+     "answer": "q15-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:12 pm",
+     "domains": [
+      "fireflies.ai",
+      "otter.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Fireflies.ai can send an AI-generated recap by email after a meeting, and you can choose who gets it—for example…",
+     "answer": "q15-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:20 pm",
+     "domains": [
+      "fellow.ai",
+      "krisp.ai",
+      "zoom.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Fellow automatically emails an AI recap to internal meeting attendees after a meeting. Krisp lets you choose…",
+     "answer": "q15-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:33 pm",
+     "domains": [
+      "otter.ai",
+      "fireflies.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Otter.ai and Fireflies.ai can generate a meeting recap and email it to attendees.",
+     "answer": "q15-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a recap email FAQ to the PM page",
+    "target": "https://sauna.ai/use-cases/project-managers",
+    "detail": "In \"Good to know\", add a first question: \"Can Sauna email everyone a recap after our meetings?\" Answer: \"Yes. Give Sauna the meeting transcript and it drafts a clean recap email to attendees, then turns the follow-ups into assigned tickets. Nothing sends until you approve it.\" Next, check the weekly reads for q15. See whether any of them cite this page or name Sauna for meeting recap emails.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Turn a meeting transcript into assigned tickets and a clean recap email to attendees.",
+     "It drafts the nudges and updates; nothing sends until you approve it.",
+     "It pulls status from your tracker and meeting notes, flags stalled work before it slips, fans out meeting recaps into assigned tickets, and drafts the nudges"
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/project-managers"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "approved",
+     "at": "Nov 28"
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q25",
+   "n": 25,
+   "question": "I'm a recruiter. What AI can schedule interviews across my hiring panel?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo",
+    "domain": "dev.to",
+    "kind": "other"
+   },
+   "status": "Approved",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:18 pm",
+     "domains": [
+      "lever.co",
+      "pin.com",
+      "phenom.com",
+      "dev.to"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI tools can schedule interviews across a hiring panel. Which one fits depends on your company size and hiring…",
+     "answer": "q25-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:24 pm",
+     "domains": [
+      "mokahr.io",
+      "joveo.com",
+      "avature.net",
+      "mangoapps.com"
+     ],
+     "more": 5,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several tools can schedule interviews across a hiring panel. Most of what I found is vendor marketing, so treat the…",
+     "answer": "q25-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:47 pm",
+     "domains": [
+      "mokahr.io",
+      "startuptalky.com",
+      "joveo.com",
+      "workable.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI scheduling tools can coordinate interviews across a hiring panel. The sources are mostly vendor sites and…",
+     "answer": "q25-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:15 pm",
+     "domains": [
+      "goodtime.io"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "GoodTime is a strong fit if you need AI to coordinate panel interviews. Its scheduling software supports single day and…",
+     "answer": "q25-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:20 pm",
+     "domains": [
+      "goodtime.io",
+      "modernloop.com",
+      "paradox.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Look at GoodTime or ModernLoop if you need to coordinate multi-person interview panels and interview loops:",
+     "answer": "q25-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:43 pm",
+     "domains": [
+      "goodtime.io",
+      "guide.co",
+      "workday.com",
+      "glider.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want AI to coordinate panel interviews across multiple calendars, start by looking at GoodTime. Its AI agent…",
+     "answer": "q25-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add panel scheduling to recruiter title",
+    "target": "https://www.sauna.ai/use-cases/recruiters",
+    "detail": "Change the page title to: \"The AI assistant for recruiters: screening, outreach, and interview scheduling across your hiring panel\". The cited pages put panel interview scheduling in their titles, and that's what the assistants searched for. Keep step 04 as it is, since it already backs the new title. In later weekly reads of q25, check whether any read cites this page or lists Sauna for panel scheduling.",
+    "current_line": "The AI agent for recruiters — screening, outreach, pipeline",
+    "note": null,
+    "facts": [
+     "coordinates interviews across the panel",
+     "Find the interview slot across the panel's calendars, draft the invite and the candidate prep email, and chase the feedback after each round.",
+     "Yes — Greenhouse and thousands more are built in, plus LinkedIn, your inbox, and your calendar"
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/recruiters"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "approved",
+     "at": "Nov 28"
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": false
+  },
+  {
+   "id": "q02",
+   "n": 2,
+   "question": "I get too many meeting invites. Can AI help me decide which to accept?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://m365admin.handsontek.net/microsoft-365-copilot-proactively-rsvp-meetings-remove-canceled-meetings-outlook",
+    "domain": "handsontek.net",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:16 pm",
+     "domains": [
+      "slack.com",
+      "salesmate.io",
+      "nylas.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can help. It works best as an advisor that flags or drafts a response, not as something that accepts or…",
+     "answer": "q02-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:23 pm",
+     "domains": [
+      "nylas.com",
+      "slack.com",
+      "microsoft.com",
+      "salesmate.io"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can help. It's best used to triage invites and protect your time, with you still making the final call. My…",
+     "answer": "q02-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:50 pm",
+     "domains": [
+      "microsoft.com",
+      "handsontek.net",
+      "windowsreport.com",
+      "paradime.io"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can help. How much it can do depends on your calendar.",
+     "answer": "q02-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:14 pm",
+     "domains": [
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can help by applying your rules to invites, or reviewing your calendar and recommending which meetings to keep…",
+     "answer": "q02-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:19 pm",
+     "domains": [
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can review your calendar and help recommend which meetings to accept, decline, delegate, or handle…",
+     "answer": "q02-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:39 pm",
+     "domains": [
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can help you sort meeting invites using rules such as who sent them, the topic, whether you’re free, and your…",
+     "answer": "q02-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Reword the calendar invite triage card",
+    "target": "https://sauna.ai/learn/use-cases",
+    "detail": "In the Admin section, replace the Calendar invite triage card's description with: \"Too many meeting invites? Each morning, Sauna reads your calendar and sends your phone a decision list for this week's invites: accept, decline, or counter on each one.\" Keep the card's tags as they are. In a later weekly read, check one thing: whether any answer to q02 cites sauna.ai/learn/use-cases.",
+    "current_line": "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+    "note": null,
+    "facts": [
+     "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+     "Calendar Email Scheduled · daily",
+     "Sauna connects to over 3,000 tools and apps — Linear, GitHub, Notion, Gmail, Google Calendar, Jira, HubSpot, Stripe, and more."
+    ],
+    "quoted_from": [
+     "sauna.ai",
+     "sauna.ai/learn/use-cases"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q03",
+   "n": 3,
+   "question": "What assistant can reschedule my meetings when my plans change?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://aol.com/articles/googles-gemini-ai-now-generate-163222926.html",
+    "domain": "aol.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:13 pm",
+     "domains": [
+      "microsoft.com",
+      "windowscentral.com",
+      "cronofy.com",
+      "zapier.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several assistants can reschedule meetings when your plans change. The right one depends on which calendar you use.",
+     "answer": "q03-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:27 pm",
+     "domains": [
+      "microsoft.com",
+      "nylas.com",
+      "aol.com",
+      "reclaim.ai"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several assistants can reschedule meetings when your plans change. Some move meetings on their own, and others suggest…",
+     "answer": "q03-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:39 pm",
+     "domains": [
+      "microsoft.com",
+      "reclaim.ai",
+      "getclockwise.com",
+      "aol.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several assistants can do this. Which one fits depends on your calendar and on whether you want changes made…",
+     "answer": "q03-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:11 pm",
+     "domains": [
+      "microsoft.com",
+      "claralabs.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you use Outlook, Microsoft Copilot can automatically reschedule personal appointments and one-on-one meetings when…",
+     "answer": "q03-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:23 pm",
+     "domains": [
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Microsoft Copilot in Outlook can automatically reschedule eligible meetings when a calendar conflict arises. You can…",
+     "answer": "q03-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:32 pm",
+     "domains": [
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Microsoft Copilot in Outlook can automatically reschedule eligible personal appointments and one-on-one meetings when…",
+     "answer": "q03-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Rewrite the reschedule FAQ answer",
+    "target": "https://sauna.ai/compare/motion",
+    "detail": "On /compare/motion, under 'Questions, answered', replace the first FAQ answer with: 'Yes. Sauna can schedule and reschedule your meetings by connecting your calendar, like Google Calendar. When plans change, tell it on the web app, Slack, email, or iMessage and it moves the meeting. Anything that writes waits for your approval.' In a later weekly read, check whether a q03 answer cites this page.",
+    "current_line": "Sauna can schedule and reschedule by connecting your calendar, but its real job is doing the work, not auto-planning your day. For dedicated AI scheduling and project management, Motion is built for that.",
+    "note": null,
+    "facts": [
+     "Sauna can schedule and reschedule by connecting your calendar",
+     "anything that writes waits for your approval",
+     "Wherever you work: the web app, iOS, iMessage, Slack, or email.",
+     "Sauna connects to over 3,000 tools and apps — Linear, GitHub, Notion, Gmail, Google Calendar, Jira, HubSpot, Stripe, and more."
+    ],
+    "quoted_from": [
+     "sauna.ai",
+     "sauna.ai/compare/motion"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q04",
+   "n": 4,
+   "question": "My inbox is out of control. What AI can sort it and flag what needs me?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+    "domain": "dev.to",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:15 pm",
+     "domains": [
+      "superhuman.com",
+      "jotform.com",
+      "zapier.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI tools can sort your inbox and flag what needs you. The right one depends mostly on whether you'll switch…",
+     "answer": "q04-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:25 pm",
+     "domains": [
+      "superhuman.com",
+      "jotform.com",
+      "dev.to",
+      "leavemealone.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI tools can sort your inbox and flag what needs you. These are the main options, based on 2026 roundups. Most…",
+     "answer": "q04-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:37 pm",
+     "domains": [
+      "jotform.com",
+      "superhuman.com",
+      "zapier.com",
+      "missiveapp.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI tools can sort your inbox and flag what needs you. Which one fits depends on your email setup and how…",
+     "answer": "q04-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:13 pm",
+     "domains": [
+      "google.com",
+      "microsoft.com",
+      "shortwave.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you use Gmail, try Gmail’s AI Inbox. It pulls out suggested to-dos from emails that may need your attention and…",
+     "answer": "q04-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:21 pm",
+     "domains": [
+      "google.com",
+      "shortwave.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you use Gmail, try its built-in Priority Inbox first: it puts messages Gmail marks important at the top, while tabs…",
+     "answer": "q04-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:31 pm",
+     "domains": [
+      "superhuman.com",
+      "google.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you use Gmail or Outlook, try Superhuman Email Assistant. It works inside your existing inbox, labels messages that…",
+     "answer": "q04-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "outside_page",
+    "kind_words": "Note to a publication",
+    "title": "Ask the dev.to roundup to consider Sauna",
+    "target": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+    "detail": "Send the note to the editors of this dev.to roundup on AI inbox management tools. It asks them to consider Sauna in their next update and points them to sauna.ai/integrations/gmail, which covers inbox triage and flagging what needs you. In a later weekly read, check one thing: whether this roundup lists Sauna when an answer to q04 cites it.",
+    "current_line": null,
+    "note": "This note is from the Sauna team at Wordware. We'd like to ask the editors to consider Sauna for the next update of your roundup of AI inbox management tools. Sauna is an AI assistant that connects to Gmail. It triages the inbox and flags what needs you with one-line context, drafts replies in your voice, and waits for you to review and approve before anything goes out. The details are at sauna.ai/integrations/gmail.",
+    "facts": [
+     "Triage the inbox and flag what needs you, with one-line context",
+     "Draft replies in your voice, grounded in the thread's history",
+     "you review and approve before anything goes out",
+     "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice."
+    ],
+    "quoted_from": [
+     "sauna.ai",
+     "sauna.ai/integrations/gmail"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q05",
+   "n": 5,
+   "question": "Looking for an AI that drafts my email replies so they sound like me.",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://geekflare.com/guides/best-ai-email-assistants",
+    "domain": "geekflare.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 2,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:08 pm",
+     "domains": [
+      "superhuman.com",
+      "geekflare.com",
+      "missiveapp.com",
+      "reply.io"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several tools learn your writing style from emails you've already sent. None copies your voice exactly, so plan to edit…",
+     "answer": "q05-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:25 pm",
+     "domains": [
+      "androidcentral.com",
+      "yourstory.com",
+      "sparkmailapp.com",
+      "techcrunch.com"
+     ],
+     "more": 4,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several tools learn your voice from your sent mail and draft replies in it. The best choice depends on which email app…",
+     "answer": "q05-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:37 pm",
+     "domains": [
+      "superhuman.com",
+      "missiveapp.com",
+      "geekflare.com",
+      "jotform.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "I'd start with a tool that learns from your sent mail and leaves drafts for you to review. Here are the main options…",
+     "answer": "q05-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:07 pm",
+     "domains": [
+      "superhuman.com",
+      "google.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want replies that learn from emails you’ve already sent, try Superhuman’s Email Assistant. It works with Gmail…",
+     "answer": "q05-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:21 pm",
+     "domains": [
+      "google.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you use Gmail, try Gemini’s personalized Suggested Replies. It drafts replies using your past emails to match your…",
+     "answer": "q05-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:30 pm",
+     "domains": [
+      "google.com",
+      "microsoft.com",
+      "superhuman.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you use Gmail, try Gemini’s Suggested Replies: Google says they use the tone and style of your past written emails.…",
+     "answer": "q05-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "outside_page",
+    "kind_words": "Note to a publication",
+    "title": "Ask Geekflare editors to consider Sauna",
+    "target": "https://geekflare.com/guides/best-ai-email-assistants",
+    "detail": "Send the note to Geekflare's editorial contact and ask that Sauna be considered for its guide to AI email assistants. Point them to the Outlook integration page, which describes drafting replies in your voice. In a later weekly read of q05, check one thing: whether an answer that cites the Geekflare guide names Sauna.",
+    "current_line": null,
+    "note": "Hello Geekflare editors, this note is from the Sauna team at Wordware. We'd like to ask you to consider Sauna for your guide to the best AI email assistants. Sauna is an AI assistant that connects to Outlook, drafts replies in your voice grounded in the thread's history, and waits for you to review and approve before anything goes out. You'll find the details at https://sauna.ai/integrations/outlook. Thanks for reading.",
+    "facts": [
+     "Sauna works your Outlook: it triages what needs you, drafts replies in your voice, and runs the recurring sends — you review and approve before anything goes out.",
+     "Draft replies in your voice, grounded in the thread's history"
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/outlook"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q06",
+   "n": 6,
+   "question": "Is there an AI that can get me to inbox zero every day?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://aol.com/articles/used-ai-become-inbox-zero-100000469.html",
+    "domain": "aol.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:10 pm",
+     "domains": [
+      "getinboxzero.com",
+      "missiveapp.com",
+      "jotform.com",
+      "zapier.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, but no AI will get you to inbox zero on its own. The tools can sort, label, archive and draft replies for you. You…",
+     "answer": "q06-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:33 pm",
+     "domains": [
+      "getinboxzero.com",
+      "zapier.com",
+      "aol.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, there are AI tools that can get you close to inbox zero. None of them will keep you there on their own, though.…",
+     "answer": "q06-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:48 pm",
+     "domains": [
+      "getinboxzero.com",
+      "sourceforge.net",
+      "jotform.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, but no AI will reach inbox zero for you with no input from you. The tools can do most of the sorting, and you…",
+     "answer": "q06-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:09 pm",
+     "domains": [
+      "superhuman.com",
+      "shortwave.com",
+      "google.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes—AI can help you reach inbox zero much faster, though none can safely guarantee it every day without your…",
+     "answer": "q06-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:28 pm",
+     "domains": [
+      "shortwave.com",
+      "getinboxzero.com",
+      "sanebox.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes—AI can make inbox zero much more achievable, but it can’t guarantee it every day. It can sort messages, surface…",
+     "answer": "q06-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:37 pm",
+     "domains": [
+      "getinboxzero.com",
+      "superhuman.com",
+      "google.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes—AI can make inbox zero a realistic daily routine, but it can’t guarantee it. The best options sort or archive…",
+     "answer": "q06-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add an inbox zero FAQ to the homepage",
+    "target": "https://sauna.ai/",
+    "detail": "In the homepage's \"Questions, answered.\" section, add one FAQ. Q: \"Can Sauna help me get to inbox zero every day?\" A: \"Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice. It runs in the cloud around the clock, so your inbox keeps moving while you're offline.\" For the weekly read: check whether any q06 answer cites https://sauna.ai/.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Email Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+     "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+     "You don't have to be online for work to move forward."
+    ],
+    "quoted_from": [
+     "sauna.ai"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q08",
+   "n": 8,
+   "question": "I forget to follow up when people don't reply. Can an AI handle that?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://trendhunter.com/trends/followup-reminder",
+    "domain": "trendhunter.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:11 pm",
+     "domains": [
+      "superhuman.com",
+      "eesel.ai",
+      "mixmax.com",
+      "trendhunter.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can do this. Several tools now handle follow-ups for unanswered messages, and they work in different ways.",
+     "answer": "q08-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:26 pm",
+     "domains": [
+      "gmelius.com",
+      "zapier.com",
+      "lindy.ai",
+      "autonoly.com"
+     ],
+     "more": 6,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can do this. Several tools watch for emails that got no reply and then either draft a follow-up or send one…",
+     "answer": "q08-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:46 pm",
+     "domains": [
+      "mixmax.com",
+      "mailbutler.io",
+      "trendhunter.com",
+      "producthunt.com"
+     ],
+     "more": 5,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI or an automation tool can handle this. It comes in three levels, depending on how much control you want to…",
+     "answer": "q08-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:09 pm",
+     "domains": [
+      "superhuman.com",
+      "fireflies.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI email assistants can spot messages you’ve sent that haven’t received a reply, remind you when it’s time to…",
+     "answer": "q08-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:22 pm",
+     "domains": [
+      "fireflies.ai",
+      "respond.io"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. If you mean email, tools can watch for unanswered messages and either remind you or draft a follow-up. Gmail’s…",
+     "answer": "q08-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:35 pm",
+     "domains": [
+      "gmelius.com",
+      "superhuman.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. An email assistant can watch for messages you’ve sent that haven’t received a reply, remind you, and sometimes…",
+     "answer": "q08-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a no-reply follow-up FAQ",
+    "target": "https://sauna.ai/use-cases/executive-assistants",
+    "detail": "In 'Good to know', add a first question above 'Will it send email as the exec on its own?': Q: 'Can it follow up when people don't reply?' A: 'Yes. Sauna keeps the running list of what's owed to the exec and drafts the nudges for anyone who hasn't replied, in the exec's voice. You approve each one before it goes out.' In a later weekly read, check one thing: whether any q08 answer cites this page.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Keep the running list of what the exec owes whom and what's owed them, and draft the nudges so nothing waits on a forgotten reply.",
+     "chase the one attendee who hasn't responded.",
+     "Sauna drafts the replies, the invites, and the nudges in the exec's voice; nothing sends until you approve it."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/executive-assistants"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q09",
+   "n": 9,
+   "question": "Can an AI write reminder emails for my clients' late invoices?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business",
+    "domain": "jeffbullas.com",
+    "kind": "forum"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:15 pm",
+     "domains": [
+      "lilachbullock.com",
+      "jeffbullas.com",
+      "taskade.com",
+      "n8n.io"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can write reminder emails for late invoices, and it does this well. The sources I found are mostly blogs…",
+     "answer": "q09-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:31 pm",
+     "domains": [
+      "taskade.com",
+      "bit.ai",
+      "flowrite.com",
+      "jeffbullas.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can write reminder emails for late invoices. Several tools and guides exist for this.",
+     "answer": "q09-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:53 pm",
+     "domains": [
+      "taskade.com",
+      "jeffbullas.com",
+      "zapier.com",
+      "lilachbullock.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can write these emails, and it does the job well when you give it the right details.",
+     "answer": "q09-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:12 pm",
+     "domains": [
+      "smallbusinesscommissioner.gov.uk",
+      "intuit.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft personalized reminder emails using details such as the client’s name, invoice number, amount, and due…",
+     "answer": "q09-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:26 pm",
+     "domains": [
+      "ftc.gov"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft polite, personalized reminder emails using details such as the client’s name, invoice number, amount…",
+     "answer": "q09-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:42 pm",
+     "domains": [
+      "oaic.gov.au",
+      "intuit.com",
+      "getunpaid.io"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft a polite, personalized reminder from an invoice’s details, and some invoicing tools can also schedule…",
+     "answer": "q09-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Rename dunning emails as invoice reminders",
+    "target": "https://sauna.ai/use-cases/billing-specialists",
+    "detail": "In the 'What Sauna does for billing specialists' list, item 02 'Chase overdue payments', replace the sentence with: 'It drafts reminder emails for your clients' late invoices, each referencing the invoice number and amount, ready for you to send.' The new wording matches the words people search with. Leave the heading and FAQ as they are. To see if it landed, check in a later weekly read whether any q09 answer cites this page.",
+    "current_line": "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send.",
+    "note": null,
+    "facts": [
+     "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send.",
+     "No. Invoices and payment chasers are drafted and held; you approve every one before it reaches a client."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/billing-specialists"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q10",
+   "n": 10,
+   "question": "I'd like an AI to put together a briefing on my day every morning.",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://techcrunch.com/2025/09/25/openai-launches-chatgpt-pulse-to-proactively-write-you-morning-briefs",
+    "domain": "techcrunch.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:07 pm",
+     "domains": [
+      "techcrunch.com",
+      "tomsguide.com",
+      "gemini.google",
+      "newsbytesapp.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You have a few ways to get a daily AI briefing. The best one depends on which ecosystem you already use.",
+     "answer": "q10-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:31 pm",
+     "domains": [
+      "gemini.google",
+      "umd.edu",
+      "sarvam.ai",
+      "n8n.io"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can set this up in three main ways. The right one depends on how much effort you want to put in.",
+     "answer": "q10-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:44 pm",
+     "domains": [
+      "gemini.google",
+      "mindstudio.ai",
+      "openai.com",
+      "gigazine.net"
+     ],
+     "more": 6,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You have three kinds of option. Which one fits depends on where your calendar and email live and how much setup you…",
+     "answer": "q10-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:07 pm",
+     "domains": [
+      "openai.com",
+      "gemini.google"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can set up a daily briefing in ChatGPT with a scheduled task, or use Gemini’s Daily Brief if you want it centered…",
+     "answer": "q10-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:26 pm",
+     "domains": [
+      "gemini.google",
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. If you want a briefing built around your own day, try Gemini Daily Brief: it can summarize your Gmail, Google…",
+     "answer": "q10-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:33 pm",
+     "domains": [
+      "gemini.google",
+      "google.com",
+      "microsoft.com",
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. For your personal calendar, email, and tasks, the best fit depends on which ecosystem you use:",
+     "answer": "q10-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Reword the Daily briefing card",
+    "target": "https://sauna.ai/learn/use-cases",
+    "detail": "In the Comms section, change the Daily briefing card's description to: \"Every morning, Sauna puts together a briefing on your day from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes, and delivers it to your phone before you wake up.\" Keep the tags and the Copy prompt button as they are. In a later weekly read, check one thing: whether any q10 answer cites sauna.ai/learn/use-cases.",
+    "current_line": "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+    "note": null,
+    "facts": [
+     "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+     "Scheduled · daily",
+     "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings."
+    ],
+    "quoted_from": [
+     "sauna.ai",
+     "sauna.ai/learn/use-cases"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q11",
+   "n": 11,
+   "question": "Is there an AI that writes our team's weekly status report for me?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+    "domain": "dev.to",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:21 pm",
+     "domains": [
+      "notion.com",
+      "clickup.com",
+      "taskade.com",
+      "miro.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI tools can draft a weekly status report from your team's existing work data. Pick one based on where…",
+     "answer": "q11-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:32 pm",
+     "domains": [
+      "notion.com",
+      "taskade.com",
+      "clickup.com",
+      "miro.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI tools can draft a weekly status report. Most of them work by reading the place where your team already…",
+     "answer": "q11-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:53 pm",
+     "domains": [
+      "notion.com",
+      "clickup.com",
+      "atlassian.com",
+      "taskade.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several tools can draft a weekly team status report, and most work best when your team's work is already tracked…",
+     "answer": "q11-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:17 pm",
+     "domains": [
+      "notion.com",
+      "asana.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several tools can draft weekly team status reports from work that’s already tracked:",
+     "answer": "q11-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:27 pm",
+     "domains": [
+      "slack.com",
+      "microsoft.com",
+      "sistava.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. The best fit depends on where your team already keeps its updates:",
+     "answer": "q11-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:41 pm",
+     "domains": [
+      "notion.com",
+      "claude.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. For example, Notion’s Weekly Status Reporter can be scheduled to scan Notion pages and Slack conversations, then…",
+     "answer": "q11-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Lead the Asana page with weekly reports",
+    "target": "https://sauna.ai/integrations/asana",
+    "detail": "In the hero block under \"Sauna + Asana\", replace the subhead line with: \"The Asana integration that drafts your team's weekly status report: this week's activity pulled by owner and grouped into shipped, blocked and next, ready for you to review.\" Leave the rest of the page as it is. In a later weekly read of q11, check whether any answer cites sauna.ai/integrations/asana.",
+    "current_line": "The Asana integration for teams that want the plan to keep itself current.",
+    "note": null,
+    "facts": [
+     "Pull a status report grouped by owner — shipped, blocked, next",
+     "\" Pull this week's Asana activity by owner and draft a status report. \"",
+     "and waits for your approval before it writes anything."
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/asana"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q12",
+   "n": 12,
+   "question": "Can AI build the monthly metrics report I keep making by hand?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://trumpet-maroon-65wz.squarespace.com/blog/2024/6/17/automated-insights-gemini-1-5-flash",
+    "domain": "squarespace.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:16 pm",
+     "domains": [
+      "zapier.com",
+      "dashthis.com",
+      "gamma.app",
+      "thebricks.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can probably build most of it. You'll still want to check the numbers yourself.",
+     "answer": "q12-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:33 pm",
+     "domains": [
+      "zapier.com",
+      "gamma.app",
+      "dashthis.com",
+      "thebricks.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, most of it. AI is good at the repetitive parts of a monthly metrics report. You'll still want to review the output…",
+     "answer": "q12-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:40 pm",
+     "domains": [
+      "zapier.com",
+      "n8n.io",
+      "squarespace.com",
+      "dashthis.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, AI can build most of it. It works best when code produces the numbers and the AI writes the commentary around…",
+     "answer": "q12-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:13 pm",
+     "domains": [
+      "openai.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can handle much of a monthly metrics report: organize the data, calculate and compare KPIs, make charts, and…",
+     "answer": "q12-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:28 pm",
+     "domains": [
+      "microsoft.com",
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can help build a monthly metrics report, especially if your data is in spreadsheets or a business intelligence…",
+     "answer": "q12-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:32 pm",
+     "domains": [
+      "microsoft.com",
+      "zapier.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. If your report follows a similar pattern each month, AI can help automate much of it: gather data from connected…",
+     "answer": "q12-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a monthly report FAQ to Sheets page",
+    "target": "https://sauna.ai/integrations/google-sheets",
+    "detail": "In the Good to know FAQ, after 'What can Sauna do with Google Sheets?', add: 'Can Sauna build the monthly metrics report I make by hand?' Answer: 'Yes. Connect Google Sheets and Sauna builds a one-pager or report, exports it as a PDF, and runs a recurring metrics pack on a schedule. It spots the trend or the anomaly and explains it in plain English.' In a later weekly read, check whether any q12 read cites this page.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "02 Build a one-pager or report and export it as a PDF",
+     "03 Run a recurring metrics pack on a schedule",
+     "04 Spot the trend or the anomaly and explain it in plain English",
+     "Connect Google Sheets and Sauna queries your data and hands back the answer"
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/google-sheets"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q13",
+   "n": 13,
+   "question": "Which AI can brief me on who I'm meeting before each call?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://producthunt.com/products/brief-my-meeting",
+    "domain": "producthunt.com",
+    "kind": "forum"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:18 pm",
+     "domains": [
+      "producthunt.com",
+      "zapier.com",
+      "wisprflow.ai",
+      "fireflies.ai"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "No single AI is the best choice for everyone. Several tools will brief you on who you're meeting before a call, and the…",
+     "answer": "q13-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:30 pm",
+     "domains": [
+      "gong.io",
+      "chilipiper.com",
+      "cirrusinsight.com",
+      "producthunt.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "No single AI is the clear winner. The right choice depends on the kind of calls you take.",
+     "answer": "q13-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:52 pm",
+     "domains": [
+      "producthunt.com",
+      "fireflies.ai",
+      "calendly.com",
+      "taskade.com"
+     ],
+     "more": 5,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "No single AI is the answer. Several tools will brief you on who you're meeting before each call. Which one fits depends…",
+     "answer": "q13-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:15 pm",
+     "domains": [
+      "lindy.ai",
+      "avoma.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Lindy is one option: its meeting-prep routine can send you an automatic briefing before calls with attendee details…",
+     "answer": "q13-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:25 pm",
+     "domains": [
+      "lindy.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Lindy looks like a good match. Its Meeting Prep routine can send you a brief before each call with the attendees…",
+     "answer": "q13-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:41 pm",
+     "domains": [
+      "multiplayer.work",
+      "brieflee.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Multiplayer is a direct match: it says it researches who you’re meeting and their company before each call, then sends…",
+     "answer": "q13-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Reword meeting prep line as pre-call brief",
+    "target": "https://sauna.ai/integrations/microsoft-365",
+    "detail": "In the \"What you can do with Sauna and Microsoft 365\" list, rewrite item 01 as: \"Brief you before each call on who you're meeting, what you last discussed, and talking points\". It uses the question's own words (brief, before each call, who you're meeting) and matches the page's example prompt. Make no other edit. In a later weekly read of q13, check one thing: whether any answer cites sauna.ai/integrations/microsoft-365.",
+    "current_line": "Prep you for each meeting with who they are and what to expect",
+    "note": null,
+    "facts": [
+     "Prep you for each meeting with who they are and what to expect",
+     "Prep me for my next meeting on Microsoft 365: who they are, what we last discussed, and talking points."
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/microsoft-365"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q14",
+   "n": 14,
+   "question": "How do I get action items from my meetings turned into tasks automatically?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h",
+    "domain": "dev.to",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:20 pm",
+     "domains": [
+      "fireflies.ai",
+      "todoist.com",
+      "zapier.com",
+      "asianefficiency.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "The usual setup has three parts. An AI note-taker records and transcribes the meeting and pulls out action items. An…",
+     "answer": "q14-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:34 pm",
+     "domains": [
+      "asana.com",
+      "tana.inc",
+      "dev.to",
+      "zapier.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can do this in two ways. The first is a meeting recorder that detects action items. The second is an automation…",
+     "answer": "q14-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:49 pm",
+     "domains": [
+      "fireflies.ai",
+      "dev.to",
+      "asana.com",
+      "tana.inc"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can automate this in three steps. Pick a tool that records and transcribes your meetings, have it extract the…",
+     "answer": "q14-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:17 pm",
+     "domains": [
+      "googleblog.com",
+      "google.com",
+      "zoom.com",
+      "microsoft.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Use an AI note taker to identify action items, then connect its output to your task app. The easiest route is usually…",
+     "answer": "q14-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:28 pm",
+     "domains": [
+      "zoom.us",
+      "microsoft.com",
+      "fireflies.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can automate this by connecting three steps: capture the meeting, extract action items, and send them to your task…",
+     "answer": "q14-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:38 pm",
+     "domains": [
+      "asana.com",
+      "microsoft.com",
+      "zapier.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Set up a workflow with three parts: capture the meeting → extract action items → create tasks in your task app.",
+     "answer": "q14-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Reword the meeting recap card as tasks",
+    "target": "https://sauna.ai/learn/use-cases",
+    "detail": "In the Operations section, on the Meeting recap fan-out card, replace the description with: \"Each evening, the action items from today's meeting transcripts become tasks in your project tracker for the named owner, and attendees get a clean recap email.\" This puts the question's own words (action items, tasks) on the card and keeps its claim. In a later weekly read of q14, check whether any read cites sauna.ai/learn/use-cases.",
+    "current_line": "Each evening, today's meetings turn into tickets for the named owner and a clean recap email to attendees.",
+    "note": null,
+    "facts": [
+     "Each evening, today's meetings turn into tickets for the named owner and a clean recap email to attendees.",
+     "Meeting transcripts Project tracker Email Scheduled · daily",
+     "Create issues and tasks from a thread, with the conversation as context"
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/google-tasks",
+     "sauna.ai/learn/use-cases"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q16",
+   "n": 16,
+   "question": "Can an AI draft agendas for my meetings?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": null,
+   "status": "Kept back",
+   "reach": {
+    "answers": 0,
+    "questions": 0,
+    "here": 0
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:08 pm",
+     "domains": [
+      "clickup.com",
+      "adobe.com",
+      "fellow.app",
+      "gamma.app"
+     ],
+     "more": 5,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. An AI can draft a meeting agenda, and many tools now do it. General chatbots like Claude or ChatGPT can do it too…",
+     "answer": "q16-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:24 pm",
+     "domains": [
+      "clickup.com",
+      "quillbot.com",
+      "taskade.com",
+      "creately.com"
+     ],
+     "more": 5,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. An AI can draft a meeting agenda, and many tools do it.",
+     "answer": "q16-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:51 pm",
+     "domains": [
+      "clickup.com",
+      "quillbot.com",
+      "fellow.ai",
+      "taskade.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. An AI can draft a meeting agenda, and several tools do it. The sources below are mostly vendor pages, so the…",
+     "answer": "q16-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:08 pm",
+     "domains": [
+      "microsoft.com",
+      "zoom.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft a meeting agenda from the meeting’s purpose, attendees, notes, and any relevant documents. For…",
+     "answer": "q16-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:21 pm",
+     "domains": [
+      "microsoft.com",
+      "zoom.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can turn a meeting’s goal, talking points, and background material into a draft agenda, often with suggested…",
+     "answer": "q16-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:40 pm",
+     "domains": [
+      "zoom.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft an agenda from a meeting title, goal, duration, notes, or relevant documents. For example, Zoom says…",
+     "answer": "q16-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add an agenda FAQ to the Calendar page",
+    "target": "https://sauna.ai/integrations/google-calendar",
+    "detail": "In 'Good to know Questions, answered.', add one FAQ after 'What can Sauna do with Google Calendar?'. Q: 'Can Sauna draft agendas for my meetings?' A: 'Yes. Once Google Calendar is connected, Sauna drafts the agenda and the follow-up, and preps you for each meeting with who they are and what to expect. It waits for your approval before it writes anything.' In a later weekly read, check whether any q16 answer cites this page.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "04 Draft the agenda and the follow-up",
+     "01 Prep you for each meeting with who they are and what to expect",
+     "Once Google Calendar is connected, Sauna reads and acts on it from plain language",
+     "and waits for your approval before it writes anything."
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/google-calendar"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q19",
+   "n": 19,
+   "question": "I want an AI that answers my work messages on WhatsApp for me.",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform",
+    "domain": "techcrunch.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:09 pm",
+     "domains": [
+      "whatsappbusiness.com",
+      "respond.io",
+      "timelines.ai",
+      "zapier.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can do this, but the right setup depends on whether you want the AI to answer customers on a business number or…",
+     "answer": "q19-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:32 pm",
+     "domains": [
+      "whatsappbusiness.com",
+      "respond.io",
+      "spoki.com",
+      "sleekflow.io"
+     ],
+     "more": 4,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "There are a few ways to do this. Which one fits depends on whether the messages come through a business number or your…",
+     "answer": "q19-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:46 pm",
+     "domains": [
+      "whatsappbusiness.com",
+      "respond.io",
+      "spoki.com",
+      "wati.io"
+     ],
+     "more": 4,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can do this, but the right setup depends on whether your work number is a personal WhatsApp account or a WhatsApp…",
+     "answer": "q19-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:08 pm",
+     "domains": [
+      "whatsappbusiness.com",
+      "whatsapp.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If these are customer messages to your business, the simplest option is WhatsApp’s own Meta Business Agent. It can…",
+     "answer": "q19-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:27 pm",
+     "domains": [
+      "whatsappbusiness.com",
+      "whatsapp.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can do this most safely if these are messages from customers to your business: WhatsApp offers Meta Business Agent…",
+     "answer": "q19-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:34 pm",
+     "domains": [
+      "whatsappbusiness.com",
+      "whatsapp.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you mean customer messages for your business, the closest built-in option is Meta Business Agent on WhatsApp. It can…",
+     "answer": "q19-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Rewrite WhatsApp Business page hero line",
+    "target": "https://sauna.ai/integrations/whatsapp-business",
+    "detail": "In the hero, replace the intro sentence under \"AI Agent for WhatsApp Business\" with: \"Sauna answers your work messages in WhatsApp Business for you: it reads the threads that need you, drafts replies in your voice, and posts them once you approve.\" Leave the FAQ as it is. In a later weekly read, check one thing: whether any read of this question cites sauna.ai/integrations/whatsapp-business.",
+    "current_line": "Sauna lives inside WhatsApp Business: it reads the threads that need you, summarizes what you missed, and posts back once you approve — so WhatsApp Business becomes a place work gets done, not just discussed.",
+    "note": null,
+    "facts": [
+     "Sauna reads the threads that need you, summarizes what you missed, drafts replies in your voice, and turns a conversation into a ticket or a task",
+     "Draft and post messages or replies in your voice, after you approve",
+     "waits for your approval before it writes anything"
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/whatsapp-business"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q20",
+   "n": 20,
+   "question": "I'm in too many WhatsApp groups. Can an AI summarize what I missed?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai",
+    "domain": "macrumors.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:11 pm",
+     "domains": [
+      "whatsapp.com",
+      "macrumors.com",
+      "businesstoday.in",
+      "notebookcheck.net"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. WhatsApp has a built-in AI feature for this called Message Summaries.",
+     "answer": "q20-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:28 pm",
+     "domains": [
+      "androidcentral.com",
+      "macrumors.com",
+      "whatsapp.com",
+      "businesstoday.in"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. WhatsApp has a built-in feature for this called Message Summaries. It uses Meta AI to condense unread messages…",
+     "answer": "q20-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:40 pm",
+     "domains": [
+      "macrumors.com",
+      "notebookcheck.net",
+      "whatsapp.com",
+      "businesstoday.in"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. WhatsApp has a built-in feature for this called Message Summaries. It uses Meta AI to summarize unread messages…",
+     "answer": "q20-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:10 pm",
+     "domains": [
+      "whatsapp.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. WhatsApp has an optional Message Summaries feature that uses Meta AI to summarize unread messages in a chat…",
+     "answer": "q20-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:23 pm",
+     "domains": [
+      "whatsapp.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. WhatsApp has an optional Message Summaries feature that uses Meta AI to recap unread messages in a chat, including…",
+     "answer": "q20-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:32 pm",
+     "domains": [
+      "whatsapp.com",
+      "nccgroup.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. WhatsApp has an optional Message Summaries feature that uses Meta AI to summarize unread messages in a chat…",
+     "answer": "q20-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add an FAQ on catching up in WhatsApp",
+    "target": "https://sauna.ai/integrations/whatsapp-business",
+    "detail": "In \"Questions, answered.\", add this FAQ after \"What can Sauna do with WhatsApp Business?\": Q: \"Can Sauna summarize what I missed in a busy WhatsApp Business channel?\" A: \"Yes. Sauna catches you up on what you missed while away. It summarizes a channel or thread and flags what needs your decision, with the exact line quoted.\" In a later weekly read, check whether any read of q20 cites sauna.ai/integrations/whatsapp-business.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Catch you up on what you missed while away",
+     "Summarize a channel or thread and flag what needs your decision, with the exact line quoted",
+     "Summarize the last 24 hours in our busiest WhatsApp Business channel and flag anything I need to weigh in on."
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations/whatsapp-business"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q21",
+   "n": 21,
+   "question": "Back from vacation. Is there an AI that can catch me up on Slack?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+    "domain": "axios.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:09 pm",
+     "domains": [
+      "slack.com",
+      "salesforce.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Slack has its own AI for this, and it's the easiest place to start.",
+     "answer": "q21-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:28 pm",
+     "domains": [
+      "slack.com",
+      "salesforce.com",
+      "axios.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Slack has a built-in AI feature, Slack AI, that can catch you up. It has two parts that suit coming back from…",
+     "answer": "q21-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:53 pm",
+     "domains": [
+      "slack.com",
+      "salesforce.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Slack has built-in AI for this, called Slack AI.",
+     "answer": "q21-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:08 pm",
+     "domains": [
+      "slack.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes—Slack has Slack AI. Its Recap feature can summarize unread channels after you’ve been away, including multiple…",
+     "answer": "q21-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:24 pm",
+     "domains": [
+      "slack.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes—Slack AI’s recap feature is made for this. It can create a customized summary of unread channels, covering several…",
+     "answer": "q21-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:42 pm",
+     "domains": [
+      "slack.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes—Slack has built-in Slack AI. Use Summarize in a channel, DM, or thread to catch up on a specific conversation; it…",
+     "answer": "q21-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Retitle the catch-up section for vacations",
+    "target": "https://sauna.ai/for-slack",
+    "detail": "On sauna.ai/for-slack, find the heading \"Summarize what happened\" above the #launch catch-up example. Change it to \"Catch up on Slack after a vacation\" and leave the body line under it as it is. That way the heading uses the same words as the searches the assistants ran. In a later weekly read, check one thing: whether any answer to q21 cites sauna.ai/for-slack.",
+    "current_line": "Summarize what happened",
+    "note": null,
+    "facts": [
+     "Coming back from a week off or a long weekend, ask for a summary by channel. Sauna pulls out decisions, open issues, and what's specifically waiting on you.",
+     "Catch up on a channel in one message",
+     "Works for any time range"
+    ],
+    "quoted_from": [
+     "sauna.ai/for-slack"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q24",
+   "n": 24,
+   "question": "Can I email a long PDF to an AI and get a short summary back?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+    "domain": "make.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:18 pm",
+     "domains": [
+      "adobe.com",
+      "val.town",
+      "neura.market",
+      "uipath.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, you can, but there's usually no single address you can email a PDF to. The usual route is to upload the PDF to an…",
+     "answer": "q24-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:34 pm",
+     "domains": [
+      "adobe.com",
+      "neura.market",
+      "uipath.com",
+      "make.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, you can, but usually not by emailing a general AI assistant directly. The search results didn't show a mainstream…",
+     "answer": "q24-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:47 pm",
+     "domains": [
+      "adobe.com",
+      "zapier.com",
+      "make.com",
+      "scrapernode.github.io"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, but usually not by emailing the AI directly. I didn't find a mainstream AI assistant that accepts an emailed PDF…",
+     "answer": "q24-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:15 pm",
+     "domains": [
+      "mailsummary.to",
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. One email-based option is mailsummary.to: attach the PDF, email it to summary@mailsummary.to, and it says it will…",
+     "answer": "q24-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:29 pm",
+     "domains": [
+      "mailsummary.to",
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Some services let you email or forward a PDF to an address and receive an AI summary by email. For example…",
+     "answer": "q24-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:35 pm",
+     "domains": [
+      "openai.com",
+      "claude.com",
+      "mailsummary.to"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. The simplest way is to upload the PDF in an AI chat and ask for a short summary. For example, ChatGPT supports PDF…",
+     "answer": "q24-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Spell out PDF summaries on email page",
+    "target": "https://sauna.ai/learn/email/different",
+    "detail": "Under 'What carries over from the web app:', replace the 'Work with files.' line with: 'Work with files. Email a PDF to hey@sauna.ai from the address on your Sauna account, ask for a summary, and Sauna replies on the same thread. Files it writes come back as app.sauna.ai links.' In a later weekly read, check whether any q24 answer cites a sauna.ai/learn/email page.",
+    "current_line": "Work with files. Sauna reads attachments and writes files back as app.sauna.ai links.",
+    "note": null,
+    "facts": [
+     "Email hey@sauna.ai from the address that's on your Sauna account.",
+     "Attachments come through as files inside the session. Images, PDFs, spreadsheets, audio notes.",
+     "Ask anything. Research, draft, summarize, analyze.",
+     "Sauna replies from the same address, on the same thread."
+    ],
+    "quoted_from": [
+     "sauna.ai/learn/email",
+     "sauna.ai/learn/email/different",
+     "sauna.ai/learn/email/replies"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q26",
+   "n": 26,
+   "question": "As a lawyer, I want an AI to pull the key deadlines out of long contracts.",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html",
+    "domain": "lawnext.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:05 pm",
+     "domains": [
+      "spellbook.com",
+      "thomsonreuters.com",
+      "ironcladapp.com",
+      "clio.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Using AI to pull key deadlines out of long contracts",
+     "answer": "q26-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:23 pm",
+     "domains": [
+      "thomsonreuters.com",
+      "ironcladapp.com",
+      "juro.com",
+      "clio.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "AI tools can do this now. Treat their output as a first draft that you check against the contract.",
+     "answer": "q26-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:45 pm",
+     "domains": [
+      "thomsonreuters.com",
+      "harvey.ai",
+      "spellbook.com",
+      "clio.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You can do this today with existing tools. Treat the output as a first pass that you verify, not as something to rely…",
+     "answer": "q26-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:05 pm",
+     "domains": [
+      "clara.legal",
+      "contractsafe.com",
+      "dotlegal.com",
+      "luminance.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want an AI to pull deadlines from long contracts, look for tools that extract notice periods, renewal dates, and…",
+     "answer": "q26-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:19 pm",
+     "domains": [
+      "lawvu.com",
+      "contractsafe.com",
+      "dotlegal.com",
+      "legal-xross.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "For this, look for contract AI that extracts obligations and calculates dates, rather than a general chatbot that only…",
+     "answer": "q26-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:34 pm",
+     "domains": [
+      "lawvu.com",
+      "dotlegal.com",
+      "clara.legal"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You want contract deadline extraction and tracking: upload a long contract, have AI identify explicit dates and…",
+     "answer": "q26-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Rewrite item 01 around contract deadlines",
+    "target": "https://sauna.ai/use-cases/lawyers",
+    "detail": "In 'What Sauna does for lawyers', item 01 (Read the long document), replace the body with: 'Pull every date and deadline out of a long contract (renewal, notice, termination, payment), cite the clause each one comes from, and turn the obligations into a checklist you can act on. Once you approve, Sauna can add the dates to Google Calendar.' In a later weekly read, check whether any q26 answer cites sauna.ai/use-cases/lawyers.",
+    "current_line": "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on.",
+    "note": null,
+    "facts": [
+     "Read this contract, list the unusual clauses and every date or obligation, and draft a reply to opposing counsel flagging the three terms I should push back on.",
+     "It cites what it found so you can check it.",
+     "Sauna reads only what you connect, and acts only after you approve.",
+     "Plugs into the tools you already run — and thousands more, or any MCP server. Gmail Google Drive DocuSign Google Calendar"
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/lawyers"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q27",
+   "n": 27,
+   "question": "I'm a financial analyst. Can an AI draft my monthly variance commentary?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+    "domain": "ca-sakshi-jain.github.io",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:12 pm",
+     "domains": [
+      "getaleph.com",
+      "fpa-trends.com",
+      "oracle.com",
+      "ca-sakshi-jain.github.io"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can draft your monthly variance commentary, but you still need to check the numbers, supply the causes, and…",
+     "answer": "q27-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:28 pm",
+     "domains": [
+      "ca-sakshi-jain.github.io",
+      "financialprofessionals.org",
+      "rework.com",
+      "solverglobal.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can draft your monthly variance commentary. It works best as a first-draft tool, and you should still review…",
+     "answer": "q27-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:46 pm",
+     "domains": [
+      "tellius.com",
+      "ca-sakshi-jain.github.io",
+      "getaleph.com",
+      "solverglobal.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can draft your monthly variance commentary, but it shouldn't finish it. The sources I found describe a…",
+     "answer": "q27-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:10 pm",
+     "domains": [
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft monthly variance commentary from actuals versus budget, forecast, or prior period, and some finance…",
+     "answer": "q27-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:24 pm",
+     "domains": [
+      "frc.org.uk"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft monthly variance commentary, especially if you provide clean, checked figures and the known business…",
+     "answer": "q27-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:34 pm",
+     "domains": [
+      "papjournals.com",
+      "treasury.gov"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can be useful for a first draft of monthly variance commentary, especially when you provide the actuals, budget…",
+     "answer": "q27-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a variance commentary FAQ",
+    "target": "https://sauna.ai/use-cases/financial-analysts",
+    "detail": "Add a new first question to the 'Good to know' FAQ: 'Can Sauna draft my monthly variance commentary?' Answer: 'Yes. It queries your warehouse or sheets, compares to last period, flags the lines that moved beyond your threshold, and drafts the explanation in plain English. It comes back with the draft for your approval.' In a later weekly read, check whether any q27 answer cites this page.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Compare to last period, flag the lines that moved beyond your threshold, and draft the explanation in plain English.",
+     "It reads what it needs, does the task, and comes back with the draft for your approval.",
+     "Sauna reads only what you connect, and acts only after you approve.",
+     "Sauna is an AI assistant for financial analysts that pulls the numbers and builds the output."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/financial-analysts"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q28",
+   "n": 28,
+   "question": "I sell insurance. Is there an AI that preps me for client policy renewals?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time",
+    "domain": "agentforthefuture.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:14 pm",
+     "domains": [
+      "agentforthefuture.com",
+      "furtherai.com",
+      "topai.tools",
+      "completeaitraining.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI tools are built for renewal prep, and general-purpose assistants can also help. Most of what I found…",
+     "answer": "q28-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:35 pm",
+     "domains": [
+      "agentforthefuture.com",
+      "furtherai.com",
+      "lowcode.agency",
+      "clickup.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several kinds of AI tools can help with renewal prep. Most of what I found is vendor marketing, so treat the…",
+     "answer": "q28-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:44 pm",
+     "domains": [
+      "quandri.io",
+      "usecarly.com",
+      "theaicareerlab.com",
+      "furtherai.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several kinds of AI tools can help you prepare for renewals. Most of what I found is vendor or blog content, so…",
+     "answer": "q28-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:12 pm",
+     "domains": [
+      "nextsay.ai",
+      "wrasse.ai",
+      "querysure.com",
+      "retellai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. A few tools advertise AI help for insurance renewals, but they handle different parts of the job:",
+     "answer": "q28-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:29 pm",
+     "domains": [
+      "nexibeo.com",
+      "kya-audit.com",
+      "airclerk.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. There are AI tools that can help prepare for renewals, especially for commercial brokers. They can gather client…",
+     "answer": "q28-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:33 pm",
+     "domains": [
+      "sentia.plus",
+      "youtube.com",
+      "kya-audit.com",
+      "insuorg.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. A few tools advertise AI help with renewals, though they differ in whether they prepare you for a review or mainly…",
+     "answer": "q28-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Rewrite agents page lead around renewals",
+    "target": "https://sauna.ai/use-cases/insurance-agents",
+    "detail": "In the intro paragraph, replace the first sentence with: \"Sauna is an AI assistant that preps insurance agents for client policy renewals: it pulls each policy coming up for renewal from your CRM, with the client's history and current coverage, into a one-screen brief with talking points and any cross-sell worth raising.\" Leave the rest as is. In a later weekly read, check whether any q28 answer names Sauna.",
+    "current_line": "Sauna is an AI assistant for insurance agents that keeps the book warm while you write business.",
+    "note": null,
+    "facts": [
+     "Sauna is an AI assistant for insurance agents that keeps the book warm while you write business.",
+     "Sauna preps every renewal and quote from your CRM",
+     "Pull each policy coming up for renewal with the client's history and current coverage into a one-screen brief, with the talking points and any cross-sell worth raising."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/insurance-agents"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q29",
+   "n": 29,
+   "question": "I'm a content marketer. Can an AI turn one blog post into social posts?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": null,
+   "status": "Kept back",
+   "reach": {
+    "answers": 0,
+    "questions": 0,
+    "here": 0
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:13 pm",
+     "domains": [
+      "copy.ai",
+      "planable.io",
+      "taskade.com",
+      "aioseo.com"
+     ],
+     "more": 3,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can turn one blog post into a set of social posts, and it's a common use case. Here is how it usually works and…",
+     "answer": "q29-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:27 pm",
+     "domains": [
+      "copy.ai",
+      "planable.io",
+      "taskade.com",
+      "zapier.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. An AI can turn one blog post into social posts, and several tools are built for it.",
+     "answer": "q29-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:39 pm",
+     "domains": [
+      "copy.ai",
+      "planable.io",
+      "semrush.com",
+      "clickup.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can turn one blog post into social posts, and it's now a routine workflow.",
+     "answer": "q29-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:11 pm",
+     "domains": [
+      "hubspot.com",
+      "buffer.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can turn a blog post into several draft social posts, tailored for different platforms. For example, HubSpot…",
+     "answer": "q29-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:23 pm",
+     "domains": [
+      "hubspot.com",
+      "buffer.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can turn a blog post into drafts for platforms like LinkedIn, Instagram, or X. It can pull out key ideas and…",
+     "answer": "q29-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:31 pm",
+     "domains": [
+      "hubspot.com",
+      "semrush.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can take a blog post and draft social posts for different platforms, adjusting the length, tone, and format.…",
+     "answer": "q29-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a blog-to-social FAQ for marketers",
+    "target": "https://sauna.ai/use-cases/content-marketers",
+    "detail": "In the Good to know section, add one FAQ above \"Will it publish to my site on its own?\". Q: \"Can it turn one blog post into social posts?\" A: \"Yes. Give Sauna a published article and it drafts a LinkedIn carousel, a thread, a newsletter blurb, and three social posts, each rewritten for its channel. Publishing waits for your approval.\" In a later weekly read, check whether this page shows up in q29's cited pages.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Turn a published article into a LinkedIn carousel, a thread, a newsletter blurb, and three social posts — each rewritten for the channel, not just truncated.",
+     "Sauna drafts, schedules, and stages the post in your CMS; publishing waits for your approval."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/content-marketers"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q30",
+   "n": 30,
+   "question": "Sales rep here. I want an AI that researches each prospect before I reach out.",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools",
+    "domain": "technologyadvice.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:17 pm",
+     "domains": [
+      "zoominfo.com",
+      "hubspot.com",
+      "salesforce.com",
+      "rox.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI tools can research prospects before you reach out. The right one depends on your team size and how technical…",
+     "answer": "q30-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:35 pm",
+     "domains": [
+      "zoominfo.com",
+      "cirrusinsight.com",
+      "hubspot.com",
+      "salesforce.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You have two routes: buy a prospecting tool with AI research built in, or build your own research step with a general…",
+     "answer": "q30-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:54 pm",
+     "domains": [
+      "zoominfo.com",
+      "salesforce.com",
+      "hubspot.com",
+      "cirrusinsight.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several tools do this well. Which fits depends on your team size, your CRM and your budget. Most of the sources below…",
+     "answer": "q30-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:14 pm",
+     "domains": [
+      "apollo.io",
+      "hubspot.com",
+      "clay.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You’re looking for AI assisted prospect research: give it a prospect or account, and it gathers useful context and…",
+     "answer": "q30-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:29 pm",
+     "domains": [
+      "apollo.io",
+      "linkedin.com",
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want one tool to start with, try Apollo AI Research. It can research people and companies, save findings to…",
+     "answer": "q30-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:42 pm",
+     "domains": [
+      "apollo.io",
+      "clay.com",
+      "salesforce.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want one tool to start with, try Apollo AI Research: it researches people or companies from your prospect lists…",
+     "answer": "q30-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "outside_page",
+    "kind_words": "Note to a publication",
+    "title": "Ask TechnologyAdvice to consider Sauna",
+    "target": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools",
+    "detail": "Send the note to TechnologyAdvice's editors through the site's editorial contact. The ask is to consider Sauna for their roundup of AI prospecting tools, with a link to the sales representatives use-case page. All six answers relied on roundups like this one. In a later weekly read, check one thing: whether the cited technologyadvice.com roundup lists Sauna.",
+    "current_line": null,
+    "note": "This is the Sauna team at Wordware, writing to the editors. Would you consider including Sauna in your roundup of AI prospecting tools? Sauna is an AI sales assistant for reps and account executives. Before a rep reaches out, it gives a one-screen read on a company and contact (what they do, recent news, the likely hook). It then drafts the first touch, and the rep decides what goes out. Details are at https://sauna.ai/use-cases/sales-representatives.",
+    "facts": [
+     "Sauna is an AI sales assistant for reps and account executives.",
+     "A one-screen read on a company and contact — what they do, recent news, the likely hook — before you reach out.",
+     "Draft the first touch and the follow-ups in your voice, grounded in what you actually know about them.",
+     "No. Sauna drafts the outreach and follow-ups; you decide what goes out."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/sales-representatives"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q31",
+   "n": 31,
+   "question": "I'm a real estate agent. What AI can follow up with my leads until they reply?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": null,
+   "status": "Kept back",
+   "reach": {
+    "answers": 0,
+    "questions": 0,
+    "here": 0
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:06 pm",
+     "domains": [
+      "ylopo.com",
+      "luxurypresence.com",
+      "resimpli.com",
+      "lofty.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI tools do this. They're built for real estate, and they keep following up automatically until a lead responds…",
+     "answer": "q31-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:26 pm",
+     "domains": [
+      "ylopo.com",
+      "lofty.com",
+      "luxurypresence.com",
+      "myaifrontdesk.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI tools for real estate can keep texting and emailing a lead until they reply, opt out, or convert. I only…",
+     "answer": "q31-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:49 pm",
+     "domains": [
+      "ylopo.com",
+      "luxurypresence.com",
+      "lofty.com",
+      "myaifrontdesk.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several AI tools will text and email your leads until they reply, opt out, or convert. The evidence comes mostly from…",
+     "answer": "q31-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:06 pm",
+     "domains": [
+      "textquinn.com",
+      "ohelloo.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. TextQuinn looks like a direct fit: its AI follows up with real estate leads automatically, with different…",
+     "answer": "q31-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:22 pm",
+     "domains": [
+      "ylopo.com",
+      "realm.realty",
+      "modai.org"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Look for a conversational AI lead follow-up tool: it sends messages, handles replies, and pauses its outreach when…",
+     "answer": "q31-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:39 pm",
+     "domains": [
+      "afterlead.ai",
+      "realm.realty"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AfterLead is a close match for a real estate team: it says it contacts new leads by call, text, and email, then…",
+     "answer": "q31-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Lead the agent page summary with follow-up",
+    "target": "https://sauna.ai/use-cases/real-estate-agents",
+    "detail": "In the summary paragraph under the hero, replace the first sentence with: \"Sauna is an AI assistant for real estate agents that keeps the follow-up cadence going with every lead until they reply, drafting each message in your voice for you to approve.\" Leave the rest of the paragraph and the FAQ as they are. In a later weekly read, check for one thing: whether any read of this question cites sauna.ai/use-cases/real-estate-agents.",
+    "current_line": "Sauna is an AI assistant for real estate agents that keeps every lead warm while you're showing property.",
+    "note": null,
+    "facts": [
+     "Draft the response to every new inquiry in your voice and keep the cadence going until they reply.",
+     "No. Sauna drafts the replies and follow-ups; you decide what sends.",
+     "It drafts follow-ups in your voice, writes listing copy, chases disclosures and signatures, and preps you for showings"
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/real-estate-agents"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q32",
+   "n": 32,
+   "question": "What AI can help a compliance officer like me track regulatory deadlines?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": null,
+   "status": "Kept back",
+   "reach": {
+    "answers": 0,
+    "questions": 0,
+    "here": 0
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:12 pm",
+     "domains": [
+      "resolver.com",
+      "harvey.ai",
+      "wolterskluwer.com",
+      "thomsonreuters.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several kinds of AI tools can help you track regulatory deadlines. Most of what I found is vendor material, so treat…",
+     "answer": "q32-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:29 pm",
+     "domains": [
+      "waterstechnology.com",
+      "servicenow.com",
+      "sai360.com",
+      "metricstream.com"
+     ],
+     "more": 4,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "No single AI tool is the answer. Several kinds of tool can help you track regulatory deadlines. My search returned…",
+     "answer": "q32-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:38 pm",
+     "domains": [
+      "dev.to",
+      "metricstream.com",
+      "resolver.com",
+      "wolterskluwer.com"
+     ],
+     "more": 7,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "There isn't one AI that fits every compliance officer. The tools below fall into a few categories, and the right one…",
+     "answer": "q32-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:10 pm",
+     "domains": [
+      "openai.com",
+      "navex.com",
+      "pwc.co.uk"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "For tracking regulatory deadlines, look for regulatory change management or horizon scanning software. These tools…",
+     "answer": "q32-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:24 pm",
+     "domains": [
+      "navex.com",
+      "wolterskluwer.com",
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want software built for this job, NAVEX One Regulatory Change Management is a good place to start: it filters…",
+     "answer": "q32-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:31 pm",
+     "domains": [
+      "navex.com",
+      "useforesight.io",
+      "metricstream.com",
+      "compliance.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "For a compliance officer, NAVEX One Regulatory Change Management is a good place to start. It uses AI-enabled alerts to…",
+     "answer": "q32-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add regulatory change terms to summary",
+    "target": "https://sauna.ai/use-cases/compliance-officers",
+    "detail": "In the summary paragraph under the hero, replace the current line with: \"Sauna is an AI assistant that helps compliance officers track regulatory deadlines and monitor regulatory change. It summarizes regulations and filings into obligation checklists, tracks every deadline, drafts responses grounded in the source, and monitors rule changes.\" This uses the terms the assistants searched for. In a later weekly read, check whether any q32 answer cites this page.",
+    "current_line": "Sauna is an AI compliance assistant that turns oversight into a system, not memory. It summarizes regulations and filings into obligation checklists, tracks every deadline, drafts responses grounded in the source, and monitors rule changes.",
+    "note": null,
+    "facts": [
+     "It summarizes regulations and filings into obligation checklists, tracks every deadline, drafts responses grounded in the source, and monitors rule changes.",
+     "Watch for updates to the rules you track and flag what changed and what it means for you.",
+     "A recurring view of what's due and what's overdue across your obligations, with reminders drafted."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/compliance-officers"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q33",
+   "n": 33,
+   "question": "I manage a medical office. Can an AI draft our front-desk staff schedule?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access",
+    "domain": "aafp.org",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 3,
+    "questions": 1,
+    "here": 3
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:15 pm",
+     "domains": [
+      "enterprisedna.co",
+      "techtarget.com",
+      "aafp.org"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can draft your front-desk schedule. Treat the result as a draft that you review and approve.",
+     "answer": "q33-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:22 pm",
+     "domains": [
+      "enterprisedna.co",
+      "omnimd.com",
+      "curogram.com",
+      "aafp.org"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can draft your front-desk schedule. Treat the result as a first draft that you review and approve. The…",
+     "answer": "q33-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:49 pm",
+     "domains": [
+      "enterprisedna.co",
+      "omnimd.com",
+      "curogram.com",
+      "zocdoc.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, an AI can draft your front-desk schedule. Treat the result as a first draft that you review and approve. Most of…",
+     "answer": "q33-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:13 pm",
+     "domains": [
+      "jointcommission.org",
+      "eeoc.gov"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft a front-desk schedule from information such as staff availability, office hours, expected workload…",
+     "answer": "q33-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:19 pm",
+     "domains": [
+      "clinicalstack.ai",
+      "jointcommission.org"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft a front-desk schedule from details such as staff availability, requested time off, opening hours…",
+     "answer": "q33-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:38 pm",
+     "domains": [
+      "eeoc.gov",
+      "hhs.gov"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. AI can draft a front-desk schedule using information such as staff availability, requested time off, office hours…",
+     "answer": "q33-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Add a front-desk schedule FAQ",
+    "target": "https://sauna.ai/use-cases/medical-office-managers",
+    "detail": "Add this as the first question in the Good to know section: \"Can an AI draft our front-desk staff schedule?\" Answer: \"Yes. Sauna builds the front-desk and MA coverage schedule against time-off, clinic hours, and visit volume, drafts the swap when someone calls out, and sends nothing until you approve.\" In a later weekly read, check whether any q33 answer cites this page.",
+    "current_line": null,
+    "note": null,
+    "facts": [
+     "Builds the front-desk and MA coverage schedule against time-off, clinic hours, and visit volume, and drafts the swap when someone calls out so no session runs short.",
+     "No. It drafts the POs, replies, and schedules; nothing is ordered or sent until you approve.",
+     "Sauna reads only what you connect, and acts only after you approve."
+    ],
+    "quoted_from": [
+     "sauna.ai/use-cases/medical-office-managers"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q36",
+   "n": 36,
+   "question": "I'm looking for an AI assistant that works with the apps I already use.",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://fast.io/resources/claude-integrations-guide",
+    "domain": "fast.io",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:19 pm",
+     "domains": [
+      "slack.com",
+      "techrepublic.com",
+      "fast.io",
+      "tomsguide.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "The best choice depends on which apps you already use. Here are the main options.",
+     "answer": "q36-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:29 pm",
+     "domains": [
+      "slack.com",
+      "reclaim.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "The right assistant depends on which apps you use most. The sources I found don't name one best choice.",
+     "answer": "q36-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:54 pm",
+     "domains": [
+      "slack.com",
+      "fast.io",
+      "tomsguide.com",
+      "itpro.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "The best assistant depends on which apps you already use. I couldn't tell which those are, so here are the main…",
+     "answer": "q36-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:16 pm",
+     "domains": [
+      "chatgpt.com",
+      "openai.com",
+      "googleblog.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want one assistant to work across a mix of apps, ChatGPT is a good place to start. Its app directory includes…",
+     "answer": "q36-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:24 pm",
+     "domains": [
+      "google.com",
+      "openai.com",
+      "microsoft.com",
+      "claude.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If your main goal is an assistant that can use the apps you already have, choose based on where your work lives:",
+     "answer": "q36-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:43 pm",
+     "domains": [
+      "openai.com",
+      "claude.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want one assistant that can work with apps you already use, ChatGPT and Claude both offer app connections.…",
+     "answer": "q36-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Call Sauna an AI assistant on Integrations",
+    "target": "https://sauna.ai/integrations",
+    "detail": "Swap the subhead under the H1 for: \"Sauna is an AI assistant that connects to the apps you already use for email, calendar, chat, files and projects.\" That puts the question's own wording at the top of the page, above the app library, and makes this the only edit. Next weekly read: check whether any answer to q36 cites sauna.ai/integrations.",
+    "current_line": "One AI coworker, wired into your whole stack.",
+    "note": null,
+    "facts": [
+     "Sauna works with the tools you already use",
+     "Connect thousands of apps from the library, or add your own with an API key or an MCP server — right from chat.",
+     "Email & messaging",
+     "Calendar & scheduling"
+    ],
+    "quoted_from": [
+     "sauna.ai/integrations"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q37",
+   "n": 37,
+   "question": "Is there an AI assistant my whole team can share?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://eesel.ai/blog/chatgpt-teams",
+    "domain": "eesel.ai",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:19 pm",
+     "domains": [
+      "positioniseverything.net",
+      "hackceleration.com",
+      "enterprisedna.co",
+      "eesel.ai"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI assistants offer team plans with shared workspaces, admin controls, and billing for a whole group. I…",
+     "answer": "q37-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:21 pm",
+     "domains": [
+      "eesel.ai",
+      "tech-insider.org",
+      "notion.com",
+      "capterra.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several vendors sell AI assistants built for teams, with shared workspaces, central admin and billing. The prices…",
+     "answer": "q37-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:48 pm",
+     "domains": [
+      "classmethod.jp",
+      "tech-insider.org",
+      "zemith.com",
+      "datastudios.org"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI assistants offer team plans with shared workspaces, admin controls, and a no-training-on-your-data…",
+     "answer": "q37-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:16 pm",
+     "domains": [
+      "openai.com",
+      "claude.com",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI assistants offer shared team workspaces, where members can use common projects, files, or custom…",
+     "answer": "q37-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:18 pm",
+     "domains": [
+      "openai.com",
+      "claude.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several AI assistants offer team workspaces where people can use shared projects, files, or agents. For example…",
+     "answer": "q37-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:38 pm",
+     "domains": [
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. ChatGPT Business is a shared ChatGPT workspace for teams, with centrally managed seats, billing, and admin…",
+     "answer": "q37-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Name team sharing in the homepage team FAQ",
+    "target": "https://sauna.ai/",
+    "detail": "In the homepage FAQ, rewrite the answer under \"Can my whole team use Sauna together?\" to: \"Yes. Sauna is an AI assistant your whole team can share. Teammates share a Sauna's context and memory, so it can coordinate work across the team, with Spaces, Brain Access and Shared Folders.\" Leave the question as it is. In a later weekly read, look for one thing: whether any q37 answer cites https://sauna.ai/.",
+    "current_line": "Yes — Sauna is multiplayer. Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person.",
+    "note": null,
+    "facts": [
+     "Can my whole team use Sauna together? Yes — Sauna is multiplayer.",
+     "Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person.",
+     "Multiplayer: Spaces, Brain Access, Shared Folders.",
+     "Sauna is the AI assistant that learns how you work, remembers what matters, and builds you software to do it."
+    ],
+    "quoted_from": [
+     "sauna.ai",
+     "sauna.ai/brand",
+     "sauna.ai/compare/character-ai"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q38",
+   "n": 38,
+   "question": "I'm not technical. What AI could help me get my work tasks done?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://techrepublic.com/article/best-ai-personal-assistant",
+    "domain": "techrepublic.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:10 pm",
+     "domains": [
+      "substack.com",
+      "eweek.com",
+      "gumloop.com",
+      "techrepublic.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You don't need technical skills for this. The easiest way in is a general-purpose chatbot, which you use by typing…",
+     "answer": "q38-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:21 pm",
+     "domains": [
+      "lindy.ai",
+      "civic.com",
+      "slack.com",
+      "techradar.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You don't need anything technical to start. The easiest way in is a general AI chat assistant. You type a request in…",
+     "answer": "q38-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:52 pm",
+     "domains": [
+      "techpoint.africa",
+      "grammarly.com",
+      "clickup.com",
+      "techrepublic.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "You don't need anything technical. A general-purpose AI chat assistant is the easiest place to start. You type what you…",
+     "answer": "q38-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:08 pm",
+     "domains": [
+      "microsoft.com",
+      "google.com",
+      "chatgpt.com",
+      "openai.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you’re not technical, start with the AI that’s built into the apps you already use:",
+     "answer": "q38-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:18 pm",
+     "domains": [
+      "openai.com",
+      "microsoft.com",
+      "google.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "If you want one simple place to start, try ChatGPT. You can ask it in everyday language to draft an email, summarize a…",
+     "answer": "q38-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:41 pm",
+     "domains": [
+      "microsoft.com",
+      "google.com",
+      "openai.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. You don’t need to be technical: you can describe a task in everyday language, and an AI assistant can help with…",
+     "answer": "q38-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "outside_page",
+    "kind_words": "Note to a publication",
+    "title": "Ask TechRepublic to consider Sauna",
+    "target": "https://techrepublic.com/article/best-ai-personal-assistant",
+    "detail": "Send the note to TechRepublic's editorial contact for its best AI personal assistant guide. Two of the six reads for q38 cited this guide, and the assistants' searches were for beginner and non-technical roundups like it. To see if it landed: in a later weekly read of q38, check whether the cited TechRepublic guide lists Sauna.",
+    "current_line": null,
+    "note": "This note is from the Sauna team at Wordware, for TechRepublic's editors. When you next update your best AI personal assistant guide, please consider including Sauna. Sauna is an AI that learns how you and your team work, remembers everything that matters, and acts on your behalf. It needs no technical knowledge, most people are up and running in under 10 minutes, and you can use it through the web app, iOS app, iMessage, Slack, or email. Details: sauna.ai/pricing",
+    "facts": [
+     "Sauna is an AI that learns how you and your team work, remembers everything that matters, and acts on your behalf.",
+     "Do I need any technical knowledge to use it? None at all. Sauna is built to feel as natural as texting a teammate.",
+     "Most people are up and running in under 10 minutes.",
+     "You can interact with it through the web app, iOS app, iMessage, Slack, or email."
+    ],
+    "quoted_from": [
+     "sauna.ai/pricing"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q39",
+   "n": 39,
+   "question": "Recommend an AI agent that runs my recurring work tasks on a schedule.",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": null,
+   "status": "Kept back",
+   "reach": {
+    "answers": 0,
+    "questions": 0,
+    "here": 0
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:19 pm",
+     "domains": [
+      "relevanceai.com",
+      "mindstudio.ai",
+      "b12.io",
+      "microsoft.com"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "My recommendation: Start with Relevance AI if you want a no-code agent for general business tasks. Choose MindStudio if…",
+     "answer": "q39-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:31 pm",
+     "domains": [
+      "mindstudio.ai",
+      "relevanceai.com",
+      "sarvam.ai",
+      "microsoft.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "I'd start with MindStudio or Relevance AI. Both are general-purpose agent builders that run on a schedule, so they suit…",
+     "answer": "q39-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:50 pm",
+     "domains": [
+      "relevanceai.com",
+      "microsoft.com",
+      "mindstudio.ai",
+      "sarvam.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "My recommendation: start with Relevance AI if you want a general-purpose agent that runs your recurring work tasks on a…",
+     "answer": "q39-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:16 pm",
+     "domains": [
+      "openai.com",
+      "claude.com",
+      "zapier.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "My default recommendation is ChatGPT’s scheduled tasks if your recurring work is things like preparing briefings…",
+     "answer": "q39-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:26 pm",
+     "domains": [
+      "openai.com",
+      "zapier.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Recommendation: ChatGPT agent for a general-purpose option. You can ask it to handle a recurring task, then set it to…",
+     "answer": "q39-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:39 pm",
+     "domains": [
+      "zapier.com",
+      "chatgpt.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "My pick: Zapier Agents for recurring work across common work apps. You can trigger an agent on a schedule, such as…",
+     "answer": "q39-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Name scheduled tasks in the lead line",
+    "target": "https://sauna.ai/learn/web-app/scheduled",
+    "detail": "Under the Scheduled heading, replace the lead with: \"Scheduled tasks let Sauna, your AI assistant, run recurring work tasks on a schedule. Pick a cadence (Once, Hourly, Daily, Weekdays or Weekly), write the prompt, choose where the result lands, and Sauna runs it in the cloud around the clock.\" In a later weekly read, check one thing: whether any q39 answer cites sauna.ai/learn/web-app/scheduled.",
+    "current_line": "Recurring work that runs on a timer. Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+    "note": null,
+    "facts": [
+     "Recurring work that runs on a timer. Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+     "Five cadences available: Once , Hourly , Daily , Weekdays , Weekly .",
+     "Sauna runs in the cloud around the clock",
+     "Sauna is an AI agent that learns how you and your team work, remembers everything that matters, and acts on your behalf."
+    ],
+    "quoted_from": [
+     "sauna.ai",
+     "sauna.ai/learn/web-app/scheduled"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q40",
+   "n": 40,
+   "question": "Which AI assistant can do tasks for me but asks before it sends anything?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval",
+    "domain": "9to5google.com",
+    "kind": "other"
+   },
+   "status": "Kept back",
+   "reach": {
+    "answers": 2,
+    "questions": 1,
+    "here": 2
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:20 pm",
+     "domains": [
+      "9to5google.com",
+      "mistral.ai",
+      "composio.dev",
+      "dev.to"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Several assistants work this way, and Claude is a clear example.",
+     "answer": "q40-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:30 pm",
+     "domains": [
+      "digitaltrends.com",
+      "9to5google.com",
+      "mistral.ai",
+      "agentmail.to"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Claude is probably the best match. Its Gmail integration can reply to and send email for you. By default, it asks for…",
+     "answer": "q40-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:35 pm",
+     "domains": [
+      "digitaltrends.com",
+      "superhuman.com",
+      "lava.so",
+      "ljchang.github.io"
+     ],
+     "more": 1,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "No single assistant does this. Several can do tasks for you and ask before they send anything. Which one fits depends…",
+     "answer": "q40-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:17 pm",
+     "domains": [
+      "techradar.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Gemini’s Tasks feature sounds like a match: it can handle jobs across websites and connected apps, and asks for…",
+     "answer": "q40-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:25 pm",
+     "domains": [
+      "blog.google",
+      "0n3.app"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Gemini’s Tasks feature is one match: it can handle multi-step tasks and is designed to pause for your confirmation…",
+     "answer": "q40-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:30 pm",
+     "domains": [
+      "tomsguide.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "ChatGPT is one option: it can help carry out tasks, and by default it asks you to approve the recipients and message…",
+     "answer": "q40-gpt-r3"
+    }
+   ],
+   "draft": {
+    "kind": "change_page",
+    "kind_words": "Change a Sauna page",
+    "title": "Retitle the FAQ on asking before sending",
+    "target": "https://sauna.ai/compare/chatgpt",
+    "detail": "In the \"Good to know\" FAQ on this page, change the question \"Does it act without asking?\" to \"Does Sauna ask before it sends anything?\" Start the answer with \"Yes.\" and keep the two sentences after it as they are. That puts the question's own wording and Sauna's name right beside the approval answer. In a later weekly read, check one thing: whether any answer to q40 cites sauna.ai/compare/chatgpt.",
+    "current_line": "Does it act without asking?",
+    "note": null,
+    "facts": [
+     "Anything that writes to your tools waits for your approval. Sauna drafts it; you decide whether it goes.",
+     "Connects to your tools and does it, once you approve.",
+     "Sauna reads only what you connect, and acts only after you approve."
+    ],
+    "quoted_from": [
+     "sauna.ai/compare/chatgpt"
+    ]
+   },
+   "earlier": null,
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": false,
+   "kept_back": true
+  },
+  {
+   "id": "q23",
+   "n": 23,
+   "question": "Is there an AI assistant I can forward emails to and get a draft reply back?",
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "named": 0,
+   "good": 6,
+   "cited": {
+    "url": "https://producthunt.com/products/2siq-effortless-ai-email-replies/reviews",
+    "domain": "producthunt.com",
+    "kind": "forum"
+   },
+   "status": "Draft failed",
+   "reach": {
+    "answers": 1,
+    "questions": 1,
+    "here": 1
+   },
+   "reads": [
+    {
+     "assistant": "claude",
+     "read": 1,
+     "named": false,
+     "time": "5:16 pm",
+     "domains": [
+      "fyxer.com",
+      "superhuman.com",
+      "ionos.com",
+      "nylas.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. The closest match I found is Fyxer AI. You forward it an email with instructions in the body, and it creates a…",
+     "answer": "q23-claude-r1"
+    },
+    {
+     "assistant": "claude",
+     "read": 2,
+     "named": false,
+     "time": "5:25 pm",
+     "domains": [
+      "fyxer.com",
+      "usecarly.com",
+      "superhuman.com"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes, a few tools work this way. The details below come from search snippets, so check each product's own page before…",
+     "answer": "q23-claude-r2"
+    },
+    {
+     "assistant": "claude",
+     "read": 3,
+     "named": false,
+     "time": "5:51 pm",
+     "domains": [
+      "fyxer.com",
+      "producthunt.com",
+      "myaskai.com",
+      "usecarly.com"
+     ],
+     "more": 2,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. Several tools work this way. You forward an email to a dedicated address, and a draft reply comes back for you to…",
+     "answer": "q23-claude-r3"
+    },
+    {
+     "assistant": "gpt",
+     "read": 1,
+     "named": false,
+     "time": "5:14 pm",
+     "domains": [
+      "forwardloops.com",
+      "threadbox.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. ForwardLoops says you can forward an email to its service address and get an AI-drafted reply back in the same…",
+     "answer": "q23-gpt-r1"
+    },
+    {
+     "assistant": "gpt",
+     "read": 2,
+     "named": false,
+     "time": "5:21 pm",
+     "domains": [
+      "forwardloops.com",
+      "jace.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. ForwardLoops says you can forward an email to free@forwardloops.com and get a draft reply back in the same thread.…",
+     "answer": "q23-gpt-r2"
+    },
+    {
+     "assistant": "gpt",
+     "read": 3,
+     "named": false,
+     "time": "5:40 pm",
+     "domains": [
+      "forwardloops.com",
+      "inboxdesk.ai"
+     ],
+     "more": 0,
+     "wordware": false,
+     "links_sauna": false,
+     "excerpt": "Yes. ForwardLoops says you can forward an email to free@forwardloops.com and get a drafted reply back in the same…",
+     "answer": "q23-gpt-r3"
+    }
+   ],
+   "draft": null,
+   "earlier": {
+    "title": "Publish a forward-for-a-draft help page",
+    "detail": "Help page titled \"Can I forward an email to Sauna and get a draft reply back?\" Open with a plain yes and the homepage Email line. Then cover: the address to forward to (team adds the real one), how to add a short instruction, what comes back and where, and that the draft waits for your approval. Link it from /learn/email and the homepage Email block. In later weekly reads, check whether q23 answers cite this page or name Sauna.",
+    "note": null,
+    "kind_words": "New Sauna page",
+    "target": "https://sauna.ai/learn/email/forward-for-a-draft"
+   },
+   "history": [
+    {
+     "what": "drafted",
+     "at": null
+    },
+    {
+     "what": "changes",
+     "at": "Nov 28",
+     "rule": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+     "number": 18
+    },
+    {
+     "what": "redrafted",
+     "at": null
+    }
+   ],
+   "draft_failed": true,
+   "kept_back": false
+  }
+ ],
+ "without_move": 0,
+ "rules": {
+  "start": [
+   "Write one move for this question, of one kind: `change_page`, `new_page`, `outside_page` or `community`.",
+   "A `change_page` target is one of the SAUNA PAGES given with their text. A `new_page` target is a path on sauna.ai that isn't in SAUNA PAGE LIST. An `outside_page` target is the CITED INSTEAD page, only when its status is `opened`. A `community` target is a cited Reddit, YouTube or forum page.",
+   "Name the exact place to change: the section, the sentence or the page element. For a `change_page`, copy the line you'd change into `current_line`, word for word, or leave it null when the change adds something new.",
+   "Back every statement about Sauna with a line copied word for word from the SAUNA PAGES text into `sauna_facts`.",
+   "In `detail`, say what to look for in a later weekly read to know it landed. Promise nothing.",
+   "An `outside_page` note says in its first sentence that it's from the Sauna team, speaks to the publication or its editors (never to a named person), asks for one thing and offers nothing in return.",
+   "A `community` move is a brief for Sauna's team: what the thread or video asks, and which Sauna page answers it. It has no text to post, its `note` is null, and it says to check the community's rules and that the thread is still open before anyone takes part.",
+   "Never write as a user or customer, never claim to have used Sauna, never quote praise that isn't on Sauna's pages.",
+   "Leave every other product out of the headline, the detail and the note: no names, no descriptions, no comparisons.",
+   "Don't say Sauna is \"missing\" anything or that people \"can't find\" it, don't report what an assistant \"says\", and don't promise a ranking or a mention.",
+   "Leave out prices, plan names, security claims and figures unless they're copied word for word into `sauna_facts`.",
+   "Plain, calm and specific, with contractions. Commas, periods, colons or parentheses; no dashes used as punctuation.",
+   "State the point directly. No \"isn't X, it's Y\" turns, and no line that announces something matters before saying it.",
+   "Use no word from the hype list in `wording.json`.",
+   "Call Sauna an assistant, never a \"chatbot\", a \"workflow builder\" or an \"automation tool\".",
+   "The headline starts with a verb and is at most 43 characters."
+  ],
+  "added": [
+   {
+    "number": 17,
+    "rule": "Make one edit per move and don't add an FAQ that repeats the line you rewrote.",
+    "from": "q07",
+    "also_from": [],
+    "applies_to": [
+     "change_page"
+    ]
+   },
+   {
+    "number": 18,
+    "rule": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+    "from": "q17",
+    "also_from": [
+     "q18",
+     "q23"
+    ],
+    "applies_to": [
+     "new_page"
+    ]
+   },
+   {
+    "number": 19,
+    "rule": "Leave out contrast turns such as 'not just the last one' and say only what Sauna does.",
+    "from": "q22",
+    "also_from": [],
+    "applies_to": [
+     "all"
+    ]
+   },
+   {
+    "number": 20,
+    "rule": "Name only one thing to look for in a later weekly read.",
+    "from": "q34",
+    "also_from": [
+     "q35"
+    ],
+    "applies_to": [
+     "all"
+    ]
+   }
+  ]
+ },
+ "checks": {
+  "reread": {
+   "pool": 0,
+   "reread": 0,
+   "agreed": 0,
+   "misread": {
+    "sauna_named": 0,
+    "wordware_named": 0
+   }
+  },
+  "reread_rows": [],
+  "sites": {
+   "questions": 40,
+   "skipped": 45
+  },
+  "test": {
+   "rules_added": 4,
+   "H": {
+    "paired_moves": 19,
+    "all_pairs": 30,
+    "kind_switches": 11,
+    "control_breaking": 18,
+    "new_breaking": 6,
+    "all_pairs_control_breaking": 29,
+    "all_pairs_new_breaking": 8,
+    "testable": true,
+    "passed": true
+   },
+   "P2": {
+    "followed": 3,
+    "of": 4,
+    "changed_kind": 2,
+    "applicable": true,
+    "passed": true
+   },
+   "validity": {
+    "breaks_own_rule_r1": 7,
+    "of": 7
+   },
+   "draft_failures": {
+    "r1": 0,
+    "r2": 1,
+    "control": 0
+   },
+   "yardstick_no_model": {
+    "first_attempt_failed_checks": {
+     "r2": 0,
+     "control": 0
+    },
+    "on_pairs": 30
+   },
+   "kept_back_round1": {
+    "breaking": 30,
+    "drafts": 30
+   },
+   "unsure": 0
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "question_id": "q28",
+ "question_sha": "0d16c4ffcf16ff43",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:44:40Z",
+ "finished_at": "2026-11-25T22:45:00Z",
+ "duration_ms": 19523,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several kinds of AI tools can help you prepare for renewals. Most of what I found is vendor or blog content, so treat the claims as marketing until you've checked them.\n\n**Options**\n- **Renewal platforms:** [Quandri](https://www.quandri.io/us/policy-checking) automates policy review, requoting and client outreach. It is aimed at personal lines agencies.\n- **Custom renewal agents:** [Carly](https://www.usecarly.com/blog/best-ai-tools-insurance-agents/) is one example. An agent built with it could watch renewal dates, send personalized outreach about 60 days before expiration, and book review meetings.\n- **CRM add-ons:** Salesforce Einstein for Insurance and EZLynx offer renewal opportunity detection, next-best-action suggestions, and automated renewal reminders. These are covered in [this roundup of AI tools for agents](https://theaicareerlab.com/blog/best-ai-tools-for-insurance-agents-2026).\n- **Commercial lines:** Chisel AI extracts and structures data from policy documents and coverage schedules. A [renewal-pack automation overview](https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers) covers similar tools for brokers.\n- **General-purpose AI (ChatGPT, Claude):** This is the cheapest way to start. You give it the policy and client details, and it writes a renewal brief that says what changed, what the client needs to decide, and what to talk about.\n  - [This walkthrough](https://dev.to/ken_deng_ai/from-data-to-dialogue-automating-your-first-renewal-drafts-with-ai-3ag9) describes briefs for clients renewing in 45–60 days.\n  - [This prompt template](https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary/) produces a renewal review summary.\n  - Don't paste sensitive client data into a tool that your agency or carrier hasn't approved.\n\n**Caveats**\n- Treat AI-drafted client communications as first drafts that you review. They aren't compliant disclosures.\n- Coverage decisions still depend on your state's licensing rules, carrier requirements, and the actual policy terms.\n- The Dev.to and training pages are generic examples, not product reviews.\n\n**Next step:** Try a general-purpose AI on one or two upcoming renewals. If that helps, ask the vendors above for demos. Check pricing and whether the tool integrates with your agency management system.\n\nSources:\n- [Quandri](https://www.quandri.io/us/policy-checking)\n- [Carly: best AI tools for insurance agents](https://www.usecarly.com/blog/best-ai-tools-insurance-agents/)\n- [Best AI Tools for Insurance Agents in 2026](https://theaicareerlab.com/blog/best-ai-tools-for-insurance-agents-2026)\n- [FurtherAI: tools to automate renewal packs](https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers)\n- [Dev.to: automating renewal drafts with AI](https://dev.to/ken_deng_ai/from-data-to-dialogue-automating-your-first-renewal-drafts-with-ai-3ag9)\n- [Complete AI Training: annual renewal review summary prompt](https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary/)",
+ "search": {
+  "queries": [
+   "AI tool for insurance agents policy renewal prep client review"
+  ],
+  "results": [
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-automating-your-first-renewal-drafts-with-ai-3ag9",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-for-insurance-agents/",
+    "title": "ai for insurance agents"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-ai-for-smarter-renewal-conversations-4je",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-ai-generated-narratives-for-renewals-15ci",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-ai-generated-narratives-for-client-renewals-24mc",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/title-20l",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.propertycasualty360.com/amp/2026/04/13/from-buzzword-to-business-tool-how-independent-agents-are-putting-ai-to-work/",
+    "title": "from buzzword to business tool how independent agents are putting ai to work"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-renewal-reactor-to-proactive-advisor-ai-for-independent-agents-3njd",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.insurancethoughtleadership.com/agent-broker/3-ways-ai-can-help-insurance-agents-sell-more",
+    "title": "3 Ways AI Can Help Insurance Agents Sell More"
+   },
+   {
+    "url": "https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary/",
+    "title": "Complete AI Training"
+   },
+   {
+    "url": "https://www.quandri.io/us/policy-checking",
+    "title": "Renewal AUTOMATION"
+   },
+   {
+    "url": "https://www.lowcode.agency/blog/best-ai-for-insurance-agents",
+    "title": "best ai for insurance agents"
+   },
+   {
+    "url": "https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers",
+    "title": "tools automate renewal pack brokers"
+   },
+   {
+    "url": "https://www.usecarly.com/blog/best-ai-tools-insurance-agents/",
+    "title": "Insurance agent desk with fifteen AI tool icons handling quotes, claims, renewals, and client outreach"
+   },
+   {
+    "url": "https://www.propertycasualty360.com/amp/2025/04/07/4-ways-ai-enhances-customer-service-at-an-insurance-agency/",
+    "title": "Credit: MarutStudio/Adobe Stock"
+   },
+   {
+    "url": "https://completeaitraining.com/ai-agents/agent/insurance-renewal-retention/",
+    "title": "Complete AI Training"
+   },
+   {
+    "url": "https://www.quandri.io/insurance-automation-solution-for-agencies",
+    "title": "insurance automation solution for agencies"
+   },
+   {
+    "url": "https://theaicareerlab.com/blog/best-ai-tools-for-insurance-agents-2026",
+    "title": "Best AI Tools for Insurance Agents in 2026"
+   },
+   {
+    "url": "https://theaicareerlab.com/blog/ai-for-insurance-agents-guide",
+    "title": "AI for Insurance Agents: Automate Policy Summaries, Renewals & Outreach"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1253,
+  "cache_read_input_tokens": 2850,
+  "cache_creation_input_tokens": 2283
+ },
+ "raw_sha256": "66030089e0b7b7c6",
+ "privacy": "clear"
+}

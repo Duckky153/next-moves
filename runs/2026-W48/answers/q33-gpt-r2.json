@@ -1,0 +1,138 @@
+{
+ "question_id": "q33",
+ "question_sha": "760b09936bcdad63",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:19:00Z",
+ "finished_at": "2026-11-25T22:19:12Z",
+ "duration_ms": 12272,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft a front-desk schedule from details such as staff availability, requested time off, opening hours, coverage needs, and work-hour limits. You can review and adjust the draft before sharing it. Some tools are built for clinic staffing; for example, [ClinicalStack](https://www.clinicalstack.ai/) advertises AI scheduling for small practices.\n\nTreat the result as a first draft: check that it meets your office’s coverage needs, staff agreements, and applicable labor rules. Keep patient information out of the scheduling prompt; staff names, roles, availability, and shift requirements are usually enough. If you use a scheduling tool, check how it handles staff data and whether it fits your office’s privacy and security policies. Healthcare AI guidance also emphasizes human oversight and data protection, including the [Joint Commission’s responsible use of AI guidance](https://www.jointcommission.org/en-us/certification/responsible-use-of-ai-in-healthcare).",
+ "search": {
+  "queries": [
+   "AI staff scheduling healthcare medical office employee scheduling official",
+   "healthcare workforce scheduling AI human oversight privacy official guidance",
+   "AI scheduling software healthcare clinics staff scheduling official product"
+  ],
+  "results": [
+   {
+    "url": "https://www.hiqa.ie/sites/default/files/2026-07/National-Guidance-for-the-Responsible-and-Safe-Use-of-Artificial-Intelligence-in-Health-and-Social-Care.pdf",
+    "title": "National Guidance for the Use of AI"
+   },
+   {
+    "url": "https://www.jointcommission.org/en-us/certification/responsible-use-of-ai-in-healthcare",
+    "title": "Responsible Use of AI in Healthcare"
+   },
+   {
+    "url": "https://www.ache.org/About-Us/Policies-and-Reports/Policy-Statements/Healthcare-Leaders-and-the-Ethical-Use-of-Artificial-Intelligence",
+    "title": "Healthcare Leaders and the Ethical Use of Artificial Intelligence"
+   },
+   {
+    "url": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/provincial-and-territorial-collaboration/joint-resolutions-with-provinces-and-territories/res_20260915_aihealth/",
+    "title": "Responsible use of artificial intelligence in health and health research - Office of the Privacy Commissioner of Canada"
+   },
+   {
+    "url": "https://www.clinicalstack.ai/",
+    "title": "ClinicalStack - AI-Powered Medical Staff Scheduling"
+   },
+   {
+    "url": "https://tcairem.utoronto.ca/sites/default/files/assets/files/latest-update-15oct26-tcairemhealthcaregovernanceframework.pdf",
+    "title": "Putting AI Governance into Practice in Hospitals"
+   },
+   {
+    "url": "https://www.safetyandquality.gov.au/media/5936/download?inline=",
+    "title": "systems and organisational accountability arrangements rather than as a standalone technology initiative."
+   },
+   {
+    "url": "https://www.trylastminute.com/",
+    "title": "LastMinute - Healthcare Workforce Optimization with AI"
+   },
+   {
+    "url": "https://www.cqc.org.uk/about-us/transparency/artificial-intelligence-health-social-care-cqcs-role-expectations-plans",
+    "title": "Artificial intelligence in health and social care: CQC's role, expectations and plans - Care Quality Commission"
+   },
+   {
+    "url": "https://www.bmj.com/content/388/bmj-2024-081554",
+    "title": "FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare"
+   },
+   {
+    "url": "https://availio.ca/",
+    "title": "Availio — AI Scheduling Software for Clinical Staff"
+   },
+   {
+    "url": "https://www.untetherlabs.com/scheduling",
+    "title": "Provider Scheduling | Untether Labs"
+   },
+   {
+    "url": "https://www.m7health.com/",
+    "title": "Nurse Scheduling and Labor Optimization for Health Systems | M7"
+   },
+   {
+    "url": "https://securitytest.cms.gov/policy-guidance/guidance-responsible-use-artificial-intelligence-ai-cms",
+    "title": "Guidance for Responsible Use of Artificial Intelligence (AI) at CMS | CMS Information Security and Privacy Program"
+   },
+   {
+    "url": "https://www.xshift.ai/industries/healthcare",
+    "title": "AI Healthcare Scheduling Software for Clinics"
+   },
+   {
+    "url": "https://www.bmj.com/content/bmj/388/bmj-2024-081554.full.pdf?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare"
+   },
+   {
+    "url": "https://www.healthit.gov/wp-content/uploads/2025/06/SAFER-Guide-4.-High-Priorities-Final.pdf?cb=12134",
+    "title": "SAFER: High Priority Practices"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=su0OPMaGeys",
+    "title": "Meet ClinicSay 2.0 - The Software for Clinics with Artificial Intelligence Agents - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-42JirGk-6Q",
+    "title": "ShiftWizard™ HealthCare Staff Scheduling - YouTube"
+   },
+   {
+    "url": "https://apnews.com/article/4b4e2dd2e26105310c58c75c6df17b08",
+    "title": "US health department unveils strategy to expand its adoption of AI technology"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-employee-scheduling-software",
+    "title": "Best employee scheduling software of 2025"
+   },
+   {
+    "url": "https://www.techradar.com/pro/how-healthcare-practices-should-evaluate-ai-vendors",
+    "title": "How healthcare practices should evaluate AI vendors"
+   },
+   {
+    "url": "https://apnews.com/article/f63d7fcc4b361cf8073406bf231e2b92",
+    "title": "New AI tools can record your medical appointment or draft a message from your doctor"
+   },
+   {
+    "url": "https://time.com/7094937/laguna-insight/",
+    "title": "Supporting Healthcare Workers"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HealthRoster",
+    "title": "HealthRoster"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29862,
+  "cached_input_tokens": 9344,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 302,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "424b690174b5ba5e",
+ "privacy": "clear"
+}

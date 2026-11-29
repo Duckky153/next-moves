@@ -1,0 +1,202 @@
+{
+ "question_id": "q27",
+ "question_sha": "cb4127d5d2bf9227",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:24:01Z",
+ "finished_at": "2026-11-25T22:24:16Z",
+ "duration_ms": 14623,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft monthly variance commentary, especially if you provide clean, checked figures and the known business drivers. It can turn a variance table into a concise first draft, but the numbers and explanations need your review: a language model may describe a movement accurately while inventing its cause.\n\nA practical workflow is to calculate variances in your spreadsheet or reporting system, then give the AI the results and supporting context. Ask it to summarize only the supplied evidence, distinguish confirmed causes from unknowns, and flag gaps instead of guessing. For example:\n\n> Draft concise monthly variance commentary from the data below. Compare actuals with budget and prior month. Use only the stated drivers; do not infer causes. Include the amount, direction, and material driver. Flag any variance whose cause is not provided.\n\nThen check the arithmetic, period and comparison basis, causal claims, and material omissions before sharing. The UK Financial Reporting Council describes generative AI as emerging in narrative reporting while emphasizing accuracy and accountability, and its guidance highlights human review and oversight ([FRC corporate reporting research](https://www.frc.org.uk/library/research-and-insights/the-use-of-artificial-intelligence-technologies-in-corporate-reporting/), [FRC AI guidance](https://www.frc.org.uk/docs/9258/html/)). For confidential financial data, use only tools your organization has approved.\n\nIn short: treat AI as a drafting assistant. You remain responsible for deciding what drove the variance and approving the final commentary.",
+ "search": {
+  "queries": [
+   "AI generative AI draft financial variance commentary monthly close finance official guidance",
+   "generative AI financial reporting human review accuracy finance commentary official",
+   "AI variance analysis commentary finance software monthly reporting"
+  ],
+  "results": [
+   {
+    "url": "https://www.kiplinger.com/investing/tech-stocks/ai-valuations-dont-add-up",
+    "title": "How AI Valuations' Mismatch Impact Your Portfolio"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/kpmg-says-ai-asks-better-questions-than-auditors-during-trial-scheme-but-concerns-remain",
+    "title": "KPMG says AI asks \"better questions\" than auditors during trial scheme - but concerns remain"
+   },
+   {
+    "url": "https://www.techradar.com/pro/why-consumption-pricing-is-breaking-saas-procurement",
+    "title": "Why consumption pricing is breaking SaaS procurement"
+   },
+   {
+    "url": "https://www.techradar.com/pro/the-internet-of-agents-is-the-next-shift-wipro-tells-us-why-the-next-wave-of-ai-agents-could-boost-your-business-more-than-ever",
+    "title": "'The Internet of Agents is the next shift': Wipro tells us why the next wave of AI agents could boost your business more than ever"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis",
+    "title": "\"AI Variance Analysis and Management Commentary\""
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/Microsoft-role-based-AI-solutions-for-Finance-professionals.pdf",
+    "title": "Modern Finance Brief - Template"
+   },
+   {
+    "url": "https://www.frc.org.uk/news-and-events/news/2026/07/corporate-reporting-remains-human-led-amid-growing-adoption-of-artificial-intelligence/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Corporate reporting remains human-led amid growing adoption of artificial intelligence"
+   },
+   {
+    "url": "https://www.aiworkforce.com.sg/blog/ai-financial-reporting-commentary",
+    "title": "AI for Financial Reporting: Monthly Commentary Guide"
+   },
+   {
+    "url": "https://s.iasplus.deloitte.com/content/ec3b7066-ca21-4ab3-8f8b-e9a008f4cb8d",
+    "title": "# RESPONDING TO IDENTIFIED RISKS"
+   },
+   {
+    "url": "https://magicmis.app/ai-variance-analysis",
+    "title": "AI variance analysis: flux commentary written from computed figures"
+   },
+   {
+    "url": "https://media.frc.org.uk/documents/Generative_and_Agentic_AI_Guidance_crosPeBU.pdf",
+    "title": "Generative and Agentic AI Guidance"
+   },
+   {
+    "url": "https://www.trintech.com/blog/how-to-automate-variance-analysis-and-flux-with-ai/",
+    "title": "How to Perform Flux Analysis and Variance Analysis around the Month-End Close"
+   },
+   {
+    "url": "https://www.frc.org.uk/library/research-and-insights/the-use-of-artificial-intelligence-technologies-in-corporate-reporting/",
+    "title": "The use of Artificial Intelligence Technologies in Corporate Reporting"
+   },
+   {
+    "url": "https://www.ey.com/en_us/insights/assurance/ai-audit-readiness-for-financial-reporting",
+    "title": "AI audit readiness for financial reporting | EY - US"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KeNz2zernzs",
+    "title": "I Replaced My Month-End Reporting With an AI Spreadsheet - YouTube"
+   },
+   {
+    "url": "https://www.sage.com/investors/-/media/files/investors/documents/pdf/investor%20events/innovating-for-growth-through-ai-investors-webinar-12-03-2025.pdf",
+    "title": "Sage brand PowerPoint template"
+   },
+   {
+    "url": "https://www.offgen.ai/en/blog/ai-fpa-presentations-monthly-reporting",
+    "title": "AI for FP&A Presentations and Monthly Reporting | offgen"
+   },
+   {
+    "url": "https://blogs.oracle.com/wp-content/uploads/sites/100/2025/11/Narrative-GenAI-Whitepaper.pdf",
+    "title": "ORACLE\n\n# Narrative Reporting Generative AI Overvi"
+   },
+   {
+    "url": "https://www.frc.org.uk/docs/9258/html/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Generative and Agentic AI Guidance factsheet (HTML version)"
+   },
+   {
+    "url": "https://finstory.ai/guides/ai-variance-commentary",
+    "title": "AI variance commentary for FP&A teams · finstory"
+   },
+   {
+    "url": "https://www.ifrs.org/content/dam/ifrs/meetings/2025/october/itcg/ap6a-harnessing-data-digital-technology.pdf",
+    "title": "Enhance reporting efficiency, transparency and accuracy through digital financial reporting"
+   },
+   {
+    "url": "https://www.timolabs.dev/blog/ai-variance-commentary",
+    "title": "Use Claude or ChatGPT to Explain Budget Variances"
+   },
+   {
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1475-679x.70050",
+    "title": "Generative AI in Financial Reporting"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=TBNKvgzgHj0",
+    "title": "ChatGPT Just REPLACED My Month-End Reporting (Here’s Proof) - YouTube"
+   },
+   {
+    "url": "https://arxiv.org/abs/2503.16974",
+    "title": "Assessing Consistency and Reproducibility in the Outputs of Large Language Models: Evidence Across Diverse Finance and Accounting Tasks"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tosuyf/ai_agents_wrote_our_entire_management_commentary/",
+    "title": "AI agents wrote our entire management commentary this close, what we learned: The data layer is the constraint, not the AI. The CFO's guide to automated variance analysis."
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1vzgzjw/how_to_audit_aigenerated_variance_commentary_a/",
+    "title": "How to Audit AI-Generated Variance Commentary: A 5-Step Framework for FP&A Teams"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tjyzrg/spreadsheet_debt_part_5_the_reporting_package/",
+    "title": "Spreadsheet Debt, Part 5: The Reporting Package Factory"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1t7qp4n/una_ai_variance_analysis_automation_case_study/",
+    "title": "Una AI Variance Analysis Automation Case Study: From Manual Variance Reports to CFO-Quality Commentary"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1xz2v7c/how_to_use_finance_ai_for_budget_vs_actual/",
+    "title": "How to Use Finance AI for Budget vs Actual Commentary Without Losing Accountability"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tcmc9w/variance_commentary_in_3_hours_the_claude_chatgpt/",
+    "title": "Variance Commentary in 3 Hours: The Claude/ ChatGPT Prompt Library Every FP&A Team Should Steal"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tg8ild/from_power_query_to_board_packs_the_real_ai_use/",
+    "title": "From Power Query to Board Packs: The Real AI Use Cases in FP&A"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tal6s7/una_case_study_how_finance_teams_turn_board_packs/",
+    "title": "Una Case Study: How Finance Teams Turn Board Packs into a Living Management System"
+   },
+   {
+    "url": "https://www.reddit.com/r/FPandA/comments/1ef4zcu",
+    "title": "Ideas for automating management reporting commentary"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1totxmf/the_nohype_ai_starter_kit_for_finance_teams_the/",
+    "title": "The No-Hype AI Starter Kit for Finance Teams: The Practical FP&A AI Playbook for Teams Still Living in Spreadsheets"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1ti3cr4/spreadsheet_debt_part_3_the_actuals_bridge_that/",
+    "title": "Spreadsheet Debt, Part 3: The Actuals Bridge That Eats Close Week"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1us7kkt/using_ai_to_find_root_cause_in_variance_analysis/",
+    "title": "Using AI to find root cause in variance analysis before writing management commentary"
+   },
+   {
+    "url": "https://www.itpro.com/business/business-strategy/finance-teams-are-wasting-a-quarter-of-their-week-checking-ai-slop",
+    "title": "Finance teams are wasting a quarter of their week checking AI slop"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/small-business/ai-how-businesses-can-budget",
+    "title": "How Businesses (and Advisers) Can Budget for AI Use When the Bill Keeps Changing"
+   },
+   {
+    "url": "https://apnews.com/article/fddcd0a5c86c20a4748dc65ba38f77fa",
+    "title": "Mistake-filled legal briefs show the limits of relying on AI tools at work"
+   },
+   {
+    "url": "https://moneyweek.com/personal-finance/artificial-intelligence-financial-advice",
+    "title": "Can you rely on artificial intelligence for financial advice?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30062,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 411,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "36158785ebf38627",
+ "privacy": "clear"
+}

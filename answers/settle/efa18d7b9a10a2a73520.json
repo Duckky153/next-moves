@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "Nothing in the answer or address shows eesel.ai is a software vendor. The answer calls its sources third-party articles, not vendor pages. A /blog/ path alone doesn't decide it."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

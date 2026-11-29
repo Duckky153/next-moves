@@ -1,0 +1,53 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/insurance-agents",
+  "headline": "Retitle agents page around renewal prep",
+  "detail": "Change the page title (title tag and matching heading) to: \"AI assistant for insurance agents: client policy renewal prep and quote follow-up\". The assistants searched \"policy renewal preparation\", \"renewal prep client review\" and \"client policy renewals\"; the current title says only \"renewals, quotes\". Leave the body as is, since 01 Renewal prep already describes the brief. In later weekly reads for q28, check whether this page is cited and whether any read names Sauna.",
+  "current_line": "An AI assistant for insurance agents — renewals, quotes",
+  "note": null,
+  "sauna_facts": [
+   "Sauna preps every renewal and quote from your CRM, drafts the client follow-ups in your voice, and keeps the policy book warm",
+   "Pull each policy coming up for renewal with the client's history and current coverage into a one-screen brief, with the talking points and any cross-sell worth raising."
+  ],
+  "evidence": [
+   "https://furtherai.com/blog/tools-automate-renewal-pack-brokers",
+   "https://agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time",
+   "https://clickup.com/blog/ai-for-insurance-agents",
+   "https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary"
+  ]
+ },
+ "input_sha": "93c71bac352bc2ec",
+ "candidates": [
+  "https://sauna.ai/use-cases/insurance-agents",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/use-cases/insurance-brokers",
+  "https://sauna.ai/use-cases/policy-analysts"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna preps every renewal and quote from your CRM, drafts the client follow-ups in your voice, and keeps the policy book warm",
+   "page": "https://sauna.ai/use-cases/insurance-agents"
+  },
+  {
+   "fact": "Pull each policy coming up for renewal with the client's history and current coverage into a one-screen brief, with the talking points and any cross-sell worth raising.",
+   "page": "https://sauna.ai/use-cases/insurance-agents"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q28",
+ "round": 1,
+ "rules": "start"
+}

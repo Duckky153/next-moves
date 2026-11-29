@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/calendar-invite-triage",
+  "headline": "Publish a page on calendar invite triage",
+  "detail": "Brief: title the page with the question \"Can AI help me decide which meeting invites to accept?\" Open with a plain yes, then describe the Calendar invite triage routine: each morning, a decision list (accept, decline or counter) on this week's invites, sent to your phone. Show the copyable prompt and the Calendar and Email tags, and link the page from that card on /learn/use-cases. In later weekly reads, check whether q02 answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+   "Calendar Email Scheduled · daily Copy prompt",
+   "The shortest answer to \"what should I have Sauna do?\" is: anything you'd ask a sharp chief of staff to do."
+  ],
+  "evidence": [
+   "https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot",
+   "https://techcommunity.microsoft.com/blog/Outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+   "https://salesmate.io/blog/ai-scheduling-assistants",
+   "https://slack.com/intl/en-gb/blog/productivity/simplify-your-days-with-ai-scheduling-assistant"
+  ]
+ },
+ "input_sha": "50c47bf9e0efef62",
+ "candidates": [
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/integrations/help-scout",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Calendar Email Scheduled · daily Copy prompt",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "The shortest answer to \"what should I have Sauna do?\" is: anything you'd ask a sharp chief of staff to do.",
+   "page": "https://sauna.ai/learn/use-cases"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q02",
+ "round": 1,
+ "rules": "start"
+}

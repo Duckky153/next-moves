@@ -1,0 +1,69 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://techrepublic.com/article/best-ai-personal-assistant",
+  "headline": "Ask TechRepublic to consider Sauna",
+  "detail": "Send the note to TechRepublic's editors through the site's contact or corrections channel. It asks them to consider Sauna for the next update of their AI personal assistant guide and points to sauna.ai/pricing. In later weekly reads for q38, check two things: whether the TechRepublic page still gets cited, and whether its text now covers Sauna. Then check whether answers that cite it name Sauna.",
+  "current_line": null,
+  "note": "This note is from the Sauna team at Wordware. We'd like to ask your editors to consider Sauna, an AI assistant, in the next update of your best AI personal assistant guide. Our FAQ answers \"Do I need any technical knowledge to use it?\" with \"None at all.\" People reach it through the web app, iOS app, iMessage, Slack or email, and most are set up in under 10 minutes. You'll find the details at sauna.ai/pricing. Thank you for reading.",
+  "sauna_facts": [
+   "Do I need any technical knowledge to use it? None at all. Sauna is built to feel as natural as texting a teammate.",
+   "You can interact with it through the web app, iOS app, iMessage, Slack, or email.",
+   "Most people are up and running in under 10 minutes.",
+   "Sauna is an AI that learns how you and your team work, remembers everything that matters, and acts on your behalf."
+  ],
+  "evidence": [
+   "https://techrepublic.com/article/best-ai-personal-assistant"
+  ]
+ },
+ "input_sha": "98fdbc6556834ef6",
+ "candidates": [
+  "https://sauna.ai/pricing",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/integrations/help-scout",
+  "https://sauna.ai/use-cases/technical-writers"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Do I need any technical knowledge to use it? None at all. Sauna is built to feel as natural as texting a teammate.",
+   "page": "https://sauna.ai/pricing"
+  },
+  {
+   "fact": "You can interact with it through the web app, iOS app, iMessage, Slack, or email.",
+   "page": "https://sauna.ai/pricing"
+  },
+  {
+   "fact": "Most people are up and running in under 10 minutes.",
+   "page": "https://sauna.ai/pricing"
+  },
+  {
+   "fact": "Sauna is an AI that learns how you and your team work, remembers everything that matters, and acts on your behalf.",
+   "page": "https://sauna.ai/pricing"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [
+    "C8 a banned word or a dash"
+   ],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  },
+  {
+   "attempt": 2,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q38",
+ "round": 1,
+ "rules": "start"
+}

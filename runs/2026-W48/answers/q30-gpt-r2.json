@@ -1,0 +1,223 @@
+{
+ "question_id": "q30",
+ "question_sha": "7ea1da5d110fc799",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:29:49Z",
+ "finished_at": "2026-11-25T22:30:06Z",
+ "duration_ms": 17417,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want **one tool to start with**, try **Apollo AI Research**. It can research people and companies, save findings to prospect records, filter lists using those findings, and use them to personalize emails. You can preview results on a few prospects before running it across a list. [Apollo’s AI Research overview](https://knowledge.apollo.io/hc/en-us/articles/29193277882125-AI-Research-Overview)\n\nIf you already use **LinkedIn Sales Navigator**, its **Account IQ** gives you AI summaries of target accounts and helps with account planning. [LinkedIn Sales Navigator](https://business.linkedin.com/sell/sales-navigator)\n\nFor a more hands-on brief on one important prospect, **ChatGPT Deep Research** can pull together a cited report from multiple web sources. [OpenAI’s Deep Research guide](https://help.openai.com/en/articles/10500283-search-in-chatgpt)\n\nMy rule of thumb: Apollo for researching lots of prospects within a prospecting workflow; Sales Navigator for account research in LinkedIn; Deep Research for a deeper, source-linked briefing before a high-value reach-out. Check the sources behind AI findings before using them in a message.",
+ "search": {
+  "queries": [
+   "AI sales prospect research tools account research official AI sales intelligence 2026",
+   "site:clay.com AI research prospects sales official",
+   "site:linkedin.com/sales/sales-navigator AI account research official",
+   "site:apollo.io AI prospect research sales official",
+   "site:clay.com Claygent research companies prospects official sales",
+   "site:hubspot.com prospecting agent researches prospects official HubSpot",
+   "site:apollo.io AI research prospect account intelligence official Apollo",
+   "site:openai.com ChatGPT deep research web sources official"
+  ],
+  "results": [
+   {
+    "url": "https://www.kiplinger.com/investing/live/anthropic-ipo-updates-and-commentary",
+    "title": "Anthropic IPO: Live Updates and Commentary"
+   },
+   {
+    "url": "https://business.linkedin.com/sell/sales-navigator?authuser=0",
+    "title": "Sales Tool | LinkedIn Sales Navigator"
+   },
+   {
+    "url": "https://www.linkedin.com/business/sales/blog/product-updates/whats-coming-for-sales-navigator-ai",
+    "title": "Helping Sellers Unlock New Opportunities with Generative AI"
+   },
+   {
+    "url": "https://www.theleadseeker.com/insights/lead-intelligence/best-ai-tools-for-sales-prospecting/",
+    "title": "Best AI Tools for Sales Prospecting (2026) | Lead Seeker"
+   },
+   {
+    "url": "https://business.linkedin.com/sell/sales-navigator",
+    "title": "Sales Tool | LinkedIn Sales Navigator"
+   },
+   {
+    "url": "https://appliediq.ai/",
+    "title": "Applied IQ | Account research for B2B sales teams"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/blog/ai-sales-prospecting?hs_amp=true",
+    "title": "The 12 best AI sales prospecting tools in 2026"
+   },
+   {
+    "url": "https://www.commonroom.io/blog/best-ai-prospecting-tools-for-b2b-sales-teams/",
+    "title": "Best AI Prospecting Tools for B2B Sales Teams in 2026 | Common Room"
+   },
+   {
+    "url": "https://www.linkedin.com/help/lms/answer/a103026?lang=en-US",
+    "title": "Understand how Sales Navigator uses your data | Marketing Solutions Help"
+   },
+   {
+    "url": "https://prospally.com/",
+    "title": "AI Prospect Research Tool for B2B Sales | Prospally"
+   },
+   {
+    "url": "https://www.linkedin.com/business/sales/blog/product-updates",
+    "title": "Sales Navigator product updates"
+   },
+   {
+    "url": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools/",
+    "title": "Best AI Prospecting Tools in 2026"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/linkedin-social-selling_salesnavigator-futurereadysales-b2bsales-activity-7265365512375742466-OF75",
+    "title": "#salesnavigator #futurereadysales #b2bsales | LinkedIn for Sales"
+   },
+   {
+    "url": "https://business.linkedin.com/content/dam/lem/business/en/sell/resources/b2b-sales-playbook-uk/LinkedIn-Deep-Sales-Playbook---EN.pdf?mcid=6858876097942167634",
+    "title": "# About Sales Navigator"
+   },
+   {
+    "url": "https://www.dnb.com/content/dam/english/dnb-solutions/DNB_Hoovers_Brochure.pdf",
+    "title": "Accelerate the Path from Prospect to Profitable Re"
+   },
+   {
+    "url": "https://www.dnb.com/content/dam/web/growth/sales/content/sales-acceleration-ebook/DnB_Sales-Acceleration_ebook.pdf",
+    "title": "Dun & Bradstreet | Spot, Score & Secure Your Best Buyers"
+   },
+   {
+    "url": "https://mercuri.fi/wp-content/uploads/sites/18/2024/02/ai-powered_sales_report.pdf",
+    "title": "OVERVIEW OF AI-BASED TOOLS FOR SALES"
+   },
+   {
+    "url": "https://business.linkedin.com/content/dam/me/business/en-us/sales-solutions/resources/pdfs/roi-ai-25-ebook-v5.pdf",
+    "title": "LinkedIn Sales Navigator offers a comprehensive, data-driven solution to improve every stage of the sales process. By helping sellers find the right people, engage effectively, and elevate customer conversations. Equipped with AI-powered Sales Navigator, your team can have the right conversations with people who matter at scale."
+   },
+   {
+    "url": "https://content.linkedin.com/content/dam/help/sales-navigator/en-us/CRM_Sync_for_HubSpot_Enablement_Guide_Final_0626.pdf",
+    "title": "CRM Sync for HubSpot Enablement Guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DQkwx7BnwMw",
+    "title": "How to prospect using Intent | ZoomInfo GTM Studio - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4K679b9nvQc",
+    "title": "Introducing ZoomInfo Copilot - YouTube"
+   },
+   {
+    "url": "https://www.techradar.com/pro/i-tested-the-7-best-aeo-tools",
+    "title": "I tested the 7 best AEO tools & here's the one I'll use every day in 2026"
+   },
+   {
+    "url": "https://www.techradar.com/pro/software-services/workbooks-integrates-ai-promises-empowered-sales-teams",
+    "title": "Workbooks integrates AI, promises empowered sales teams"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/hubspot-crm-review",
+    "title": "HubSpot CRM review"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/freshsales-crm-review",
+    "title": "Freshsales CRM review"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/how-can-resellers-use-ai-to-enhance-not-risk-their-trusted-advisor-status",
+    "title": "How can resellers use AI to enhance, not risk, their trusted advisor status"
+   },
+   {
+    "url": "https://www.reddit.com/r/Sales_Professionals/comments/1rulrua/what_is_the_best_ai_sales_tools_that_helped_you/",
+    "title": "What is the best AI sales tools that helped you close a deal?"
+   },
+   {
+    "url": "https://www.reddit.com/r/techsales/comments/1rohafh/how_are_you_guys_using_ai_to_prospect/",
+    "title": "How are you guys using AI to prospect?"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/10500283-search-in-chatgpt",
+    "title": "Deep research in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/29436100461837-Use-AI-Research-to-Qualify-and-Understand-Prospects",
+    "title": "Use AI Research to Qualify and Understand Prospects – Apollo"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/29193277882125-AI-Research-Overview",
+    "title": "AI Research Overview – Apollo"
+   },
+   {
+    "url": "https://openai.com/academy/search-and-deep-research/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Research with ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/deep-research",
+    "title": "Deep research - Resource | OpenAI Academy"
+   },
+   {
+    "url": "https://openai.com/academy/research/",
+    "title": "ChatGPT for research | OpenAI"
+   },
+   {
+    "url": "https://cdn.openai.com/pdf/a-family-guide-to-help-teens-use-ai-responsibly.pdf",
+    "title": "A family guide to help teens use AI responsibly"
+   },
+   {
+    "url": "https://openai.com/index/introducing-deep-research/?_sm_nck=1",
+    "title": "Introducing deep research | OpenAI"
+   },
+   {
+    "url": "https://knowledge.hubspot.com/prospecting/use-the-prospecting-agent?amp_hsmi=8139423",
+    "title": "Set up and use the prospecting agent"
+   },
+   {
+    "url": "https://cdn.openai.com/API/docs/deep_research_blog.pdf",
+    "title": "Introducing deep research | OpenAI"
+   },
+   {
+    "url": "https://openai.com/solutions/use-case/research/",
+    "title": "Solutions for research | OpenAI"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/10093903-chatgpt-search-for-enterprise-and-edu",
+    "title": "ChatGPT search for Enterprise and Edu | OpenAI Help Center"
+   },
+   {
+    "url": "https://academy.openai.com/public/videos/chatgpt-for-research-web-search-deep-research-and-code-2025-06-04",
+    "title": "ChatGPT for Research: Web Search, Deep Research & Code - Video | OpenAI Academy"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/31293862510349-How-to-Excel-at-AI-Research-in-Three-Steps",
+    "title": "How to Excel at AI Research in Three Steps – Apollo"
+   },
+   {
+    "url": "https://ir.hubspot.com/static-files/a4c0bbe9-83ff-47b3-89f6-259fecf58a2e",
+    "title": "HubSpot, Inc. (HUBS)"
+   },
+   {
+    "url": "https://ir.hubspot.com/static-files/f868efed-4a81-4a8b-b0c9-a68cde86a345",
+    "title": "HubSpot, Inc. (HUBS)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57262,
+  "cached_input_tokens": 37504,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 535,
+  "reasoning_output_tokens": 67
+ },
+ "raw_sha256": "fe7222c518627cb6",
+ "privacy": "clear"
+}

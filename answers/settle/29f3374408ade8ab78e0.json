@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "community.make.com/t/... is a user forum thread. Forums are excluded, though Make sells software and hosts it, so this is a close call."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "question_id": "q26",
+ "question_sha": "66dd01df6eb69a78",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:34:05Z",
+ "finished_at": "2026-11-25T22:34:17Z",
+ "duration_ms": 12063,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You want **contract deadline extraction and tracking**: upload a long contract, have AI identify explicit dates and calculate deadlines such as renewal notice dates, then review the clause and put approved dates on a calendar.\n\nA few tools describe that workflow:\n\n- [LawVu Key Dates extraction](https://help.lawvu.com/en/articles/10455026-workspace-intelligence-standard) extracts dates such as effective, renewal, and expiry dates, and can infer a cancellation deadline from a notice period. It lets you check the source in the document and save selected dates to the contract record.\n- [.legal AI Contract Obligations](https://www.dotlegal.com/en/product/ai-features/contract-obligations) finds obligations and suggests dates where it can determine them; you review and approve each suggestion.\n- [Clara](https://clara.legal/) says it extracts deadlines, renewal dates, and notice periods and can export them to a calendar.\n\nFor your use, prioritize a tool that **shows the clause behind each date, distinguishes stated dates from calculated ones, and requires review before reminders are created**. Verify how it handles amendments, conflicting provisions, and time-counting rules; an extracted date is a useful first pass, but you should confirm it against the controlling contract and your matter calendar.",
+ "search": {
+  "queries": [
+   "AI contract review extract key dates deadlines legal software official",
+   "legal AI contract deadline extraction date obligations official product",
+   "contract AI extract deadlines calendar legal official"
+  ],
+  "results": [
+   {
+    "url": "https://help.lawvu.com/en/articles/10455026-workspace-intelligence-standard",
+    "title": "Workspace Intelligence Standard | LawVu Help Center"
+   },
+   {
+    "url": "https://www.dotlegal.com/en/product/ai-features/contract-obligations",
+    "title": "AI Contract Obligations | .legal"
+   },
+   {
+    "url": "https://www.agentra.io/solutions/contract-data-extraction/",
+    "title": "AI Contract Data Extraction for Legal Review · Agentra"
+   },
+   {
+    "url": "https://lp.legal-xross.com/en/the-management/",
+    "title": "The Management｜LegalXross"
+   },
+   {
+    "url": "https://help.lawvu.com/en/articles/7913065-run-ai-extraction-on-existing-contracts",
+    "title": "Run AI Extraction on Existing Contracts | LawVu Help Center"
+   },
+   {
+    "url": "https://www.thomsonreuters.com/content/dam/ewp-m/documents/thomsonreuters/en/pdf/other/product-specific-terms-for-legal-products-and-services-with-ai-functionality.pdf",
+    "title": "LegalAI PSTs"
+   },
+   {
+    "url": "https://clara.legal/",
+    "title": "Clara — AI-Powered Contract Review"
+   },
+   {
+    "url": "https://www.umweltbundesamt.at/fileadmin/site/aktuelles/2026/tratlow_ii/tender1/tratolow_ii_annex_2_service_agreement_template.pdf",
+    "title": "Wien, 03"
+   },
+   {
+    "url": "https://assets.ctfassets.net/3fcisxc3a6xz/5jOe2SkPowLYvLfZgah4Xo/d09b426f5e2ac0bdd00fb7c0d66a0189/AI_Extension_for_CLM_datasheet.pdf",
+    "title": "DocuSign\n\nDatasheet  \nAI Extension for CLM\n\n# Docu"
+   },
+   {
+    "url": "https://help.lawvu.com/en/articles/12306155-run-ai-extraction-during-contract-upload",
+    "title": "Run AI Extraction During Contract Upload | LawVu Help Center"
+   },
+   {
+    "url": "https://support.pandadoc.com/en/articles/13376354-ai-data-extraction-for-contract-repository",
+    "title": "AI data extraction for Contract repository | Help Center"
+   },
+   {
+    "url": "https://solutions.unstract.com/legal/contract-review",
+    "title": "AI Contract Review Software with Playbook Checks | Unstract"
+   },
+   {
+    "url": "https://www.goheather.io/contract-management-software",
+    "title": "Contract Management Software with AI Review | goHeather"
+   },
+   {
+    "url": "https://www.lawsociety.ie/globalassets/documents/practice-essentials/ai-vendor-assessment-tool.pdf",
+    "title": "Consumer Tools vs Enterprise Agreements"
+   },
+   {
+    "url": "https://www.timemy.com/",
+    "title": "Timemy — Contract Management Software for SMEs"
+   },
+   {
+    "url": "https://help.legistify.com/en/articles/10802619-contract-management-frequently-asked-questions-faqs",
+    "title": "Contract Management Frequently Asked Questions (FAQs) | Legistify Help Center"
+   },
+   {
+    "url": "https://www.cin.ufpe.br/~tg/2024-1/TGs_CC/tg_was5.pdf",
+    "title": "<visual_element id=\"e1\">"
+   },
+   {
+    "url": "https://content-api.oirp.opole.pl/uploads/rekomendacje_ENG_NET_67773a732a.pdf",
+    "title": "AI in the Work of an Attorney-at-law. Recommendations on how attorneys-at-law legal advisors should use AI-based tools"
+   },
+   {
+    "url": "https://www.techradar.com/pro/docusign-promises-a-new-generation-of-smarter-actionable-contracts-with-ai-powered-review-and-approval-tools",
+    "title": "Docusign promises 'a new generation of smarter, actionable contracts' with AI-powered review and approval tools"
+   },
+   {
+    "url": "https://www.techradar.com/pro/docusign-wants-to-use-ai-to-turn-your-complex-contracts-into-plain-english",
+    "title": "Docusign wants to use AI to turn your complex contracts into plain English"
+   },
+   {
+    "url": "https://www.axios.com/sponsored/legal-teams-need-ai-they-can-trust",
+    "title": "Legal teams need AI they can trust"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Contract_management_software",
+    "title": "Contract management software"
+   },
+   {
+    "url": "https://www.techradar.com/pro/ai-only-creates-value-when-it-fixes-the-workflow",
+    "title": "AI only creates value when it fixes the workflow"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ironclad_%28software%29",
+    "title": "Ironclad (software)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30232,
+  "cached_input_tokens": 15872,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 372,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "9739c7dbda9cc81d",
+ "privacy": "clear"
+}

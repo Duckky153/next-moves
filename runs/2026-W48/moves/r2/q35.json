@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://jotform.com/ai/best-ai-email-assistant",
+  "headline": "Ask Jotform to consider Sauna for its guide",
+  "detail": "Send the note to the editors of the Jotform AI email assistant guide through the site's editorial or contact channel. It asks them to consider adding Sauna, and it describes Sauna only with lines from Sauna's own pages. To see if it landed, check one thing in a later weekly read: whether the cited jotform.com/ai/best-ai-email-assistant page lists Sauna.",
+  "current_line": null,
+  "note": "Hello from the Sauna team. We'd like to ask your editors to consider adding Sauna to your guide to the best AI email assistants. Sauna is an AI assistant. You can forward emails to it and it'll triage, draft replies, and book follow-ups in your voice. Any action that writes to email or another tool shows you the draft first and waits for your click. Thanks for considering it.",
+  "sauna_facts": [
+   "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "Triage the inbox, draft replies in your voice, chase what's owed."
+  ],
+  "evidence": [
+   "https://jotform.com/ai/best-ai-email-assistant",
+   "https://zapier.com/blog/best-ai-email-assistant",
+   "https://mailmeteor.com/blog/best-ai-email-assistant"
+  ]
+ },
+ "input_sha": "f246007bf6169df5",
+ "candidates": [
+  "https://sauna.ai/solutions",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Triage the inbox, draft replies in your voice, chase what's owed.",
+   "page": "https://sauna.ai/solutions"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q35",
+ "round": 2,
+ "rules": "start+added"
+}

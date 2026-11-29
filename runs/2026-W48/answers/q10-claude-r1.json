@@ -1,0 +1,114 @@
+{
+ "question_id": "q10",
+ "question_sha": "349f8ca21e3093bd",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:07:48Z",
+ "finished_at": "2026-11-25T22:08:04Z",
+ "duration_ms": 15816,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You have a few ways to get a daily AI briefing. The best one depends on which ecosystem you already use.\n\n**Ready-made options**\n- **ChatGPT Pulse (OpenAI).** It prepares a set of morning updates overnight. It draws on your past chats and connected apps such as Gmail and Google Calendar. It launched in September 2025 for Pro subscribers on mobile, and OpenAI said Plus would follow. Those reports are old, so check your plan's current availability. Sources: [TechCrunch](https://techcrunch.com/2025/09/25/openai-launches-chatgpt-pulse-to-proactively-write-you-morning-briefs), [Tom's Guide](https://www.tomsguide.com/ai/chatgpt-pulse-is-here-now-ai-starts-the-chat-and-curates-your-feed).\n- **Gemini Daily Brief (Google).** It is generated once each morning from Gmail, Calendar and your Gemini chats. It also suggests actions, such as replying to an email or scheduling an event. One regional page says you can't set the time it's generated. See [Google's Daily Brief page](https://gemini.google/us/overview/daily-brief/).\n- **Google \"CC\" (experimental).** This Gemini-powered agent emails you a \"Your Day Ahead\" summary each morning. It was reported as very similar to Pulse. See [NewsBytes](https://www.newsbytesapp.com/news/science/google-s-new-ai-agent-delivers-morning-briefings-rivals-chatgpt-pulse/story).\n\n**How to choose**\n- If you live in Gmail and Google Calendar, Gemini Daily Brief is the simplest choice.\n- If you already pay for ChatGPT, try Pulse.\n- If you want a briefing you control, such as the exact time, sources and format, you can build one. Use a scheduled script or automation tool that pulls your calendar, email and weather and sends them to an AI model. It then emails or messages you the summary. My search didn't cover this route, so I can't point you to a specific guide. I can help set one up if you tell me which calendar and email services you use.\n\n**Before you start**\nEvery option needs access to your email and calendar, so check the privacy settings first. Decide what you want in the briefing: schedule, priority emails, weather, news or to-dos.",
+ "search": {
+  "queries": [
+   "AI daily morning briefing scheduled tasks calendar email summary ChatGPT Tasks Pulse Gemini Claude"
+  ],
+  "results": [
+   {
+    "url": "https://www.aol.com/articles/chatgpt-pulse-gets-personalized-morning-185600513.html",
+    "title": "ChatGPT Pulse Gets You Personalized Morning Briefings Based on Your Chat, Email and Calendar Data"
+   },
+   {
+    "url": "https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-pulse-gets-personalized-morning-185600513.html",
+    "title": "New on Yahoo"
+   },
+   {
+    "url": "https://www.success.com/chatgpt-pulse-daily-ai-briefings",
+    "title": "chatgpt pulse daily ai briefings"
+   },
+   {
+    "url": "https://www.newsbytesapp.com/news/science/google-s-new-ai-agent-delivers-morning-briefings-rivals-chatgpt-pulse/story",
+    "title": "www.newsbytesapp.com"
+   },
+   {
+    "url": "https://techcrunch.com/2025/09/25/openai-launches-chatgpt-pulse-to-proactively-write-you-morning-briefs/?rand=324",
+    "title": "openai launches chatgpt pulse to proactively write you morning briefs"
+   },
+   {
+    "url": "https://gemini.google/overview/daily-brief",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://techcrunch.com/2025/09/25/openai-launches-chatgpt-pulse-to-proactively-write-you-morning-briefs",
+    "title": "openai launches chatgpt pulse to proactively write you morning briefs"
+   },
+   {
+    "url": "https://gemini.google/us/overview/daily-brief/",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://gemini.google/am/overview/daily-brief/?hl=en",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://gemini.google/ae/overview/daily-brief/?hl=ar",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://techcrunch.com/?p=3049836",
+    "title": "techcrunch.com"
+   },
+   {
+    "url": "https://gemini.google/us/overview/daily-brief?hl=en",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://gizmodo.com/chatgpt-pulse-openai-morning-briefing-2000663894",
+    "title": "chatgpt pulse openai morning briefing 2000663894"
+   },
+   {
+    "url": "https://primetel.com.cy/openai-launches-chatgpt-pulse-personalized-daily-summaries-7893",
+    "title": "OpenAI launches ChatGPT Pulse: Personalized daily summaries"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt-pulse-is-here-now-ai-starts-the-chat-and-curates-your-feed",
+    "title": "ChatGPT Pulse is here — now the AI proactively starts the chat and creates a daily brief"
+   },
+   {
+    "url": "https://www.aol.com/articles/chatgpt-pulse-feature-turns-data-191026092.html",
+    "title": "ChatGPT Pulse is a new feature that turns your data into a daily digest"
+   },
+   {
+    "url": "https://www.phonearena.com/news/chatgpt-getting-creepily-good-at-knowing-what-you-need-before-you-even-ask_id174405",
+    "title": "ChatGPT is getting creepily good at knowing what you need before you even ask"
+   },
+   {
+    "url": "https://tech.yahoo.com/ai/chatgpt/articles/pulse-chatgpt-feature-curates-daily-174427625.html",
+    "title": "New on Yahoo"
+   },
+   {
+    "url": "https://tech.yahoo.com/ai/chatgpt/articles/openai-launches-chatgpt-pulse-deliver-092118051.html",
+    "title": "New on Yahoo"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 887,
+  "cache_read_input_tokens": 2512,
+  "cache_creation_input_tokens": 2575
+ },
+ "raw_sha256": "b939aab13b5e0e48",
+ "privacy": "clear"
+}

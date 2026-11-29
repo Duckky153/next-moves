@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "The answer cites it as a third-party \"listing\" of Dola. It's an AI tool directory/review page, not Dola's own site, and the domain devtoollab doesn't match any product named."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

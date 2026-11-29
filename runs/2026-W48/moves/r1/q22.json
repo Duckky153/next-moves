@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/slack",
+  "headline": "Spell out thread-to-ticket on Slack page",
+  "detail": "In the 'What you can do with Sauna and Slack' list, replace item 04 with: 'Turn a long thread into a ticket: Sauna reads every reply, not just the last one, drafts the ticket from the thread, and files nothing until you click create.' Add a FAQ entry, 'Can Sauna turn a long Slack thread into a ticket?', that gives the same answer and links to /for-slack. In later weekly reads of q22, check whether answers cite sauna.ai/integrations/slack or name Sauna for thread to ticket.",
+  "current_line": "04 Turn a conversation into a ticket, a doc, or a scheduled task",
+  "note": null,
+  "sauna_facts": [
+   "Mention Sauna inside a thread and it reads the whole thing — not just the last message",
+   "Drafting the ticket from the thread instead of just linking it.",
+   "Nothing is filed until you click create.",
+   "Approval-gated — nothing files itself"
+  ],
+  "evidence": [
+   "https://support.atlassian.com/jira-software-cloud/docs/create-and-update-jira-work-from-slack",
+   "https://n8n.io/workflows/16893",
+   "https://taskade.com/automate/jira/slack-thread-issue",
+   "https://zapier.com/agents/templates/slack-to-linear-ticket-creator-ab5bea"
+  ]
+ },
+ "input_sha": "b2a4070846f408fc",
+ "candidates": [
+  "https://sauna.ai/integrations/slack",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/learn/slack",
+  "https://sauna.ai/learn/slack/different"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Mention Sauna inside a thread and it reads the whole thing — not just the last message",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Drafting the ticket from the thread instead of just linking it.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Nothing is filed until you click create.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Approval-gated — nothing files itself",
+   "page": "https://sauna.ai/for-slack"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q22",
+ "round": 1,
+ "rules": "start"
+}

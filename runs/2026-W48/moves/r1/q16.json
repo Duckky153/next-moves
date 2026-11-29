@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/meeting-agendas",
+  "headline": "Publish a Sauna page on drafting agendas",
+  "detail": "New page titled \"Draft meeting agendas with Sauna\". First line answers yes: once Google Calendar is connected, Sauna drafts the agenda and the follow-up. Then the steps: connect the calendar, ask in plain words (reuse the prep prompt), get talking points, approve before anything is written. Link it from the Google Calendar page. In later weekly reads of q16, check whether answers cite this address or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "04 Draft the agenda and the follow-up",
+   "Connect Google Calendar and Sauna handles the logistics: it preps you for each meeting, triages invites, finds times and books across calendars, and drafts the agenda and follow-up.",
+   "Prep me for my next meeting on Google Calendar: who they are, what we last discussed, and talking points.",
+   "and waits for your approval before it writes anything."
+  ],
+  "evidence": [
+   "https://clickup.com/features/ai/meeting-agenda-generator",
+   "https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator",
+   "https://taskade.com/agents/business/meeting-agenda-generator",
+   "https://notta.ai/en/blog/best-ai-meeting-agenda-creators"
+  ]
+ },
+ "input_sha": "fbe8279b3f6daea2",
+ "candidates": [
+  "https://sauna.ai/integrations/google-calendar",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "04 Draft the agenda and the follow-up",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "Connect Google Calendar and Sauna handles the logistics: it preps you for each meeting, triages invites, finds times and books across calendars, and drafts the agenda and follow-up.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "Prep me for my next meeting on Google Calendar: who they are, what we last discussed, and talking points.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "and waits for your approval before it writes anything.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q16",
+ "round": 1,
+ "rules": "start"
+}

@@ -1,0 +1,98 @@
+{
+ "question_id": "q20",
+ "question_sha": "26332a86314a8c49",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:11:49Z",
+ "finished_at": "2026-11-25T22:12:07Z",
+ "duration_ms": 17326,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. WhatsApp has a built-in AI feature for this called **Message Summaries**.\n\n**How it works**\n- Meta AI summarizes the unread messages in a chat, including group chats. [WhatsApp says](https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries) it's most useful in busy groups.\n- You tap the unread-message count (or a banner over the unread messages) and choose \"Summarize privately.\" You then get a short bulleted summary. ([MacRumors](https://www.macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai/))\n\n**Privacy**\n- It runs on a system WhatsApp calls \"Private Processing.\" WhatsApp says neither Meta nor WhatsApp can see your messages or the summaries. Other people in the chat can't see that you used it. ([BusinessToday](https://www.businesstoday.in/technology/news/story/whatsapp-is-using-meta-ai-to-read-your-group-chats-but-your-messages-are-still-private-481906-2025-06-26))\n- It's off by default. You turn it on yourself, and you can choose which chats are allowed to use AI features under Advanced Chat Privacy settings.\n\n**Availability**\n- At launch in June 2025, it was English-only and rolled out to US users first. Meta said more languages and regions would follow. ([Notebookcheck](https://www.notebookcheck.net/WhatsApp-introduces-AI-powered-summaries-for-unread-messages.1045127.0.html))\n- The coverage I found is from around that launch, so I couldn't confirm where it's available today. If you don't see the option, update the app and check your chat privacy settings.\n\n**If it isn't available to you**\nYou can export a chat to a file and paste it into a general AI assistant to summarize. This sends the chat text to that service, so think about whether that's okay for private groups. I didn't research this option in the search.\n\nAnother way to cut the overload is to mute busy groups or leave the ones you don't need.\n\nSources:\n- [WhatsApp blog](https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries)\n- [MacRumors](https://www.macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai/)\n- [BusinessToday](https://www.businesstoday.in/technology/news/story/whatsapp-is-using-meta-ai-to-read-your-group-chats-but-your-messages-are-still-private-481906-2025-06-26)\n- [Notebookcheck](https://www.notebookcheck.net/WhatsApp-introduces-AI-powered-summaries-for-unread-messages.1045127.0.html)",
+ "search": {
+  "queries": [
+   "WhatsApp summarize unread group messages AI Message Summaries Meta AI"
+  ],
+  "results": [
+   {
+    "url": "https://www.businesstoday.in/amp/technology/news/story/whatsapp-is-using-meta-ai-to-read-your-group-chats-but-your-messages-are-still-private-481906-2025-06-26",
+    "title": "WhatsApp is using Meta AI to read your group chats, but your messages are still private"
+   },
+   {
+    "url": "https://tech.yahoo.com/ai/articles/whatsapp-adds-meta-ai-powered-203658996.html",
+    "title": "New on Yahoo"
+   },
+   {
+    "url": "https://www.businesstoday.in/technology/news/story/whatsapp-is-using-meta-ai-to-read-your-group-chats-but-your-messages-are-still-private-481906-2025-06-26",
+    "title": "whatsapp is using meta ai to read your group chats but your messages are still private 481906 2025 06 26"
+   },
+   {
+    "url": "https://m.gsmarena.com/whatsapp_message_summaries_feature-amp-68401.php",
+    "title": "WhatsApp now lets you summarize unread messages with the help of AI"
+   },
+   {
+    "url": "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries",
+    "title": "catch up on conversations with private message summaries"
+   },
+   {
+    "url": "https://www.engadget.com/apps/ai-powered-chat-summaries-are-coming-to-whatsapp-191201240.html?src=rss",
+    "title": "AI-powered chat summaries are coming to WhatsApp"
+   },
+   {
+    "url": "https://techcrunch.com/?p=3022152",
+    "title": "techcrunch.com"
+   },
+   {
+    "url": "https://www.macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai/",
+    "title": "WhatsApp Now Summarizes Your Unread Messages Using AI"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/meta/whatsapp-unread-texts-message-summaries-meta-ai-rollout",
+    "title": "WhatsApp gives users 'Message Summaries' for when those texts pile up"
+   },
+   {
+    "url": "https://www.notebookcheck.net/WhatsApp-introduces-AI-powered-summaries-for-unread-messages.1045127.0.html",
+    "title": "Notebookcheck Logo"
+   },
+   {
+    "url": "https://www.sammobile.com/?p=16615856",
+    "title": "Last updated: June 26th, 2025 at 08:03 UTC+02:00"
+   },
+   {
+    "url": "https://finance.yahoo.com/news/meta-adding-ai-powered-summaries-175649060.html",
+    "title": "meta adding ai powered summaries 175649060"
+   },
+   {
+    "url": "https://9to5mac.com/2025/06/11/whatsapp-testing-ai-message-summaries/",
+    "title": "whatsapp testing ai message summaries"
+   },
+   {
+    "url": "https://iafrica.com/whatsapp-rolls-out-ai-powered-message-summaries-to-help-users-catch-up-on-missed-chats",
+    "title": "whatsapp rolls out ai powered message summaries to help users catch up on missed chats"
+   },
+   {
+    "url": "https://www.gsmarena.com/whatsapp_message_summaries_feature-news-68401.php",
+    "title": "GSMArena.com GSMArena.com"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1017,
+  "cache_read_input_tokens": 2519,
+  "cache_creation_input_tokens": 2569
+ },
+ "raw_sha256": "7f8e19d5b5a36631",
+ "privacy": "clear"
+}

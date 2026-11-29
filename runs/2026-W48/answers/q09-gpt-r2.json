@@ -1,0 +1,121 @@
+{
+ "question_id": "q09",
+ "question_sha": "3d4428f8bfc94d9f",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:26:10Z",
+ "finished_at": "2026-11-25T22:26:21Z",
+ "duration_ms": 10463,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft polite, personalized reminder emails using details such as the client’s name, invoice number, amount, and due date. You can ask it to adjust the tone—from a friendly first nudge to a firmer follow-up—and review the draft before sending.\n\nFor example:\n\n> **Subject:** Friendly reminder: Invoice [number]  \n> Hi [name],  \n> Just a quick reminder that invoice [number] for [amount] was due on [date]. You can pay here: [payment link]. Please let me know if you have any questions.  \n> Thanks,  \n> [Your name]\n\nCheck the invoice details and payment link before sending. If you’re in the U.S., whether a message counts as commercial email can depend on its content; the FTC’s [CAN-SPAM guide for businesses](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) explains the requirements for messages covered by the law.",
+ "search": {
+  "queries": [
+   "AI write reminder emails overdue invoices clients accounting software official",
+   "FTC CAN-SPAM Act commercial email requirements official"
+  ],
+  "results": [
+   {
+    "url": "https://www.law.cornell.edu/wex/inbox/can-spam_act_core_requirements",
+    "title": "CAN-SPAM Act of 2003: Core Requirements | Wex | US Law | LII / Legal Information Institute"
+   },
+   {
+    "url": "https://www.ftc.gov/sites/default/files/documents/federal_register_notices/definitions-and-implementation-under-can-spam-act-16-cfr-part-316/080521canspamact.pdf",
+    "title": "Definitions and Implementation Under the CAN-SPAM Act - 16 CFR Part 316 - R411008"
+   },
+   {
+    "url": "https://www.ftc.gov/sites/default/files/documents/federal_register_notices/definitions-implementation-and-reporting-under-can-spam-act-16-cfr-part-316/040813definitionsimplementation.pdf",
+    "title": "Document"
+   },
+   {
+    "url": "https://search.ftc.gov/sites/default/files/documents/federal_register_notices/definitions-and-implementation-under-can-spam-act-16-cfr-part-316/050119canspamact.pdf",
+    "title": "Document"
+   },
+   {
+    "url": "https://www.ftc.gov/legal-library/browse/rules/can-spam-rule",
+    "title": "CAN-SPAM Rule | Federal Trade Commission"
+   },
+   {
+    "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business?wvideo=akzb57a5z3",
+    "title": "CAN-SPAM Act: A Compliance Guide for Business | Federal Trade Commission"
+   },
+   {
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2019/02/ftc-completes-review-can-spam-rule",
+    "title": "FTC Completes Review of CAN-SPAM Rule | Federal Trade Commission"
+   },
+   {
+    "url": "https://www.ftc.gov/legal-library/browse/statutes/controlling-assault-non-solicited-pornography-marketing-act-2003-can-spam-act?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Controlling the Assault of Non-Solicited Pornography and Marketing Act of 2003 (CAN-SPAM Act) | Federal Trade Commission"
+   },
+   {
+    "url": "https://spodus.com/products/finance",
+    "title": "Invoicing software: for small business, tied to CRM · Spodus"
+   },
+   {
+    "url": "https://www.ftc.gov/comment/502",
+    "title": "Candid answers to CAN-SPAM questions | Federal Trade Commission"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/pdf/CFR-2024-title16-vol1-sec316-3.pdf",
+    "title": "Federal Trade Commission　　　　　　　　　　　　　　　　 § 316.3"
+   },
+   {
+    "url": "https://overduedesk.com/",
+    "title": "OverdueDesk — AI payment assistant: stay on top of unpaid invoices"
+   },
+   {
+    "url": "https://www.payflowai.io/en",
+    "title": "PayFlowAI | Invoicing and payment follow-ups, made simpler"
+   },
+   {
+    "url": "https://www.solido.ai/",
+    "title": "Solido | Automated Invoice Reminders"
+   },
+   {
+    "url": "https://app.heyfrosty.ai/solutions/chase-unpaid-invoices",
+    "title": "Chase every unpaid invoice with Frosty."
+   },
+   {
+    "url": "https://www.usework.app/",
+    "title": "Work: stop chasing invoices"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=31bX_i9p8pc",
+    "title": "Complying with the CAN SPAM Act - Business Tips | Federal Trade Commission - YouTube"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/7-ways-claude-code-can-help-you-run-a-small-business-without-writing-a-single-line-of-code",
+    "title": "7 ways Claude Code can help you run a small business - without writing a single line of code"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-billing-and-invoicing-software",
+    "title": "Best billing and invoicing software of 2025"
+   },
+   {
+    "url": "https://www.kiplinger.com/personal-finance/email-billing-missed-payments-and-fraud-risks-what-to-do",
+    "title": "Snail Mail vs Email Fail: How E-Billing Has Led to Missed Payments and Fraud Risks (What Can You Do?)"
+   },
+   {
+    "url": "https://www.axios.com/2025/08/28/ftc-google-gop-email-andrew-ferguson-alphabet-sundar-pichai",
+    "title": "Scoop: FTC chair warns Google not to discriminate against GOP email"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26148,
+  "cached_input_tokens": 9344,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 291,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "b497c7548b38a949",
+ "privacy": "clear"
+}

@@ -1,0 +1,114 @@
+{
+ "question_id": "q03",
+ "question_sha": "dce19563ed92fdc9",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:13:31Z",
+ "finished_at": "2026-11-25T22:13:50Z",
+ "duration_ms": 19026,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several assistants can reschedule meetings when your plans change. The right one depends on which calendar you use.\n\n- **Microsoft Copilot (Outlook and Teams):** It can reschedule your events automatically when conflicts come up. Attendees get a normal update, but they may not know Copilot made the change. Automatic rescheduling needs a Microsoft 365 Copilot license. See [Microsoft's support page](https://support.microsoft.com/en-us/topic/automatically-reschedule-events-b07da559-387e-4b95-92eb-8c8f0be065a7) and [Windows Central's coverage](https://www.windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters).\n- **Cronofy (Slack):** You ask it to move a meeting. It checks everyone's availability and suggests times that work. See [Cronofy's docs](https://docs.cronofy.com/integrations/slack/reschedule-meetings/).\n- **Reclaim.ai, Motion and Clockwise:** These AI calendar tools shift meetings, tasks and focus time around your priorities. Clockwise only moves meetings you've marked as flexible. See the [Zapier roundup](https://zapier.com/blog/ai-scheduling-tools/), [Motion's comparison](https://www.usemotion.com/blog/ai-calendar-assistant) and [Clockwise's post](https://www.getclockwise.com/blog/ai-assistants-calendar-scheduling).\n- **Google Calendar with Gemini:** Google has announced AI-suggested times for scheduling and rescheduling. See the [AOL article](https://www.aol.com/articles/googles-gemini-ai-now-generate-163222926.html).\n\n**Which to pick:**\n- If you're on Microsoft 365, start with Copilot.\n- If you use Google Calendar and want automation, try Reclaim.ai or Clockwise.\n- If you mostly work in Slack, Cronofy fits best.\n\nPricing and features change often, so check each vendor's site before you commit.\n\nSources:\n- [Automatically reschedule events with Copilot in Microsoft Outlook and Microsoft Teams](https://support.microsoft.com/en-us/topic/automatically-reschedule-events-b07da559-387e-4b95-92eb-8c8f0be065a7)\n- [Windows Central: Microsoft AI can now fix your meeting conflicts](https://www.windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters)\n- [Cronofy: Reschedule meetings](https://docs.cronofy.com/integrations/slack/reschedule-meetings/)\n- [Zapier: AI scheduling tools](https://zapier.com/blog/ai-scheduling-tools/)\n- [Motion: AI calendar assistants](https://www.usemotion.com/blog/ai-calendar-assistant)\n- [Clockwise: AI assistants for calendar scheduling](https://www.getclockwise.com/blog/ai-assistants-calendar-scheduling)\n- [AOL: Google's Gemini AI meeting suggestions](https://www.aol.com/articles/googles-gemini-ai-now-generate-163222926.html)",
+ "search": {
+  "queries": [
+   "AI assistant that automatically reschedules meetings when plans change"
+  ],
+  "results": [
+   {
+    "url": "https://support.microsoft.com/en-au/topic/automatically-reschedule-events-b07da559-387e-4b95-92eb-8c8f0be065a7",
+    "title": "automatically reschedule events b07da559 387e 4b95 92eb 8c8f0be065a7"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/topic/automatically-reschedule-events-b07da559-387e-4b95-92eb-8c8f0be065a7",
+    "title": "Automatically reschedule events with Copilot in Microsoft Outlook and Microsoft Teams"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/topic/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams-b07da559-387e-4b95-92eb-8c8f0be065a7",
+    "title": "Automatically reschedule events with Copilot in Microsoft Outlook and Microsoft Teams"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/topic/automatically-reschedule-events-b07da559-387e-4b95-92eb-8c8f0be065a7",
+    "title": "automatically reschedule events b07da559 387e 4b95 92eb 8c8f0be065a7"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-reschedule-calendar-appointments-automatically",
+    "title": "- Appointment Automation"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-scheduling-tools/",
+    "title": "ai scheduling tools"
+   },
+   {
+    "url": "https://docs.cronofy.com/integrations/slack/reschedule-meetings/",
+    "title": "Reschedule meetings"
+   },
+   {
+    "url": "https://zapier.com/automation/appointment-automation/ai-appointment-rescheduling",
+    "title": "ai appointment rescheduling"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters",
+    "title": "Microsoft AI can now fix your meeting conflicts — and finally prioritize the work that matters"
+   },
+   {
+    "url": "https://zapier.com/de/blog/small-business-scheduling-tips/",
+    "title": "small business scheduling tips"
+   },
+   {
+    "url": "https://shopify.com/blog/ai-scheduling-assistant",
+    "title": "ai scheduling assistant"
+   },
+   {
+    "url": "https://www.salesmate.io/blog/ai-scheduling-assistants/",
+    "title": "ai scheduling assistants"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-notify-relevant-systems-of-appointment-changes",
+    "title": "- Appointment Automation"
+   },
+   {
+    "url": "https://www.usemotion.com/blog/ai-calendar-assistant",
+    "title": "5 best AI scheduling assistants (My tried and tested assistants)"
+   },
+   {
+    "url": "https://tactiq.io/learn/best-ai-scheduling-assistants",
+    "title": "Try Tactiq AI meeting tools for free in your next meeting"
+   },
+   {
+    "url": "https://docs.cronofy.com/integrations/slack/reschedule-meetings/index.md",
+    "title": "# Reschedule meetings"
+   },
+   {
+    "url": "https://www.getclockwise.com/blog/ai-assistants-calendar-scheduling",
+    "title": "ai assistants calendar scheduling"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling/\\",
+    "title": "zapier.com"
+   },
+   {
+    "url": "https://www.aol.com/articles/googles-gemini-ai-now-generate-163222926.html",
+    "title": "Google's Gemini AI Will Now Generate Meeting Suggestions in Your Calendar. How It Works"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1232,
+  "cache_read_input_tokens": 2510,
+  "cache_creation_input_tokens": 2542
+ },
+ "raw_sha256": "0b9cb2b5a88e60c4",
+ "privacy": "clear"
+}

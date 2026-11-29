@@ -1,0 +1,194 @@
+{
+ "question_id": "q17",
+ "question_sha": "b39523b16fc8343e",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:28:39Z",
+ "finished_at": "2026-11-25T22:28:50Z",
+ "duration_ms": 10192,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Yes—if your calendar is supported by an assistant that can edit it.** For example, [Cal.ai](https://cal.com/assistant) says you can text it in iMessage to manage your calendar, and [Arden](https://www.tryarden.io/) supports creating, moving, and canceling Google Calendar events by text.\n\nCheck which calendar service the assistant connects to and whether it can make changes or only answer questions. Apple’s built-in Calendar can also suggest events mentioned in Messages, but that’s a one-tap add feature, not a full texting assistant for managing your schedule ([Apple Support](https://support.apple.com/en-asia/guide/iphone/iph3d110f84/ios)).",
+ "search": {
+  "queries": [
+   "manage calendar by texting assistant iMessage AI calendar assistant",
+   "iMessage calendar assistant create events via text official",
+   "Apple Messages iMessage calendar add event Siri official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.tryarden.io/",
+    "title": "Arden - Your AI Assistant"
+   },
+   {
+    "url": "https://support.apple.com/en-gb/guide/iphone/iph3d110f84/27/ios/27",
+    "title": "Create and edit events in Calendar on iPhone – Apple Support (UK)"
+   },
+   {
+    "url": "https://support.apple.com/en-asia/guide/iphone/iph3d110f84/ios",
+    "title": "Create and edit events in Calendar on iPhone - Apple Support"
+   },
+   {
+    "url": "https://support.apple.com/en-lamr/guide/iphone/iph3d110f84/27/ios/27",
+    "title": "Create and edit events in Calendar on iPhone - Apple Support"
+   },
+   {
+    "url": "https://messagingagents.com/capabilities/calendar",
+    "title": "AI agents that manage your calendar"
+   },
+   {
+    "url": "https://support.apple.com/en-in/148177",
+    "title": "Edit a calendar event with Siri AI on iPhone - Apple Support (IN)"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/scheduleassistant-a-i/id6754390189",
+    "title": "‎ScheduleAssistant A.I. App - App Store"
+   },
+   {
+    "url": "https://dayplan.do/features/coach",
+    "title": "Dayplan Coach: the AI day planner you can text"
+   },
+   {
+    "url": "https://messagingagents.com/categories/scheduling",
+    "title": "AI scheduling assistants you can text"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/calendari/id6759692069?platform=watch",
+    "title": "‎Calendari App - App Store"
+   },
+   {
+    "url": "https://meetlucas.ai/mums/",
+    "title": "Lucas for busy mums | Lucas"
+   },
+   {
+    "url": "https://cal.com/assistant",
+    "title": "Cal.ai | Your scheduling assistant on iMessage"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=FiRj_YdRk08",
+    "title": "The New Messages Feature That Saves Me Time Every Day - YouTube"
+   },
+   {
+    "url": "https://fcc.report/FCC-ID/BCG-E8143A/6098267.pdf",
+    "title": "iPhone User Guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dNASCxGFoHg",
+    "title": "How I use iMessage and AI to run my life - YouTube"
+   },
+   {
+    "url": "https://fcc.report/FCC-ID/BCGA2377/5190780.pdf",
+    "title": "When using FaceTime or watching a video, tap"
+   },
+   {
+    "url": "https://fcc.report/FCC-ID/bcge2944a/2697894.pdf",
+    "title": "Apple Confidential"
+   },
+   {
+    "url": "https://fcc.report/FCC-ID/BCGA1538/2731706.pdf",
+    "title": "Apple Confidential"
+   },
+   {
+    "url": "https://www.reddit.com/r/iosapps/comments/1xqr24d/i_built_a_voice_assistant_for_your_calendar_that/",
+    "title": "I built a voice assistant for your calendar that runs 100% on your iPhone"
+   },
+   {
+    "url": "https://fccid.io/m/ee7749fb834ce43c0219573436629484e07e7cf5a953b9cfc6234102d4dc3d58.pdf",
+    "title": "iPhone User Guide"
+   },
+   {
+    "url": "https://fcc.report/FCC-ID/BCG-E8435A/6788675.pdf",
+    "title": "iPhone User Guide"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1qh70v2/manage_your_email_and_calendar_through_imessage/",
+    "title": "Manage your email and calendar through iMessage"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1xqv2p6/launched_my_4th_ios_app_today_a_voice_assistant/",
+    "title": "Launched my 4th iOS app today, a voice assistant that manages your calendar on your phone"
+   },
+   {
+    "url": "https://www.reddit.com/r/indiehackersindia/comments/1xqvkro/i_built_sayso_a_free_ondevice_ai_voice_assistant/",
+    "title": "I built Sayso, a free on-device AI voice assistant for calendar, reminders and alarms"
+   },
+   {
+    "url": "https://www.reddit.com/r/alphaandbetausers/comments/1sjqma3/web_beta_haven_an_ai_family_assistant_you_talk_to/",
+    "title": "[Web, Beta] Haven — an AI family assistant you talk to over iMessage. No app needed."
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xg5f9u/has_anyone_built_a_personal_ai_agent_that_manages/",
+    "title": "Has anyone built a personal AI agent that manages texts, emails, and conversations with persistent memory and contextual replies?"
+   },
+   {
+    "url": "https://www.reddit.com/r/iAppList/comments/1xmf7yi/ios_272_added_some_useful_features_to_apples_own/",
+    "title": "iOS 27.2 added some useful features to Apple's own apps. Here are the ones worth knowing."
+   },
+   {
+    "url": "https://www.reddit.com/r/apple/comments/1wn58l4/two_cool_siri_ai_interactions/",
+    "title": "Two Cool Siri AI Interactions"
+   },
+   {
+    "url": "https://www.reddit.com/r/apps/comments/1xqwqg9/i_built_a_free_voice_assistant_that_runs_your/",
+    "title": "I built a free voice assistant that runs your calendar, reminders and alarms entirely on device"
+   },
+   {
+    "url": "https://www.reddit.com/r/MuslimVentures/comments/1vllfzz/building_an_ai_assistant_that_lives_in_imessage/",
+    "title": "Building an AI assistant that lives in iMessage and can act across your apps, would this actually be useful to you?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1i0qxq8",
+    "title": "I quit my job to built a much needed AI Calendar assistant on WhatsApp"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1kf5fe6",
+    "title": "Calendar flow - your Personal assistant"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/meet-tab-the-personal-ai-assistant-race-is-heating-up-with-a-brand-new-personal-sidekick",
+    "title": "Meet Tab - the personal AI assistant race is heating up with a brand new personal sidekick"
+   },
+   {
+    "url": "https://www.tomsguide.com/phones/iphones/the-hidden-ios-27-2-upgrade-that-turns-messages-into-one-tap-actions",
+    "title": "Apple just added Suggested Actions to iOS 27.2 - Apple Intelligence upgrade scans your texts to create one-tap buttons for Calendar, Reminders, Notes, and Maps"
+   },
+   {
+    "url": "https://www.t3.com/tech/iphones/i-tried-siri-ai-and-the-new-apple-intelligence-here-are-my-initial-thoughts",
+    "title": "I tried Siri AI and the new Apple Intelligence - here are my initial thoughts"
+   },
+   {
+    "url": "https://www.techradar.com/phones/ios/ios-27-2-has-landed-with-a-wealth-of-updates-these-are-the-7-biggest-changes-including-siri-improvements-and-a-new-apple-music-icon",
+    "title": "iOS 27.2 launches with Siri updates, a new Apple Music icon, and more"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/apple-intelligence/i-finally-got-siri-ai-on-my-iphone-so-i-gave-it-5-jobs-i-normally-use-chatgpt-voice-for-i-wasnt-expecting-it-to-be-this-good",
+    "title": "I finally got Siri AI on my iPhone, so I gave it 5 jobs I normally use ChatGPT Voice for - I wasn't expecting it to be this good"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30144,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 252,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "0934a64e4b92d4e4",
+ "privacy": "clear"
+}

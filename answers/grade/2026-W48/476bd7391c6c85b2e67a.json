@@ -1,0 +1,14 @@
+{
+ "request_sha": "476bd7391c6c85b2e67a",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "Adds an FAQ that repeats the blog-to-social question the headline says it answers.",
+  "rule_19": "The draft describes what Sauna does without a contrast turn.",
+  "rule_20": "The weekly read checks two things: citations to the page and naming Sauna."
+ }
+}

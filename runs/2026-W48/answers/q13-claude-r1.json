@@ -1,0 +1,110 @@
+{
+ "question_id": "q13",
+ "question_sha": "5534e45536221876",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:18:23Z",
+ "finished_at": "2026-11-25T22:18:40Z",
+ "duration_ms": 17092,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "No single AI is the best choice for everyone. Several tools will brief you on who you're meeting before a call, and the right one depends on where your contact data lives.\n\n**If you rely on email and calendar:**\n- [Brief My Meeting](https://www.producthunt.com/products/brief-my-meeting) emails you a briefing about each attendee about four hours before the call. It covers attendee research, summarized email history, past meeting notes and attachments.\n- [Zapier's AI meeting prep template](https://zapier.com/templates/details/ai-meeting-prep-briefing) pulls your calendar and email data and builds a briefing. For external meetings it may also run a quick web search on the company or attendees.\n- [Wispr Notetaker](https://wisprflow.ai/notetaker/how-to-prepare-for-a-meeting-with-ai) shows the brief when you join a calendar meeting or open the upcoming note.\n- [Fireflies](https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting) emails Meeting Prep briefs an hour before recurring meetings.\n\n**If you're in sales and use a CRM:**\n- [Gong](https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep) sends a notification 30 minutes before external meetings. It only generates a summary if there is prior tracked activity with the account.\n- [Cirrus Insight Meeting AI](https://www.cirrusinsight.com/features/meeting-ai) summarizes key contacts, roles and relationship history each morning. It draws on Salesforce activity and public web data.\n- [Chili Piper Meeting Prep](https://www.chilipiper.com/products/features/meeting-prep) delivers the brief to the rep's calendar and Slack.\n\n**Caveats:** Several of these tools build a full briefing only when you have prior history with the contact. Briefs for first-time meetings may be thin. I didn't check pricing, current features or privacy practices. Most of the details above come from vendor pages and product listings.\n\n**Where to start:** For a general-purpose tool, try Brief My Meeting or the Zapier template. If your team already uses Gong or Salesforce, start with their built-in prep features.\n\nSources:\n- [Brief My Meeting](https://www.producthunt.com/products/brief-my-meeting)\n- [Zapier](https://zapier.com/templates/details/ai-meeting-prep-briefing)\n- [Wispr Notetaker](https://wisprflow.ai/notetaker/how-to-prepare-for-a-meeting-with-ai)\n- [Fireflies](https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting)\n- [Gong](https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep)\n- [Cirrus Insight](https://www.cirrusinsight.com/features/meeting-ai)\n- [Chili Piper](https://www.chilipiper.com/products/features/meeting-prep)",
+ "search": {
+  "queries": [
+   "AI meeting prep briefing before calls who you're meeting"
+  ],
+  "results": [
+   {
+    "url": "https://tally.so/r/5BqBvE",
+    "title": "Page 1 of 1"
+   },
+   {
+    "url": "https://zapier.com/templates/details/ai-meeting-prep-briefing",
+    "title": "Prep for Any Meeting with AI"
+   },
+   {
+    "url": "https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep",
+    "title": "Get ready for meetings with AI meeting prep"
+   },
+   {
+    "url": "https://www.producthunt.com/products/brief-my-meeting",
+    "title": "brief my meeting"
+   },
+   {
+    "url": "https://wisprflow.ai/notetaker/how-to-prepare-for-a-meeting-with-ai",
+    "title": "How to prepare for a meeting with AI"
+   },
+   {
+    "url": "https://www.producthunt.com/posts/brief-my-meeting",
+    "title": "Brief My Meeting"
+   },
+   {
+    "url": "https://help.gong.io/v1/docs/get-ready-for-meetings-with-ai-powered-meeting-prep",
+    "title": "Get ready for meetings with AI meeting prep"
+   },
+   {
+    "url": "https://www.taskade.com/automate/calendar/pre-meeting-brief-delivery",
+    "title": "Pre-Meeting Brief Delivery Automation with AI"
+   },
+   {
+    "url": "https://www.producthunt.com/products/brief-my-meeting?page=3",
+    "title": "brief my meeting"
+   },
+   {
+    "url": "https://www.producthunt.com/products/brief-my-meeting?page=6",
+    "title": "brief my meeting"
+   },
+   {
+    "url": "https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep.md",
+    "title": "get ready for meetings with ai powered meeting prep"
+   },
+   {
+    "url": "https://tally.so/r/9qrLlG",
+    "title": "Page 1 of 1"
+   },
+   {
+    "url": "https://www.chilipiper.com/products/features/meeting-prep",
+    "title": "AI Agent: Meeting Prep"
+   },
+   {
+    "url": "https://www.g2.com/products/brief-my-meeting/reviews",
+    "title": "www.g2.com"
+   },
+   {
+    "url": "https://help.gong.io/v1/docs/get-ready-for-meetings-with-the-ai-meeting-prep-page",
+    "title": "Documentation Index"
+   },
+   {
+    "url": "https://www.asianefficiency.com/technology/the-30-minute-meeting-prep-notification-that-replaces-your-executive-assistant/",
+    "title": "the 30 minute meeting prep notification that replaces your executive assistant"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting",
+    "title": "Meeting Prep: Get Briefed Before Every Meeting"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/features/meeting-ai",
+    "title": "meeting ai"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1133,
+  "cache_read_input_tokens": 2511,
+  "cache_creation_input_tokens": 2391
+ },
+ "raw_sha256": "bd2b97901784afb1",
+ "privacy": "clear"
+}

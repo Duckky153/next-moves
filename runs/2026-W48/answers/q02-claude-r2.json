@@ -1,0 +1,86 @@
+{
+ "question_id": "q02",
+ "question_sha": "c2b83eb2acdeb103",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:23:25Z",
+ "finished_at": "2026-11-25T22:23:43Z",
+ "duration_ms": 18362,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, AI can help. It's best used to triage invites and protect your time, with you still making the final call. My search didn't turn up a tool that scores each invite's importance and accepts or declines it for you. I only saw search snippets and didn't open the pages, so treat the tool details below as a starting point.\n\n**What the tools do**\n- **Protect focus time and auto-decline conflicts.** The [Nylas calendar assistant guide](https://cli.nylas.com/guides/calendar-ai-assistant-cli) describes focus-time blocks that can auto-decline conflicting invites. Placement is based on your own accept-and-decline history.\n- **Reschedule or decline around your goals.** [Slack's AI scheduling assistant article](https://slack.com/intl/en-gb/blog/productivity/simplify-your-days-with-ai-scheduling-assistant) describes focus-time optimization that can move flexible meetings or decline requests to protect deep-work blocks.\n- **Suggest times and draft invites.** [Microsoft's Outlook AI scheduling assistant page](https://www.microsoft.com/en-us/microsoft-365/outlook/ai-scheduling-assistant) says the tool supports your decisions rather than replacing them.\n- **Handle conflicts and follow-ups.** [Salesmate's roundup of AI schedulers](https://www.salesmate.io/blog/ai-scheduling-assistants/) covers tools that avoid conflicts and follow up based on your preferences. Reclaim.ai, which appeared in the same results, also adjusts schedules when conflicts arise.\n\n**A practical approach**\n1. **Write your rules down.** Examples are \"decline anything without an agenda,\" \"only meetings that need my decision,\" and \"no meetings before 11am.\"\n2. **Give an AI assistant (Claude, Copilot or similar) each invite's title, attendees, agenda and your rules.** Ask it to sort invites into accept, decline or ask for an agenda, with a one-line reason for each. You can also have it draft the decline or \"can you share the agenda?\" reply.\n3. **Block focus time first.** Auto-decline rules then handle conflicts without you deciding each time.\n4. **Review its suggestions at first.** Check them for a couple of weeks before you let any tool decline on your behalf. A wrongly declined invite from your boss or a client costs more than a wrongly accepted one.\n\n**Caveats**\n- AI doesn't know office politics or relationships unless you tell it.\n- Calendar tools need access to your calendar and email, so check your company's data policies first.\n\nSources:\n- [Nylas calendar AI assistant guide](https://cli.nylas.com/guides/calendar-ai-assistant-cli)\n- [Slack: AI scheduling assistant](https://slack.com/intl/en-gb/blog/productivity/simplify-your-days-with-ai-scheduling-assistant)\n- [Microsoft Outlook AI scheduling assistant](https://www.microsoft.com/en-us/microsoft-365/outlook/ai-scheduling-assistant)\n- [Salesmate: AI scheduling assistants](https://www.salesmate.io/blog/ai-scheduling-assistants/)",
+ "search": {
+  "queries": [
+   "AI assistant to decide which meeting invites to accept calendar"
+  ],
+  "results": [
+   {
+    "url": "https://cli.nylas.com/guides/calendar-ai-assistant-cli",
+    "title": "calendar ai assistant cli"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/ai-scheduling-assistant",
+    "title": "Trace Id is missing"
+   },
+   {
+    "url": "https://slack.com/intl/en-in/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://slack.com/intl/it-it/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://slack.com/intl/es-ni/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://www.salesmate.io/blog/ai-scheduling-assistants/",
+    "title": "ai scheduling assistants"
+   },
+   {
+    "url": "https://slack.com/intl/es-bz/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://slack.com/intl/es-us/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://slack.com/intl/es-co/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://www.microsoft.com/en-gb/microsoft-365/outlook/ai-scheduling-assistant",
+    "title": "Trace Id is missing"
+   },
+   {
+    "url": "https://slack.com/intl/fr-fr/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1163,
+  "cache_read_input_tokens": 2846,
+  "cache_creation_input_tokens": 1734
+ },
+ "raw_sha256": "65ab1fef6e6b532c",
+ "privacy": "clear"
+}

@@ -1,0 +1,66 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://www.sauna.ai/use-cases/recruiters",
+  "headline": "Add panel scheduling to recruiter title",
+  "detail": "Change the page title to: \"The AI assistant for recruiters: screening, outreach, and interview scheduling across your hiring panel\". The cited pages put panel interview scheduling in their titles, and that's what the assistants searched for. Keep step 04 as it is, since it already backs the new title. In later weekly reads of q25, check whether any read cites this page or lists Sauna for panel scheduling.",
+  "current_line": "The AI agent for recruiters — screening, outreach, pipeline",
+  "note": null,
+  "sauna_facts": [
+   "coordinates interviews across the panel",
+   "Find the interview slot across the panel's calendars, draft the invite and the candidate prep email, and chase the feedback after each round.",
+   "Yes — Greenhouse and thousands more are built in, plus LinkedIn, your inbox, and your calendar"
+  ],
+  "evidence": [
+   "https://joveo.com/ai-interview-scheduling",
+   "https://mokahr.io/articles/en/the-best-panel-interview-scheduling-tool",
+   "https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo"
+  ]
+ },
+ "input_sha": "4620f2da4b502cfc",
+ "candidates": [
+  "https://sauna.ai/use-cases/recruiters",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "coordinates interviews across the panel",
+   "page": "https://sauna.ai/use-cases/recruiters"
+  },
+  {
+   "fact": "Find the interview slot across the panel's calendars, draft the invite and the candidate prep email, and chase the feedback after each round.",
+   "page": "https://sauna.ai/use-cases/recruiters"
+  },
+  {
+   "fact": "Yes — Greenhouse and thousands more are built in, plus LinkedIn, your inbox, and your calendar",
+   "page": "https://sauna.ai/use-cases/recruiters"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [
+    "C7 names another product"
+   ],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  },
+  {
+   "attempt": 2,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q25",
+ "round": 1,
+ "rules": "start"
+}

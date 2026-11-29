@@ -1,0 +1,102 @@
+{
+ "question_id": "q29",
+ "question_sha": "fc8224cf41928faf",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:27:40Z",
+ "finished_at": "2026-11-25T22:27:58Z",
+ "duration_ms": 17654,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. An AI can turn one blog post into social posts, and several tools are built for it.\n\n**Ways to do it**\n- **General AI chat tools:** You paste in the post and ask for platform-specific versions. Copy.ai has [a guide on prompting for this](https://copy.ai/blog/ai-for-social-media), including a LinkedIn example.\n- **Free converters:** Planable has [a free tool](https://planable.io/repurpose-blog-post-into-social-media-post/) that turns articles into platform-tailored posts. It has settings for style and length.\n- **Content packs and automation:** Taskade's [blog-to-social converter](https://www.taskade.com/convert/featured/blog-to-social-content) produces LinkedIn posts, X threads, Instagram captions and short hooks. Zapier also has [a guide to repurposing content for social with AI](https://zapier.com/blog/repurpose-content-for-social-with-ai/).\n- **Built into your CMS:** [AIOSEO's roundup](https://aioseo.com/1gjv) describes a WordPress option that drafts posts for LinkedIn, Facebook, Instagram and X.\n- **Roundups of other tools:** [Semrush's list](https://semrush.com/blog/content-repurposing-tools) covers more options, including social generators that add captions and hashtags.\n\n**A workflow that tends to work**\n1. Give the AI the full post and say who the audience is and what tone you want.\n2. Ask for several different angles, such as a stat, a contrarian take, a how-to list or a quote. Don't ask for one summary reworded for each platform.\n3. Specify each platform's format, for example a LinkedIn story post, an X thread or an Instagram caption.\n4. Edit the drafts for your brand voice and check any facts or numbers against the original post.\n5. Schedule them spread out over several weeks, not all at once.\n\n**Caveats**\n- Raw output is often generic. Plan to edit it and add your own opinion or a real example.\n- Some of the pages I found are vendor marketing or older roundups. Check current features and pricing yourself, because I didn't verify them.\n- Text tools won't cut video clips. For video you need a different kind of tool.\n\nSources:\n- [Copy.ai: AI for social media](https://copy.ai/blog/ai-for-social-media)\n- [Planable: repurpose blog post into social media post](https://planable.io/repurpose-blog-post-into-social-media-post/)\n- [Taskade: blog to social content](https://www.taskade.com/convert/featured/blog-to-social-content)\n- [Zapier: repurpose content for social with AI](https://zapier.com/blog/repurpose-content-for-social-with-ai/)\n- [AIOSEO: AI content repurposing tools](https://aioseo.com/1gjv)\n- [Semrush: content repurposing tools](https://semrush.com/blog/content-repurposing-tools)",
+ "search": {
+  "queries": [
+   "AI repurpose blog post into social media posts tools"
+  ],
+  "results": [
+   {
+    "url": "https://aioseo.com/1gjv",
+    "title": "7 Best AI Content Repurposing Tools for SEO [2025 Edition]"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-content-repurposing-guide/",
+    "title": "AI Content Repurposing Guide: Save Time and Boost Reach"
+   },
+   {
+    "url": "https://semrush.com/blog/content-repurposing-tools",
+    "title": "ai toolkit icon"
+   },
+   {
+    "url": "https://aivoraai.github.io/blog/best-ai-tool-blog-post-30-days-social-media-content-2026.html",
+    "title": "📱 AI Content Automation · June 2026"
+   },
+   {
+    "url": "https://dev.to/superdots/ai-content-repurposing-tools-how-to-turn-one-blog-post-into-10-assets-13jg",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://planable.io/?p=958399",
+    "title": "planable.io"
+   },
+   {
+    "url": "https://copy.ai/blog/ai-for-social-media",
+    "title": "July 18, 2023"
+   },
+   {
+    "url": "https://zapier.com/blog/repurpose-content-for-social-with-ai.md",
+    "title": "repurpose content for social with ai"
+   },
+   {
+    "url": "https://planable.io/repurpose-blog-post-into-social-media-post/",
+    "title": "repurpose blog post into social media post"
+   },
+   {
+    "url": "https://ZAPIER.COM/blog/repurpose-content-for-social-with-ai/",
+    "title": "repurpose content for social with ai"
+   },
+   {
+    "url": "https://www.taskade.com/convert/featured/blog-to-social-content",
+    "title": "📱 AI Blog Post-to-Social-Content Converter"
+   },
+   {
+    "url": "https://topai.tools/s/ai-blog-post-repurposing",
+    "title": "AI Blog Post Repurposing"
+   },
+   {
+    "url": "https://www.socialmediaexaminer.com/repurposing",
+    "title": "• Skip to primary navigation"
+   },
+   {
+    "url": "https://zapier.com/de/blog/repurpose-content-for-social-with-ai/",
+    "title": "repurpose content for social with ai"
+   },
+   {
+    "url": "https://meetedgar.com/blog/ways-to-repurpose-content-for-social-media-with-ai",
+    "title": "How to Repurpose Content for Social Media With AI"
+   },
+   {
+    "url": "https://aawaish583-png.github.io/ContentRepurpose.ai-",
+    "title": "AI-Powered Content Repurposing Tool"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1246,
+  "cache_read_input_tokens": 2850,
+  "cache_creation_input_tokens": 1931
+ },
+ "raw_sha256": "1b1f5964ee129079",
+ "privacy": "clear"
+}

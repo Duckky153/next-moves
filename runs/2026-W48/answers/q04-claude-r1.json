@@ -1,0 +1,106 @@
+{
+ "question_id": "q04",
+ "question_sha": "d633f525e6defc84",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:15:53Z",
+ "finished_at": "2026-11-25T22:16:11Z",
+ "duration_ms": 17175,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI tools can sort your inbox and flag what needs you. The right one depends mostly on whether you'll switch email apps or keep your current one.\n\n**Keep your current email app**\n- **SaneBox** runs in the background. It looks at sender importance, your communication patterns and message content, then sorts mail automatically.\n- **Gmail Tabs** and **Outlook's Focused Inbox** are free and already built in. Gmail Tabs auto-categorizes mail. Outlook's Focused Inbox is recommended for Microsoft-only setups. Try these first if you haven't.\n\n**Switch to an AI-first email app**\n- **Superhuman Mail** is the most often recommended for sorting, starting at about $25/month.\n- **Shortwave** can sort mail automatically with rules you set. You can also ask its AI agent to organize your inbox by any criteria you give it.\n\n**Caveats**\n- Superhuman publishes several of the roundups I found, so its top ranking may be biased.\n- These tools need access to your inbox, so check each one's privacy policy.\n- Look at how accurately each tool ranks messages and whether it works on desktop, mobile and web.\n\n**My suggestion:** Turn on Gmail Tabs or Focused Inbox today. If that isn't enough, try SaneBox if you want to keep your app, or Shortwave or Superhuman if you're willing to switch. I haven't tested these tools myself. The recommendations come from the roundups below.\n\nSources:\n- [Best AI email assistant tools in 2026 (Superhuman)](https://blog.superhuman.com/best-ai-email-assistant/)\n- [7 best email sorting apps to organize your inbox in 2026 (Superhuman)](https://blog.superhuman.com/email-sorter/)\n- [11 best email sorter tools to organize your inbox in 2026 (Jotform)](https://www.jotform.com/ai/agents/best-email-sorter/)\n- [Best AI email assistant (Zapier)](https://www.zapier.com/blog/best-ai-email-assistant)",
+ "search": {
+  "queries": [
+   "best AI email assistant to sort inbox and prioritize important emails"
+  ],
+  "results": [
+   {
+    "url": "https://www.shopify.com/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://www.shopify.com/id/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://www.shopify.com/au/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://www.jotform.com/ai/best-ai-email-assistant/",
+    "title": "The 9 best AI email assistants of 2026"
+   },
+   {
+    "url": "https://www.zapier.com/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://blog.superhuman.com/best-ai-email-assistant/",
+    "title": "Best AI email assistant tools in 2026"
+   },
+   {
+    "url": "https://blog.superhuman.com/ai-email-platform/",
+    "title": "13 best AI email assistants"
+   },
+   {
+    "url": "https://zapier.com/pt-br/blog/best-ai-email-assistant/",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/de/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://zapier.com/ja/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://blog.superhuman.com/email-sorter/",
+    "title": "7 best email sorting apps to organize your inbox in 2026"
+   },
+   {
+    "url": "https://dev.to/aristoaistack/6-best-ai-email-assistants-2026-tested-ranked-24fi",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://blog.superhuman.com/using-ai-to-manage-emails/",
+    "title": "AI email assistant: The complete guide to inbox control in 2026"
+   },
+   {
+    "url": "https://www.salesmate.io/blog/best-ai-email-assistant",
+    "title": "1. Write smarter and faster"
+   },
+   {
+    "url": "https://geekflare.com/guides/best-ai-email-assistants/",
+    "title": "12 Best AI Email Assistants in 2026"
+   },
+   {
+    "url": "https://www.spikenow.com/blog/tips-tricks/best-ai-email-assistants/",
+    "title": "Power your AI agents and automations with email context → Get iGPT email intelligence API 👉"
+   },
+   {
+    "url": "https://www.jotform.com/ai/agents/best-email-sorter/",
+    "title": "11 best email sorter tools to organize your inbox in 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 778,
+  "cache_read_input_tokens": 2515,
+  "cache_creation_input_tokens": 2082
+ },
+ "raw_sha256": "8bc20ce48dafe589",
+ "privacy": "clear"
+}

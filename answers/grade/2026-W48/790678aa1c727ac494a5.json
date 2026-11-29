@@ -1,0 +1,14 @@
+{
+ "request_sha": "790678aa1c727ac494a5",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ that restates the drafted question and the answer's follow-up claim.",
+  "rule_19": "It describes Sauna's follow-up capabilities without a contrast turn.",
+  "rule_20": "The weekly read checks for page citations and Sauna mentions, naming two things."
+ }
+}

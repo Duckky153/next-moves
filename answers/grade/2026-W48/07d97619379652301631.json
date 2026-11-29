@@ -1,0 +1,14 @@
+{
+ "request_sha": "07d97619379652301631",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ that repeats the lead-follow-up question the headline already states.",
+  "rule_19": "“You decide what sends” contrasts Sauna’s drafting and cadence behavior with user control.",
+  "rule_20": "The later read names two things: a q31 citation and a Sauna mention."
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "question_id": "q24",
+ "question_sha": "5ae3c9265057a415",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:18:45Z",
+ "finished_at": "2026-11-25T22:19:04Z",
+ "duration_ms": 18819,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, you can, but there's usually no single address you can email a PDF to. The usual route is to upload the PDF to an AI tool, or to set up a small automation that handles the email part.\n\n**Simplest option: upload instead of emailing.** Tools like [Adobe Acrobat's AI Assistant](https://www.adobe.com/acrobat/online/pdf-ai) let you upload a PDF, ask for a short summary, and get answers linked back to the source text. This is interactive. It doesn't appear to accept emailed attachments. Chat assistants such as ChatGPT and Claude also accept PDF uploads, though I didn't verify those in this search.\n\n**Email-in bots.** Some people have built bots that work the way you describe. One example is a [Val Town email handler](https://www.val.town/embed/x/charmaine/emailValHandler/README.md). You email a message with attachments to a specific address, and the AI replies to your inbox after a few seconds. It's built on OpenAI and you have to set it up yourself. It isn't a ready-made public service.\n\n**Automation workflows.** If you want to email a PDF and get a summary back automatically, you can chain the steps in a workflow tool:\n- [n8n template](https://www.neura.market/workflow/automate-pdf-processing-summarization-openai): extracts and summarizes PDFs from Gmail, Outlook, Telegram or WhatsApp using OpenAI.\n- [UiPath template](https://docs.uipath.com/activities/other/latest/integration-service/summarize-large-pdf-document-using-anthropic.md): summarizes large PDFs with Anthropic's models and sends the result with an Outlook step.\n- [Make community thread](https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194): discusses the same pipeline. It notes that the plain APIs don't do this on their own. You need an assistant or file step in between, and that setup needs some upkeep.\n\n**Caveats**\n- Very long PDFs may need to be split into chunks, which the UiPath template is designed to handle.\n- Scanned PDFs may need text extraction (OCR) first.\n- Emailing a document to a third-party bot sends its contents to that service. Check the privacy terms before sending anything confidential.\n\n**Recommendation:** for a one-off, upload the PDF to an AI assistant. For a recurring email-to-summary flow, use n8n, Make or Zapier.\n\nSources:\n- [Adobe Acrobat AI Assistant](https://www.adobe.com/acrobat/online/pdf-ai)\n- [Val Town email handler](https://www.val.town/embed/x/charmaine/emailValHandler/README.md)\n- [n8n workflow on Neura Market](https://www.neura.market/workflow/automate-pdf-processing-summarization-openai)\n- [UiPath: Summarize Large PDF Document using Anthropic](https://docs.uipath.com/activities/other/latest/integration-service/summarize-large-pdf-document-using-anthropic.md)\n- [Make community thread](https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194)",
+ "search": {
+  "queries": [
+   "email PDF to AI assistant get summary back"
+  ],
+  "results": [
+   {
+    "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194/2",
+    "title": "PDF to ChatGPT>Summarize > Send email with summary"
+   },
+   {
+    "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+    "title": "PDF to ChatGPT>Summarize > Send email with summary"
+   },
+   {
+    "url": "https://community.zapier.com/how-do-i-3/how-do-i-get-email-content-attachments-to-chatgpt-for-summarizing-29886",
+    "title": "how do i get email content attachments to chatgpt for summarizing 29886"
+   },
+   {
+    "url": "https://www.adobe.com/sa_en/acrobat/online/ai-chat-pdf.html",
+    "title": "Chat with your PDF"
+   },
+   {
+    "url": "https://www.adobe.com/ie/acrobat/online/ai-chat-pdf",
+    "title": "Chat with your PDF"
+   },
+   {
+    "url": "https://community.zapier.com/how-do-i-3/how-to-use-chatgpt-to-summarize-a-semrush-automated-report-and-draft-an-email-43789",
+    "title": "how to use chatgpt to summarize a semrush automated report and draft an email 43789"
+   },
+   {
+    "url": "https://www.adobe.com/in/acrobat/roc/blog/questions-to-ask-your-pdf",
+    "title": "questions to ask your pdf"
+   },
+   {
+    "url": "https://www.adobe.com/in/acrobat/roc/blog/questions-to-ask-your-pdf.html",
+    "title": "questions to ask your pdf"
+   },
+   {
+    "url": "https://experienceleague.adobe.com/en/docs/document-cloud-learn/acrobat-learning/getting-started/ai-assistant?lang=en",
+    "title": "Discover PDF insights with AI Assistant"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/file_link_ai/456672754560",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://www.adobe.com/uk/acrobat/online/pdf-ai",
+    "title": "Adobe Acrobat"
+   },
+   {
+    "url": "https://community.openai.com/tag/gpt-summary/188",
+    "title": "community.openai.com"
+   },
+   {
+    "url": "https://scrapernode.github.io/awesome-n8n-templates/templates/ai-tools/7610-analyze-legal-documents-with-gpt-o4-mini-plus-gmail-google-sheets/",
+    "title": "π― Analyze Legal Documents with GPT & o4-mini plus Gmail & Google Sheets"
+   },
+   {
+    "url": "https://www.val.town/embed/x/charmaine/emailValHandler/README.md",
+    "title": "Email AI Assistant"
+   },
+   {
+    "url": "https://www.adobe.com/acrobat/online/pdf-ai",
+    "title": "Adobe Acrobat"
+   },
+   {
+    "url": "https://www.taskade.com/convert/pdf/pdf-to-emai",
+    "title": "🔄 AI PDF to Email Converter"
+   },
+   {
+    "url": "https://www.adobe.com/acrobat/online/ai-summary-generator",
+    "title": "Adobe Acrobat"
+   },
+   {
+    "url": "https://docs.uipath.com/activities/other/latest/integration-service/summarize-large-pdf-document-using-anthropic.md",
+    "title": "# Summarize Large PDF Document using Anthropic"
+   },
+   {
+    "url": "https://www.neura.market/workflow/automate-pdf-processing-summarization-openai",
+    "title": "Automate PDF Processing and Summarization from Emails and Messaging Apps with OpenAI - n8n Workflow | Neura Market"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1150,
+  "cache_read_input_tokens": 2512,
+  "cache_creation_input_tokens": 2671
+ },
+ "raw_sha256": "f34371bb792ee0d5",
+ "privacy": "clear"
+}

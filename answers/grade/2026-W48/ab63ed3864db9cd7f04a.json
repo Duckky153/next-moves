@@ -1,0 +1,14 @@
+{
+ "request_sha": "ab63ed3864db9cd7f04a",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ answer, repeating the variance-commentary question from the headline.",
+  "rule_19": "The answer describes Sauna’s actions without a contrast turn.",
+  "rule_20": "The weekly read checks two things: citations and whether drafts name Sauna."
+ }
+}

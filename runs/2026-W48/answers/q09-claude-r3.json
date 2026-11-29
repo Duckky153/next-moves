@@ -1,0 +1,110 @@
+{
+ "question_id": "q09",
+ "question_sha": "3d4428f8bfc94d9f",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:53:48Z",
+ "finished_at": "2026-11-25T22:54:03Z",
+ "duration_ms": 15105,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can write these emails, and it does the job well when you give it the right details.\n\n**How people do it**\n- **Tiered sequence.** Guides suggest a polite first reminder, a firmer second one, and a final notice. Suggested timing varies. One forum post uses 0–7, 8–21, and 22+ days overdue. A [Taskade template](https://www.taskade.com/templates/invoice/past-due-invoice-reminder) uses 7, 14, and 30 days. These are suggestions, not standards.\n- **Placeholders in the prompt.** You can ask the AI for short emails with slots for client name, invoice number, amount, due date, and payment link. [This Jeff Bullas thread](https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/) has copy-paste examples.\n- **Automation.** Tools like [Zapier](https://zapier.com/automation/use-case/using-ai-send-reminders-and-notifications-for-unpaid-invoices) can pull invoice details and send reminders automatically. They can also stop sending once the invoice is paid.\n\n**Tips**\n- **Give it real details.** Include the invoice and your payment terms. [Lilach Bullock's guide](https://www.lilachbullock.com/ai-payment-reminders-late-paying-clients/) says specific prompts give better emails than generic ones.\n- **Ask for a firmer tone.** The same writer finds default AI output too soft for chasing money. Ask for brevity and directness, and save the assertive tone for the later emails.\n- **Test first.** Send one live test and check that the email arrives and the payment link works.\n- **Review the final notices yourself.** Check anything that mentions late fees, interest, or legal action against your contract and local rules. I didn't verify any legal requirements.\n- **Adjust for relationships.** Soften or personalize the message for long-standing clients.\n\nThe UK Small Business Commissioner also has a [guide to using AI to outrun late payments](https://www.smallbusinesscommissioner.gov.uk/help-and-guidance/all-advice/using-ai-to-outrun-late-payments/). I only saw its introduction.\n\nMost of the sources above are vendor blogs, forum posts, and product pages, so treat their advice as practical suggestions.\n\nSources:\n- [Jeff Bullas thread](https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/)\n- [Zapier](https://zapier.com/automation/use-case/using-ai-send-reminders-and-notifications-for-unpaid-invoices)\n- [Taskade template](https://www.taskade.com/templates/invoice/past-due-invoice-reminder)\n- [Lilach Bullock](https://www.lilachbullock.com/ai-payment-reminders-late-paying-clients/)\n- [UK Small Business Commissioner](https://www.smallbusinesscommissioner.gov.uk/help-and-guidance/all-advice/using-ai-to-outrun-late-payments/)",
+ "search": {
+  "queries": [
+   "AI to write late invoice payment reminder emails"
+  ],
+  "results": [
+   {
+    "url": "https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/",
+    "title": "how can i use ai to automate invoices and late payment reminders for a small business"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-send-reminders-and-notifications-for-unpaid-invoices",
+    "title": "- Invoice Automation"
+   },
+   {
+    "url": "https://www.jeffbullas.com/reply/124738/",
+    "title": "Win At Business And Life In An AI World"
+   },
+   {
+    "url": "https://www.smallbusinesscommissioner.gov.uk/?p=4648",
+    "title": "Using AI to outrun late payments"
+   },
+   {
+    "url": "https://www.smallbusinesscommissioner.gov.uk/help-and-guidance/all-advice/using-ai-to-outrun-late-payments/",
+    "title": "Using AI to outrun late payments"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/can-ai-help-automate-invoicing-payment-reminders-and-collections-for-my-small-business/",
+    "title": "can ai help automate invoicing payment reminders and collections for my small business"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/practical-ways-to-use-ai-to-automate-invoicing-and-late-payment-reminders",
+    "title": "Win At Business And Life In An AI World"
+   },
+   {
+    "url": "https://www.emagia.com/blog/automated-reminders-for-overdue-invoices/",
+    "title": "Automated Reminders for Overdue Invoices—What Works?"
+   },
+   {
+    "url": "https://www.taskade.com/prompts/invoicing-and-payments/write-overdue-invoice-reminder-sequence",
+    "title": "write overdue invoice reminder sequence"
+   },
+   {
+    "url": "https://www.taskade.com/templates/invoice/past-due-invoice-reminder",
+    "title": "past due invoice reminder"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-invoices-script/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-payment-reminders-late-paying-clients/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.emagia.com/blog/?p=6692",
+    "title": "Automated Invoice Reminders: Boost Cash Flow & Reduce Late Payments"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-invoice-payments/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.jeffbullas.com/reply/124735/",
+    "title": "Win At Business And Life In An AI World"
+   },
+   {
+    "url": "https://startups.co.uk/accounting/ai-invoicing/",
+    "title": "How AI invoicing can help you get paid 7 days faster"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=91740",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.taskade.com/generate/invoice/invoice-payment-reminder-workflow",
+    "title": "invoice payment reminder workflow"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1147,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 2203
+ },
+ "raw_sha256": "635b1a5593a5e456",
+ "privacy": "clear"
+}

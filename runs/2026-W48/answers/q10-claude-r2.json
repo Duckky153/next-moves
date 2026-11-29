@@ -1,0 +1,114 @@
+{
+ "question_id": "q10",
+ "question_sha": "349f8ca21e3093bd",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:31:56Z",
+ "finished_at": "2026-11-25T22:32:11Z",
+ "duration_ms": 14941,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You can set this up in three main ways. The right one depends on how much effort you want to put in.\n\n**1. Use a built-in feature (easiest)**\n- Google's [Gemini Daily Brief](https://gemini.google/us/overview/daily-brief/) is generated once each morning from your Gmail, Google Calendar and past Gemini chats. Each item links back to its source. It's only available to eligible users in some regions, so check that you qualify.\n\n**2. Schedule a task in an AI assistant (moderate)**\n- ChatGPT and similar tools can run a scheduled task, such as a weekday 6:30 AM executive briefing. The [University of Maryland exercise](https://ai-retreat.umd.edu/scheduled-tasks-exercise.html) includes a sample prompt.\n- [Sarvam's morning briefings guide](https://docs.sarvam.ai/work-agents/use-cases/morning-briefings.md) describes the same pattern. You connect your calendar and email, then schedule a task to run early each morning.\n\n**3. Build an automation (most flexible)**\n- An [n8n workflow template](https://n8n.io/workflows/4385) runs on a schedule, gathers your tasks, calendar, email, weather and news, then sends an AI-written summary by email or WhatsApp.\n- [Make](https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141.md) has a similar guide. It pulls the day's meetings and unread emails and sends the brief to you by email or Slack.\n- [Zapier](https://zapier.com/automations/personal-productivity/personal-administration/daily-routine-automation/create-weekday-morning-calendar-briefing-for-your-day) offers a weekday morning calendar briefing.\n\n**Tips for any option**\n- Give the AI read-only access to your email, calendar and tasks.\n- Cap each section at about three items so the brief stays short.\n- Spot-check the summaries against your actual emails and events at first. AI can miss context.\n\nIf you use Google Workspace, start with Gemini Daily Brief. Otherwise, a scheduled task in the assistant you already use is the fastest route.\n\nSources:\n- [Gemini Daily Brief](https://gemini.google/us/overview/daily-brief/)\n- [University of Maryland scheduled tasks exercise](https://ai-retreat.umd.edu/scheduled-tasks-exercise.html)\n- [Sarvam morning briefings](https://docs.sarvam.ai/work-agents/use-cases/morning-briefings.md)\n- [n8n template](https://n8n.io/workflows/4385)\n- [Make community guide](https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141.md)\n- [Zapier automation](https://zapier.com/automations/personal-productivity/personal-administration/daily-routine-automation/create-weekday-morning-calendar-briefing-for-your-day)",
+ "search": {
+  "queries": [
+   "AI daily morning briefing automatically calendar email summary scheduled tasks"
+  ],
+  "results": [
+   {
+    "url": "https://gemini.google/us/overview/daily-brief/",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://gemini.google/am/overview/daily-brief/?hl=en",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://gemini.google/ae/overview/daily-brief/?hl=ar",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://gemini.google/overview/daily-brief",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://builder.aws.com/content/3LMwiDn33mNSBjB2orogUYf49Ix/i-dont-need-another-ai-chatbot-i-need-one-email-that-organizes-my-day",
+    "title": "AWS Builder Center"
+   },
+   {
+    "url": "https://gemini.google/us/overview/daily-brief/?hl=en-US",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://gemini.google/us/overview/daily-brief?hl=en",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/how-can-i-set-up-an-ai-powered-daily-briefing-from-my-email-calendar-and-tasks",
+    "title": "Win At Business And Life In An AI World"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/google-gemini-daily-brief-ai-morning-digest/",
+    "title": "google gemini daily brief ai morning digest"
+   },
+   {
+    "url": "https://gemini.google/pg/overview/daily-brief",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://n8n.io/workflows/15116",
+    "title": "Back to Templates"
+   },
+   {
+    "url": "https://clickup.com/brain/agents/templates/listings/daily-briefer",
+    "title": "Daily Briefer Agent"
+   },
+   {
+    "url": "https://www.skool.com/the-relevance-lab-4403/using-gemini-for-daily-briefs",
+    "title": "Using Gemini for Daily Briefs"
+   },
+   {
+    "url": "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141.md",
+    "title": "# How to Build an AI Executive Assistant in Make That Emails and Slacks You a Morning Brief"
+   },
+   {
+    "url": "https://n8n.io/workflows/4385",
+    "title": "Back to Templates"
+   },
+   {
+    "url": "https://docs.sarvam.ai/work-agents/use-cases/morning-briefings.md",
+    "title": "morning briefings"
+   },
+   {
+    "url": "https://ai-retreat.umd.edu/scheduled-tasks-exercise.html",
+    "title": "University of Maryland"
+   },
+   {
+    "url": "https://docs.sarvam.ai/cowork/use-cases/morning-briefings.md",
+    "title": "morning briefings"
+   },
+   {
+    "url": "https://zapier.com/automations/personal-productivity/personal-administration/daily-routine-automation/create-weekday-morning-calendar-briefing-for-your-day",
+    "title": "create weekday morning calendar briefing for your day"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1127,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 2012
+ },
+ "raw_sha256": "9777786c70698606",
+ "privacy": "clear"
+}

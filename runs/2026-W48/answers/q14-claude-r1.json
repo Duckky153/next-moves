@@ -1,0 +1,106 @@
+{
+ "question_id": "q14",
+ "question_sha": "b37ad9fbdb1ab26c",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:20:12Z",
+ "finished_at": "2026-11-25T22:20:34Z",
+ "duration_ms": 21315,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "The usual setup has three parts. An AI note-taker records and transcribes the meeting and pulls out action items. An integration or automation then pushes each item into your task manager. You can review the tasks afterward.\n\n**1. Pick a note-taker with a native task integration**\n- **Todoist:** [Fireflies has a native Todoist integration](https://guide.fireflies.ai/articles/8373148498-todoist-x-fireflies-integration). It sends action items to a project you choose. You can limit it to items assigned to you, and tasks can link back to the meeting. See also the [Todoist integration page](https://www.todoist.com/integrations/apps/fireflies).\n- **Asana:** [Fireflies can turn action items into Asana tasks](https://guide.fireflies.ai/articles/1901313269-how-to-integrate-asana-with-fireflies) in the workspace, project, and list you set. Filtering by meeting uses Integration Rules, which need a Business or higher plan.\n\n**2. Use Zapier for tools without a direct link**\n- If your note-taker and task app have no native connection, Zapier can bridge them. Examples are [Fireflies to Asana](https://zapier.com/apps/asana/integrations/fireflies/1643049/create-tasks-in-asana-from-new-meetings-in-firefliesai) and [a template that saves notes to Notion and creates Asana tasks](https://zapier.com/templates/details/201c9811453ab96a6200342336a03d230b8fd74f040a0eb190edb416f349d217).\n- [This Asian Efficiency guide](https://www.asianefficiency.com/task-management/automate-meeting-action-items/) describes a similar flow. A tool like Otter or Granola captures the meeting, and Zapier creates a Todoist or Notion task for each action item. It is a third-party source, so check its cost estimates yourself.\n\n**3. Paste transcripts if you'd rather not automate fully**\n- [Donezo for Asana](https://asana.com/apps/donezo) generates action items from pasted transcript text or an uploaded PDF. It works with transcripts from tools like Fireflies, Otter, and Gemini.\n\n**Tips**\n- Set the destination project or list up front so tasks don't land in a catch-all inbox.\n- Limit syncing to items assigned to you, or review before syncing. AI extraction often picks up vague or duplicate items.\n- Check that tasks carry an assignee, a due date, and a link to the meeting.\n- I found no direct Zoom-to-task integration in my search. Zoom meetings would probably go through a note-taker like Fireflies or Otter, or through Zapier, but I couldn't confirm this.\n\nTell me which meeting tool (Zoom, Meet, or Teams) and which task app you use, and I can suggest a specific setup.\n\nSources:\n- [Fireflies × Todoist guide](https://guide.fireflies.ai/articles/8373148498-todoist-x-fireflies-integration)\n- [Todoist: Fireflies integration](https://www.todoist.com/integrations/apps/fireflies)\n- [Fireflies × Asana guide](https://guide.fireflies.ai/articles/1901313269-how-to-integrate-asana-with-fireflies)\n- [Zapier: Fireflies to Asana](https://zapier.com/apps/asana/integrations/fireflies/1643049/create-tasks-in-asana-from-new-meetings-in-firefliesai)\n- [Zapier template: Notion notes and Asana tasks](https://zapier.com/templates/details/201c9811453ab96a6200342336a03d230b8fd74f040a0eb190edb416f349d217)\n- [Asian Efficiency: automate meeting action items](https://www.asianefficiency.com/task-management/automate-meeting-action-items/)\n- [Donezo for Asana](https://asana.com/apps/donezo)",
+ "search": {
+  "queries": [
+   "automatically turn meeting action items into tasks Asana Notion Todoist Zoom Otter Fireflies integration"
+  ],
+  "results": [
+   {
+    "url": "https://www.todoist.com/integrations/apps/fireflies",
+    "title": "www.todoist.com"
+   },
+   {
+    "url": "https://www.todoist.com/sv/integrations/apps/fireflies",
+    "title": "www.todoist.com"
+   },
+   {
+    "url": "https://fireflies.ai/integrations/project-management/todoist",
+    "title": "Integrate Fireflies.ai with Todoist"
+   },
+   {
+    "url": "https://www.todoist.com/nb/integrations/apps/fireflies",
+    "title": "Fireflies | Todoist-integrasjoner"
+   },
+   {
+    "url": "https://www.todoist.com/fi/integrations/apps/fireflies",
+    "title": "Fireflies | Todoist-integraatiot"
+   },
+   {
+    "url": "https://www.todoist.com/da/integrations/apps/fireflies",
+    "title": "www.todoist.com"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/1901313269-how-to-integrate-asana-with-fireflies",
+    "title": "How to Integrate Asana with Fireflies"
+   },
+   {
+    "url": "https://www.todoist.com/es/integrations/apps/fireflies",
+    "title": "www.todoist.com"
+   },
+   {
+    "url": "https://zapier.com/apps/asana/integrations/fireflies/1643049/create-tasks-in-asana-from-new-meetings-in-firefliesai",
+    "title": "create tasks in asana from new meetings in firefliesai"
+   },
+   {
+    "url": "https://www.todoist.com/cs/integrations/apps/fireflies",
+    "title": "Fireflies | Integrace s Todoist"
+   },
+   {
+    "url": "https://zapier.com/apps/asana/integrations/fireflies/1685012/create-tasks-in-asana-for-new-meetings-in-firefliesai",
+    "title": "create tasks in asana for new meetings in firefliesai"
+   },
+   {
+    "url": "https://asana.com/apps/donezo.md",
+    "title": "# Donezo + Asana"
+   },
+   {
+    "url": "https://www.asianefficiency.com/task-management/automate-meeting-action-items/",
+    "title": "Last updated: 2026-07-06"
+   },
+   {
+    "url": "https://asana.com/apps/donezo",
+    "title": "arrow-left iconBrowse appsDonezoAsana Integration"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/8373148498-todoist-x-fireflies-integration",
+    "title": "How to integrate Fireflies with Todoist"
+   },
+   {
+    "url": "https://zapier.com/de/apps/fireflies/integrations/google-tasks",
+    "title": "google tasks"
+   },
+   {
+    "url": "https://zapier.com/templates/details/201c9811453ab96a6200342336a03d230b8fd74f040a0eb190edb416f349d217",
+    "title": "Capture meeting notes in Notion, and create tasks in Asana from transcripts"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1495,
+  "cache_read_input_tokens": 2512,
+  "cache_creation_input_tokens": 2399
+ },
+ "raw_sha256": "74f4bc2e7ce40061",
+ "privacy": "clear"
+}

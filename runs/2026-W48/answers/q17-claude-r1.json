@@ -1,0 +1,98 @@
+{
+ "question_id": "q17",
+ "question_sha": "b39523b16fc8343e",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:05:33Z",
+ "finished_at": "2026-11-25T22:05:51Z",
+ "duration_ms": 17867,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, you can. Several AI assistants let you manage a calendar by texting them, and some work over iMessage. Most of what I found is vendor marketing, so I haven't verified how well any of them work.\n\n**Options that work over iMessage or Apple Messages**\n- **Dola** is described as a calendar assistant that works through Apple Messages (iMessage), WhatsApp, Telegram and Line. It reportedly supports multiple calendars, including work and personal. See [Fast Company's coverage](https://www.fastcompany.com/91072265/ai-calendar-assistant-dola) and [this listing](https://devtoollab.com/ai-tools/dola-ai). The listing says there's a free tier of 50 AI interactions a month and a $9.99/month Pro plan.\n- **Lindy** is a general work assistant that offers an iMessage option with calendar and meeting scheduling. The listing shows Pro at about $49.99/month with a 7-day trial ([Lindy](https://www.lindy.ai/a)).\n- **Pally** works over iMessage, RCS, WhatsApp or Telegram and covers email, calendar and Slack ([Pally guide](https://pally.com/guides/what-can-an-ai-assistant-do-over-text)).\n\n**SMS only, not iMessage**\n- **Carly** takes plain text messages such as \"What's today look like\" or \"Cancel my next meeting\" ([Carly guide](https://www.usecarly.com/blog/how-to/how-to-use-carly-over-text/), [announcement](https://www.businesswire.com/news/home/20250917333489/en/Carly-Launches-AI-Powered-Personal-Assistant-Who-Schedules-Meetings-Over-Email-and-SMS)).\n\n**Things to check for a work calendar**\n- The assistant needs permission to access your Google or Microsoft calendar. Many companies' IT policies restrict third-party apps, so you may need admin approval.\n- You'd be sending meeting details through a third-party service. Review its privacy and security terms first.\n- Pricing and features change often, so confirm them on each vendor's site.\n- AI assistants can misread requests, so check important changes such as cancellations and invites to external attendees.\n\nIf you want to stay inside Apple's own tools, Siri can also add and check events. I didn't research that here.\n\nSources:\n- [Fast Company on Dola](https://www.fastcompany.com/91072265/ai-calendar-assistant-dola)\n- [Dola listing](https://devtoollab.com/ai-tools/dola-ai)\n- [Lindy](https://www.lindy.ai/a)\n- [Pally guide](https://pally.com/guides/what-can-an-ai-assistant-do-over-text)\n- [Carly how-to](https://www.usecarly.com/blog/how-to/how-to-use-carly-over-text/)\n- [Carly announcement](https://www.businesswire.com/news/home/20250917333489/en/Carly-Launches-AI-Powered-Personal-Assistant-Who-Schedules-Meetings-Over-Email-and-SMS)",
+ "search": {
+  "queries": [
+   "manage work calendar by texting AI assistant iMessage"
+  ],
+  "results": [
+   {
+    "url": "https://www.fastcompany.com/91072265/ai-calendar-assistant-dola",
+    "title": "Fast company logo"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/kali-ai-calendar-scheduler/id6460134539",
+    "title": "Kali - AI Calendar Scheduler"
+   },
+   {
+    "url": "https://www.producthunt.com/products/pinning/alternatives",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20250917333489/en/Carly-Launches-AI-Powered-Personal-Assistant-Who-Schedules-Meetings-Over-Email-and-SMS",
+    "title": "Carly Launches AI-Powered Personal Assistant Who Schedules Meetings Over Email and SMS"
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20250917333489/en",
+    "title": "Carly Launches AI-Powered Personal Assistant Who Schedules Meetings Over Email and SMS"
+   },
+   {
+    "url": "https://www.producthunt.com/posts/1223036",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://apps.apple.com/app/callum/id6757702119",
+    "title": "apps.apple.com"
+   },
+   {
+    "url": "https://devtoollab.com/ai-tools/dola-ai",
+    "title": "dola ai"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-scheduling-tools/",
+    "title": "ai scheduling tools"
+   },
+   {
+    "url": "https://help.moveworks.com/ai-assistant/productivity-boost/calendar-management.md",
+    "title": "calendar management"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/magic_ai_calendar_agent_chatgpt_gemini/381292664982",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://reclaim.ai/features/ai-assistant",
+    "title": "AI calendar app"
+   },
+   {
+    "url": "https://www.lindy.ai/a",
+    "title": "image of a message saying \"Trusted by 40,000+ professionals\""
+   },
+   {
+    "url": "https://www.usecarly.com/blog/how-to/how-to-use-carly-over-text/",
+    "title": "How to Use Carly Over Text: Schedule, Cancel, and Check Your Day from Your Phone"
+   },
+   {
+    "url": "https://pally.com/guides/what-can-an-ai-assistant-do-over-text",
+    "title": "what can an ai assistant do over text"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1184,
+  "cache_read_input_tokens": 2515,
+  "cache_creation_input_tokens": 2169
+ },
+ "raw_sha256": "7973fd329c840eda",
+ "privacy": "clear"
+}

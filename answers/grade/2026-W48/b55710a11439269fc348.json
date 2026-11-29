@@ -1,0 +1,14 @@
+{
+ "request_sha": "b55710a11439269fc348",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "Adds an FAQ instead of making one edit to a rewritten line.",
+  "rule_19": "The answer only describes Sauna’s WhatsApp reading, drafting, and approval behavior.",
+  "rule_20": "The weekly read names two things: page citation and Sauna appearing in an answer."
+ }
+}

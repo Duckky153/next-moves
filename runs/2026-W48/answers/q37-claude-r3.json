@@ -1,0 +1,110 @@
+{
+ "question_id": "q37",
+ "question_sha": "320a6741e545df52",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:48:41Z",
+ "finished_at": "2026-11-25T22:48:59Z",
+ "duration_ms": 18142,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several AI assistants offer team plans with shared workspaces, admin controls, and a no-training-on-your-data default.\n\n**Main options**\n- **Claude Team (Anthropic):** It has shared Projects that give the whole team the same context. One comparison lists it at about $25 per seat per month on annual billing.\n- **ChatGPT Team (OpenAI):** This plan is also called ChatGPT Business. It lets you share custom GPTs across your workspace without publishing them to the public store. Prices reported range from about $25 to $30 per seat per month. It limits the whole organization to OpenAI models.\n- **Gemini for Business (Google):** This is an add-on to an existing Google Workspace subscription, not a standalone product. It is listed at roughly $14–20 per user per month. It makes the most sense if your team already uses Workspace.\n- **Multi-model workspaces:** Zemith, Team-GPT/Juma and AI Toolbox let a team use several models under one plan.\n\n**Things to know**\n- Some plans reportedly require at least two seats.\n- Memory is per user on the major paid plans, so one person's memory doesn't carry over to teammates. Shared Projects or shared custom GPTs are how you share context.\n- One source says Anthropic doesn't train on Team conversations by default, and it says OpenAI makes the same claim for ChatGPT Team.\n- Most of these sources are vendor or affiliate blogs. Some mention model names I couldn't verify. Confirm current prices and terms on the official Anthropic, OpenAI and Google pricing pages before you buy.\n\n**Quick pick**\n- If you already use Google Workspace, start with Gemini.\n- If you want shared context and custom assistants, compare Claude Team and ChatGPT Team.\n- If you don't want to be tied to one vendor's models, look at a multi-model workspace.\n\nSources:\n- [AI plans admin governance comparison (Classmethod)](https://dev.classmethod.jp/en/articles/summer-project-2026-ai-plans-admin-governance-comparison/)\n- [Claude Cowork vs ChatGPT Business vs Gemini 2026 (Tech Insider)](https://tech-insider.org/sv/claude-cowork-vs-chatgpt-business-vs-gemini-2026/)\n- [ChatGPT Team vs Claude Team (Zemith)](https://www.zemith.com/en/contents/chatgpt-team-vs-claude-team)\n- [Claude AI team workspaces: collaboration, billing and data retention (Data Studios)](https://www.datastudios.org/post/claude-ai-team-workspaces-collaboration-billing-and-data-retention-explained)\n- [Claude Teams vs ChatGPT Teams vs Gemini for Business (AI Smart Ventures)](https://aismartventures.com/posts/claude-teams-vs-chatgpt-teams-vs-gemini-for-business/)\n- [Best AI workspace for teams (Particula)](https://particula.tech/blog/best-ai-workspace-for-teams)",
+ "search": {
+  "queries": [
+   "AI assistant for teams shared workspace Claude Team ChatGPT Team Gemini plans"
+  ],
+  "results": [
+   {
+    "url": "https://dev.classmethod.jp/en/articles/summer-project-2026-ai-plans-admin-governance-comparison/",
+    "title": "summer project 2026 ai plans admin governance comparison"
+   },
+   {
+    "url": "https://tech-insider.org/sv/claude-cowork-vs-chatgpt-business-vs-gemini-2026/",
+    "title": "claude cowork vs chatgpt business vs gemini 2026"
+   },
+   {
+    "url": "https://www.zemith.com/contents/chatgpt-team-vs-claude-team",
+    "title": "Modern conference table surrounded by empty black chairs in a bright office meeting room"
+   },
+   {
+    "url": "https://www.datastudios.org/post/claude-ai-team-workspaces-collaboration-billing-and-data-retention-explained",
+    "title": "top of page"
+   },
+   {
+    "url": "https://www.zemith.com/en/contents/chatgpt-team-vs-claude-team",
+    "title": "Modern conference table surrounded by empty black chairs in a bright office meeting room"
+   },
+   {
+    "url": "https://www.searchenginejournal.com/anthropic-claude-team-plan/515365/",
+    "title": "Webinar: AI Cites Your Brand. Now What? Turn AI Visibility Data Into Actions"
+   },
+   {
+    "url": "https://www.zemith.com/en/contents/chatgpt-team-vs-enterprise",
+    "title": "Colleagues shaking hands and collaborating around a conference table in an office"
+   },
+   {
+    "url": "https://team-gpt.com/?p=18967",
+    "title": "team gpt"
+   },
+   {
+    "url": "https://constellationr.com/node/34724",
+    "title": "constellationr.com"
+   },
+   {
+    "url": "https://beta.searchenginejournal.com/anthropic-claude-team-plan/515365/",
+    "title": "beta.searchenginejournal.com"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/claude-team-vs-chatgpt-team",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://aismartventures.com/posts/claude-teams-vs-chatgpt-teams-vs-gemini-for-business/",
+    "title": "Claude Teams vs ChatGPT Teams vs Gemini for Business"
+   },
+   {
+    "url": "https://particula.tech/blog/best-ai-workspace-for-teams",
+    "title": "best ai workspace for teams"
+   },
+   {
+    "url": "https://juma.ai/blog/claude-team-alternatives-for-marketing",
+    "title": "claude team alternatives for marketing"
+   },
+   {
+    "url": "https://flowith.io/blog/chatgpt-plus-vs-team-best-plan-business",
+    "title": "Models - Mar 5, 2026"
+   },
+   {
+    "url": "https://www.ai-toolbox.co/use-cases/chatgpt-for-teams",
+    "title": "ChatGPTGeminiClaudeGrok40,000+users on the Chrome Web Store4.7/ 5"
+   },
+   {
+    "url": "https://team-gpt.com/?p=18921",
+    "title": "team gpt"
+   },
+   {
+    "url": "https://team-gpt.com/?p=18924",
+    "title": "How our 2-person Marketing Team Does 10x the Work ?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1133,
+  "cache_read_input_tokens": 2832,
+  "cache_creation_input_tokens": 2271
+ },
+ "raw_sha256": "8f845860d9b43064",
+ "privacy": "clear"
+}

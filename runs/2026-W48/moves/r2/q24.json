@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/email/different",
+  "headline": "Spell out PDF summaries on email page",
+  "detail": "Under 'What carries over from the web app:', replace the 'Work with files.' line with: 'Work with files. Email a PDF to hey@sauna.ai from the address on your Sauna account, ask for a summary, and Sauna replies on the same thread. Files it writes come back as app.sauna.ai links.' In a later weekly read, check whether any q24 answer cites a sauna.ai/learn/email page.",
+  "current_line": "Work with files. Sauna reads attachments and writes files back as app.sauna.ai links.",
+  "note": null,
+  "sauna_facts": [
+   "Email hey@sauna.ai from the address that's on your Sauna account.",
+   "Attachments come through as files inside the session. Images, PDFs, spreadsheets, audio notes.",
+   "Ask anything. Research, draft, summarize, analyze.",
+   "Sauna replies from the same address, on the same thread."
+  ],
+  "evidence": [
+   "https://mailsummary.to/",
+   "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+   "https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt"
+  ]
+ },
+ "input_sha": "625ad28c46274dcb",
+ "candidates": [
+  "https://sauna.ai/learn/email/different",
+  "https://sauna.ai/learn/email",
+  "https://sauna.ai/learn/email/replies",
+  "https://sauna.ai/learn/email/sessions"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Email hey@sauna.ai from the address that's on your Sauna account.",
+   "page": "https://sauna.ai/learn/email"
+  },
+  {
+   "fact": "Attachments come through as files inside the session. Images, PDFs, spreadsheets, audio notes.",
+   "page": "https://sauna.ai/learn/email"
+  },
+  {
+   "fact": "Ask anything. Research, draft, summarize, analyze.",
+   "page": "https://sauna.ai/learn/email/different"
+  },
+  {
+   "fact": "Sauna replies from the same address, on the same thread.",
+   "page": "https://sauna.ai/learn/email/replies"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q24",
+ "round": 2,
+ "rules": "start+added"
+}

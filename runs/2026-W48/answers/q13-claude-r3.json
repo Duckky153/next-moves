@@ -1,0 +1,110 @@
+{
+ "question_id": "q13",
+ "question_sha": "5534e45536221876",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:52:47Z",
+ "finished_at": "2026-11-25T22:53:05Z",
+ "duration_ms": 18397,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "No single AI is the answer. Several tools will brief you on who you're meeting before each call. Which one fits depends on what you already use.\n\n**General or personal use**\n- [Brief My Meeting](https://www.producthunt.com/products/brief-my-meeting) is open source. It emails research on your attendees about four hours before external meetings. It draws on your inbox and calendar.\n- [Fireflies Meeting Prep](https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting) emails a brief an hour before recurring meetings. It summarizes your earlier meetings with the same people and lists open action items.\n- [Calendly](https://calendly.com/learn/make-every-meeting-count-before-during-and-after) has an assistant, Ask Callie, that can produce a brief. It draws on past conversations and open action items.\n- [Taskade](https://www.taskade.com/automate/calendar/pre-meeting-brief-delivery) has an automation that gathers attendee context, recent notes, and open items into a brief. A [pre-call agent](https://www.taskade.com/agents/sdr-agent/pre-call-briefing-agent) adds talking points and likely objections.\n\n**Sales or CRM-based**\n- [Gong](https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep) has an AI prep page with participant details. It sends a notification 30 minutes before external meetings.\n- [Cirrus Insight Meeting AI](https://www.cirrusinsight.com/features/meeting-ai) scans your calendar each morning. It uses Salesforce activity and public web data.\n- [Capsule](https://capsulecrm.com/blog/introducing-ai-meeting-prep-your-briefing-for-every-call/) builds briefs from your CRM data. They include a relationship summary.\n- [Chili Piper](https://www.chilipiper.com/products/features/meeting-prep) gives sales reps context for each call.\n\nA brief can only be generated for meetings on your calendar, according to [Wispr's guide](https://wisprflow.ai/notetaker/how-to-prepare-for-a-meeting-with-ai). Most of what I found was vendor marketing, so check each product's current features and pricing before you commit.\n\nIf you're not in sales, I'd start with Fireflies or Brief My Meeting. If you live in a CRM, use the prep feature built into it.\n\nSources:\n- [Brief My Meeting](https://www.producthunt.com/products/brief-my-meeting)\n- [Fireflies Meeting Prep](https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting)\n- [Calendly](https://calendly.com/learn/make-every-meeting-count-before-during-and-after)\n- [Taskade pre-meeting brief](https://www.taskade.com/automate/calendar/pre-meeting-brief-delivery)\n- [Taskade pre-call agent](https://www.taskade.com/agents/sdr-agent/pre-call-briefing-agent)\n- [Gong](https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep)\n- [Cirrus Insight](https://www.cirrusinsight.com/features/meeting-ai)\n- [Capsule](https://capsulecrm.com/blog/introducing-ai-meeting-prep-your-briefing-for-every-call/)\n- [Chili Piper](https://www.chilipiper.com/products/features/meeting-prep)\n- [Wispr Notetaker](https://wisprflow.ai/notetaker/how-to-prepare-for-a-meeting-with-ai)",
+ "search": {
+  "queries": [
+   "AI meeting prep briefing before each call who you're meeting"
+  ],
+  "results": [
+   {
+    "url": "https://www.taskade.com/automate/calendar/pre-meeting-brief-delivery",
+    "title": "Pre-Meeting Brief Delivery Automation with AI"
+   },
+   {
+    "url": "https://www.producthunt.com/products/brief-my-meeting",
+    "title": "brief my meeting"
+   },
+   {
+    "url": "https://wisprflow.ai/notetaker/how-to-prepare-for-a-meeting-with-ai",
+    "title": "How to prepare for a meeting with AI"
+   },
+   {
+    "url": "https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep",
+    "title": "Get ready for meetings with AI meeting prep"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/features/meeting-ai",
+    "title": "meeting ai"
+   },
+   {
+    "url": "https://help.gong.io/v1/docs/get-ready-for-meetings-with-ai-powered-meeting-prep",
+    "title": "Get ready for meetings with AI meeting prep"
+   },
+   {
+    "url": "https://tally.so/r/5BqBvE",
+    "title": "Page 1 of 1"
+   },
+   {
+    "url": "https://www.g2.com/products/brief-my-meeting/reviews",
+    "title": "www.g2.com"
+   },
+   {
+    "url": "https://www.chilipiper.com/products/features/meeting-prep",
+    "title": "AI Agent: Meeting Prep"
+   },
+   {
+    "url": "https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep.md",
+    "title": "get ready for meetings with ai powered meeting prep"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting",
+    "title": "Meeting Prep: Get Briefed Before Every Meeting"
+   },
+   {
+    "url": "https://help.gong.io/v1/docs/get-ready-for-meetings-with-the-ai-meeting-prep-page",
+    "title": "Documentation Index"
+   },
+   {
+    "url": "https://zapier.com/templates/details/ai-meeting-prep-briefing",
+    "title": "Prep for Any Meeting with AI"
+   },
+   {
+    "url": "https://capsulecrm.com/blog/introducing-ai-meeting-prep-your-briefing-for-every-call/",
+    "title": "Back to all posts"
+   },
+   {
+    "url": "https://www.taskade.com/agents/sdr-agent/pre-call-briefing-agent",
+    "title": "AI Pre-Call Briefing Agent"
+   },
+   {
+    "url": "https://tally.so/r/9qrLlG",
+    "title": "Page 1 of 1"
+   },
+   {
+    "url": "https://calendly.com/learn/make-every-meeting-count-before-during-and-after",
+    "title": "Learning Hub"
+   },
+   {
+    "url": "https://chromewebstore.google.com/detail/meetingprep-ai-meeting-br/mkjddbiglejhfbpckekpjbkafghhahpp",
+    "title": "Item logo image for MeetingPrep - AI Meeting Briefings"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1347,
+  "cache_read_input_tokens": 2840,
+  "cache_creation_input_tokens": 2153
+ },
+ "raw_sha256": "76576e5f0759ed50",
+ "privacy": "clear"
+}

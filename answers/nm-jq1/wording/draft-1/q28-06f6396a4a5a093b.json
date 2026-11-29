@@ -1,0 +1,22 @@
+{
+ "request_fingerprint": "06f6396a4a5a093b",
+ "model": "jev-1.14.0",
+ "a": {
+  "answers": {
+   "leading": {
+    "type": "noul",
+    "noul": 0.12
+   }
+  },
+  "input_tokens": 327
+ },
+ "b": {
+  "answers": {
+   "leading": {
+    "type": "noul",
+    "noul": 0.12
+   }
+  },
+  "input_tokens": 327
+ }
+}

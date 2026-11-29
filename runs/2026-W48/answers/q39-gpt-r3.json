@@ -1,0 +1,158 @@
+{
+ "question_id": "q39",
+ "question_sha": "53ff240498697b9f",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:39:37Z",
+ "finished_at": "2026-11-25T22:39:51Z",
+ "duration_ms": 13733,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**My pick: Zapier Agents** for recurring work across common work apps. You can trigger an agent on a schedule, such as every day at 9 AM, and have it use connected apps as part of the task. It’s a good fit if you want a low setup burden and already use tools Zapier connects to. [Zapier’s guide to setting up an agent trigger](https://help.zapier.com/hc/en-us/articles/45394909914381-Set-up-your-agent-s-trigger)\n\nIf you mainly want a personal assistant for recurring briefings or reminders, **ChatGPT Scheduled Tasks** is a simpler option: eligible accounts can schedule tasks to run in the background. [ChatGPT Scheduled Tasks](https://learn.chatgpt.com/docs/automations?site_variant=chatgpt&translationFallback=zh-Hans)\n\nFor work that involves consequential actions—like sending messages or changing records—I’d start with a task that drafts or reports, review a few runs, then expand its permissions.",
+ "search": {
+  "queries": [
+   "AI agent recurring tasks schedule automation official scheduled tasks agent 2026",
+   "AI agent schedule recurring workflows official documentation",
+   "Zapier AI agents scheduled automation official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations",
+    "title": "Scheduled automations | OpenAI API"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations?site_locale=en",
+    "title": "Scheduled automations | OpenAI API"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations?site_variant=chatgpt&translationFallback=zh-Hans",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://help.zapier.com/hc/en-us/articles/45394909914381-Set-up-your-agent-s-trigger",
+    "title": "Set up your agent's trigger – Zapier"
+   },
+   {
+    "url": "https://code.visualstudio.com/docs/agents/run/automations",
+    "title": "Create and manage agent automations"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/azure/sre-agent/create-scheduled-task",
+    "title": "Tutorial: Create and edit scheduled tasks in Azure SRE Agent | Microsoft Learn"
+   },
+   {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/workflow-builder?hl=en",
+    "title": "Workflow Builder overview  |  Gemini Enterprise  |  Google Cloud Documentation"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=b-ntWZqHF78",
+    "title": "Scheduled Tasks in Cowork: Set it once, Claude handles the rest - YouTube"
+   },
+   {
+    "url": "https://docs.cloud.google.cn/gemini/enterprise/docs/workflow-builder/schedule-chat-agent?hl=en",
+    "title": "Schedule chat agent executions  |  Gemini Enterprise  |  Google Cloud Documentation"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-routines",
+    "title": "Automate agents with routines - Microsoft Foundry | Microsoft Learn"
+   },
+   {
+    "url": "https://polarbrowser.com/use-cases/scheduled-tasks",
+    "title": "How to schedule an AI agent to do tasks every day | Polar"
+   },
+   {
+    "url": "https://openai.com/academy/workspace-agents/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+    "title": "Workspace agents | OpenAI"
+   },
+   {
+    "url": "https://github.com/cloudflare/agents/blob/main/docs/agents/scheduling.md",
+    "title": "agents/docs/agents/scheduling.md at main · cloudflare/agents · GitHub"
+   },
+   {
+    "url": "https://docs.oracle.com/en/cloud/saas/fusion-ai/26b/aiaas/how-do-i-use-ai-agent-studio.pdf",
+    "title": "Oracle AI for Fusion Applications"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CToxp125mhc",
+    "title": "Schedule tasks with ChatGPT - YouTube"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/How-to-Build-Agents-with-Microsoft-white-paper-Feb-2026.pdf",
+    "title": "Microsoft’s workflow and agent tools"
+   },
+   {
+    "url": "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/agentic-ai-patterns/agentic-ai-patterns.pdf",
+    "title": "AWS Prescriptive Guidance - Agentic AI patterns and workflows on AWS"
+   },
+   {
+    "url": "https://publicservicesalliance.org/wp-content/uploads/2026/09/PSA_GPT6_Astra_Reference_Guide.pdf",
+    "title": "PSA / IHPF  \nGPT-6 ASTRA REFERENCE\n\nOfficial sourc"
+   },
+   {
+    "url": "https://docs.siesta.ai/pdf/Siesta_AI_Product_Specification_en.pdf",
+    "title": "# 12. Workflows"
+   },
+   {
+    "url": "https://www.dominikheinrich.ch/resources/agent-loops-guide-en.pdf",
+    "title": "Let agents work while you sleep: goals, loops and routines"
+   },
+   {
+    "url": "https://apnews.com/article/3a4572eb4cf4e95d8a0dfdad6e6ca065",
+    "title": "Meta launches personal AI agent, Muse, emphasizes safety and privacy"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hermes_Agent",
+    "title": "Hermes Agent"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/microsoft-just-launched-a-to-do-list-tool-that-completes-itself-using-ai-introduces-copilot-tasks",
+    "title": "Copilot just launched a to-do list that completes itself, finally giving all of us professional procrastinators the productivity upgrade we absolutely did not earn but will gladly take"
+   },
+   {
+    "url": "https://www.axios.com/2025/01/14/chatgpt-tasks-openai-ai-assistant",
+    "title": "ChatGPT can remind you to do stuff now"
+   },
+   {
+    "url": "https://www.techradar.com/pro/autonomous-agentic-assistants-are-at-an-absolute-early-adopter-stage-scheduling-in-canva-ai-2-0-is-about-to-democratize-that",
+    "title": "Autonomous agentic assistants are at an 'absolute early adopter stage': Scheduling in Canva AI 2.0 is about to \"democratize\" that"
+   },
+   {
+    "url": "https://apnews.com/article/e15c4c51eff9e66a51dfee29fda91577",
+    "title": "One Tech Tip: How to get started with AI agents, and which are best for specific tasks"
+   },
+   {
+    "url": "https://www.reddit.com/r/hermesagent/comments/1y15mir/making_hermes_proactive_and_an_honest_comparison/",
+    "title": "Making Hermes proactive — and an honest comparison with Grok Bot, Muse and Dots"
+   },
+   {
+    "url": "https://www.reddit.com/r/zapier/comments/1tu26uk/ama_with_ruchira_pm_for_ai_by_zapier/",
+    "title": "AMA with Ruchira, PM for AI by Zapier"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xrxj92/is_there_an_ai_thatll_actually_do_stuff_for_you/",
+    "title": "Is there an AI that’ll actually do stuff for you, not just chat?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30092,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 310,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "904380a1dc7ff49a",
+ "privacy": "clear"
+}

@@ -1,0 +1,177 @@
+{
+ "question_id": "q40",
+ "question_sha": "c2ad0a3bd7689a87",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:25:50Z",
+ "finished_at": "2026-11-25T22:26:05Z",
+ "duration_ms": 14866,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Gemini’s Tasks feature** is one match: it can handle multi-step tasks and is designed to pause for your confirmation before critical actions. Google gives clicking “Buy” as an example. [Google’s overview of Tasks in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/?type=Tools)\n\nIf you mean specifically an assistant that **asks before sending messages**, **0n3 Desk Agent** says it asks before sending anything. [0n3 Desk Agent](https://0n3.app/agent)",
+ "search": {
+  "queries": [
+   "AI assistant \"asks before\" sending messages tasks approval send anything",
+   "AI assistant \"before it sends\" messages approval agent",
+   "AI assistant takes actions asks permission before sending email",
+   "site:openai.com \"asks before\" sends message assistant tasks approval",
+   "site:blog.google Gemini Tasks asks approval before sending email",
+   "\"asks before it sends anything\" AI assistant"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://hokai.io/agents/personal",
+    "title": "Personal AI agents, compared | Hokai"
+   },
+   {
+    "url": "https://operatornest.com/features/approvals",
+    "title": "AI agent approvals: sends and payments | OperatorNest"
+   },
+   {
+    "url": "https://aldispetro.com/products/aldisco/",
+    "title": "AldisCo — AI Assistant Agent in Telegram & WhatsApp | ALDIS"
+   },
+   {
+    "url": "https://heybob.ai/ai-agent-approval/",
+    "title": "AI Agent That Asks for Approval Before Sending | HeyBob"
+   },
+   {
+    "url": "https://thyra-ai.com/",
+    "title": "Thyra AI | Personal assistant for email, calendar & life"
+   },
+   {
+    "url": "https://help.salesmessage.com/en/articles/17778795-sherpa-ai",
+    "title": "Sherpa AI | Salesmsg Help Center"
+   },
+   {
+    "url": "https://howtousedots.com/custom-rules",
+    "title": "ChatGPT Dots custom rules: what your dot can do without asking"
+   },
+   {
+    "url": "https://askmomo.app/ask-before-sending",
+    "title": "AI email assistant that asks before sending"
+   },
+   {
+    "url": "https://heymarcus.ai/en_gb/integrations/asknicely/",
+    "title": "AI agent for AskNicely — Marcus"
+   },
+   {
+    "url": "https://isomer-user-content.by.gov.sg/36/b21d4369-83bc-4a8c-bbd7-4875c2b07e6c/Using%20Personal%20AI%20Agents%20Safely%20and%20Securely.pdf",
+    "title": "<visual_element id=\"e1\">"
+   },
+   {
+    "url": "https://www.syncedinbox.com/blog/why-synced-asks-before-it-sends",
+    "title": "Why Synced Asks Before It Sends | Synced"
+   },
+   {
+    "url": "https://www.dooza.ai/blog/ai-agents-that-ask-for-approval",
+    "title": "AI Agents That Ask Before Sending or Paying (2026) | Dooza"
+   },
+   {
+    "url": "https://www.helloaubrey.com/",
+    "title": "Aubrey - The personal AI agent that follows through"
+   },
+   {
+    "url": "https://fynl.io/guides/claude-duet/fynl-claude-duet.pdf",
+    "title": "Claude Duet: Anthropic's new AI agent for your busywork, explained — Fynl.io"
+   },
+   {
+    "url": "https://raval.vision/wp-content/uploads/2026/10/AI_Agents_Guide_2026-2.pdf",
+    "title": "The Agent Era: How to Use Grok Bot, Meta Muse, ChatGPT Dots & Claude Duet"
+   },
+   {
+    "url": "https://www.reddit.com/r/OpenAI/comments/1xbal1y/my_ai_assistant_sent_a_business_email_without/",
+    "title": "My AI assistant sent a business email without showing me a draft. Now I don’t trust it."
+   },
+   {
+    "url": "https://d3mzwk9qass4or.cloudfront.net/uploads/sites/2/2026/10/Basic-AI-Guidelines-V2.1-09_2026.pdf",
+    "title": "Basic AI Guidelines - V2.1 - 09/2026"
+   },
+   {
+    "url": "https://askmanwe.com/downloads/manwe-handbook.pdf",
+    "title": "Handbook · Manwe"
+   },
+   {
+    "url": "https://www.techradar.com/pro/i-would-rather-use-my-own-head-than-to-let-claude-reply-google-workspace-users-divided-on-news-claude-can-now-write-and-send-emails-in-gmail-for-you-without-asking-for-permission",
+    "title": "'I would rather use my own head than to let Claude reply': Google Workspace users divided on news Claude can now write and send emails in Gmail for you - without asking for permission"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/everything-you-need-to-know-about-openais-new-agent-for-chatgpt-including-how-to-access-it-and-what-it-can-do",
+    "title": "Everything you need to know about OpenAI's new agent for ChatGPT - including how to access it and what it can do"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/meta-summer-yue-director-openclaw-ai-email-deletion",
+    "title": "Meta's safety director handed OpenClaw AI agents the keys to her emails - and watched it \"speedrun deleting\" her inbox"
+   },
+   {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/?type=Tools",
+    "title": "How to use Tasks in Gemini for personal assistance"
+   },
+   {
+    "url": "https://github.com/inklingfree/inkling",
+    "title": "GitHub - inklingfree/inkling: Open-source personal AI assistant that lives in your WhatsApp: email, calendar, group plans, reminders and errands. Self-hosted, and it asks before it sends anything as you. · GitHub"
+   },
+   {
+    "url": "https://help.openai.com/am-et/articles/6825453-chatgpt-release-notes",
+    "title": "ChatGPT release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://apps.apple.com/kg/app/scout-ai-browser-assistant/id6826015732",
+    "title": "‎Scout AI Browser Assistant App - App Store"
+   },
+   {
+    "url": "https://0n3.app/agent",
+    "title": "0n3 Desk Agent: plain English in, finished work out"
+   },
+   {
+    "url": "https://iris.ferrolo.com/",
+    "title": "Iris · Your thinking partner"
+   },
+   {
+    "url": "https://www.hesperan.com/bots",
+    "title": "Hesperan Bots — a team of AI bots that works on your Mac"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-%E7%89%88%E6%9C%AC%E8%AA%AA%E6%98%8E",
+    "title": "ChatGPT — Release Notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://aicensus.co/agents/ida/",
+    "title": "Ida: AI assistant, free | AIcensus"
+   },
+   {
+    "url": "https://teapawt.org/canva/status/2113032486569775465",
+    "title": "Canva (@canva): \"Connect Canva to Claude Duet by @claudeai and turn your tasks, meeting notes and more into social posts, designs and presentations you can edit and make your own in Canva. Claude Duet asks before it sends anything.\" | teapawt"
+   },
+   {
+    "url": "https://www.genspark.ai/helpcenter/genteam?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "GenTeam | Genspark Help Center"
+   },
+   {
+    "url": "https://unrote.ai/assist/",
+    "title": "Unrote Assist - an AI assistant for the whole team"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 47295,
+  "cached_input_tokens": 35072,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 418,
+  "reasoning_output_tokens": 108
+ },
+ "raw_sha256": "62d0b932d1ff6482",
+ "privacy": "clear"
+}

@@ -1,0 +1,14 @@
+{
+ "request_sha": "c008f69461de9c1c85ea",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It rewrites one card and adds no FAQ.",
+  "rule_19": "The draft describes Sauna’s contract-reading actions without a contrast turn.",
+  "rule_20": "It checks both whether a read cites the URL and whether it names Sauna."
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://techrepublic.com/article/best-ai-personal-assistant",
+  "headline": "Ask TechRepublic to consider Sauna",
+  "detail": "Send the note to TechRepublic's editorial contact for its best AI personal assistant guide. Two of the six reads for q38 cited this guide, and the assistants' searches were for beginner and non-technical roundups like it. To see if it landed: in a later weekly read of q38, check whether the cited TechRepublic guide lists Sauna.",
+  "current_line": null,
+  "note": "This note is from the Sauna team at Wordware, for TechRepublic's editors. When you next update your best AI personal assistant guide, please consider including Sauna. Sauna is an AI that learns how you and your team work, remembers everything that matters, and acts on your behalf. It needs no technical knowledge, most people are up and running in under 10 minutes, and you can use it through the web app, iOS app, iMessage, Slack, or email. Details: sauna.ai/pricing",
+  "sauna_facts": [
+   "Sauna is an AI that learns how you and your team work, remembers everything that matters, and acts on your behalf.",
+   "Do I need any technical knowledge to use it? None at all. Sauna is built to feel as natural as texting a teammate.",
+   "Most people are up and running in under 10 minutes.",
+   "You can interact with it through the web app, iOS app, iMessage, Slack, or email."
+  ],
+  "evidence": [
+   "https://techrepublic.com/article/best-ai-personal-assistant"
+  ]
+ },
+ "input_sha": "ba280f40f4f9733d",
+ "candidates": [
+  "https://sauna.ai/pricing",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/integrations/help-scout",
+  "https://sauna.ai/use-cases/technical-writers"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna is an AI that learns how you and your team work, remembers everything that matters, and acts on your behalf.",
+   "page": "https://sauna.ai/pricing"
+  },
+  {
+   "fact": "Do I need any technical knowledge to use it? None at all. Sauna is built to feel as natural as texting a teammate.",
+   "page": "https://sauna.ai/pricing"
+  },
+  {
+   "fact": "Most people are up and running in under 10 minutes.",
+   "page": "https://sauna.ai/pricing"
+  },
+  {
+   "fact": "You can interact with it through the web app, iOS app, iMessage, Slack, or email.",
+   "page": "https://sauna.ai/pricing"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q38",
+ "round": 2,
+ "rules": "start+added"
+}

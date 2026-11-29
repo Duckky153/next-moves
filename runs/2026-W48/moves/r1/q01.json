@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/google-calendar",
+  "headline": "Add a find-a-time FAQ to the Calendar page",
+  "detail": "Under 'Good to know Questions, answered.', add this as the first FAQ: 'Can Sauna find a time that works for everyone and book the meeting?' Answer: 'Yes. Sauna finds times and books meetings across calendars, drafts the invite and the agenda, and waits for your approval before it writes anything.' In later weekly reads of q01, check whether any answer names Sauna or cites this page for finding a shared time and booking it.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Find times and book meetings across calendars",
+   "Find three slots this week on Google Calendar and draft the invite.",
+   "Draft the agenda and the follow-up",
+   "and waits for your approval before it writes anything"
+  ],
+  "evidence": [
+   "https://zapier.com/blog/best-ai-scheduling",
+   "https://cal.com/blog/best-ai-scheduling-assistant",
+   "https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d"
+  ]
+ },
+ "input_sha": "c8b0b1ab1ec514c9",
+ "candidates": [
+  "https://sauna.ai/integrations/google-calendar",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/integrations/zoho-books",
+  "https://sauna.ai/use-cases/learning-and-development-managers"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Find times and book meetings across calendars",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "Find three slots this week on Google Calendar and draft the invite.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "Draft the agenda and the follow-up",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "and waits for your approval before it writes anything",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q01",
+ "round": 1,
+ "rules": "start"
+}

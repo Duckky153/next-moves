@@ -1,0 +1,186 @@
+{
+ "question_id": "q19",
+ "question_sha": "be6b4170a4d7b1ce",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:08:16Z",
+ "finished_at": "2026-11-25T22:08:28Z",
+ "duration_ms": 11754,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If these are **customer messages to your business**, the simplest option is WhatsApp’s own [Meta Business Agent](https://whatsappbusiness.com/products/business-app-ai-agent/). It can answer customer questions using your business content and let you step in when needed. It’s available only to eligible businesses in select markets, so check the WhatsApp Business app under **Tools** to see whether it’s offered to you.\n\nFor basic coverage outside work hours, WhatsApp Business also has scheduled [away messages](https://faq.whatsapp.com/2565868990219715/?cms_platform=android). They send a message you write in advance; they don’t compose a context-aware reply.\n\nIf you mean **messages from coworkers on your personal WhatsApp**, WhatsApp’s official AI business features are aimed at businesses responding to customers, not an assistant impersonating you in personal work chats. I’d avoid unofficial tools that log in as you or read your chats: they can expose sensitive work messages and may put your account at risk. For work conversations, check your employer’s AI and data policies before connecting any message history to an AI.",
+ "search": {
+  "queries": [
+   "WhatsApp Business Platform AI automated replies official WhatsApp",
+   "WhatsApp Business app away messages quick replies official help center",
+   "WhatsApp policy AI chatbot business messaging official 2025"
+  ],
+  "results": [
+   {
+    "url": "https://whatsappbusiness.com/products/business-app-ai-agent/",
+    "title": "Meta Business Agent on WhatsApp | WhatsApp for Business"
+   },
+   {
+    "url": "https://faq.whatsapp.com/2565868990219715/?cms_platform=android",
+    "title": "How to use away messages | WhatsApp Help Center"
+   },
+   {
+    "url": "https://whatsappbusiness.com/policy/?post_id=noID",
+    "title": "Business Policy | WhatsApp for Business"
+   },
+   {
+    "url": "https://whatsappbusiness.com/resources/resource-library/run-business-from-phone-whatsapp-business-app/",
+    "title": "Run your business from your phone with the WhatsApp Business app | WhatsApp for Business"
+   },
+   {
+    "url": "https://whatsappbusiness.com/resources/resource-library/meta-business-agent-whatsapp/?sfnsn=scwspmo",
+    "title": "Focus on growing your business with Meta Business Agent on WhatsApp | WhatsApp for Business"
+   },
+   {
+    "url": "https://whatsappbusiness.com/products/business-platform-features/",
+    "title": "WhatsApp Business Platform Features | WhatsApp for Business"
+   },
+   {
+    "url": "https://whatsappbusiness.com/policy/",
+    "title": "Business Policy | WhatsApp for Business"
+   },
+   {
+    "url": "https://faq.whatsapp.com/1791149784551042/?cms_platform=iphone&locale=vi_VN",
+    "title": "How to use quick replies | WhatsApp Help Center"
+   },
+   {
+    "url": "https://www.webex.com/content/dam/www/us/en/documents/customers/us-eguide-whatsapp-business-api-introduction-aug2025.pdf?orc=us",
+    "title": "eGuide — 15"
+   },
+   {
+    "url": "https://getkanal.com/blog/whatsapp-automated-message-guide",
+    "title": "WhatsApp Automated Message: Auto Replies for Your Store"
+   },
+   {
+    "url": "https://tolky.to/en/blog/whatsapp-business-auto-reply",
+    "title": "WhatsApp Business auto reply: greeting, away messages and templates"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=QyzAFBWtCSA",
+    "title": "Never Miss a Conversation: Driving Customer Connection with AI on Whatsapp - YouTube"
+   },
+   {
+    "url": "https://walabi.ai/en/blog/configurar-respuestas-automaticas-en-whatsapp-business-guia-paso-a-pas/",
+    "title": "How to set up automatic replies in WhatsApp Business · Walabi"
+   },
+   {
+    "url": "https://www.whatsapp.com/legal/business-solution-terms/?_fsi=UlJLhmQh",
+    "title": "WhatsApp Business Solution Terms"
+   },
+   {
+    "url": "https://storage.googleapis.com/msgsndr/IZUjsKdht1asVELIEEzg/media/6899ba4f1636d22d49936fdd.pdf",
+    "title": "[External] Reference guide - Pricing on the WhatsApp Business Platform, effective July 1, 2025"
+   },
+   {
+    "url": "https://ec.europa.eu/competition/antitrust/cases1/202643/AT_41034_1087.pdf",
+    "title": "when businesses sent service<sup>17</sup> or utility<sup>18</sup> messages in response to Users (within a 24-hour customer service window). Businesses could respond via service (free-form) messages to Users within the 24-hour customer service window at no charge. In practice, this meant that businesses using service and utility forms of messaging were available to and could engage with their customers on WhatsApp, including via AI-enabled conversational experiences, at no charge.<sup>19</sup>"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3SBucCcHX30",
+    "title": "How to use messaging tools on WhatsApp Business - YouTube"
+   },
+   {
+    "url": "https://www.cse.udelar.edu.uy/recursos/wp-content/uploads/sites/16/2020/04/WhatsApp_User_Manual_Final.pdf",
+    "title": "# Business App Features"
+   },
+   {
+    "url": "https://www.reddit.com/r/WhatsappBusinessAPI/comments/1u766y2/meta_whatsapp_business_api_permanently_restricted/",
+    "title": "Meta WhatsApp Business API permanently restricted — verified but blocked for \"automation violation\" — any way out?"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1jqgyae",
+    "title": "Meta just enabled API access to WhatsApp Business Mobile App!!"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1m9lz39",
+    "title": "I need every single call to be responded with a message"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1ipto5h/why_cant_i_access_whatsapp_business_tools_anymore/",
+    "title": "Why can't I access Whatsapp Business tools anymore?"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1q4lj1f/is_there_any_automation_with_whatsapp/",
+    "title": "Is there any automation with WhatsApp?"
+   },
+   {
+    "url": "https://www.techradar.com/pro/you-can-now-let-ai-handle-the-setup-of-your-meta-whatsapp-business-chats",
+    "title": "You can now let AI handle the setup of your Meta WhatsApp Business chats"
+   },
+   {
+    "url": "https://www.reddit.com/r/MetaAppDevelopers/comments/1snqjsz/whatsapp_business_api_permissions_approved_first/",
+    "title": "WhatsApp Business API permissions approved first try (after 11 rejections for HUMAN_AGENT last year). Exact breakdown of what we submitted"
+   },
+   {
+    "url": "https://apnews.com/article/d27e518864461f2d33388bc38b4df724",
+    "title": "WhatsApp faces European antitrust investigation over artificial intelligence"
+   },
+   {
+    "url": "https://apnews.com/article/8b4b48acb23acf5686f141a276bb868d",
+    "title": "EU orders Meta to restore WhatsApp access for rival AI chatbots"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/14s7scz/wa_business_away_messages_not_sending/",
+    "title": "WA Business - Away messages not sending"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/copilot-ai-wont-work-on-whatsapp-after-january-2026",
+    "title": "Copilot AI won't work on WhatsApp after January 2026, but it isn't Microsoft's fault - this is about Meta"
+   },
+   {
+    "url": "https://apnews.com/article/9a5f7565c969cbf04cf150dfc318cfae",
+    "title": "Meta launches WhatsApp 'incognito' mode to address privacy concerns for AI chats"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/meta-will-ban-rival-ai-chatbots-from-whatsapp",
+    "title": "Meta will ban rival AI chatbots from WhatsApp"
+   },
+   {
+    "url": "https://www.reddit.com/r/WhatsappBusinessAPI/comments/1s6b6tv/can_i_automate_conversational_replies_using/",
+    "title": "Can I automate conversational replies using WhatsApp Business API?"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/gqqns5",
+    "title": "If you're a business supporting customers on WhatsApp, here's what you should know"
+   },
+   {
+    "url": "https://www.reddit.com/r/singaporestartups/comments/1tges0b/built_an_ai_agent_for_whatsapp_customer_service/",
+    "title": "Built an AI agent for WhatsApp customer service and bookings for SG businesses. Still early, would love feedback from business owners and freelancers."
+   },
+   {
+    "url": "https://www.reddit.com/r/AgentsOfAI/comments/1wjy5s3/whatsapp_ai_agent/",
+    "title": "Whatsapp AI agent"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1xh6pxi/looking_for_the_best_platform_to_build_a_whatsapp/",
+    "title": "Looking for the Best Platform to Build a WhatsApp AI Agent"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WhatsApp",
+    "title": "WhatsApp"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30207,
+  "cached_input_tokens": 10880,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 334,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "b09304d0031f3183",
+ "privacy": "clear"
+}

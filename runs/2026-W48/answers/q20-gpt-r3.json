@@ -1,0 +1,218 @@
+{
+ "question_id": "q20",
+ "question_sha": "26332a86314a8c49",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:32:52Z",
+ "finished_at": "2026-11-25T22:33:07Z",
+ "duration_ms": 14025,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. WhatsApp has an optional **Message Summaries** feature that uses Meta AI to summarize unread messages in a chat, including group chats. When it’s available, look for a **“Summarize privately”** option among the unread messages. It’s off by default, and you can manage which chats can use AI features in **Advanced Chat Privacy** settings. WhatsApp says it’s rolling out in select markets, so you may not see it yet. [WhatsApp’s announcement](https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries?lang=en)\n\nOn privacy: WhatsApp says summaries use **Private Processing** and that neither WhatsApp nor Meta can see the messages or the summary. An independent security review describes the process as sending messages to a Meta-operated AI service for summarization, and notes that users explicitly initiate it. So it’s opt-in, but it does involve processing your messages outside the chat on your device. [WhatsApp’s privacy explanation](https://www.whatsapp.com/privacyquestions) · [NCC Group’s assessment](https://www.nccgroup.com/media/ymskbe40/ncc_group_metaplatforms_whatsapp-message_summarization_report_2025-08-27_v10.pdf)\n\nIn short: it can help you catch up on a noisy group, but treat the summary as a quick overview and check the original messages for details that matter.",
+ "search": {
+  "queries": [
+   "WhatsApp AI unread messages summarize chats Meta AI summarize messages official",
+   "WhatsApp summarize group chats AI missed messages 2025 app",
+   "WhatsApp chat summary AI privacy third party app group chats"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/vpn/vpn-privacy-security/signal-can-now-block-ai-agents-out-of-your-private-chats-but-not-on-your-mac",
+    "title": "Signal can now block AI agents out of your private chats - but not on your Mac"
+   },
+   {
+    "url": "https://www.whatsapp.com/privacyquestions",
+    "title": "WhatsApp | Answering Your Privacy Questions"
+   },
+   {
+    "url": "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries?lang=de",
+    "title": "Catch up on conversations with Private Message Summaries – WhatsApp Blog"
+   },
+   {
+    "url": "https://www.whatsapp.com/meta-ai?lang=en",
+    "title": "Meta AI in WhatsApp: Chat, Create & Get Things Done"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SaFC445N0H0",
+    "title": "Latest Meta AI features on WhatsApp | Meta AI Tutorial | WhatsApp - YouTube"
+   },
+   {
+    "url": "https://www.macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai/",
+    "title": "WhatsApp Now Summarizes Your Unread Messages Using AI - MacRumors"
+   },
+   {
+    "url": "https://wabetainfo.com/whatsapp-beta-for-android-2-25-18-18-whats-new/",
+    "title": "WhatsApp beta for Android 2.25.18.18: what's new? | WABetaInfo"
+   },
+   {
+    "url": "https://wabetainfo.com/whatsapp-introduces-private-ai-message-summaries-to-catch-up-on-chats-faster/",
+    "title": "WhatsApp introduces private AI message summaries to catch up on chats faster | WABetaInfo"
+   },
+   {
+    "url": "https://tolky.to/en/blog/meta-ai-on-whatsapp",
+    "title": "Meta AI on WhatsApp: what it does, what it reads, what it changes"
+   },
+   {
+    "url": "https://tech.yahoo.com/social-media/articles/whatsapp-brings-meta-ai-powered-205600768.html",
+    "title": "WhatsApp Brings Meta AI-Powered Summaries to the Chats You Missed"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2d2UphTDEkI",
+    "title": "Tap your unread messages to get a private summary using Meta AI on WhatsApp - YouTube"
+   },
+   {
+    "url": "https://www.sammobile.com/news/whatsapp-messages-summaries-ai-announced/",
+    "title": "Missed reading WhatsApp chats? You can read Message Summaries using AI - SamMobile"
+   },
+   {
+    "url": "https://www.nccgroup.com/media/ymskbe40/ncc_group_metaplatforms_whatsapp-message_summarization_report_2025-08-27_v10.pdf",
+    "title": "Security and Privacy Assessment: WhatsApp Message Summarization Service"
+   },
+   {
+    "url": "https://9to5mac.com/2025/06/11/whatsapp-testing-ai-message-summaries/",
+    "title": "WhatsApp is getting AI-powered summaries for unread chats - 9to5Mac"
+   },
+   {
+    "url": "https://www.wired.com/story/whatsapp-incognito-chat-meta-ai/",
+    "title": "WhatsApp Adds Meta AI Chats That Are Built to Be Fully Private | WIRED"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?hl=en_US&id=om.roitman.chatsummary",
+    "title": "AI Notification Summaries - Apps on Google Play"
+   },
+   {
+    "url": "https://device.report/m/4aceeff5936ab4da534046e4459f5b3fe31a117ec3efa5ebfc88de334b64d308_optim.pdf",
+    "title": "Meta Private Processing for WhatsApp User Guide"
+   },
+   {
+    "url": "https://ppc.land/content/files/2026/03/Non-confidential-Public-Summary-of-Meta-s-DMA-Compliance-Report--2026.pdf",
+    "title": "Non-Confidential Summary 2026- Privileged and Confidential.docx - Google Docs"
+   },
+   {
+    "url": "https://agazetadoamapa.com.br/wp-content/uploads/2026/03/Jornal-A-Gazeta-AP_31_03_2026.pdf",
+    "title": "jornal_agazeta"
+   },
+   {
+    "url": "https://auniao.pb.gov.br/servicos/copy_of_jornal-a-uniao/2026/janeiro/jornal-em-pdf-20-01-26-cdepc.pdf",
+    "title": "A UNIÃO — João Pessoa, Paraíba — TERÇA-FEIRA, 20 de janeiro de 2026"
+   },
+   {
+    "url": "https://www.risk-compliance-association.com/Monday_May_5_2025_Top_10_Risk_Compliance_News_Events.pdf",
+    "title": "International Association of Risk and Compliance Professionals  (IARCP)"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1u2j080/this_was_send_by_my_uncle_who_is_a_lawyer/",
+    "title": "This was send by My Uncle who is a Lawyer"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1ucizes/can_someone_verify_this_text_circulating_whatsapp/",
+    "title": "Can someone verify this text circulating whatsapp about AI chat invasiveness"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1r2tnh3/cannot_deactivate_summarize_feature/",
+    "title": "Cannot deactivate Summarize feature"
+   },
+   {
+    "url": "https://www.reddit.com/r/Android/comments/1jdcdcn/android_could_soon_summarize_your_notifications/",
+    "title": "Android could soon summarize your notifications for you, similar to iOS"
+   },
+   {
+    "url": "https://www.reddit.com/r/chrome_extensions/comments/1kct7ho/tired_of_scrolling_through_endless_whatsapp/",
+    "title": "Tired of scrolling through endless WhatsApp messages? This Chrome extension helped me a lot."
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1n4b0zo",
+    "title": "Is this something to be genuinely worried about?"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1lkx7n0",
+    "title": "WhatsApp now uses AI to summarize your unread messages 📩🤖"
+   },
+   {
+    "url": "https://www.reddit.com/r/privacy/comments/1lkxowd/whatsapp_now_summarizes_your_unread_messages/",
+    "title": "WhatsApp Now Summarizes Your Unread Messages Using AI"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1sjuz3c/resumo_de_mensagens_em_um_grupo_com_ia/",
+    "title": "Resumo de mensagens em um grupo com IA"
+   },
+   {
+    "url": "https://www.reddit.com/r/AIGuild/comments/1lkmh5p",
+    "title": "WhatsApp Message Summaries: AI Catch-Up Without Giving Up Privacy"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1lkbkag",
+    "title": "WhatsApp introduces private AI message summaries to catch up on chats faster!"
+   },
+   {
+    "url": "https://www.reddit.com/r/privacy/comments/1xg1bpt/how_much_can_you_trust_whatsapp_and_other_ai/",
+    "title": "How much can you trust WhatsApp and other AI summaries?"
+   },
+   {
+    "url": "https://arxiv.org/abs/2401.15221",
+    "title": "Designing and Testing a Mobile Application for Collecting WhatsApp Chat Data While Preserving Privacy"
+   },
+   {
+    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-04-22/whatsapp-muchas-funciones-son-todas-necesarias.html",
+    "title": "WhatsApp suma funciones sin parar, pero ¿realmente las necesitamos todas?"
+   },
+   {
+    "url": "https://as.com/meristation/betech/adios-a-leer-300-mensajes-en-whatsapp-asi-podras-saber-lo-importante-sin-abrir-cada-chat-f202604-n/",
+    "title": "Adiós a leer 300 mensajes en WhatsApp: así podrás saber lo importante sin abrir cada chat"
+   },
+   {
+    "url": "https://www.androidcentral.com/phones/google-pixel/how-to-set-up-use-android-ai-notification-summaries",
+    "title": "How to set up and use Android AI notification summaries"
+   },
+   {
+    "url": "https://www.techradar.com/vpn/vpn-privacy-security/google-gemini-can-now-read-your-whatsapp-chats-without-you-knowing-but-you-can-stop-it",
+    "title": "Google Gemini can now read your WhatsApp chats without you knowing - but you can stop it"
+   },
+   {
+    "url": "https://elpais.com/tecnologia/2025-07-24/no-meta-no-usa-tus-grupos-de-whatsapp-para-entrenar-su-ia-una-cadena-de-confusion-con-la-nueva-privacidad.html",
+    "title": "No, Meta no usa tus grupos de WhatsApp para entrenar su IA: una cadena de confusión con la nueva privacidad"
+   },
+   {
+    "url": "https://www.lemonde.fr/en/pixels/article/2025/06/16/whatsapp-boss-meta-ai-doesn-t-see-your-conversations-only-the-messages-you-send-it_6742395_13.html",
+    "title": "WhatsApp boss: Meta AI doesn't see your conversations, 'only the messages you send it'"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reception_and_criticism_of_WhatsApp_security_and_privacy_features",
+    "title": "Reception and criticism of WhatsApp security and privacy features"
+   },
+   {
+    "url": "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries?lang=de",
+    "title": "Catch up on conversations with Private Message Summaries – WhatsApp Blog"
+   },
+   {
+    "url": "https://www.whatsapp.com/privacyquestions",
+    "title": "WhatsApp | Answering Your Privacy Questions"
+   },
+   {
+    "url": "https://www.nccgroup.com/media/ymskbe40/ncc_group_metaplatforms_whatsapp-message_summarization_report_2025-08-27_v10.pdf",
+    "title": "Security and Privacy Assessment: WhatsApp Message Summarization Service"
+   },
+   {
+    "url": "https://www.macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai/",
+    "title": "WhatsApp Now Summarizes Your Unread Messages Using AI - MacRumors"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57718,
+  "cached_input_tokens": 39296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 470,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "3e0e061b69385234",
+ "privacy": "clear"
+}

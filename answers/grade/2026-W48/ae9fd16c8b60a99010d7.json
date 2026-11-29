@@ -1,0 +1,14 @@
+{
+ "request_sha": "ae9fd16c8b60a99010d7",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It proposes a title edit and separately says to keep step 04 unchanged.",
+  "rule_19": "The draft does not use a contrast turn or describe what Sauna does beyond the title.",
+  "rule_20": "It names two things to look for: a citation and a Sauna panel-scheduling listing."
+ }
+}

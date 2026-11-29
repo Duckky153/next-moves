@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/supply-chain-managers",
+  "headline": "Add a supplier delay email FAQ",
+  "detail": "Add a first question to the Good to know FAQ: 'Can Sauna write the emails to suppliers about delays?' Answer: 'Yes. Sauna turns a delay into the supplier email or escalation, using the order and stock data you connect. You review it, and nothing goes out until you approve it.' Use the page's existing FAQ markup. In later weekly reads of q34, check whether this page appears among the cited pages and whether answers about drafting delay emails name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Turn a delay, a forecast change, or an expedite into the supplier email or escalation, grounded in the data, ready to send.",
+   "No. Sauna flags shortages, builds the scorecards, and drafts the orders and comms; placing them waits for your approval.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/supplier-com-agent-overview",
+   "https://sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent",
+   "https://supplychain247.com/article/how-to-use-ai-for-supply-chain-tasks/tms",
+   "https://cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business"
+  ]
+ },
+ "input_sha": "03ffa6688a806655",
+ "candidates": [
+  "https://sauna.ai/use-cases/supply-chain-managers",
+  "https://sauna.ai/use-cases/supply-chain-analysts",
+  "https://sauna.ai/use-cases/supply-chain-planners",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Turn a delay, a forecast change, or an expedite into the supplier email or escalation, grounded in the data, ready to send.",
+   "page": "https://sauna.ai/use-cases/supply-chain-managers"
+  },
+  {
+   "fact": "No. Sauna flags shortages, builds the scorecards, and drafts the orders and comms; placing them waits for your approval.",
+   "page": "https://sauna.ai/use-cases/supply-chain-managers"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/use-cases/supply-chain-managers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q34",
+ "round": 1,
+ "rules": "start"
+}

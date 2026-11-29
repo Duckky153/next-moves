@@ -1,0 +1,154 @@
+{
+ "question_id": "q25",
+ "question_sha": "89770ec05bd09f0f",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:43:22Z",
+ "finished_at": "2026-11-25T22:43:34Z",
+ "duration_ms": 12167,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want AI to coordinate **panel interviews across multiple calendars**, start by looking at **[GoodTime](https://get.goodtime.io/)**. Its AI agent, Cori, is built for recruiting coordination and says it can schedule complex panels, handle time zones and reschedules, and work inside your ATS.\n\nOther options to compare:\n\n- **[Guide](https://www.guide.co/product/ai-scheduler)** — automates panel scheduling, availability requests, confirmations, and rescheduling.\n- **[Paradox](https://www.workday.com/content/dam/web/en-us/documents/datasheets/paradox-for-workday-recruiting.pdf)** — supports panel and sequential interviews, with automated reminders and rescheduling; worth a look if you use Workday.\n- **[Glider AI Panel Manager](https://offer.glider.ai/hubfs/Sales%20Collateral/Data%20Sheets%202025/Interview%20Panel%20Management%20%20Glider%20AI%20June%202025.pdf?hsLang=en)** — focuses on building panels based on role criteria, matching interviewers, and scheduling candidates.\n\nBefore choosing, check that the tool works with your ATS and calendar system, and confirm how it handles interviewer availability and last-minute changes.",
+ "search": {
+  "queries": [
+   "AI interview scheduling recruiting hiring panel multiple interviewers official",
+   "recruiting interview scheduling panel interviews AI official product",
+   "AI recruiting scheduling coordinate interview panels official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/no-recruiting-team-can-talk-to-thousands-of-people-but-study-finds-90-percent-of-recruiters-admit-they-turned-away-real-candidates-they-thought-were-ai",
+    "title": "'No recruiting team can talk to thousands of people': But study finds 90% of recruiters admit they turned away real candidates they thought were AI"
+   },
+   {
+    "url": "https://docs.eightfold.ai/en_US/scheduling-TA/work-with-ai-companion",
+    "title": "Understand and work with the AI Companion - Eightfold"
+   },
+   {
+    "url": "https://get.goodtime.io/",
+    "title": "GoodTime | Smarter Interview Scheduling, Better Experiences"
+   },
+   {
+    "url": "https://www.workday.com/content/dam/web/en-us/documents/datasheets/paradox-for-workday-recruiting.pdf",
+    "title": "Paradox for Workday Recruiting Datasheet"
+   },
+   {
+    "url": "https://recruit.zariya.ai/",
+    "title": "Recruit by Zariya AI"
+   },
+   {
+    "url": "https://offer.glider.ai/hubfs/Sales%20Collateral/Data%20Sheets%202025/Interview%20Panel%20Management%20%20Glider%20AI%20June%202025.pdf?hsLang=en",
+    "title": "Datasheets"
+   },
+   {
+    "url": "https://tiqs.ai/",
+    "title": "TalentIQ Solution Platform"
+   },
+   {
+    "url": "https://clearco.zendesk.com/hc/en-us/articles/115009274668-Scheduling-an-Interview",
+    "title": "Scheduling an Interview – Help Center"
+   },
+   {
+    "url": "https://d3bql97l1ytoxn.cloudfront.net/app_resources/164604/documentation/728513_en.pdf",
+    "title": "# Product Overview"
+   },
+   {
+    "url": "https://www.rinkats.com/product",
+    "title": "Product: AI and agents for the recruiting desk | rinkats"
+   },
+   {
+    "url": "https://www.guide.co/",
+    "title": "Guide | AI-powered interview scheduling"
+   },
+   {
+    "url": "https://candidate.fyi/product/scheduling",
+    "title": "AI Interview Scheduling Software for Enterprise Teams | candidate.fyi"
+   },
+   {
+    "url": "https://download.oracle.com/ocomdocs/global/apps_25D/hcm/generic/spot/HCM_25D_Spotlight.pdf",
+    "title": "What’s different?"
+   },
+   {
+    "url": "https://www.guide.co/product/ai-scheduler",
+    "title": "AI Interview Scheduling: All-In-One Recruiting Operations Platform | Guide"
+   },
+   {
+    "url": "https://talendium.com/solution/ai-scheduling-coordinator/",
+    "title": "AI Scheduling Coordinator – Talendium AI"
+   },
+   {
+    "url": "https://www.joveo.com/press/joveo-introduces-ai-scheduling/",
+    "title": "Joveo Introduces AI Scheduling, Automating Interview Coordination for Candidates and Recruiting Teams"
+   },
+   {
+    "url": "https://www.sensehq.com/product/panel-interview",
+    "title": "Panel Interview | Sense"
+   },
+   {
+    "url": "https://support.peoplefluent.com/hc/en-us/article_attachments/9107169817881",
+    "title": "PeopleFluent Recruiting 22.07"
+   },
+   {
+    "url": "https://grnhse-marketing-site-assets.s3.amazonaws.com/production/Greenhouse-eBook-A-Buyers-Guide-to-Applicant-Tracking-Systems-UK.pdf",
+    "title": "## Interview kits"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=KVkPlRN6W_8",
+    "title": "Puck's AI Recruiter: Audio-First Candidate Screenings That Replace One-Way Video Interviews - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Oe3rNURkTS8",
+    "title": "Build Your First AI Teammate: Fireflies AI Recruiter | Webinar - YouTube"
+   },
+   {
+    "url": "https://apnews.com/article/7fe655dbba3b54416248edc07b238f47",
+    "title": "One Tech Tip: Your next job interview could be with an AI bot"
+   },
+   {
+    "url": "https://apnews.com/article/a535a7932ff291a1998158d40cd82c4c",
+    "title": "One Tech Tip: Here's how AI can (and can't) help you in your job hunt"
+   },
+   {
+    "url": "https://www.techradar.com/best/recruitment-platforms",
+    "title": "Best recruitment platform of 2026"
+   },
+   {
+    "url": "https://www.axios.com/2022/02/16/automated-job-interviews",
+    "title": "Your next job interview could be with a robot"
+   },
+   {
+    "url": "https://time.com/7306955/ai-job-interview-recruitment/",
+    "title": "When Your Job Interviewer Isn't Human"
+   },
+   {
+    "url": "https://www.reddit.com/r/hiretruffle/comments/1tjwejl/video_interview_software_cut_our_screening_time/",
+    "title": "Video interview software cut our screening time by 70%"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HireVue",
+    "title": "HireVue"
+   },
+   {
+    "url": "https://www.reddit.com/r/RecruitmentAgencies/comments/1w59gzi/removed/",
+    "title": "[Removed]"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30223,
+  "cached_input_tokens": 18688,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 368,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "86d25363038efce0",
+ "privacy": "clear"
+}

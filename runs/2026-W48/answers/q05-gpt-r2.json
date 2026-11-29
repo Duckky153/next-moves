@@ -1,0 +1,210 @@
+{
+ "question_id": "q05",
+ "question_sha": "9c18928169384a2b",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:21:41Z",
+ "finished_at": "2026-11-25T22:21:53Z",
+ "duration_ms": 12115,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you use **Gmail**, try [Gemini’s personalized Suggested Replies](https://support.google.com/mail/answer/15464729?co=GENIE.Platform%3DDesktop&hl=en). It drafts replies using your past emails to match your tone and style. Google says access depends on having an eligible plan or being enrolled in Workspace Experiments.\n\nIf you use **Outlook**, [Copilot can draft replies](https://support.microsoft.com/en-us/outlook/copilot-pages/draft-an-email-message-with-copilot-in-outlook), and you can set custom writing instructions so its drafts better match your habits—for example, keeping things brief, using a friendly tone, or signing with your first name. Access requires a qualifying Microsoft 365 or Copilot license.\n\nI’d start with the AI built into your email app, since it can work right where you read and reply. Review each draft before sending.",
+ "search": {
+  "queries": [
+   "AI email reply drafts in your writing style official Gmail help personalized writing style",
+   "AI email assistant learns your writing style email replies official",
+   "Microsoft Copilot Outlook draft replies match my writing style official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/ask-copilot-to-make-email-drafts-sound-like-you",
+    "title": "Ask Copilot to make email drafts sound like you | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-pages/draft-an-email-message-with-copilot-in-outlook",
+    "title": "Draft an email message with Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/windows/learning-center/copilot-in-microsoft-365-on-windows-11",
+    "title": "Get More Done with Copilot in Microsoft 365 Apps | Microsoft Windows"
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2026/05/improvements-to-help-me-write-in-gmail.html",
+    "title": "Google Workspace Updates: Improvements To Help Me Write in Gmail"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/15464729?co=GENIE.Platform%3DDesktop&hl=en",
+    "title": "Use Suggested Replies in Gmail - Computer - Gmail Help"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accessibility/copilot/use-copilot-in-outlook-with-a-screen-reader",
+    "title": "Use Copilot in Outlook with a screen reader | Microsoft Support"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/Outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
+    "title": "Copilot in Outlook: New agentic experiences for email and calendar | Microsoft Community Hub"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_xYw25i9h_s",
+    "title": "Draft an Email and Refine the Tone with Copilot - YouTube"
+   },
+   {
+    "url": "https://support.microsoft.com/en-au/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-life-hacks/everyday-ai/time-saving-tips/save-time-with-copilot-in-outlook",
+    "title": "Save Serious Time with Copilot in Outlook | Microsoft 365"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dLHLNb9ZNFg",
+    "title": "How-to guide for Copilot in Outlook - YouTube"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/en-us/product/WA200010028?tab=Overview",
+    "title": "Ellie - Your AI assistant | Microsoft Marketplace"
+   },
+   {
+    "url": "https://word.now/",
+    "title": "Free AI Email Assistant - Better Replies & Inbox | Word.now"
+   },
+   {
+    "url": "https://www.agentys.io/",
+    "title": "Agentys | AI that handles your emails"
+   },
+   {
+    "url": "https://events.techversions.com/wp-content/uploads/2024/07/Get-everything-you-need-to-know-about-Microsoft-Copilot-for-Microsoft-365-ca-en.pdf",
+    "title": "Microsoft 365 E-book"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/mcaps/dau/documents/fy25/Copilot-Draft-or-rewrite-an-email.pdf",
+    "title": "# Drafting or Rewriting an Email with Copilot"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final_linkedin.pdf",
+    "title": "<visual_element id=\"e1\">"
+   },
+   {
+    "url": "https://irstore.blob.core.windows.net/materials/3bb2b3a7-86af-4474-b728-f95553b4db9a.pdf",
+    "title": "# OUTLOOK & COPILOT"
+   },
+   {
+    "url": "https://www.proserveit.com/hubfs/Empower2026%20Complete%20Slide%20Deck.pdf",
+    "title": "Copilot in Outlook"
+   },
+   {
+    "url": "https://inclusive.microsoft.design/tools-and-activities/MentalHealthGuidebook.pdf?hss_channel=lcp-219573",
+    "title": "Inclusive \nDesign\nfor Mental\nHealth"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1x6ivw4/can_someone_help_with_drafting_error_on_outlook/",
+    "title": "Can someone help with drafting error on Outlook- Copilot tool"
+   },
+   {
+    "url": "https://www.reddit.com/r/Office365/comments/1ibioxz",
+    "title": "How to turn off Copilot in Outlook Web?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rwy5o0/copilot_in_outlook_keeps_deleting_the_entire/",
+    "title": "Copilot in Outlook keeps deleting the entire draft when I click “Keep it” – anyone else?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rrziwn/product_team_whats_going_on_with_copilot_on/",
+    "title": "Product team , what’s going on with copilot on outlook?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1umao18/outlook_classic_crashes_when_drafting_with/",
+    "title": "Outlook Classic - Crashes When Drafting with Copilot in RDS environment"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1w58e0a/microsoft_365_copilot_in_outlook_shows_speech/",
+    "title": "Microsoft 365 Copilot in Outlook shows speech bubble icon instead of pen (\"Draft with Copilot\") icon"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1w1n734/drafting_email_using_copilot/",
+    "title": "Drafting email using copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/GMail/comments/1rfk1la/the_new_ai_sentence_suggestions_are_infuriating/",
+    "title": "The new AI sentence suggestions are infuriating"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1kb2c93/tip_found_the_new_location_of_microsoft_copilot/",
+    "title": "[Tip] Found the new location of Microsoft Copilot in Outlook Mobile"
+   },
+   {
+    "url": "https://www.reddit.com/r/JetwriterAI/comments/1vl7np8/autodraft_feature_perfect_email_replies_ready/",
+    "title": "Auto-Draft Feature: Perfect Email Replies Ready Before You Even Click"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1eku7ou",
+    "title": "Training copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rsxdop/possible_to_train_m365_copilot_with_users_own/",
+    "title": "Possible to train M365 Copilot with user's own sent emails (or documents) in order to learn tone and style?"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/gmail/gmails-help-me-write-can-now-mimic-how-you-speak-to-create-emails-for-you",
+    "title": "Gmail's 'Help me write' can now mimic how you speak to create emails for you"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/slashy-is-the-ai-email-app-replacing-notion-mail-heres-why",
+    "title": "Slashy is the AI email app replacing Notion Mail - here's why"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.techradar.com/pro/perplexity-launches-an-ai-assistant-for-your-inbox-but-you-wont-believe-how-much-it-costs",
+    "title": "Perplexity launches an AI assistant for your inbox - but you won't believe how much it costs"
+   },
+   {
+    "url": "https://time.com/5613419/gmail-tips-tricks-email/",
+    "title": "10 Can't-Miss Gmail Tips and Tricks That Will Change the Way You Email"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mailbird",
+    "title": "Mailbird"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Superhuman_%28email_client%29",
+    "title": "Superhuman (email client)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Copilot",
+    "title": "Microsoft Copilot"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Grammarly",
+    "title": "Grammarly"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30179,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 300,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "e09a41318945a61b",
+ "privacy": "clear"
+}

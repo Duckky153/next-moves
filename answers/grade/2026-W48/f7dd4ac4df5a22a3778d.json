@@ -1,0 +1,14 @@
+{
+ "request_sha": "f7dd4ac4df5a22a3778d",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "no",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "Adds an FAQ, but no current line is specified to rewrite.",
+  "rule_19": "The FAQ contrasts drafting nudges with requiring approval before they go out.",
+  "rule_20": "Names one later-read check: whether any q08 answer cites this page."
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "question_id": "q13",
+ "question_sha": "5534e45536221876",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:25:34Z",
+ "finished_at": "2026-11-25T22:25:45Z",
+ "duration_ms": 11801,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Lindy** looks like a good match. Its Meeting Prep routine can send you a brief before each call with the attendees, external attendees’ job titles and LinkedIn profiles, and context from past meetings. You can set how many minutes before the call it arrives, and choose email or SMS/iMessage delivery. [Lindy’s Meeting Prep guide](https://www.lindy.ai/docs/features/meeting-assistant/meeting-prep)",
+ "search": {
+  "queries": [
+   "AI meeting assistant brief me who I'm meeting before each call pre meeting briefing",
+   "AI sales meeting prep briefing before calls attendee research product"
+  ],
+  "results": [
+   {
+    "url": "https://sistava.com/en/ai-agents/executive-assistant/meeting-prep",
+    "title": "AI Meeting Prep and Pre-Call Briefs | Sistava"
+   },
+   {
+    "url": "https://signin.askjo.ai/use/meetings",
+    "title": "AI Meeting Assistant — Walk Into Every Meeting Prepared | jo"
+   },
+   {
+    "url": "https://vibecodershq.com/bots/meeting-prep",
+    "title": "Meeting Prep: AI Meeting Brief Before Every Call"
+   },
+   {
+    "url": "https://www.lindy.ai/docs/features/meeting-assistant/meeting-prep",
+    "title": "Meeting Prep - Lindy Documentation"
+   },
+   {
+    "url": "https://vercel.town.com/routines/pre-meeting-brief",
+    "title": "Meeting Brief — AI Meeting Prep Before Every Call | Town"
+   },
+   {
+    "url": "https://www.briefmymeeting.com/",
+    "title": "Brief My Meeting - AI-Powered Meeting Preparation"
+   },
+   {
+    "url": "https://day.ai/guides/ai-meeting-prep",
+    "title": "Prepare for a Sales Meeting with GTM AI Agents | Day AI"
+   },
+   {
+    "url": "https://www.simular.ai/workflow-template/ai-meeting-prep-for-sales-calls",
+    "title": "AI Meeting Prep for Sales Calls: Research Before You Dial | Sai"
+   },
+   {
+    "url": "https://meet-cedric.com/use-cases/meeting-prep",
+    "title": "Meeting prep: the brief an hour before the call | Cedric AI"
+   },
+   {
+    "url": "https://hirekai.ai/blog/ai-meeting-prep",
+    "title": "AI Meeting Prep: How Briefs Work and Which Meetings Stay Yours"
+   },
+   {
+    "url": "https://kylon.io/use-cases/meeting-prep-brief",
+    "title": "AI Meeting Prep Brief From Your Calendar and Email | Kylon"
+   },
+   {
+    "url": "https://support.similarweb.com/hc/en-us/articles/27189629819165-Using-AI-Meeting-Prep-Agent",
+    "title": "Using AI Meeting Prep Agent – Similarweb Knowledge Center"
+   },
+   {
+    "url": "https://www.hubspot.com/hubfs/%5BTake%20Home%20Slides%5D%20Fall%20Spotlight%20Product%20Roundup%20Webinar%20_%20Sept%2026%202024.pdf",
+    "title": "[Take Home Slides] Fall Spotlight Product Roundup Webinar | Sept 26 2024"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Custom%2BAI%2BCompanion%2B%2B%2BZRA/e7feb210b02c11f087da76e621402fa8?ampDeviceId=0fb075f7-7fe1-4a4c-9887-dc1f5e2dbf86&ampSessionId=undefined",
+    "title": "# AI that works at every stage of the sales cycle"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/web/fy27/documents/en-in_aiodyssey/mcaps-Prepare-meeting-scenario.pdf",
+    "title": "Prepare for a meeting — Copilot Skilling Hub"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Unlock%2BAI%2BCompanion%27s%2BPotential/732c559290c911ef999ea686e1d9339f",
+    "title": "When you don’t have time for your next steps..."
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Custom%2BAI%2BCompanion%2B%2B%2BZRA/e7feb210b02c11f087da76e621402fa8",
+    "title": "# Top Use Cases for Revenue Teams"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ey9Jy-Co4z8",
+    "title": "Prepare for Any Sales Meeting | AI Prompt Pack DTC01 | JB Sales - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Qp249uUZmRs",
+    "title": "Run discovery calls with Al Agents - YouTube"
+   },
+   {
+    "url": "https://www.axios.com/2026/11/10/anthropic-claude-meetings-knowledge-work",
+    "title": "Anthropic wants Claude to join your meetings"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://www.techradar.com/pro/customer-engagement-in-b2b-sales-the-future-is-agentic",
+    "title": "Customer engagement in B2B sales - the future is agentic"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/how-can-resellers-use-ai-to-enhance-not-risk-their-trusted-advisor-status",
+    "title": "How can resellers use AI to enhance, not risk, their trusted advisor status"
+   },
+   {
+    "url": "https://www.lindy.ai/docs/features/meeting-assistant/meeting-prep",
+    "title": "Meeting Prep - Lindy Documentation"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42826,
+  "cached_input_tokens": 34944,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 240,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "29d514c54bacebae",
+ "privacy": "clear"
+}

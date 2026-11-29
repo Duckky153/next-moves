@@ -1,0 +1,223 @@
+{
+ "question_id": "q10",
+ "question_sha": "349f8ca21e3093bd",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:33:12Z",
+ "finished_at": "2026-11-25T22:33:29Z",
+ "duration_ms": 17432,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **For your personal calendar, email, and tasks, the best fit depends on which ecosystem you use:**\n\n- **Google:** Gemini’s [Daily Brief](https://gemini.google/us/overview/daily-brief/) can pull from Gmail, Google Calendar, and your Gemini chats to surface priorities each morning. It’s still rolling out and currently has regional and language limits. If it’s not available to you, Gemini also supports scheduled tasks; you can ask it to review your calendar, email, and Drive each morning. [Gemini’s setup and availability details](https://support.google.com/gemini/answer/17094710?hl=en-EN)\n- **Microsoft 365:** Copilot can schedule a daily workday briefing covering preparation, deadlines, and actions waiting on you. It requires a Copilot license. [Microsoft’s setup guide](https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts?preview=true)\n- **ChatGPT:** Scheduled tasks can send a recurring briefing by push notification or email. This is handy for news or a routine based on information you provide; for a truly personal day plan, check which of your apps ChatGPT can access. [OpenAI’s guide to Tasks](https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/tasks)\n\nTo start, ask your assistant:\n\n> Every weekday at 7:30 a.m., give me a concise briefing for the day: today’s calendar and preparation needed, urgent emails and who needs a reply, tasks and deadlines, and the three most important priorities. Include links to the source items. Flag anything uncertain, and don’t send messages or change my calendar.\n\nPick the option that already works with your calendar and email. If you want a custom time, specify your time zone; scheduled runs may use approximate times or a fixed time zone.",
+ "search": {
+  "queries": [
+   "AI daily briefing every morning calendar email news assistant 2026",
+   "Google Gemini scheduled actions morning briefing official",
+   "ChatGPT scheduled tasks morning briefing official",
+   "Microsoft Copilot daily briefing calendar email official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-gemini-can-now-take-control-of-your-mac-but-you-might-not-want-to-give-it-full-access-to-everything",
+    "title": "Google Gemini can now perform agentic tasks on your Mac"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/google-gemini-ai-gets-a-token-saving-update-that-anyone-can-appreciate-and-better-native-file-support",
+    "title": "Google Gemini AI gets a token saving update that anyone can appreciate - and better native file support"
+   },
+   {
+    "url": "https://help.openai.com/am-et/articles/6825453-chatgpt-release-notes",
+    "title": "ChatGPT release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/tasks",
+    "title": "Tasks - Resource | OpenAI Academy"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts?preview=true",
+    "title": "Schedule your most used Copilot prompts | Microsoft Support"
+   },
+   {
+    "url": "https://gemini.google/us/overview/daily-brief/?hl=en",
+    "title": "Gemini Daily Brief – Smart summaries for busy minds"
+   },
+   {
+    "url": "https://n8n.io/workflows/15116-generate-a-daily-ai-briefing-from-tasks-calendar-email-weather-and-news-with-openai-whatsapp-and-email/",
+    "title": "Generate a daily AI briefing from tasks, calendar, email, weather and news with OpenAI, WhatsApp and Email | n8n workflow template"
+   },
+   {
+    "url": "https://support.google.com/gemini/answer/17094710?hl=en-EN",
+    "title": "Create & manage schedules for tasks in Gemini - Computer - Gemini Apps Help"
+   },
+   {
+    "url": "https://cdn.askjo.ai/use/daily-briefing",
+    "title": "AI Daily Briefing — Start Every Day Already Knowing What Matters | jo"
+   },
+   {
+    "url": "https://www.talkingclaw.ai/use-cases/ai-morning-briefing",
+    "title": "Talking Claw — AI Assistant That Actually Does Things"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "title": "Scheduled tasks in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations?translationFallback=pt-BR",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://toyo.ai/personal-agent/capabilities/morning-briefing",
+    "title": "Morning briefing | Toyo"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CToxp125mhc",
+    "title": "Schedule tasks with ChatGPT - YouTube"
+   },
+   {
+    "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Jun/02/Alphabet-Investor-Presentation-June-2026.pdf",
+    "title": "# Making Search and Gemini app more personal and proactive"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/m365-agent-templates/main/Plan%20My%20Day/Plan%20My%20Day%20Agent%20-%20Setup%20Guide.pdf",
+    "title": "Plan My Day Agent – Setup Guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=N-hOHV5amzM",
+    "title": "Microsoft 365 Copilot: Prepare for the Day - YouTube"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/QRG-Summarise-emails.pdf",
+    "title": "Copilot, Starting your Day"
+   },
+   {
+    "url": "https://25488428.fs1.hubspotusercontent-eu1.net/hubfs/25488428/Event%20Assets/Transcript%20_%20Hacks%20for%20Working%20with%20Gemini.pdf",
+    "title": "Transcript | Hacks for Working with Gemini"
+   },
+   {
+    "url": "https://kimkj.com/wp-content/uploads/2026/11/vooy-pickle-20261116-en-20261116-30463f6700cd0ac8.pdf",
+    "title": "# News, and Schedules"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xolmub/how_to_set_up_a_onepage_ai_morning_brief_from/",
+    "title": "How to set up a one-page AI morning brief from your email and calendar (two prompts, it drafts replies but never sends)"
+   },
+   {
+    "url": "https://www.dprg.org/wp-content/uploads/2025/08/RBNV_Chat_Record-20250708.pdf",
+    "title": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleSupport/comments/1whx0u3/did_google_remove_alarm_routines/",
+    "title": "Did Google remove alarm routines?"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1sje9wf/this_morning_news_task_has_been_amazing_for_me/",
+    "title": "This Morning News Task has been amazing for me, Gemini seems to execute it best!"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1i1hxz3/tasks_beta_rolling_out_today/",
+    "title": "Tasks beta - rolling out today"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1x5db0q/i_built_a_morning_news_briefing_thats/",
+    "title": "I built a morning news briefing that’s personalized to each reader. Solo, no coding background."
+   },
+   {
+    "url": "https://www.reddit.com/r/alphaandbetausers/comments/1tk9zhg/free_beta_access_turn_your_interests_into_a/",
+    "title": "[Free beta access] Turn your interests into a personal AI email briefing every morning"
+   },
+   {
+    "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1syfrhz/i_connected_gmail_and_google_calendar_to_my_ai/",
+    "title": "I connected Gmail and Google Calendar to my AI app - the Daily Briefing feature is now actually useful"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1wg0ust/trying_to_disable_new_outlook_copilot/",
+    "title": "Trying to Disable New Outlook Copilot Auto-Reminders?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xz25zu/microsoft_ignite_day_1_my_excitement_about_today/",
+    "title": "Microsoft Ignite Day 1: My excitement about TODAY FEED"
+   },
+   {
+    "url": "https://www.reddit.com/r/TimeManagement/comments/1wbuvzz/ai_daily_brief_meetings_emails_tasks_with_your/",
+    "title": "AI Daily Brief: Meetings, Emails & Tasks With Your Morning Coffee ☕"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1un715o/workflow_for_daily_emailsmeetingstasks_summary/",
+    "title": "Workflow for daily emails/meetings/tasks summary"
+   },
+   {
+    "url": "https://www.reddit.com/r/TimeManagement/comments/1wcngg7/thursday_timesaver_whats_your_secret_weapon_ai/",
+    "title": "🚀 Thursday Time-Saver: What’s your \"Secret Weapon\" AI prompt?"
+   },
+   {
+    "url": "https://www.axios.com/2025/12/09/yahoo-ai-audio-daily-digest",
+    "title": "Exclusive: Yahoo launches afternoon audio digest powered by AI"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-replaced-my-morning-news-scroll-with-a-20-minute-ceo-brief-power-prompt-and-im-never-going-back",
+    "title": "I swapped my aimless morning news scroll for a 20-minute AI-generated 'CEO brief' using a specific power prompt, and it has completely changed how I start my day for the better"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-just-tried-chatgpts-new-scheduled-tasks-feature-and-its-the-closest-thing-yet-to-a-real-ai-assistant",
+    "title": "I just tried ChatGPT's new 'Scheduled Tasks' feature - and it's the closest thing yet to a real AI assistant"
+   },
+   {
+    "url": "https://time.com/7294142/time-ai-audio-brief/",
+    "title": "How the TIME AI Audio Brief Was Built"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/geminis-daily-brief-drops-its-subscription-fee-heres-what-you-get",
+    "title": "Gemini's Daily Brief drops its subscription fee - here's what you get"
+   },
+   {
+    "url": "https://time.com/7332572/the-story-behind-the-time-ai-agent/",
+    "title": "The Story Behind the TIME AI Agent"
+   },
+   {
+    "url": "https://gemini.google/us/overview/daily-brief/?hl=en",
+    "title": "Gemini Daily Brief – Smart summaries for busy minds"
+   },
+   {
+    "url": "https://support.google.com/gemini/answer/17094710?hl=en-EN",
+    "title": "Create & manage schedules for tasks in Gemini - Computer - Gemini Apps Help"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts?preview=true",
+    "title": "Schedule your most used Copilot prompts | Microsoft Support"
+   },
+   {
+    "url": "https://academy.openai.com/en/public/clubs/work-users-ynjqu/resources/tasks",
+    "title": "Tasks - Resource | OpenAI Academy"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57471,
+  "cached_input_tokens": 39168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 635,
+  "reasoning_output_tokens": 55
+ },
+ "raw_sha256": "48df56a31f4305cb",
+ "privacy": "clear"
+}

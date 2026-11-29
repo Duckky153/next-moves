@@ -1,0 +1,60 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+  "headline": "Ask the dev.to roundup to consider Sauna",
+  "detail": "Send the note to the editors of this dev.to roundup on AI inbox management tools. It asks them to consider Sauna in their next update and points them to sauna.ai/integrations/gmail, which covers inbox triage and flagging what needs you. In a later weekly read, check one thing: whether this roundup lists Sauna when an answer to q04 cites it.",
+  "current_line": null,
+  "note": "This note is from the Sauna team at Wordware. We'd like to ask the editors to consider Sauna for the next update of your roundup of AI inbox management tools. Sauna is an AI assistant that connects to Gmail. It triages the inbox and flags what needs you with one-line context, drafts replies in your voice, and waits for you to review and approve before anything goes out. The details are at sauna.ai/integrations/gmail.",
+  "sauna_facts": [
+   "Triage the inbox and flag what needs you, with one-line context",
+   "Draft replies in your voice, grounded in the thread's history",
+   "you review and approve before anything goes out",
+   "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice."
+  ],
+  "evidence": [
+   "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo"
+  ]
+ },
+ "input_sha": "a4ee0438ae0f8985",
+ "candidates": [
+  "https://sauna.ai/integrations/gmail",
+  "https://sauna.ai/use-cases/learning-and-development-managers",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Triage the inbox and flag what needs you, with one-line context",
+   "page": "https://sauna.ai/integrations/gmail"
+  },
+  {
+   "fact": "Draft replies in your voice, grounded in the thread's history",
+   "page": "https://sauna.ai/integrations/gmail"
+  },
+  {
+   "fact": "you review and approve before anything goes out",
+   "page": "https://sauna.ai/integrations/gmail"
+  },
+  {
+   "fact": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q04",
+ "round": 2,
+ "rules": "start+added"
+}

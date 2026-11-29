@@ -1,0 +1,106 @@
+{
+ "question_id": "q37",
+ "question_sha": "320a6741e545df52",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:21:44Z",
+ "finished_at": "2026-11-25T22:22:03Z",
+ "duration_ms": 19260,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several vendors sell AI assistants built for teams, with shared workspaces, central admin and billing. The prices below come from third-party blogs and some of them conflict, so check each vendor's own pricing page before you buy.\n\n- **ChatGPT Business (formerly Team):** This is a shared workspace with admin controls, Projects and workspace agents. One review lists it at about $25 per seat monthly or $20 per seat billed annually, with a 2-seat minimum. Another lists $25 annually or $30 monthly. The same coverage says some features, such as group chats and custom GPTs, are being retired. ([eesel on ChatGPT Team](https://www.eesel.ai/blog/chatgpt-teams), [eesel on group chat](https://www.eesel.ai/blog/chatgpt-group-chat-pricing))\n- **Google Gemini in Workspace:** Gemini is bundled into Workspace plans instead of sold as a separate add-on. One listing puts Business Standard with Gemini at about $14 per user per month on an annual plan. ([eesel on Gemini Workspace pricing](https://eesel.ai/blog/gemini-workspace-pricing))\n- **Microsoft 365 Copilot:** This is an add-on, listed at about $30 per user per month. It requires a Microsoft 365 base license. ([Best AI productivity tools 2026](https://tech-insider.org/au/best-ai-productivity-tools-2026/))\n- **Notion AI:** The full AI suite comes with Notion's Business plan, at about $20 per user per month. ([Notion](https://www.notion.com/help/guides/is-notions-business-or-enterprise-plan-right-for-you))\n- **TeamAI:** This is a multi-model tool aimed at teams. One listing shows it from around $12 per user per month, which I couldn't verify. ([Capterra](https://www.capterra.com/p/10021729/TeamAI/))\n\nMy search returned nothing on Anthropic's Claude Team plan, so I can't give details on it. Anthropic does offer team plans, so look at their pricing page.\n\nWhich one fits depends on what your team already uses:\n- **Google Workspace:** Gemini is the easiest to add.\n- **Microsoft 365:** Copilot is the natural fit.\n- **Neither:** a standalone option like ChatGPT Business or Claude is the simpler route.\n\nIf you tell me your team size and tools, I can narrow this down.\n\nSources:\n- [ChatGPT Team review (2026)](https://www.eesel.ai/blog/chatgpt-teams)\n- [ChatGPT group chat pricing](https://www.eesel.ai/blog/chatgpt-group-chat-pricing)\n- [Gemini Workspace pricing 2026](https://eesel.ai/blog/gemini-workspace-pricing)\n- [Best AI productivity tools 2026](https://tech-insider.org/au/best-ai-productivity-tools-2026/)\n- [Notion Business vs Enterprise](https://www.notion.com/help/guides/is-notions-business-or-enterprise-plan-right-for-you)\n- [TeamAI on Capterra](https://www.capterra.com/p/10021729/TeamAI/)",
+ "search": {
+  "queries": [
+   "AI assistant for teams shared workspace plans (Claude Team, ChatGPT Team/Business, Gemini, Copilot)"
+  ],
+  "results": [
+   {
+    "url": "https://www.getapp.com/all-software/a/teamai/",
+    "title": "www.getapp.com"
+   },
+   {
+    "url": "https://www.capterra.com/p/10021729/TeamAI/",
+    "title": "# TeamAI Software Pricing, Alternatives & More 2026 | Capterra"
+   },
+   {
+    "url": "https://www.softwareadvice.com/product/451276-TeamAI/",
+    "title": "# TeamAI Software Reviews, Demo & Pricing - 2026"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/chatgpt-group-chat-pricing",
+    "title": "ChatGPT group chat pricing: what to do after retirement"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/chatgpt-teams",
+    "title": "ChatGPT Team review (2026): Business seats, shared work, and buying checks"
+   },
+   {
+    "url": "https://tech-insider.org/au/best-ai-productivity-tools-2026/",
+    "title": "best ai productivity tools 2026"
+   },
+   {
+    "url": "https://eesel.ai/blog/gemini-workspace-pricing",
+    "title": "Gemini Workspace pricing 2026: Business plans compared"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/confluence-ai-pricing",
+    "title": "Confluence AI pricing 2026: A complete guide to its plans and value"
+   },
+   {
+    "url": "https://www.eesel.ai/en/blog/gemini-workspace-pricing",
+    "title": "Gemini Workspace pricing 2026: Business plans compared"
+   },
+   {
+    "url": "https://www.zemith.com/en/contents/chatgpt-team-vs-enterprise",
+    "title": "Colleagues shaking hands and collaborating around a conference table in an office"
+   },
+   {
+    "url": "https://learn.ipvm.com/pricing",
+    "title": "learn.ipvm.com"
+   },
+   {
+    "url": "https://www.techbloat.com/how-to-choose-an-ai-assistant-subscription-for-your-team.html",
+    "title": "how to choose an ai assistant subscription for your team"
+   },
+   {
+    "url": "https://www.notion.com/help/guides/is-notions-business-or-enterprise-plan-right-for-you",
+    "title": "Is Notion's Business or Enterprise plan right for you?"
+   },
+   {
+    "url": "https://dupple.com/learn/best-ai-assistants",
+    "title": "10 Best AI Assistants in 2026"
+   },
+   {
+    "url": "https://www.ai-toolbox.co/advantages-use-cases-chatgpt-toolbox/chatgpt-team-features-workplace-guide-2026",
+    "title": "ChatGPT Team Features: Complete Guide for Workplaces (2026)"
+   },
+   {
+    "url": "https://fast.io/resources/notion-ai-review-2026/",
+    "title": "AI & Agents"
+   },
+   {
+    "url": "https://www.g2.com/products/teamai/pricing",
+    "title": "2026 Best Software Awards are here!See the list"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1200,
+  "cache_read_input_tokens": 2832,
+  "cache_creation_input_tokens": 2243
+ },
+ "raw_sha256": "d552c4a6700ac991",
+ "privacy": "clear"
+}

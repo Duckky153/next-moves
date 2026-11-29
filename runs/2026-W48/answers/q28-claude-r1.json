@@ -1,0 +1,110 @@
+{
+ "question_id": "q28",
+ "question_sha": "0d16c4ffcf16ff43",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:14:20Z",
+ "finished_at": "2026-11-25T22:14:42Z",
+ "duration_ms": 21896,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several AI tools are built for renewal prep, and general-purpose assistants can also help. Most of what I found comes from vendor or marketing pages, so treat the claims as unverified.\n\n**Tools aimed at renewals**\n- **Exdion** compares the current-term policy forms with the renewal forms and pulls the PDFs from the agency management system. An agency's own write-up says it cut renewal processing [from hours to minutes](https://www.agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time/).\n- **FurtherAI** sells assistants that automate multi-step renewal tasks, including [renewal packs for brokers](https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers).\n- **Quandri** is aimed at personal-lines brokerages. It offers policy analysis, automatic requotes and AI-written renewal emails, according to a [directory listing](https://topai.tools/s/insurance-renewal-automation).\n- **Gyde** (through BenaVest) is for health insurance agents. It offers renewal, client-support and cross-sell tools, as described in [this news item](https://completeaitraining.com/news/benavest-and-gyde-introduce-ai-tools-to-help-health/).\n- **Applied Epic AI** and **Salesforce Einstein** came up in the same searches. The first reportedly triggers renewal tasks and builds coverage comparisons, and the second flags renewal opportunities. Check whether your agency management system already includes them.\n\n**General-purpose AI**\nYou can use an approved assistant like Claude or ChatGPT to draft renewal reminder emails, write plain-language explanations of coverage changes, and prepare talking points. [This overview](https://clickup.com/blog/ai-for-insurance-agents/) lists similar uses. For these uses you paste in the details yourself and don't need an integration.\n\n**Before you choose**\n- Ask your agency management system vendor (Applied, Vertafore, HawkSoft and others) what AI features you already have.\n- Check your agency's and state's rules on putting client data into AI tools.\n- Always review AI-generated coverage comparisons yourself. A missed endorsement or exclusion is your liability.\n\nIf you tell me your line of business (personal, commercial or health) and which management system you use, I can narrow this down.\n\nSources:\n- [AI in action: How AI reduced our agency's renewal processing time](https://www.agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time/)\n- [Tools that automate renewal packs for brokers (FurtherAI)](https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers)\n- [Insurance Renewal Automation (topai.tools)](https://topai.tools/s/insurance-renewal-automation)\n- [BenaVest and Gyde AI tools for health insurance agents](https://completeaitraining.com/news/benavest-and-gyde-introduce-ai-tools-to-help-health/)\n- [AI for insurance agents (ClickUp)](https://clickup.com/blog/ai-for-insurance-agents/)",
+ "search": {
+  "queries": [
+   "AI tool for insurance agents policy renewal preparation"
+  ],
+  "results": [
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-automating-your-first-renewal-drafts-with-ai-3ag9",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/title-20l",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-for-insurance-agents/",
+    "title": "ai for insurance agents"
+   },
+   {
+    "url": "https://www.lowcode.agency/blog/best-ai-for-insurance-agents",
+    "title": "best ai for insurance agents"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-data-to-dialogue-ai-generated-narratives-for-renewals-15ci",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.furtherai.com/blog/tools-automate-renewal-pack-brokers",
+    "title": "tools automate renewal pack brokers"
+   },
+   {
+    "url": "https://datagrid.com/blog/ai-agents-automate-insurance-renewal-documentation-for-insurance-brokers",
+    "title": "Datagrid, a Procore Company"
+   },
+   {
+    "url": "https://www.propertycasualty360.com/amp/2026/04/13/from-buzzword-to-business-tool-how-independent-agents-are-putting-ai-to-work/",
+    "title": "from buzzword to business tool how independent agents are putting ai to work"
+   },
+   {
+    "url": "https://www.smartchoiceagents.com/tips/generative-ai-in-insurance",
+    "title": "Generative AI in Insurance: What It Means for Independent Agents"
+   },
+   {
+    "url": "https://topai.tools/s/insurance-renewal-automation",
+    "title": "Insurance Renewal Automation"
+   },
+   {
+    "url": "https://www.insurancethoughtleadership.com/agent-broker/3-ways-ai-can-help-insurance-agents-sell-more",
+    "title": "3 Ways AI Can Help Insurance Agents Sell More"
+   },
+   {
+    "url": "https://hellotars.com/ai-agents/insurance-policy-renewal-ai-agent",
+    "title": "AI Agents >"
+   },
+   {
+    "url": "https://www.agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time/",
+    "title": "AI in action: How AI reduced our agency’s renewal processing time from hours to minutes"
+   },
+   {
+    "url": "https://propertycasualty360.com/2023/10/27/how-ai-is-transforming-the-commercial-insurance-experience",
+    "title": "how ai is transforming the commercial insurance experience"
+   },
+   {
+    "url": "https://www.getguru.com/pl/reference/ai-for-insurance-agents",
+    "title": "Back to Reference"
+   },
+   {
+    "url": "https://completeaitraining.com/news/benavest-and-gyde-introduce-ai-tools-to-help-health/",
+    "title": "BenaVest and Gyde introduce AI tools to help health insurance agents handle renewals, client support, and cross-selling"
+   },
+   {
+    "url": "https://completeaitraining.com/ai-agents/agent/insurance-renewal-retention/",
+    "title": "Complete AI Training"
+   },
+   {
+    "url": "https://lowcode.agency/blog/ai-for-insurance-agents",
+    "title": "ai for insurance agents"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1439,
+  "cache_read_input_tokens": 2516,
+  "cache_creation_input_tokens": 2755
+ },
+ "raw_sha256": "cef37e4be6e56b66",
+ "privacy": "clear"
+}

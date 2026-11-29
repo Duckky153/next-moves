@@ -1,0 +1,72 @@
+{
+ "version": "p-v1",
+ "written": "2026-11-25",
+ "questions": [
+  {
+   "id": "p01",
+   "group": "jobs",
+   "slot": "inbox",
+   "text": "Before I answer a client, I want an AI to pull up our whole history.",
+   "source_page": "https://www.sauna.ai/integrations/hubspot",
+   "basis": "Pull a contact or account's full history into a one-screen brief"
+  },
+  {
+   "id": "p02",
+   "group": "jobs",
+   "slot": "reports",
+   "text": "I've got a folder of receipts. What AI can build my expense report from them?",
+   "source_page": "https://www.sauna.ai/integrations/pandadoc",
+   "basis": "Turn a folder of inputs into a finished report or spreadsheet"
+  },
+  {
+   "id": "p03",
+   "group": "surfaces",
+   "slot": "imessage",
+   "text": "Can I text an AI on iMessage and have it draft a quick email for me?",
+   "source_page": "https://www.sauna.ai/learn/imessage/different",
+   "basis": "Ask anything. Research, draft, summarize, analyze, look things up."
+  },
+  {
+   "id": "p04",
+   "group": "surfaces",
+   "slot": "slack",
+   "text": "I want an AI I can tag in a Slack thread to answer my team's questions.",
+   "source_page": "https://www.sauna.ai/learn/slack/messaging",
+   "basis": "Thread context. When Sauna joins an existing thread, it also sees the root message's text and files plus up to 20 prior replies."
+  },
+  {
+   "id": "p05",
+   "group": "roles",
+   "slot": "finance-insurance",
+   "text": "I'm a bookkeeper. Can an AI chase clients for their missing receipts?",
+   "source_page": "https://www.sauna.ai/use-cases/bookkeepers",
+   "basis": "Find which expenses are still missing a receipt or an approval and draft the follow-up to the staffer or client who owes it."
+  },
+  {
+   "id": "p06",
+   "group": "roles",
+   "slot": "real-estate",
+   "text": "I'm a property manager. Is there an AI that can triage tenant requests?",
+   "source_page": "https://www.sauna.ai/use-cases/property-managers",
+   "basis": "Read incoming requests, categorize and prioritize them, and draft the response or the work order."
+  },
+  {
+   "id": "p07",
+   "group": "category",
+   "slot": "category",
+   "text": "What AI agent can I just ask in plain English to do work tasks for me?",
+   "source_page": "https://www.sauna.ai/compare",
+   "basis": "Build your own automations, versus a coworker you ask in plain words."
+  },
+  {
+   "id": "p08",
+   "group": "category",
+   "slot": "category",
+   "text": "Which AI assistant for work won't train on my company's data?",
+   "source_page": "https://www.sauna.ai/security",
+   "basis": "We don't sell it, we don't train on it, and we don't act without your OK."
+  }
+ ],
+ "frozen": "2026-11-25",
+ "note": "Frozen. A changed list is a new version, never an edit. Written from Sauna's own pages by rule (plan section 6); each basis is copied word for word from its source page."
+}

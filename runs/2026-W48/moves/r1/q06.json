@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/email/inbox-zero",
+  "headline": "Publish an inbox zero page for email",
+  "detail": "Make a page named for the question. Open with a two-sentence answer: forward emails to Sauna and it triages, drafts replies and books follow-ups in your voice. It acts only after you approve, so you still make the calls. Add a daily routine section and an FAQ entry, \"Can Sauna get me to inbox zero every day?\" Link to it from /learn/email and the Email card on the home page. In later weekly reads, check whether q06 answers cite this address or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "It reads your email, LinkedIn, Instagram and WhatsApp, and replies in your voice.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://getinboxzero.com/ai-email-assistant",
+   "https://jotform.com/ai/best-ai-email-assistant",
+   "https://zapier.com/blog/inbox-zero-zapier-agents"
+  ]
+ },
+ "input_sha": "8f323438eda43b53",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare",
+  "https://sauna.ai/compare/character-ai"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "It reads your email, LinkedIn, Instagram and WhatsApp, and replies in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/compare/character-ai"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q06",
+ "round": 1,
+ "rules": "start"
+}

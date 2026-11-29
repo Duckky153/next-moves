@@ -1,0 +1,130 @@
+{
+ "question_id": "q32",
+ "question_sha": "bebe785782935b1d",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:24:58Z",
+ "finished_at": "2026-11-25T22:25:10Z",
+ "duration_ms": 11530,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want software built for this job, **NAVEX One Regulatory Change Management** is a good place to start: it filters regulatory alerts by your industry and regions, then lets your team assign owners, actions, and deadlines. For financial services, **Wolters Kluwer Compliance Intelligence** is another option, with AI supported by subject matter experts to monitor regulatory changes and manage obligations. [NAVEX One](https://www.navex.com/en-us/platform/risk-governance/regulatory-change-management/) · [Wolters Kluwer](https://www.wolterskluwer.com/en/solutions/onesumx-for-compliance-program-management/onesumx-for-regulatory-change-management/compliance-intelligence)\n\nIf you want a lighter research workflow, **LECG’s Compliance Horizon Scanner for ChatGPT** can build a sourced calendar of upcoming deadlines based on a compliance profile. Check that its jurisdiction and sector coverage fits your needs. [Compliance Horizon Scanner](https://openai.com/business/plugins/lecg-compliance-horizon-scanner/)\n\nWhichever you choose, treat AI as a monitoring and workflow aid: have a qualified person verify the underlying rule, whether it applies to your organization, and the deadline before relying on it.",
+ "search": {
+  "queries": [
+   "AI regulatory change management compliance deadlines tracking platform official",
+   "regulatory intelligence software AI deadlines compliance official regulatory change management",
+   "AI compliance regulatory horizon scanning deadlines platform official"
+  ],
+  "results": [
+   {
+    "url": "https://www.itpro.com/security/cisas-cve-program-shake-up-what-does-it-mean-for-businesses",
+    "title": "CISA's CVE program shake-up: What does it mean for businesses"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/why-ai-governance-could-prove-to-be-a-big-opportunity-for-channel-partners",
+    "title": "Why AI governance could prove to be a big opportunity for channel partners"
+   },
+   {
+    "url": "https://openai.com/business/plugins/lecg-compliance-horizon-scanner/",
+    "title": "Compliance Horizon Scanner plugin for ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://zapier.com/automations/legal/compliance-management/regulatory-change-monitoring",
+    "title": "Regulatory Change Monitoring Automations & AI Workflows | Zapier"
+   },
+   {
+    "url": "https://www.navex.com/en-us/platform/risk-governance/regulatory-change-management/",
+    "title": "Regulatory Change Management Software  | NAVEX"
+   },
+   {
+    "url": "https://www.ibm.com/new/announcements/accelerate-ai-compliance-with-regulatory-horizon-scanning",
+    "title": "Accelerate AI compliance with Regulatory Horizon Scanning"
+   },
+   {
+    "url": "https://www.pwc.co.uk/services/consulting/risk-and-regulation/governance-risk-and-compliance/horizon-scanning-portal.html",
+    "title": "Horizon Scanning Portal - PwC UK"
+   },
+   {
+    "url": "https://www.wolterskluwer.com/en/solutions/onesumx-for-compliance-program-management/onesumx-for-regulatory-change-management/compliance-intelligence",
+    "title": "Compliance Intelligence | Wolters Kluwer"
+   },
+   {
+    "url": "https://www.compliance.ai/",
+    "title": "Financial and Regulatory Compliance Software"
+   },
+   {
+    "url": "https://www.compliance.ai/solution/regulatory-intelligence/",
+    "title": "Regulatory Intelligence Tools | Compliance Regulatory Software"
+   },
+   {
+    "url": "https://www.corporatesolutions.euronext.com/blog/regulatory-horizon-scanning/",
+    "title": "Regulatory Horizon Scanning: EU Process and Best Practices"
+   },
+   {
+    "url": "https://normaintelligence.com/?lang=en",
+    "title": "Norma | Regulatory analysis and compliance software"
+   },
+   {
+    "url": "https://assets.contenthub.wolterskluwer.com/api/public/content/2741493-compliance-intelligence-59cd5aec39?v=b3c56099",
+    "title": "wolterskluwer.com"
+   },
+   {
+    "url": "https://platform.softwareone.com/files/product-media-files/PCP-6884-0102/aa81a6063290f86e8f3f83bff6855066e052323737c9f796263dd95019b673e3.pdf",
+    "title": "RegEd\n\nREGULATORY CHANGE MANAGEMENT\n\nTECH-ENABLED"
+   },
+   {
+    "url": "https://www.turing.ac.uk/sites/default/files/2026-01/the_ai_regulatory_capability_framework_and_self-assessment_tool_report.pdf",
+    "title": "Regulatory engagement and uptake"
+   },
+   {
+    "url": "https://www.metricstream.com/products/regulatory-change-management.htm?Channel=ms-home-download&WHB=1&field_insight_category_target_id=3",
+    "title": "Regulatory Change Management Software for Risk & Compliance"
+   },
+   {
+    "url": "https://runlight.co/solutions/regulatory-intelligence/",
+    "title": "Regulatory Intelligence Software | Runlight"
+   },
+   {
+    "url": "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/solution-brief/sb-regulatory-change-mgmt-en.pdf",
+    "title": "Managing Regulatory Change"
+   },
+   {
+    "url": "https://www.ropesgray.com/en/-/media/files/Articles/2024/08/EU-AI-Act-Timeline.pdf",
+    "title": "# ROPES & GRAY"
+   },
+   {
+    "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/issues/operate/Deloitte-Data-Excellence-in-the-Banking-Sector.pdf",
+    "title": "Compliance and beyond"
+   },
+   {
+    "url": "https://www.itpro.com/business/policy-and-legislation/this-closes-a-gap-that-has-caused-real-uncertainty-in-the-market-changes-to-eu-ai-act-implementation-deadlines-welcomed-by-industry",
+    "title": "'This closes a gap that has caused real uncertainty in the market': Changes to EU AI Act implementation deadlines welcomed by industry"
+   },
+   {
+    "url": "https://www.techradar.com/pro/the-regulatory-readiness-problem-hiding-in-plain-sight",
+    "title": "The regulatory readiness problem hiding in plain sight"
+   },
+   {
+    "url": "https://theweek.com/tech/why-the-eu-is-rolling-back-ai-restrictions",
+    "title": "Why the EU is rolling back AI restrictions"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29650,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 359,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "948c63c274d79e51",
+ "privacy": "clear"
+}

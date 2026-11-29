@@ -1,0 +1,227 @@
+{
+ "question_id": "q36",
+ "question_sha": "fac397e89782be90",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:16:31Z",
+ "finished_at": "2026-11-25T22:16:45Z",
+ "duration_ms": 13629,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want one assistant to work across a mix of apps, **ChatGPT is a good place to start**. Its app directory includes connections for services such as Google Drive, Gmail, Google Calendar, Slack, Notion, and Outlook. Depending on the app, it can search or summarize your information, and some connections support actions such as creating or updating items. You can browse the [ChatGPT app directory](https://chatgpt.com/apps) and check which apps are available for your plan and region. [OpenAI’s guide to apps in ChatGPT](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt%2A%2A)\n\nIf most of your work already happens in one ecosystem, consider its built-in assistant: **Gemini** connects with Google apps including Gmail, Drive, Docs, Calendar, Keep, and Tasks; **Microsoft Copilot** is integrated with Microsoft 365 apps and data. [Google Workspace apps in Gemini](https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html) · [Microsoft 365 Copilot requirements and app integration](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-requirements)\n\nBefore choosing, search the assistant’s app directory for the specific tools you use. Connections can depend on your plan, region, and workplace admin settings, and may require you to grant account access.",
+ "search": {
+  "queries": [
+   "AI assistant integrations apps Google Workspace Microsoft 365 Slack official",
+   "ChatGPT connectors apps integrations official",
+   "Microsoft Copilot integrations apps official Microsoft 365",
+   "Google Gemini extensions apps Workspace official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-is-giving-plus-users-a-google-docs-style-workspace-for-interactive-pages-and-presentations-and-some-pages-can-even-update-themselves",
+    "title": "ChatGPT is giving Plus users a Google Docs-style workspace"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-gemini-can-now-take-control-of-your-mac-but-you-might-not-want-to-give-it-full-access-to-everything",
+    "title": "Google Gemini can now perform agentic tasks on your Mac"
+   },
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/11487775-connectors-in-chatgpt%2A%2A",
+    "title": "Apps in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html?hl=en",
+    "title": "Google Workspace Updates: Google Workspace apps for Gmail, Google Drive, Google Docs, Calendar, Keep, and Tasks are now generally available for the Gemini app"
+   },
+   {
+    "url": "https://chatgpt.com/apps/spreadsheets/connector_openai_spreadsheets",
+    "title": "ChatGPT Plugins | Browse and add plugins to ChatGPT"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/sign-in-with-chatgpt",
+    "title": "Sign in with ChatGPT | ChatGPT Learn"
+   },
+   {
+    "url": "https://chatgpt.com/apps/openai-platform/connector_2de447f3f15448ebab48783d7e4f5d81",
+    "title": "ChatGPT Plugins | Browse and add plugins to ChatGPT"
+   },
+   {
+    "url": "https://chatgpt.com/plugins?LanguageId=1&category=productivity",
+    "title": "ChatGPT Plugins | Browse and add plugins to ChatGPT"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins",
+    "title": "Available plugins for Copilot Cowork | Microsoft Learn"
+   },
+   {
+    "url": "https://chatgpt.com/plugins?show_chat_button=true",
+    "title": "ChatGPT Plugins | Browse and add plugins to ChatGPT"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-requirements",
+    "title": "App and network requirements for Microsoft Copilot admins | Microsoft Learn"
+   },
+   {
+    "url": "https://help.openai.com/en?q=connect",
+    "title": "OpenAI Help Center"
+   },
+   {
+    "url": "https://developers.google.com/workspace/add-ons/",
+    "title": "Google Workspace add-ons  |  Google for Developers"
+   },
+   {
+    "url": "https://openai.com/business/plugins/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Plugins | Connect tools and apps to ChatGPT and Codex | OpenAI"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_enterprise_guide.pdf",
+    "title": "# Connect your apps and data to Gemini Enterprise app"
+   },
+   {
+    "url": "https://cdn.openai.com/pdf/openai-ending-the-capability-overhang.pdf",
+    "title": "OpenAI - Ending the  Capability Overhang"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=GphgJjaKKhw",
+    "title": "Get started with ChatGPT Work - YouTube"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gfe_launch_guide_bett2025.pdf",
+    "title": "BETT Product Guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pKwRNdDtai0",
+    "title": "Plugins in ChatGPT - YouTube"
+   },
+   {
+    "url": "https://aidigitaldesk.com/__l5e/assets-v1/d84ca35b-3fbb-4ca2-8942-282cb7deb664/complete-chatgpt-guide.pdf",
+    "title": "ChatGPT Guide Design"
+   },
+   {
+    "url": "https://mtagc.org/wp-content/uploads/2026/01/2026-01-22-MCA-Gene-Marks-AI.pdf",
+    "title": "Enabled apps & connectors"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Copilot-for-Microsoft-365-Value-Guide.pdf",
+    "title": "Microsoft Copilot for Microsoft 365"
+   },
+   {
+    "url": "https://www.reddit.com/r/GeminiAI/comments/1i63z6i",
+    "title": "No matter what I do I cannot stop Gemini from offering to compose my Gmail email messages"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1r2b6bi/did_microsoft_pull_copilot_chat_from_office_for/",
+    "title": "Did Microsoft pull Copilot Chat from Office for users without a paid license?"
+   },
+   {
+    "url": "https://www.techradar.com/pro/aws-reveals-its-own-desktop-ai-agent-to-help-get-all-your-work-done",
+    "title": "AWS reveals its own desktop AI agent to help get all your work done"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-connected-chatgpt-to-the-apps-i-use-daily-with-these-5-plugins-and-it-was-a-huge-time-saver",
+    "title": "I connected ChatGPT to the apps I use daily with these 5 plugins - and it was a huge time-saver"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/11-underrated-ai-features-that-can-save-you-serious-time-and-most-are-free",
+    "title": "11 underrated AI tools that can save you serious time - and most are free"
+   },
+   {
+    "url": "https://www.itpro.com/software/slackbot-just-got-a-big-update-with-mcp-and-desktop-access",
+    "title": "Slackbot just got a big update with MCP and desktop access"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/windows-11/how-to-get-started-with-microsoft-copilot-on-windows-11",
+    "title": "How to get started with Microsoft Copilot on Windows 11 - A beginner's guide to the AI chatbot and its many integrations"
+   },
+   {
+    "url": "https://www.reddit.com/r/gsuite/comments/1ikv4a2",
+    "title": "Gemini extension are enabled but do not work with Workspace"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ow32dg",
+    "title": "I'm the dev of Gemini Workspace. I made this GIF to show all the features I was missing: Folders, Prompt Injection, Pinned Messages & Notes."
+   },
+   {
+    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-09-03/desactivar-gemini-gmail-cuenta-google.html",
+    "title": "Cómo desactivar Gemini en Gmail en tu cuenta de Google"
+   },
+   {
+    "url": "https://www.reddit.com/r/GeminiAI/comments/1xl7flu/youtube_extension_missing_in_gemini_connected_apps/",
+    "title": "YouTube extension missing in Gemini \"Connected Apps\""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Copilot",
+    "title": "Microsoft Copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1de21jk",
+    "title": "Gemini ultra not working in Google workspace"
+   },
+   {
+    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-11-20/como-hacer-que-gemini-trabaje-por-ti-en-tu-mac-mientras-tu-te-dedicas-a-otras-cosas.html",
+    "title": "Cómo hacer que Gemini trabaje por ti en tu Mac mientras tú te dedicas a otras cosas"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_NewsFromGoogle/comments/1wbsc8e/tackle_your_todo_list_with_new_features_in_our/",
+    "title": "Tackle your to-do list with new features in our Google AI plans"
+   },
+   {
+    "url": "https://www.reddit.com/r/Bard/comments/1bptq9d",
+    "title": "Can't enable workspace extension in Gemini for my workspace Gmail."
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Microsoft_software",
+    "title": "List of Microsoft software"
+   },
+   {
+    "url": "https://www.reddit.com/r/Bard/comments/1igulmg",
+    "title": "Any difference between Gemini that you get from a google workspaces account and a Google One AI subscription?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft365/comments/1tjchkk/copilot_chat_is_now_live_in_m365_apps_licensing/",
+    "title": "Copilot Chat is now live in M365 apps — licensing breakdown and deployment notes"
+   },
+   {
+    "url": "https://www.reddit.com/r/Bard/comments/1k5ix23",
+    "title": "Workspace Gemini Advanced: Missing non-Workspace Extensions (@youtube, @flights) & Saved Info?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1o097gn/you_can_now_chat_with_apps_in_chatgpt/",
+    "title": "You can now chat with apps in ChatGPT"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Slack_%28software%29",
+    "title": "Slack (software)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30003,
+  "cached_input_tokens": 18688,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 422,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "94ea337cc26cb674",
+ "privacy": "clear"
+}

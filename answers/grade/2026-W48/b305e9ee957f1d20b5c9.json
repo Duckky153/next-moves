@@ -1,0 +1,14 @@
+{
+ "request_sha": "b305e9ee957f1d20b5c9",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It replaces one summary line and adds no FAQ.",
+  "rule_19": "The replacement describes Sauna’s functions without a contrast turn.",
+  "rule_20": "The weekly read checks one thing: whether any q32 answer cites the page."
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "question_id": "q01",
+ "question_sha": "a8b80c8c736207a7",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:27:51Z",
+ "finished_at": "2026-11-25T22:27:59Z",
+ "duration_ms": 7587,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want an AI to handle the email back-and-forth and book the meeting, try [Parker](https://useparker.co/): you CC it on the scheduling email, and it finds a time that works and adds the meeting to your calendar.\n\nIf you use Outlook, [Microsoft’s AI Scheduling Assistant](https://www.microsoft.com/en-us/microsoft-365/outlook/ai-scheduling-assistant) is another option; it checks participant availability and suggests meeting times inside Outlook.",
+ "search": {
+  "queries": [
+   "AI scheduling assistant finds time works for everyone books meeting calendar official",
+   "AI meeting scheduling assistant automatically schedule meetings calendar official"
+  ],
+  "results": [
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/ai-scheduling-assistant",
+    "title": "AI Scheduling Assistant for Outlook | Microsoft 365"
+   },
+   {
+    "url": "https://useparker.co/",
+    "title": "Parker - AI Scheduling Assistant"
+   },
+   {
+    "url": "https://inary.ai/features/calendar/",
+    "title": "Calendar | An AI scheduling assistant that finds a time for everyone | INARY"
+   },
+   {
+    "url": "https://herokit.ai/ai-scheduling-assistant/",
+    "title": "AI Scheduling Assistant: No More Back-and-Forth | HeroKit"
+   },
+   {
+    "url": "https://meetbooky.ai/",
+    "title": "BookyAI — AI-Powered Scheduling Assistant"
+   },
+   {
+    "url": "https://dapta.ai/dcal/",
+    "title": "dCal: The Free Calendar for AI Agents | Dapta"
+   },
+   {
+    "url": "https://supaplan.ai/",
+    "title": "AI Calendar Assistant for Scheduling & Notes"
+   },
+   {
+    "url": "https://sofia.ai/use-cases/calendar-scheduling",
+    "title": "Calendar & Scheduling"
+   },
+   {
+    "url": "https://anciai.com/",
+    "title": "ANCI AI — your assistant's AI scheduling agent"
+   },
+   {
+    "url": "https://sarra.ai/",
+    "title": "Sarra, AI Scheduling Assistant for Email"
+   },
+   {
+    "url": "https://www.find-time.ai/",
+    "title": "FindTime — Scheduling that belongs to you"
+   },
+   {
+    "url": "https://openassistant.us/ai-scheduling-assistant",
+    "title": "AI Scheduling Assistant | OpenAssistant"
+   },
+   {
+    "url": "https://assets.ctfassets.net/a4zep9yar86b/6sVlEIBlnVeObshuOTxvxx/3533ab2e46215aa259cac1b8e6318adb/eBook-The-ultimate-time-savings-playbook.pdf",
+    "title": "# Clockwise"
+   },
+   {
+    "url": "https://www.cisco.com/c/dam/m/cs_cz/training-events/webinars/tech-club-webinars/one-cisco-power-ai-empower-people-presentation.pdf",
+    "title": "Cisco TechClub"
+   },
+   {
+    "url": "https://academy.kronologic.ai/hubfs/How%20to%20Guides/Kronologic%20How%20To%20Guide%20-%20AI%20Time%20Scheduling.pdf",
+    "title": "Kronologic How To Guide - AI Time Scheduling"
+   },
+   {
+    "url": "https://ptgmedia.pearsoncmg.com/images/9780138297336/downloads/9780138297336_AIModelsandGPTs.pdf",
+    "title": "AI Models and GPTs"
+   },
+   {
+    "url": "https://www.ciscolive.com/c/dam/r/ciscolive/emea/docs/2026/pdf/BRKCOL-2700.pdf",
+    "title": "BRKCOL-2700"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8amiybNDTss",
+    "title": "Calendar.help: A Virtual Meeting Scheduling Assistant - YouTube"
+   },
+   {
+    "url": "https://assets.ctfassets.net/8t3gydnqcry0/3j0GniIwIAOBpYZuifSQeJ/b6846687f93f06bb6990d6ed011e3782/Doodle_Case_Study_-_University_of_Virginia.pdf",
+    "title": "Doodle Case Study -University of Virginia"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jc8X8yZPo8E",
+    "title": "SkipUp | Follow-ups on autopilot - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/DigitalPlanner/comments/1vi6cjp/i_made_an_opensource_scheduling_assistant_you/",
+    "title": "I made an open-source scheduling assistant you talk to (it books meetings across all your calendars)"
+   },
+   {
+    "url": "https://www.reddit.com/r/IMadeThis/comments/1vh20c8/i_made_an_opensource_scheduling_assistant_you/",
+    "title": "I made an open-source scheduling assistant you talk to (it books meetings across all your calendars)"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.techradar.com/pro/googles-new-help-me-schedule-let-gemini-coordinate-your-calendar",
+    "title": "Google's new 'Help Me Schedule' lets Gemini coordinate your calendar"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters",
+    "title": "Microsoft AI can now fix your meeting conflicts - and finally prioritize the work that matters"
+   },
+   {
+    "url": "https://www.axios.com/2023/07/28/otterpilot-two-meetings-at-once-ai-assistant",
+    "title": "Ina Fried's \"Prompt\": Attend two meetings at once with OtterPilot"
+   },
+   {
+    "url": "https://www.tomsguide.com/computing/email/im-terrible-at-scheduling-meetings-but-gmail-with-gemini-just-saved-me-from-myself",
+    "title": "Gemini will now schedule your meetings in Gmail - all you have to do is show up"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26222,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 201,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "6561a3e4bb48a7a5",
+ "privacy": "clear"
+}

@@ -1,0 +1,206 @@
+{
+ "question_id": "q08",
+ "question_sha": "5c45226f6dc1233d",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:35:10Z",
+ "finished_at": "2026-11-25T22:35:21Z",
+ "duration_ms": 11180,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. An email assistant can watch for messages you’ve sent that haven’t received a reply, remind you, and sometimes draft a follow-up. Some tools send the follow-up automatically; I’d start with drafts or reminders so you can review the message and avoid nudging someone when a reply just hasn’t arrived yet.\n\nFor example, [Gmelius](https://help.gmelius.com/ai-draft/ai-follow-up) says it drafts a follow-up after a chosen delay if no response comes in. [Superhuman’s Email Assistant](https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail) can prepare follow-up drafts and bring conversations back as reminders. [Microsoft Copilot in Outlook](https://support.microsoft.com/en-us/outlook/triage-email-with-microsoft-365-copilot-in-outlook) can help flag emails and set reminders; check its current features to see whether it can automate the specific follow-up workflow you want.\n\nA sensible setup is: wait a few days, get a reminder or draft, then approve it yourself.",
+ "search": {
+  "queries": [
+   "AI email assistant automatic follow up if no reply official follow-up feature",
+   "Gmail schedule follow up no reply AI assistant official",
+   "Microsoft Outlook Copilot follow up email no response automatic official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-office/scammers-are-using-microsofts-massive-outlook-outage-as-phishing-bait",
+    "title": "Scammers are already exploiting Microsoft's Outlook outage"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-reveals-how-a-hidden-software-defect-spiraled-into-a-global-outlook-outage",
+    "title": "Microsoft explains the Outlook outage that hit millions"
+   },
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/triage-email-with-microsoft-365-copilot-in-outlook",
+    "title": "Triage email with Microsoft Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/manage-automatic-replies-with-microsoft-365-copilot-in-outlook",
+    "title": "Manage automatic replies with Microsoft Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/Outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "title": "Copilot in Outlook: New agentic experiences for email and calendar | Microsoft Community Hub"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://scribarius.com/",
+    "title": "AI Email Assistant for Gmail, Outlook & Zoho | Scribarius"
+   },
+   {
+    "url": "https://help.gmelius.com/ai-draft/ai-follow-up",
+    "title": "Set up automatic email follow-ups - Help Center | Gmelius"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/9316912917-connect-fireflies-email-assistant-to-your-inbox?lang=en",
+    "title": "Connect Fireflies Email Assistant to Your Inbox"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail",
+    "title": "Email Assistant by Superhuman Mail (Gmail) – Superhuman Help Center"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/flag-email-messages-for-follow-up",
+    "title": "Flag email messages for follow up | Microsoft Support"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/9503760922-learn-about-the-fireflies-email-assistant-organize-your-inbox-and-draft-replies?lang=en",
+    "title": "Learn about the Fireflies Email Assistant: Organize Your Inbox and Draft Replies"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://logamail.com/help/hc/en-us/articles/46005792082445-Follow-Up-Faster/",
+    "title": "Follow Up Faster – Logamail Help Center"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/QRG-Summarise-emails.pdf",
+    "title": "Copilot, Starting your Day"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i6D6d-keRPM",
+    "title": "How to Find Important Emails in Outlook | Microsoft 365 - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nEmrQhxBvd0",
+    "title": "Copilot in Outlook: Find Top Action Items + Draft a Reply - YouTube"
+   },
+   {
+    "url": "https://storage.googleapis.com/support-kms-prod/GA0pxnTJl6sH38mv7cjZDviqn0VLCVCbeDxg",
+    "title": "G Suite\n\n<visual_element id=\"e1\">\nGmail message vi"
+   },
+   {
+    "url": "https://get.endsight.net/hubfs/Co-Pilot%20Prompt%20Training.pdf",
+    "title": "# CoPilot in Microsoft Outlook"
+   },
+   {
+    "url": "https://previderimage.object.previder.nl/downloads/Copilot-for-Microsoft-365-19Maart2024.pdf",
+    "title": "Copilot for Microsoft 365"
+   },
+   {
+    "url": "https://documentation.siesta.ai/sai-prod-org/Siesta_AI_Product_Specification_en.pdf",
+    "title": "18.2.2 2. SendEmailAsync"
+   },
+   {
+    "url": "https://storage.googleapis.com/email-assets.superhuman.com/Superhuman-AI-2026-Checklist-1.pdf",
+    "title": "SUPERHUMAN MAIL"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xxu27q/copilot_desktop_app_keep_creating_draft_in/",
+    "title": "Copilot desktop app keep creating draft in Outlook even though I didn't ask to"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1l8oun8",
+    "title": "Microsoft 365 copilot pretending it has sent an email"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1x6ivw4/can_someone_help_with_drafting_error_on_outlook/",
+    "title": "Can someone help with drafting error on Outlook- Copilot tool"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1sduaqr/copilot_email_issue_help_me_please/",
+    "title": "Co-Pilot Email Issue help me please."
+   },
+   {
+    "url": "https://www.reddit.com/r/Copilot/comments/1xqchue/no_outlook_connectoroutlookcom_email_sendsearch/",
+    "title": "No Outlook connector/Outlook.com email send/search no longer works in new Copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftOutlook/comments/1stci6q/disable_new_copilot_prompt_need_a_hand_with_this/",
+    "title": "Disable new copilot prompt \"need a hand with this email?\" at top of messages in Oultook Desktop"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1wg0ust/trying_to_disable_new_outlook_copilot/",
+    "title": "Trying to Disable New Outlook Copilot Auto-Reminders?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rwy5o0/copilot_in_outlook_keeps_deleting_the_entire/",
+    "title": "Copilot in Outlook keeps deleting the entire draft when I click “Keep it” – anyone else?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Office365/comments/1ibioxz",
+    "title": "How to turn off Copilot in Outlook Web?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1vel5fv/is_there_a_secureaccurate_way_to_accurately/",
+    "title": "Is there a secure/accurate way to accurately triage Outlook inbox and track follow-ups?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1srwu5q/copilot_and_outlook_email/",
+    "title": "Copilot and Outlook email"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1xxv0gt/followup_reminders/",
+    "title": "Follow-up Reminders"
+   },
+   {
+    "url": "https://www.axios.com/2026/01/08/google-ai-gmail-proofreader",
+    "title": "Google is adding an \"AI Inbox\" to Gmail"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-closed-my-inbox-and-waited-to-see-how-the-afternoon-went-i-gave-chatgpt-permission-to-watch-my-inbox-then-stopped-checking-my-email",
+    "title": "'I closed my inbox and waited to see how the afternoon went' - I gave ChatGPT permission to watch my inbox, then stopped checking my email"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/i-emailed-myself-every-day-for-a-month-and-let-gemini-write-back-heres-what-happened",
+    "title": "I emailed myself every day for a month and let Gemini write back - here's how it transformed my workflow"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30076,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 342,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "08b35b96aa7eac4b",
+ "privacy": "clear"
+}

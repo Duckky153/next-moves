@@ -1,0 +1,14 @@
+{
+ "request_sha": "f2f07576cdf56ca9783f",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It replaces one line and adds no FAQ repeating that line.",
+  "rule_19": "The replacement describes Sauna’s actions without a contrast turn.",
+  "rule_20": "The weekly read checks page citations and whether answers name Sauna for PDF summaries."
+ }
+}

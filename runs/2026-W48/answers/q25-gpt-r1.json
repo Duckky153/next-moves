@@ -1,0 +1,162 @@
+{
+ "question_id": "q25",
+ "question_sha": "89770ec05bd09f0f",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:15:19Z",
+ "finished_at": "2026-11-25T22:15:31Z",
+ "duration_ms": 12095,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**GoodTime** is a strong fit if you need AI to coordinate panel interviews. Its scheduling software supports single day and multi day panels, checks interviewer availability across calendars, and can automate scheduling and rescheduling. It also integrates with ATS platforms including Greenhouse, Lever, Workday, and Ashby. [GoodTime Hire](https://goodtime.io/products/hire/) · [GoodTime’s AI scheduling details](https://support.goodtime.io/articles/2022307295-goodtime-and-ai) · [ATS integrations](https://goodtime.io/)\n\nIf you already use another recruiting platform, check that GoodTime integrates with your ATS and calendar setup before choosing it.",
+ "search": {
+  "queries": [
+   "AI interview scheduling across hiring panel recruiters product official",
+   "recruiting interview scheduling software panel interviews AI official",
+   "GoodTime interview scheduling AI panel scheduling official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/no-recruiting-team-can-talk-to-thousands-of-people-but-study-finds-90-percent-of-recruiters-admit-they-turned-away-real-candidates-they-thought-were-ai",
+    "title": "'No recruiting team can talk to thousands of people': But study finds 90% of recruiters admit they turned away real candidates they thought were AI"
+   },
+   {
+    "url": "https://support.goodtime.io/articles/2022307295-goodtime-and-ai",
+    "title": "GoodTime and AI"
+   },
+   {
+    "url": "https://support.goodtime.io/articles/4405859123-overview-interview-settings",
+    "title": "Overview - Interview Settings"
+   },
+   {
+    "url": "https://goodtime.io/products/hire/zero-click-interview-scheduling/",
+    "title": "Zero-Click Interview Scheduling | GoodTime"
+   },
+   {
+    "url": "https://goodtime.io/",
+    "title": "GoodTime | Smarter Interview Scheduling, Better Experiences"
+   },
+   {
+    "url": "https://support.goodtime.io/articles/8966768083-1-goodtime-101",
+    "title": "1. GoodTime 101"
+   },
+   {
+    "url": "https://support.goodtime.io/articles/6938424289-automatic-scheduling-email-configuration",
+    "title": "Automatic Scheduling & Email Configuration"
+   },
+   {
+    "url": "https://support.goodtime.io/articles/8267843011-goodtime-product-overview",
+    "title": "GoodTime Product Overview"
+   },
+   {
+    "url": "https://support.goodtime.io/articles/5165293154-how-to-superday-interview-scheduling",
+    "title": "How To - Superday Interview Scheduling"
+   },
+   {
+    "url": "https://goodtime.io/products/hire/",
+    "title": "Automated Interview Scheduling Software | GoodTime"
+   },
+   {
+    "url": "https://support.goodtime.io/articles/9981475219-request-availability-candidate-view",
+    "title": "Request Availability - Candidate View"
+   },
+   {
+    "url": "https://releases.eightfold.ai/announcements/global-ai-interview-automation",
+    "title": "Eightfold - Product updates | Global AI interview automation"
+   },
+   {
+    "url": "https://support.goodtime.io/hc/en-us/article_attachments/19031345750679",
+    "title": "JOBVITE HIRE"
+   },
+   {
+    "url": "https://support.goodtime.io/articles/5334754469-flexible-scheduling-webinar-q-a",
+    "title": "Flexible Scheduling Webinar + Q&A"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=mJvVb4hNRAs",
+    "title": "Zero click interview scheduling:  From first touch to final offer | GoodTime - YouTube"
+   },
+   {
+    "url": "https://goodtime.io/wp-content/uploads/2022/07/Goodtime_Interview_Process.pdf",
+    "title": "Tips for Candidates"
+   },
+   {
+    "url": "https://support.peoplefluent.com/hc/en-us/article_attachments/9107169817881",
+    "title": "PeopleFluent Recruiting 22.07"
+   },
+   {
+    "url": "https://download.oracle.com/ocomdocs/global/apps_25D/hcm/generic/spot/HCM_25D_Spotlight.pdf",
+    "title": "What’s different?"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YZZXGc9sgqU",
+    "title": "Interview scheduling with GoodTime - YouTube"
+   },
+   {
+    "url": "https://offer.glider.ai/hubfs/Sales%20Collateral/Data%20Sheets%202025/Interview%20Panel%20Management%20%20Glider%20AI%20June%202025.pdf?hsLang=en",
+    "title": "Datasheets"
+   },
+   {
+    "url": "https://goodtime.io/assets/msa-2023.pdf",
+    "title": "GoodTime Master Service Agreement and DPA - FINAL.docx"
+   },
+   {
+    "url": "https://apnews.com/article/7fe655dbba3b54416248edc07b238f47",
+    "title": "One Tech Tip: Your next job interview could be with an AI bot"
+   },
+   {
+    "url": "https://time.com/7306955/ai-job-interview-recruitment/",
+    "title": "When Your Job Interviewer Isn't Human"
+   },
+   {
+    "url": "https://www.techradar.com/best/recruitment-platforms",
+    "title": "Best recruitment platform of 2026"
+   },
+   {
+    "url": "https://www.axios.com/2022/02/16/automated-job-interviews",
+    "title": "Your next job interview could be with a robot"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/this-hiring-expert-says-ai-could-finally-fix-one-of-the-most-frustrating-parts-of-job-hunting",
+    "title": "This hiring expert says AI could finally fix one of the most frustrating parts of job hunting"
+   },
+   {
+    "url": "https://www.reddit.com/r/humanresources/comments/1nxhxjt/interview_scheduling_with_workday_na/",
+    "title": "Interview scheduling with Workday [n/a]"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ICIMS",
+    "title": "ICIMS"
+   },
+   {
+    "url": "https://www.reddit.com/r/recruiting/comments/15m13o4",
+    "title": "Scheduling Tool: Prelude vs Goodtime. Open to others too."
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HireVue",
+    "title": "HireVue"
+   },
+   {
+    "url": "https://www.reddit.com/r/hiretruffle/comments/1u6i384/we_onboarded_oneway_interview_software_in_a_day/",
+    "title": "We onboarded one-way interview software in a day. Here's the process."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30105,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 246,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "408e2b26c0cc9480",
+ "privacy": "clear"
+}

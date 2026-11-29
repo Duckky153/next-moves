@@ -1,0 +1,260 @@
+{
+ "question_id": "q06",
+ "question_sha": "784aac6c53932e4f",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:37:44Z",
+ "finished_at": "2026-11-25T22:38:04Z",
+ "duration_ms": 19474,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Yes—AI can make inbox zero a realistic daily routine, but it can’t guarantee it.** The best options sort or archive routine mail and prepare replies, while you still handle decisions and approve important messages.\n\nFor a tool that actively clears clutter and drafts replies, [Inbox Zero](https://www.getinboxzero.com/about) works with Gmail and Outlook; it offers automated labels and actions, bulk unsubscribe, and drafts for you to review and send. [Superhuman’s Email Assistant](https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail) can label and archive messages, draft replies, and set reminders in Gmail. If you already use Gmail, [Gemini in Gmail](https://support.google.com/mail/answer/14355636) can summarize threads and suggest or draft replies, though it’s more of an assistant than a fully automatic inbox cleaner.\n\nSo: **yes, if you’re willing to set rules and review drafts; no AI can safely promise a perfectly empty inbox without your judgment.**",
+ "search": {
+  "queries": [
+   "AI email assistant automatically inbox zero daily email triage official",
+   "AI email assistant inbox zero official features email manage unsubscribe draft replies",
+   "site:getinboxzero.com AI email assistant automate labels draft review Gmail Outlook official",
+   "site:superhuman.com AI email triage auto draft official inbox zero",
+   "site:support.google.com Gmail Gemini summarize emails draft replies official"
+  ],
+  "results": [
+   {
+    "url": "https://www.getinboxzero.com/ai-assistant-chat",
+    "title": "AI Email Assistant for Slack, Telegram & Web | Inbox Zero"
+   },
+   {
+    "url": "https://www.getinboxzero.com/about",
+    "title": "Inbox Zero | About"
+   },
+   {
+    "url": "https://www.getinboxzero.com/ai-email-assistant",
+    "title": "AI Email Assistant: Triage, Drafts & Automation | Inbox Zero"
+   },
+   {
+    "url": "https://www.getinboxzero.com/email-client",
+    "title": "Open-Source Email Client & App with AI | Inbox Zero"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/inbox-zero-ai-email-assistant/id6759736561?platform=watch",
+    "title": "‎Inbox Zero: AI Email Assistant App - App Store"
+   },
+   {
+    "url": "https://www.replyless.ai/",
+    "title": "AI Inbox Zero for Gmail, Outlook & Zoho | Replyless Email"
+   },
+   {
+    "url": "https://www.postmake.io/tools/inbox-zero",
+    "title": "Inbox Zero – Postmake"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/inbox-zero-ai-email-assistant/id6759736561?platform=mac",
+    "title": "‎Inbox Zero: AI Email Assistant App - App Store"
+   },
+   {
+    "url": "https://www.getinboxzero.com/",
+    "title": "Inbox Zero | Automate and clean your inbox"
+   },
+   {
+    "url": "https://www.serif.ai/ai-email-management",
+    "title": "AI Email Management That Actually Answers | Serif"
+   },
+   {
+    "url": "https://www.getinboxzero.com/ai-email-assistant?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "AI Email Assistant: Triage, Drafts & Automation | Inbox Zero"
+   },
+   {
+    "url": "https://letsgaia.com/features/email",
+    "title": "AI Email Assistant: Triage, Summarize and Reply | GAIA"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UusnveLKwWM",
+    "title": "Inbox Zero - Your AI Email Assistant - YouTube"
+   },
+   {
+    "url": "https://www.replie.email/docs/privacy-policy.pdf",
+    "title": "Privacy Policy"
+   },
+   {
+    "url": "https://docs.belt.ai/resources/Storage/belt-application-end-user-guide.pdf",
+    "title": "Belt Application End User"
+   },
+   {
+    "url": "https://xvxiiiwlonqntbzglrdp.supabase.co/storage/v1/object/public/Assets/Hubflo%20Terms.pdf",
+    "title": "Hubflo Terms"
+   },
+   {
+    "url": "https://documentation.siesta.ai/sai-prod-org/Siesta_AI_Product_Specification_en.pdf",
+    "title": "18.2.2 2. SendEmailAsync"
+   },
+   {
+    "url": "https://spb.hse.ru/mirror/pubs/share/1102340358.pdf",
+    "title": "Perplexity Email Assistant"
+   },
+   {
+    "url": "https://www.getmailbird.com/assets/press/mailbird-press-kit-september-2026.pdf",
+    "title": "Design"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NBw6a8Gs-cU",
+    "title": "Fireflies Email Assistant: your inbox, organized and drafted for you - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1y4v756/i_stopped_drowning_in_email_with_this_one_prompt/",
+    "title": "I stopped drowning in email with this one prompt — it turns my inbox into a 15-minute to-do list"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xekr0k/ai_botagent_for_end_of_day_emailmessagingtodo/",
+    "title": "AI bot/agent for end of day email/messaging/todo list review"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-closed-my-inbox-and-waited-to-see-how-the-afternoon-went-i-gave-chatgpt-permission-to-watch-my-inbox-then-stopped-checking-my-email",
+    "title": "'I closed my inbox and waited to see how the afternoon went' - I gave ChatGPT permission to watch my inbox, then stopped checking my email"
+   },
+   {
+    "url": "https://www.techradar.com/pro/perplexity-launches-an-ai-assistant-for-your-inbox-but-you-wont-believe-how-much-it-costs",
+    "title": "Perplexity launches an AI assistant for your inbox - but you won't believe how much it costs"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/superhuman-email-can-generate-emails-send-reminders-and-more-heres-how-to-sign-up",
+    "title": "I ditched Gmail for an email app that replies for me and shows when messages are read - here's how to try it"
+   },
+   {
+    "url": "https://www.axios.com/2026/01/08/google-ai-gmail-proofreader",
+    "title": "Google is adding an \"AI Inbox\" to Gmail"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1u2x35v/i_was_drowning_in_200_emails_a_day_so_i_built_an/",
+    "title": "I was drowning in 200 emails a day, so I built an open source AI assistant that cleans my inbox and drafts replies in my voice"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1si02d4/how_im_using_ai_to_manage_email_avoidance_as/",
+    "title": "How I'm using AI to manage email avoidance as someone self-employed with ADHD"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1tslblo/built_a_tool_to_uncook_my_email_inbox/",
+    "title": "Built a tool to uncook my email inbox"
+   },
+   {
+    "url": "https://www.reddit.com/r/businessemail/comments/1v3r9hg/best_email_client_for_ai_email_organization/",
+    "title": "Best email client for AI email organization?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1ggkrzv/built_a_solution_to_email_overload_an_ai/",
+    "title": "Built a solution to email overload: An AI assistant that actually manages your inbox [Creator Post]"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1s4l3kf/best_email_manager/",
+    "title": "Best email manager?"
+   },
+   {
+    "url": "https://www.reddit.com/r/automation/comments/1vx96qn/any_good_opensource_automation_for_gmail_triage/",
+    "title": "Any good open-source automation for Gmail triage and follow-ups?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Automate/comments/104vpbv/does_an_ai_email_assistant_exist/",
+    "title": "Does an AI email assistant exist?"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiForSmallBusiness/comments/1tb6i6b/ai_email_tools_all_kind_of_blend_together_now/",
+    "title": "AI email tools all kind of blend together now. What's the best alternative to Fyxer that genuinely saves time?"
+   },
+   {
+    "url": "https://www.reddit.com/r/businessemail/comments/1xk7ugn/any_good_alternatives_to_fyxer_for_managing_email/",
+    "title": "Any good alternatives to Fyxer for managing email and tasks?"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/14355636?co=GENIE.Platform%3DDesktop&hl=en-5",
+    "title": "Collaborate with Gemini in Gmail - Computer - Gmail Help"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16831098?hl=en-GBSheets",
+    "title": "Learn about Gemini features in Gmail - Gmail Help"
+   },
+   {
+    "url": "https://www.getinboxzero.com/about",
+    "title": "Inbox Zero | About"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail",
+    "title": "Email Assistant by Superhuman Mail (Gmail) – Superhuman Help Center"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/16561387?hl=en-AUHello",
+    "title": "Catch up on email threads with AI Overview conversation summaries - Computer - Gmail Help"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005696690317-Superhuman-Mail-MCP-Server",
+    "title": "Superhuman Mail MCP Server – Superhuman Help Center"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005658551053-Auto-Reminders-Auto-Drafts",
+    "title": "Auto Reminders & Auto Drafts – Superhuman Help Center"
+   },
+   {
+    "url": "https://www.getinboxzero.com/blog/post/best-ai-email-assistants",
+    "title": "Best AI Email Assistants in 2026 (Tested)"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005557122957-Write-with-AI",
+    "title": "Write with AI – Superhuman Help Center"
+   },
+   {
+    "url": "https://new.superhuman.com/?after=eyJpZCI6MzM4MTEyLCJkYXRlIjoxNzc5MjA4MzU3fQ",
+    "title": "Superhuman Mail updates"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005583725709-Instant-Reply",
+    "title": "Instant Reply – Superhuman Help Center"
+   },
+   {
+    "url": "https://www.getinboxzero.com/ai-email-assistant?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "AI Email Assistant: Triage, Drafts & Automation | Inbox Zero"
+   },
+   {
+    "url": "https://superhuman.com/mail/shortcuts",
+    "title": "# Superhuman Mail Keyboard Shortcuts"
+   },
+   {
+    "url": "https://blog.superhuman.com/content/files/2023/06/Definitive-Guide-to-Writing-Better-Emails.pdf",
+    "title": "THE RULES OF EMAIL HAVE CHANGED"
+   },
+   {
+    "url": "https://blog.superhuman.com/content/files/2022/05/The-Definitive-Guide---Communication-for-Hybrid-Teams---Superhuman-2.pdf",
+    "title": "Mailing list guidelines"
+   },
+   {
+    "url": "https://blog.superhuman.com/content/files/2022/04/Definitive-guide-to-writing-emails---Superhuman-3.pdf",
+    "title": "Should I Slack, email, or request a meeting?"
+   },
+   {
+    "url": "https://download.superhuman.com/Superhuman_Keyboard_Shortcuts.pdf",
+    "title": "Superhuman Mail Keyboard Shortcuts"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55454,
+  "cached_input_tokens": 39168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 449,
+  "reasoning_output_tokens": 40
+ },
+ "raw_sha256": "52ecaf7373ce89dc",
+ "privacy": "clear"
+}

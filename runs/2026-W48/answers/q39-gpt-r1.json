@@ -1,0 +1,219 @@
+{
+ "question_id": "q39",
+ "question_sha": "53ff240498697b9f",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:16:11Z",
+ "finished_at": "2026-11-25T22:16:26Z",
+ "duration_ms": 15205,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**My default recommendation is ChatGPT’s scheduled tasks** if your recurring work is things like preparing briefings, summarizing updates, or monitoring for changes. You can describe what to do and when in chat, then review or edit the schedule in ChatGPT. Eligible plans support recurring schedules as often as hourly, though task limits vary by plan. [OpenAI’s scheduled tasks guide](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)\n\nIf you want an agent to work across connected tools such as Google Drive or Slack, consider **Claude Cowork’s scheduled tasks**. They’re available on paid plans and can produce recurring outputs like reports and summaries. [Claude’s setup guide](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)\n\nIf the job needs to reliably move data or trigger actions between many business apps, look at **Zapier Agents**: its scheduler can run an agent at set intervals, such as every day at 9 a.m. [Zapier’s trigger documentation](https://help.zapier.com/hc/en-us/articles/45394909914381-Set-up-your-agents-trigger)\n\nFor most people, I’d start with ChatGPT and try one low-risk task—such as a Monday morning briefing—before scheduling anything that sends messages or changes records automatically.",
+ "search": {
+  "queries": [
+   "AI agent recurring tasks schedule official OpenAI ChatGPT tasks agent scheduled tasks",
+   "official AI agent schedule recurring tasks automation agent platform",
+   "Claude scheduled tasks recurring automation official",
+   "Zapier AI agents schedule recurring tasks official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/claude-can-now-write-review-and-approve-its-own-code-heres-why-thats-a-big-deal",
+    "title": "Claude can now write, review and approve its own code - here's why that's a big deal"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.techradar.com/pro/the-internet-of-agents-is-the-next-shift-wipro-tells-us-why-the-next-wave-of-ai-agents-could-boost-your-business-more-than-ever",
+    "title": "'The Internet of Agents is the next shift': Wipro tells us why the next wave of AI agents could boost your business more than ever"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+    "title": "Schedule recurring tasks in Claude Cowork | Claude Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "title": "Scheduled tasks in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/am-et/articles/6825453-chatgpt-release-notes",
+    "title": "ChatGPT release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://developers.openai.com/training/walkthroughs/scheduled-tasks",
+    "title": "ChatGPT Training | Set up scheduled tasks"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/11752874-chatgpt-agent",
+    "title": "ChatGPT agent | OpenAI Help Center"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations",
+    "title": "Scheduled automations | OpenAI API"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations?translationFallback=pt-BR",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
+    "title": "Tasks and memory | ChatGPT Learn"
+   },
+   {
+    "url": "https://learn.chatgpt.com/docs/automations",
+    "title": "Scheduled tasks | ChatGPT Learn"
+   },
+   {
+    "url": "https://help.zapier.com/hc/en-us/articles/45394909914381-Set-up-your-agent-s-trigger",
+    "title": "Set up your agent's trigger – Zapier"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations?site_locale=en",
+    "title": "Scheduled automations | OpenAI API"
+   },
+   {
+    "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/?_bhlid=b229619b8c31d33de07faa7f27a4a4f2202c57cd",
+    "title": "ChatGPT is now a partner for your most ambitious work | OpenAI"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=b-ntWZqHF78",
+    "title": "Scheduled Tasks in Cowork: Set it once, Claude handles the rest - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CToxp125mhc",
+    "title": "Schedule tasks with ChatGPT - YouTube"
+   },
+   {
+    "url": "https://cdn.openai.com/business-guides-and-resources/a-business-leaders-guide-to-working-with-agents.pdf?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "How models shape an agent’s abilities"
+   },
+   {
+    "url": "https://angelogeminiani.github.io/claude-la-guida-completa/en/claude-the-complete-guide.pdf",
+    "title": "Chapter L6.3 — Automations and remote control"
+   },
+   {
+    "url": "https://cdn.openai.com/business-guides-and-resources/identifying-and-scaling-ai-use-cases.pdf",
+    "title": "# 6. Automations"
+   },
+   {
+    "url": "https://www.um-bruch.org/publikationen/claude-code/claude-commands-en.pdf",
+    "title": "<table id=\"e1\">"
+   },
+   {
+    "url": "https://arxiv.cnoctave.top/pdf/2608.26742",
+    "title": "Claude Code Complete User Handbook"
+   },
+   {
+    "url": "https://dnacenta.github.io/claude-certified-architect/guide_en.pdf",
+    "title": "Claude Certified Architect — Foundations"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1i1hxz3/tasks_beta_rolling_out_today/",
+    "title": "Tasks beta - rolling out today"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1re1ncv/did_anyone_else_notice_cowork_now_has_scheduled/",
+    "title": "Did anyone else notice Cowork now has Scheduled Tasks?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y36mkh/claude_code_21330_builtin_charts_easel_loop_and/",
+    "title": "Claude Code 2.1.330: built-in charts (easel), /loop and scheduled tasks now run up to 30 days, more rm commands ask for approval"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1v1mrll/claude_can_create_scheduled_tasks_but_cant_edit/",
+    "title": "Claude can create scheduled tasks but can't edit the ones it made after the cloud update"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1rn94wp/claude_code_just_shipped_loop_schedule_recurring/",
+    "title": "Claude Code just shipped /loop - schedule recurring tasks for up to 3 days"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1rn95o4/claude_code_just_shipped_loop_schedule_recurring/",
+    "title": "Claude Code just shipped /loop - schedule recurring tasks for up to 3 days"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1vf7con/claude_can_start_your_usage_window_while_youre/",
+    "title": "Claude Can Start Your Usage Window While You’re Still Asleep"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1rekpfv/new_in_cowork_scheduled_tasks/",
+    "title": "New in Cowork: scheduled tasks"
+   },
+   {
+    "url": "https://www.reddit.com/r/claude/comments/1v1mu5h/claude_can_create_scheduled_tasks_but_cant_edit/",
+    "title": "Claude can create scheduled tasks but can't edit the ones it made after the cloud update"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1qflv3y/claude_now_works_my_night_shift_heres_how_i_set/",
+    "title": "Claude now works my night shift,  here's how I set up scheduled autonomous coding"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1wp6aut/no_scheduled_section_in_the_claude_android_app/",
+    "title": "No \"Scheduled\" section in the Claude Android app, anyone else?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1sle6tg/now_in_research_preview_routines_in_claude_code/",
+    "title": "Now in research preview: routines in Claude Code"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hermes_Agent",
+    "title": "Hermes Agent"
+   },
+   {
+    "url": "https://www.axios.com/2025/01/14/chatgpt-tasks-openai-ai-assistant",
+    "title": "ChatGPT can remind you to do stuff now"
+   },
+   {
+    "url": "https://www.techradar.com/pro/claude-cowork-can-now-handle-all-your-recurring-work-tasks",
+    "title": "Good new for forgetful workers - Claude Cowork can now handle all your recurring work tasks, so no more missing those weekly reports"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/i-built-a-claude-agent-to-manage-my-inbox-and-it-changed-how-i-handle-email",
+    "title": "I built a Claude agent to manage my inbox - and it changed how I handle email"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/everything-you-need-to-know-about-openais-new-agent-for-chatgpt-including-how-to-access-it-and-what-it-can-do",
+    "title": "Everything you need to know about OpenAI's new agent for ChatGPT - including how to access it and what it can do"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/JobRunr",
+    "title": "JobRunr"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ChatGPT",
+    "title": "ChatGPT"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30230,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 402,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "996b915ac68102c5",
+ "privacy": "clear"
+}

@@ -1,0 +1,194 @@
+{
+ "question_id": "q27",
+ "question_sha": "cb4127d5d2bf9227",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:34:36Z",
+ "finished_at": "2026-11-25T22:34:48Z",
+ "duration_ms": 12244,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can be useful for a **first draft** of monthly variance commentary, especially when you provide the actuals, budget or forecast, and verified drivers. It can summarize movements and make the wording more consistent. The figures and causes should come from your trusted finance data and analysis; don’t rely on a general AI model to calculate variances or infer why they happened.\n\nA practical workflow is to give it a table of validated variances and drivers, ask it to draft concise commentary using only those facts, and have you check each claim against the source before sharing. The research on AI for FP&A describes this pattern: deterministic calculations and grounded source data, with an analyst reviewing the generated narrative ([FP&A research paper](https://www.papjournals.com/index.php/edm/article/view/1163)). The U.S. Treasury’s Financial Stability Oversight Council also flags that generative AI outputs can be hard to trace and that data governance matters in financial use ([FSOC Annual Report](https://home.treasury.gov/system/files/261/FSOC2023AnnualReport.pdf)).\n\nFor example, you could prompt: *“Using only the attached validated figures and driver notes, draft three concise bullets explaining the largest month-over-month variances. Don’t infer causes or add numbers. Flag any variance without a supplied explanation.”* Use only an AI tool approved for your company’s financial data, and review the draft before it goes into a management report.",
+ "search": {
+  "queries": [
+   "AI generated financial variance commentary monthly close analyst accuracy controls finance official",
+   "generative AI finance variance analysis commentary human review source data controls",
+   "CFO generative AI financial reporting controls guidance variance analysis"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/the-internet-of-agents-is-the-next-shift-wipro-tells-us-why-the-next-wave-of-ai-agents-could-boost-your-business-more-than-ever",
+    "title": "'The Internet of Agents is the next shift': Wipro tells us why the next wave of AI agents could boost your business more than ever"
+   },
+   {
+    "url": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2721889",
+    "title": "Explainable AI for Financial Cost Variance Analysis: A Human-in-the-Loop Workflow for Anomaly Screening and Explanation"
+   },
+   {
+    "url": "https://www.papjournals.com/index.php/edm/article/view/1163",
+    "title": "Large Language Models in FP&A: An Architecture for Grounded Variance Commentary and Driver-Based Narrative Generation"
+   },
+   {
+    "url": "https://home.treasury.gov/system/files/261/FSOC2023AnnualReport.pdf?_sp=066cc07e-03e7-40db-bcc0-f54c7c0f6e8b",
+    "title": "FSOC Annual Report 2023"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis",
+    "title": "\"AI Variance Analysis and Management Commentary\""
+   },
+   {
+    "url": "https://iasplus.com/content/b7165ae2-2bf7-4acc-a1de-b146fc7109af",
+    "title": "Heads Up — COSO Releases Publication on Internal Controls Related to Generative AI (April 3, 2026)"
+   },
+   {
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/12/generative-artificial-intelligence-in-finance_37bb17c6/ac7149cc-en.pdf",
+    "title": "Generative artificial intelligence in finance (EN)"
+   },
+   {
+    "url": "https://www.mdpi.com/2673-7116/6/4/55",
+    "title": "Generative AI in Accounting Policies and Estimates: Safeguarding Professional Judgment and Addressing Managerial Bias"
+   },
+   {
+    "url": "https://doi.org/10.1146%2Fannurev-financial-112923-020503",
+    "title": "Generative AI and Finance"
+   },
+   {
+    "url": "https://www.sage.com/en-us/-/media/files/sagedotcom/us/documents/pdf/cl-int-us-med-agentic-ai-research-executive-brief-tofu-exs.pdf",
+    "title": "The Emerging Economics of Agentic AI in the Finance Function"
+   },
+   {
+    "url": "https://saudijournals.com/media/articles/SJEF_103_118-127.pdf",
+    "title": "Saudi Journal of Economics and Finance"
+   },
+   {
+    "url": "https://www.gao.gov/assets/880/879572.pdf",
+    "title": "GAO-25-107197, Accessible Version, ARTIFICIAL INTELLIGENCE: Use and Oversight in Financial Services"
+   },
+   {
+    "url": "https://arxiv.org/abs/2503.16974",
+    "title": "Assessing Consistency and Reproducibility in the Outputs of Large Language Models: Evidence Across Diverse Finance and Accounting Tasks"
+   },
+   {
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1475-679x.70050",
+    "title": "Generative AI in Financial Reporting"
+   },
+   {
+    "url": "https://www.datarails.com/blog/variance-analysis-in-finance/",
+    "title": "Variance Analysis in Finance: Fix the Data, Then Explain"
+   },
+   {
+    "url": "https://papjournals.com/plugins/generic/pdfJsViewer/pdf.js/web/viewer.html?file=https%3A%2F%2Fpapjournals.com%2Findex.php%2Fedm%2Farticle%2Fdownload%2F1119%2F740%2F2329",
+    "title": "462-491-6-Digital+Transformation+and+Financial+Reporting+Quality.pdf"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1057/s41261-026-00371-9",
+    "title": "Bridging the AI governance gap: systematic weaknesses and targeted solutions in financial model risk management"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/ai-for-finance/ai-accuracy-controls-in-finance",
+    "title": "\"Accuracy Controls for AI in Finance: Preventing Wrong Numbers\""
+   },
+   {
+    "url": "https://www.ascent-ga.com/insights/when-ai-generated-data-seeds-financial-reporting-a-governance-guide",
+    "title": "When AI-Generated Data Seeds Financial Reporting: A Governance Guide — Ascent Governance & Advisory"
+   },
+   {
+    "url": "https://www.f3insights.com/blog/articles/ai-variance-analysis-audit-trail/",
+    "title": "Putting an AI agent on variance analysis without breaking the audit trail · F3 Insights"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1xtp979/ten_claude_chatgpt_prompts_for_spending_less_time/",
+    "title": "Ten Claude/ ChatGPT prompts for spending less time checking AI work"
+   },
+   {
+    "url": "https://www.techradar.com/pro/we-cant-control-ai-if-we-cant-control-where-it-gets-its-information-from",
+    "title": "We can't control AI if we can't control where it gets its information from"
+   },
+   {
+    "url": "https://www.itpro.com/business/business-strategy/finance-teams-are-wasting-a-quarter-of-their-week-checking-ai-slop",
+    "title": "Finance teams are wasting a quarter of their week checking AI slop"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/the-hidden-cost-of-ai-is-now-governance",
+    "title": "The hidden cost of AI is now governance"
+   },
+   {
+    "url": "https://www.techradar.com/pro/ai-cant-mark-its-own-homework",
+    "title": "AI can't mark its own homework"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tqnnz6/the_fastest_way_to_lose_trust_in_ai_inside/",
+    "title": "The fastest way to lose trust in AI inside Finance: ask it to calculate something important."
+   },
+   {
+    "url": "https://www.kiplinger.com/personal-finance/can-ai-help-with-your-finances",
+    "title": "Can AI Help With Your Finances?"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1vzgzjw/how_to_audit_aigenerated_variance_commentary_a/",
+    "title": "How to Audit AI-Generated Variance Commentary: A 5-Step Framework for FP&A Teams"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/inside-chatgpt-for-financial-services-what-early-access-users-can-actually-do",
+    "title": "Inside ChatGPT for Financial Services: What early access users can actually do"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tosuyf/ai_agents_wrote_our_entire_management_commentary/",
+    "title": "AI agents wrote our entire management commentary this close, what we learned: The data layer is the constraint, not the AI. The CFO's guide to automated variance analysis."
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1us7kkt/using_ai_to_find_root_cause_in_variance_analysis/",
+    "title": "Using AI to find root cause in variance analysis before writing management commentary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Entity-level_control",
+    "title": "Entity-level control"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tc2frw/the_llm_trust_map_every_fpa_team_should_build/",
+    "title": "The LLM trust map every FP&A team should build before touching AI"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1totxmf/the_nohype_ai_starter_kit_for_finance_teams_the/",
+    "title": "The No-Hype AI Starter Kit for Finance Teams: The Practical FP&A AI Playbook for Teams Still Living in Spreadsheets"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1uwun6n/peerreviewed_research_just_made_the_case_for/",
+    "title": "Peer-Reviewed Research Just Made the Case for Governed Financial AI. Every CFO Should Read It."
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1u0jfjp/a_beginnerfriendly_breakdown_of_where_ai_fits_in/",
+    "title": "A Beginner-Friendly Breakdown of Where AI Fits in FP&A"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tcmsxz/una_case_study_how_ai_transforms_variance/",
+    "title": "Una Case Study: How AI Transforms Variance Explanations to Board-Ready Storytelling"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1t7rbcu/the_real_reason_fpa_teams_are_still_stuck_in_ai/",
+    "title": "The Real Reason FP&A Teams Are Still Stuck in AI Pilot Mode"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tdfjog/the_5_ai_hallucinations_finance_teams_need_to/",
+    "title": "The 5 AI Hallucinations Finance Teams Need to Control Before They Reach the Board"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30158,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 407,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "81493840501f3f44",
+ "privacy": "clear"
+}

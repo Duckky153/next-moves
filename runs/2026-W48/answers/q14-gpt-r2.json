@@ -1,0 +1,203 @@
+{
+ "question_id": "q14",
+ "question_sha": "b37ad9fbdb1ab26c",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:28:55Z",
+ "finished_at": "2026-11-25T22:29:09Z",
+ "duration_ms": 14910,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You can automate this by connecting three steps: capture the meeting, extract action items, and send them to your task manager.\n\n- **If you use Zoom:** Connect a task app such as Asana to Zoom AI Companion. Zoom’s Asana integration can create tasks using context from meetings and chats. [Asana for Zoom](https://marketplace.zoom.us/apps/YflzCBGNSZWgmRI9A0Asog)\n- **If you use Microsoft Teams or Outlook:** Copilot can suggest action items from meetings. For tasks you can track in Planner, add a task list to shared meeting notes; those tasks are available in Planner and Tasks in Teams. [Copilot in Teams](https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams) · [Add a task list to meeting notes](https://support.microsoft.com/en-gb/planner/add-a-task-list-to-meeting-notes)\n- **If you use different meeting and task apps:** A meeting assistant such as Fireflies can extract action items and connect them to project management tools including Asana and Trello. [Fireflies supported platforms](https://guide.fireflies.ai/articles/9300693157-project-management-platforms-supported)\n\nTo set it up, connect your meeting tool to your task app, choose where new tasks should go, and enable the action-item or task-creation feature. Have the system suggest an owner and due date, then review those fields before tasks are assigned—meeting AI can misread who committed to what.",
+ "search": {
+  "queries": [
+   "official meeting action items automatically create tasks integration AI meeting assistant project management",
+   "official Zoom AI Companion meeting summary action items integrations tasks Asana",
+   "official Microsoft Teams Copilot meeting recap tasks Planner action items",
+   "official Fireflies AI action items task integrations Asana Trello"
+  ],
+  "results": [
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-to-do-survived-years-of-neglect-but-its-now-headed-to-the-microsoft-graveyard",
+    "title": "Microsoft's answer for personal Microsoft To Do users is an export button and a goodbye"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-teams/microsoft-teams-is-getting-ai-powered-voice-phishing-detection-for-calls",
+    "title": "Microsoft Teams will use AI to detect suspicious calls"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams?wt.mc_id=M365-MVP-5005370",
+    "title": "Catch up on meetings with Microsoft Copilot in Teams | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/office/latest-updates-in-copilot-for-teams",
+    "title": "Latest updates in Copilot for Teams | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/teams/meetings-events/recap-a-teams-meeting",
+    "title": "Recap a Teams meeting | Microsoft Support"
+   },
+   {
+    "url": "https://marketplace.zoom.us/apps/YflzCBGNSZWgmRI9A0Asog",
+    "title": "Asana for Zoom"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Unlock%2BAI%2BCompanion%27s%2BPotential/732c559290c911ef999ea686e1d9339f",
+    "title": "When you don’t have time for your next steps..."
+   },
+   {
+    "url": "https://news.zoom.com/zoom-rolls-out-new-agentic-ai-offerings-to-save-time-and-drive-connections/",
+    "title": "Zoom rolls out new agentic AI offerings to save time and drive connections | Zoom"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/planner/add-a-task-list-to-meeting-notes",
+    "title": "Add a task list to meeting notes | Microsoft Support"
+   },
+   {
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0078289",
+    "title": "Using AI task creation and management with Zoom Tasks"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/9300693157-project-management-platforms-supported",
+    "title": "Project management platforms supported"
+   },
+   {
+    "url": "https://fireflies.ai/blog/ai-action-items",
+    "title": "AI Action Items: Extract & Route Tasks [2026]"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/meetings/customize-recap-summaries-in-microsoft-teams",
+    "title": "Customize recap summaries in Microsoft Teams | Microsoft Support"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/6653885315-learn-about-the-fireflies-notepad",
+    "title": "Learn about the Fireflies Notepad"
+   },
+   {
+    "url": "https://learn.microsoft.com/microsoftteams/intelligent-recap-without-saving-transcripts",
+    "title": "Intelligent recap in Teams meetings without saving transcripts - Microsoft Teams | Microsoft Learn"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yCEPYl8o4iA",
+    "title": "Catch up your way with Copilot in Teams - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Lvis6ejOaB4",
+    "title": "Microsoft Teams - Turn meetings into actionable insights - YouTube"
+   },
+   {
+    "url": "https://marketingassets.microsoft.com/gdc/gdcYgibMP/original?ocid=eml_pg497534_gdc_comm_mw",
+    "title": "Microsoft Copilot Experience Guide"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/mcaps/dau/documents/fy25/Copilot-Generate-meeting-notes.pdf",
+    "title": "# Generate Meeting Notes using Copilot"
+   },
+   {
+    "url": "https://investors.zoom.us/node/11641/pdf",
+    "title": "Zoom introduces Zoom AI Companion — available at no additional cost with paid Zoom user accounts"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/privacy-lifecycle-zoom-ai-companion.pdf/c6f5242e828b11f09c99e2983581c32e?ampDeviceId=1f5e2dbf-8621-4c69-8849-0542b936ebfd&ampSessionId=undefined",
+    "title": "# The privacy lifecycle of Zoom AI Companion"
+   },
+   {
+    "url": "https://investors.zoom.us/node/13616/pdf?ampDeviceId=0bc84d3d-e61f-4cc4-a472-d8b121bc8c63&ampSessionId=1765152000415",
+    "title": "Zoom rolls out new agentic AI offerings to save time and drive connections"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1y507rd/copilot_meetingrecap_prompt/",
+    "title": "Copilot meeting-recap prompt"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftTeams/comments/1xxqti5/a_tutorial_video_on_how_to_use_new_and_updated/",
+    "title": "A tutorial video on how to use NEW and updated Facilitator in Teams meetings"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1vadjlq/copilot_meeting_facilitator_feature_link_to/",
+    "title": "Co-Pilot Meeting Facilitator feature link to Planner"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xxqt4g/a_tutorial_video_on_how_to_use_new_and_updated/",
+    "title": "A tutorial video on how to use NEW and updated Facilitator in Teams meetings"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1iopruu",
+    "title": "How do I automatically create an MS Planner or To-Do task from Teams meetings follow-up items?"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftTeams/comments/1pip8bq/ai_meeting_notetaker_do_you_actually_read_the/",
+    "title": "AI Meeting Notetaker - Do you actually read the notes?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1jod6iv",
+    "title": "Creating Tasks from Meeting Minutes"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rotdnz/m365_copilot_for_project_managers_12_prompts_i/",
+    "title": "M365 Copilot for project managers, 12 prompts I tested that actually pull from your Planner, Project, and Teams data"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1kawoxv",
+    "title": "Does copilot work with Teams?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1jp2rde",
+    "title": "Teams Copilot Notes Automatically added to Loop"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftTeams/comments/1assq6w",
+    "title": "Microsoft Teams premium and copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1qr8mte/trouble_populating_a_meeting_minutes_report_with/",
+    "title": "Trouble Populating a Meeting Minutes Report with Transcription From Teams Meeting"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://www.itpro.com/software/slackbot-just-got-a-big-update-with-mcp-and-desktop-access",
+    "title": "Slackbot just got a big update with MCP and desktop access"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-teams/microsoft-teams-just-added-an-app-to-help-you-skip-meetings",
+    "title": "Microsoft Teams just added an app to help you skip meetings"
+   },
+   {
+    "url": "https://www.techradar.com/pro/zoom-has-a-host-of-new-ai-tools-it-thinks-can-supercharge-your-productivity",
+    "title": "Zoom has a host of new AI tools it thinks can supercharge your productivity"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-just-unlocked-agent-mode-for-gemini-3-1-here-are-7-things-it-can-now-do-for-you",
+    "title": "Google just unlocked 'Agent Mode' for Gemini 3.1 - here are 7 things it can now do for you"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Copilot",
+    "title": "Microsoft Copilot"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30211,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 451,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "adc92b8bb3bba840",
+ "privacy": "clear"
+}

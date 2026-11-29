@@ -1,0 +1,14 @@
+{
+ "request_sha": "033593385d11b388aeb1",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It replaces one line and adds no FAQ repeating the rewrite.",
+  "rule_19": "The replacement describes Sauna’s email and file behavior without a contrast turn.",
+  "rule_20": "The weekly read checks one thing: whether any q24 answer cites an email page."
+ }
+}

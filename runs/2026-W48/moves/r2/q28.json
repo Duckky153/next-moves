@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/insurance-agents",
+  "headline": "Rewrite agents page lead around renewals",
+  "detail": "In the intro paragraph, replace the first sentence with: \"Sauna is an AI assistant that preps insurance agents for client policy renewals: it pulls each policy coming up for renewal from your CRM, with the client's history and current coverage, into a one-screen brief with talking points and any cross-sell worth raising.\" Leave the rest as is. In a later weekly read, check whether any q28 answer names Sauna.",
+  "current_line": "Sauna is an AI assistant for insurance agents that keeps the book warm while you write business.",
+  "note": null,
+  "sauna_facts": [
+   "Sauna is an AI assistant for insurance agents that keeps the book warm while you write business.",
+   "Sauna preps every renewal and quote from your CRM",
+   "Pull each policy coming up for renewal with the client's history and current coverage into a one-screen brief, with the talking points and any cross-sell worth raising."
+  ],
+  "evidence": [
+   "https://furtherai.com/blog/tools-automate-renewal-pack-brokers",
+   "https://clickup.com/blog/ai-for-insurance-agents",
+   "https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary",
+   "https://agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time"
+  ]
+ },
+ "input_sha": "76d074db71a00179",
+ "candidates": [
+  "https://sauna.ai/use-cases/insurance-agents",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/use-cases/insurance-brokers",
+  "https://sauna.ai/use-cases/policy-analysts"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna is an AI assistant for insurance agents that keeps the book warm while you write business.",
+   "page": "https://sauna.ai/use-cases/insurance-agents"
+  },
+  {
+   "fact": "Sauna preps every renewal and quote from your CRM",
+   "page": "https://sauna.ai/use-cases/insurance-agents"
+  },
+  {
+   "fact": "Pull each policy coming up for renewal with the client's history and current coverage into a one-screen brief, with the talking points and any cross-sell worth raising.",
+   "page": "https://sauna.ai/use-cases/insurance-agents"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q28",
+ "round": 2,
+ "rules": "start+added"
+}

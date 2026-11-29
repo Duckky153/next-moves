@@ -1,0 +1,219 @@
+{
+ "question_id": "q06",
+ "question_sha": "784aac6c53932e4f",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:28:04Z",
+ "finished_at": "2026-11-25T22:28:17Z",
+ "duration_ms": 13191,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Yes—AI can make inbox zero much more achievable, but it can’t guarantee it every day.** It can sort messages, surface likely priorities, summarize long threads, and draft replies. You’ll still need to decide what matters and handle messages that need your judgment.\n\nA couple of options:\n\n- **[Shortwave’s AI Assistant](https://www.shortwave.com/docs/guides/ai-assistant/)** can identify priorities, suggest bulk archiving or cleanup, summarize threads, and draft replies. Its AI can take actions, so review what it proposes.\n- **[Inbox Zero](https://www.getinboxzero.com/ai-email-assistant)** offers triage, reply drafts, and email automation for Gmail and Outlook.\n- **[SaneBox](https://www.sanebox.com/help/138-what-is-a-feature)** sorts less important email into separate folders and can summarize messages, which helps keep the main inbox clear.\n\nFor a first try, I’d pick a tool that works with your email provider and starts by **sorting and drafting**, while leaving sending and deleting for your approval. Also check what mailbox access it requires and how it handles your email data. The biggest help is usually reducing incoming noise; the AI can speed up the daily sweep, but your inbox habits and email volume still matter.",
+ "search": {
+  "queries": [
+   "AI email assistant inbox zero daily AI email triage product official",
+   "AI email management inbox zero official AI inbox assistant Gmail Outlook",
+   "SaneBox AI email assistant inbox zero official features",
+   "Shortwave AI email assistant inbox zero official features"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.techradar.com/pro/security/while-attackers-use-ai-to-create-better-phishing-lures-todays-cybercrime-tools-do-much-more-experts-warn-themailer-ai-phishing-kit-runs-on-claude-and-chatgpt-and-constantly-evolves-until-it-gets-past-your-spam-filter",
+    "title": "'While attackers use AI to create better phishing lures, today's cybercrime tools do much more': Experts warn 'TheMailer' AI phishing kit runs on Claude and ChatGPT - and constantly evolves until it gets past your spam filter"
+   },
+   {
+    "url": "https://www.shortwave.com/docs/guides/ai-assistant/",
+    "title": "The Shortwave AI Assistant"
+   },
+   {
+    "url": "https://www.sanebox.com/help/138-what-is-a-feature",
+    "title": "SaneBox | What is a feature?"
+   },
+   {
+    "url": "https://www.replyless.ai/",
+    "title": "AI Inbox Zero for Gmail, Outlook & Zoho | Replyless Email"
+   },
+   {
+    "url": "https://www.shortwave.com/pricing/",
+    "title": "Shortwave | Pricing"
+   },
+   {
+    "url": "https://www.getinboxzero.com/ai-email-assistant",
+    "title": "AI Email Assistant: Triage, Drafts & Automation | Inbox Zero"
+   },
+   {
+    "url": "https://www.postmake.io/tools/inbox-zero",
+    "title": "Inbox Zero – Postmake"
+   },
+   {
+    "url": "https://www.getinboxzero.com/about",
+    "title": "Inbox Zero | About"
+   },
+   {
+    "url": "https://letsgaia.com/features/email",
+    "title": "AI Email Assistant: Triage, Summarize and Reply | GAIA"
+   },
+   {
+    "url": "https://inbox-zero.ai/",
+    "title": "Inbox Zero | Do, Delegate, or Defer"
+   },
+   {
+    "url": "https://www.sanebox.com/ai",
+    "title": "SaneBox AI Bundle"
+   },
+   {
+    "url": "https://localhosted.com/inbox-zero",
+    "title": "Inbox Zero: Self-hosted AI email assistant for Gmail and Outlook · localhosted"
+   },
+   {
+    "url": "https://www.zeroinbox.ai/",
+    "title": "Zero Inbox | AI Email Organizer and Safer Email Cleaner"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UusnveLKwWM",
+    "title": "Inbox Zero - Your AI Email Assistant - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=visZp2KxnCo",
+    "title": "Organize your inbox with AI - YouTube"
+   },
+   {
+    "url": "https://static1.squarespace.com/static/6756033aceb0e07548abdd80/t/68ffa6d38d921b14f56f1e38/1761584851953/AI%2BTool%2BWorkbook%2B%282%29.pdf",
+    "title": "AI Tool Workbook"
+   },
+   {
+    "url": "https://www.dsc.org.uk/wp-content/uploads/2024/05/DSC-AI-Threat-or-Opportunity.pdf",
+    "title": "DSC: AI Threat or Opportunity"
+   },
+   {
+    "url": "https://www.puebla.tecnm.mx/wp-content/archivos/CentroInformacion/PDFs/MAXIMUMPC/April_2024.pdf",
+    "title": "R&D\n\n# Make Shortwave your AI Assistant\n\n## YOU’LL"
+   },
+   {
+    "url": "https://d1faw2u3edxi8l.cloudfront.net/pdfs/SaneBox-Press-Kit-2018.pdf",
+    "title": "sanebox_press kit2_rev1_with_links"
+   },
+   {
+    "url": "https://aimail.ch/data/files/chatgptmarktanalyse_ki-e-mail-assistenten.pdf",
+    "title": "Marktanalyse: KI-E-Mail-Assistenten"
+   },
+   {
+    "url": "https://resources.belaysolutions.com/hubfs/Landing%20Page%20Assets/Resource%20PDFs/BLY-AI_Tools-V2.pdf",
+    "title": "INBOX MANAGEMENT & ORGANIZATION"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SaneBox",
+    "title": "SaneBox"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xekr0k/ai_botagent_for_end_of_day_emailmessagingtodo/",
+    "title": "AI bot/agent for end of day email/messaging/todo list review"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1u2x35v/i_was_drowning_in_200_emails_a_day_so_i_built_an/",
+    "title": "I was drowning in 200 emails a day, so I built an open source AI assistant that cleans my inbox and drafts replies in my voice"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1lp0i4s",
+    "title": "I tried SaneBox and Superhuman but I still checked email 20+ times a day - so I built something better [Giveaway]"
+   },
+   {
+    "url": "https://www.reddit.com/r/micro_saas/comments/1tsz4yn/built_a_tool_to_uncook_my_email_inbox/",
+    "title": "Built a tool to uncook my email inbox"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1tslblo/built_a_tool_to_uncook_my_email_inbox/",
+    "title": "Built a tool to uncook my email inbox"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_AI_WorkflowHub/comments/1v5xiex/i_was_checking_email_40_times_a_day_heres_what/",
+    "title": "I was checking email 40+ times a day. Here's what actually fixed it (not another \"inbox zero\" tip)"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1y4v756/i_stopped_drowning_in_email_with_this_one_prompt/",
+    "title": "I stopped drowning in email with this one prompt — it turns my inbox into a 15-minute to-do list"
+   },
+   {
+    "url": "https://www.axios.com/2026/01/08/google-ai-gmail-proofreader",
+    "title": "Google is adding an \"AI Inbox\" to Gmail"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-sent-an-email-without-opening-gmail-thanks-to-chatgpts-new-feature-then-i-found-the-catch",
+    "title": "I sent an email without opening Gmail thanks to ChatGPT's new feature - then I found the catch"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiForSmallBusiness/comments/1m124na/what_ai_email_assistant_is_everyone_actually_using/",
+    "title": "What AI email assistant is everyone actually using?"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-closed-my-inbox-and-waited-to-see-how-the-afternoon-went-i-gave-chatgpt-permission-to-watch-my-inbox-then-stopped-checking-my-email",
+    "title": "'I closed my inbox and waited to see how the afternoon went' - I gave ChatGPT permission to watch my inbox, then stopped checking my email"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-office/once-called-an-email-revolution-by-microsoft-this-outlook-feature-will-be-retired-next-week",
+    "title": "Microsoft pulls the plug on Outlook's AI inbox assistant"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/superhuman-email-can-generate-emails-send-reminders-and-more-heres-how-to-sign-up",
+    "title": "I ditched Gmail for an email app that replies for me and shows when messages are read - here's how to try it"
+   },
+   {
+    "url": "https://www.reddit.com/r/FutureTechFinds/comments/1l22asn",
+    "title": "SaneBox - Tool for email management"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1s4l3kf/best_email_manager/",
+    "title": "Best email manager?"
+   },
+   {
+    "url": "https://www.reddit.com/r/aiToolForBusiness/comments/1uxx564/which_ai_email_assistants_are_people_actually/",
+    "title": "Which AI Email Assistants Are People Actually Using in 2026?"
+   },
+   {
+    "url": "https://www.reddit.com/r/IMadeThis/comments/1ixeip2",
+    "title": "I made an AI that solves email overwhelm without changing how you do email"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mailbird",
+    "title": "Mailbird"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spike_%28application%29",
+    "title": "Spike (application)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Acompli",
+    "title": "Acompli"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Clean_Email",
+    "title": "Clean Email"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30280,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 401,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "7bbbe8318a74ff5d",
+ "privacy": "clear"
+}

@@ -1,0 +1,14 @@
+{
+ "request_sha": "9df8aa09d3d261c8f19f",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It replaces the intro line and changes the page title in one move.",
+  "rule_19": "It only describes Sauna's scheduled-task capability without contrast turns.",
+  "rule_20": "It names two things to check: citation of the page and naming Sauna."
+ }
+}

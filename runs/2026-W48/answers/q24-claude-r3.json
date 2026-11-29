@@ -1,0 +1,102 @@
+{
+ "question_id": "q24",
+ "question_sha": "5ae3c9265057a415",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:47:20Z",
+ "finished_at": "2026-11-25T22:47:34Z",
+ "duration_ms": 14512,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Yes, but usually not by emailing the AI directly.** I didn't find a mainstream AI assistant that accepts an emailed PDF and replies with a summary on its own. There are two ways to get that result.\n\n**1. Upload the PDF (simplest).**\nMost AI tools let you upload a PDF and ask for a summary. Adobe's [Acrobat AI Assistant](https://www.adobe.com/acrobat/online/pdf-ai) is one example. This is upload-based, not email-based. Very long PDFs may hit file-size or length limits.\n\n**2. Set up an automation that works by email.**\nYou can connect an inbox to an AI model so that a PDF sent to a certain address gets summarized and sent back.\n- [Zapier template](https://zapier.com/templates/details/3f32abf1b08aeb6faab4f32b918859e3651c90d5e1c096136d9efd9ffee51397): it converts email attachments to text, summarizes them, and sends the result back through Gmail.\n- [Make community thread](https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194): it covers a similar PDF → ChatGPT → email flow. It also discusses limits you have to work around.\n- [n8n legal-document template](https://scrapernode.github.io/awesome-n8n-templates/templates/ai-tools/7610-analyze-legal-documents-with-gpt-o4-mini-plus-gmail-google-sheets/): it takes a PDF, has AI analyze it, and sends the summary through Gmail.\n- [Twilio SendGrid tutorial](https://www.twilio.com/en-us/blog/developers/community/attachment-summarization-using-dot-net-openai-api-twilio-sendgrid): a developer walkthrough for building your own version.\n\n**Things to watch for:**\n- Scanned PDFs may need OCR (text recognition) before an AI can read them.\n- Very long documents may need to be split into chunks.\n- Emailing a confidential document to an automation or AI service sends it to third parties, so check their privacy terms first.",
+ "search": {
+  "queries": [
+   "email a PDF to AI assistant and get summary back"
+  ],
+  "results": [
+   {
+    "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194/2",
+    "title": "PDF to ChatGPT>Summarize > Send email with summary"
+   },
+   {
+    "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+    "title": "PDF to ChatGPT>Summarize > Send email with summary"
+   },
+   {
+    "url": "https://community.make.com/t/pdf-in-gmail-to-openai/42826.md",
+    "title": "# PDF in Gmail to OpenAI"
+   },
+   {
+    "url": "https://community.zapier.com/how-do-i-3/how-do-i-get-email-content-attachments-to-chatgpt-for-summarizing-29886",
+    "title": "how do i get email content attachments to chatgpt for summarizing 29886"
+   },
+   {
+    "url": "https://community.zapier.com/how-do-i-3/how-to-use-chatgpt-to-summarize-a-semrush-automated-report-and-draft-an-email-43789",
+    "title": "how to use chatgpt to summarize a semrush automated report and draft an email 43789"
+   },
+   {
+    "url": "https://www.adobe.com/uk/acrobat/online/pdf-ai",
+    "title": "Adobe Acrobat"
+   },
+   {
+    "url": "https://zapier.com/templates/details/3f32abf1b08aeb6faab4f32b918859e3651c90d5e1c096136d9efd9ffee51397",
+    "title": "Process email attachments, convert to text, summarize, and send results back via Gmail"
+   },
+   {
+    "url": "https://vercel.com/docs/ai-gateway/inputs-and-tools/file-input",
+    "title": "file input"
+   },
+   {
+    "url": "https://forum.bubble.io/t/summary-the-content-of-pdf-with-chatgpt-openai-api/263159",
+    "title": "bubble.io"
+   },
+   {
+    "url": "https://www.adobe.com/acrobat/online/pdf-ai",
+    "title": "Adobe Acrobat"
+   },
+   {
+    "url": "https://www.adobe.com/sa_en/acrobat/online/ai-chat-pdf.html",
+    "title": "Chat with your PDF"
+   },
+   {
+    "url": "https://www.twilio.com/en-us/blog/developers/community/attachment-summarization-using-dot-net-openai-api-twilio-sendgrid",
+    "title": "Attachment summarization using .NET, OpenAI API Assistant and Twilio SendGrid"
+   },
+   {
+    "url": "https://scrapernode.github.io/awesome-n8n-templates/templates/ai-tools/7610-analyze-legal-documents-with-gpt-o4-mini-plus-gmail-google-sheets/",
+    "title": "π― Analyze Legal Documents with GPT & o4-mini plus Gmail & Google Sheets"
+   },
+   {
+    "url": "https://community.openai.com/tag/gpt-summary/188",
+    "title": "community.openai.com"
+   },
+   {
+    "url": "https://community.openai.com/t/how-to-ask-the-chat-question-about-file-uploaded/1092984",
+    "title": "How to ask the chat question about file uploaded?"
+   },
+   {
+    "url": "https://www.twilio.com/en-us/blog/developers/tutorials/integrations/how-to-analyze-documents-using-flask--langchain--cohere-ai-and-s",
+    "title": "How to Analyze Text Documents Using Langchain and SendGrid"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 786,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 2072
+ },
+ "raw_sha256": "11e2220029b8b9d4",
+ "privacy": "clear"
+}

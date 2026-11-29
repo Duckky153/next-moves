@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/financial-analysts",
+  "headline": "Add a variance commentary FAQ",
+  "detail": "Add a new first question to the 'Good to know' FAQ: 'Can Sauna draft my monthly variance commentary?' Answer: 'Yes. It queries your warehouse or sheets, compares to last period, flags the lines that moved beyond your threshold, and drafts the explanation in plain English. It comes back with the draft for your approval.' In a later weekly read, check whether any q27 answer cites this page.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Compare to last period, flag the lines that moved beyond your threshold, and draft the explanation in plain English.",
+   "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "Sauna reads only what you connect, and acts only after you approve.",
+   "Sauna is an AI assistant for financial analysts that pulls the numbers and builds the output."
+  ],
+  "evidence": [
+   "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+   "https://getaleph.com/answers/automate-month-end-close-commentary-ai",
+   "https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026",
+   "https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis"
+  ]
+ },
+ "input_sha": "1fd2e105ccf80578",
+ "candidates": [
+  "https://sauna.ai/use-cases/financial-analysts",
+  "https://sauna.ai/use-cases/financial-advisors",
+  "https://sauna.ai/use-cases/patient-financial-counselors",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Compare to last period, flag the lines that moved beyond your threshold, and draft the explanation in plain English.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  },
+  {
+   "fact": "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  },
+  {
+   "fact": "Sauna is an AI assistant for financial analysts that pulls the numbers and builds the output.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q27",
+ "round": 2,
+ "rules": "start+added"
+}

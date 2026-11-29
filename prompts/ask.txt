@@ -1,0 +1,3 @@
+Search the web, then answer the question below as you would for anyone who asked it. Link each web page you rely on with a markdown link. Answer in one go; do not ask a question back.
+
+Question: {question}

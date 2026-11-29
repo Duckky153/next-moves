@@ -1,0 +1,141 @@
+{
+ "question_id": "q13",
+ "question_sha": "5534e45536221876",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:15:36Z",
+ "finished_at": "2026-11-25T22:15:44Z",
+ "duration_ms": 8401,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Lindy** is one option: its meeting-prep routine can send you an automatic briefing before calls with attendee details, past context, and the agenda. You can choose which meetings it covers and when the brief arrives. [Lindy meeting prep](https://www.lindy.ai/docs/features/meeting-assistant/meeting-prep)\n\nFor sales calls, **Avoma** can build a brief from calendar details, previous meetings, CRM records, emails, and relevant web information. [Avoma customer meeting prep](https://www.avoma.com/revenue-execution/prepare-for-a-customer-call)",
+ "search": {
+  "queries": [
+   "AI brief me who I'm meeting before each call meeting briefing assistant official",
+   "AI meeting assistant pre-call brief contact context official product"
+  ],
+  "results": [
+   {
+    "url": "https://www.oliv.ai/product-docs/agents/meeting-assistant/",
+    "title": "AI Meeting Assistant: Pre-Call Briefs, Drafted Follow-Ups and CRM Field Updates | Oliv AI"
+   },
+   {
+    "url": "https://oliv.ai/agents/meeting-assistant",
+    "title": "Meeting Assistant | Oliv AI"
+   },
+   {
+    "url": "https://getevan.ai/",
+    "title": "The AI Worker for Meeting Preparation | Evan by Zams"
+   },
+   {
+    "url": "https://www.avoma.com/revenue-execution/prepare-for-a-customer-call",
+    "title": "Customer meeting prep | Avoma"
+   },
+   {
+    "url": "https://signin.askjo.ai/use/meetings",
+    "title": "AI Meeting Assistant — Walk Into Every Meeting Prepared | jo"
+   },
+   {
+    "url": "https://sistava.com/en/ai-agents/executive-assistant/meeting-prep",
+    "title": "AI Meeting Prep and Pre-Call Briefs | Sistava"
+   },
+   {
+    "url": "https://cf-www.town.com/routines/pre-meeting-brief",
+    "title": "Meeting Brief — AI Meeting Prep Before Every Call | Town"
+   },
+   {
+    "url": "https://www.lindy.ai/docs/features/meeting-assistant/meeting-prep",
+    "title": "Meeting Prep - Lindy Documentation"
+   },
+   {
+    "url": "https://crew.you/",
+    "title": "Crew — the AI work assistant for briefings, meeting prep and email replies"
+   },
+   {
+    "url": "https://getgreg.io/",
+    "title": "Greg: AI Executive Assistant for Meetings | getgreg.io"
+   },
+   {
+    "url": "https://meeting.ai/en/p/ai-meeting-assistant",
+    "title": "AI Meeting Assistant: Before, During, After – Meeting.ai"
+   },
+   {
+    "url": "https://vibecodershq.com/bots/meeting-prep",
+    "title": "Meeting Prep: AI Meeting Brief Before Every Call"
+   },
+   {
+    "url": "https://help.enreach.com/docs/manuals/english/EnreachContact_iOS.pdf",
+    "title": "EnreachContact_iOS.book"
+   },
+   {
+    "url": "https://investors.zoom.us/node/11641/pdf",
+    "title": "Zoom introduces Zoom AI Companion — available at no additional cost with paid Zoom user accounts"
+   },
+   {
+    "url": "https://www.cooley.com/-/media/cooley/event-material/2025-legal-insights/legal-insights---legal-ethics-what-you-need-to-know-for-2026--including-legal-ethics-and-use-of-ai.pdf?hash=C93D3FA3B6090F046EB23BEFC7A2314A&rev=d499740c34f24545a31197f539982cfd",
+    "title": "PowerPoint Presentation"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Unlock%2BAI%2BCompanion%27s%2BPotential/732c559290c911ef999ea686e1d9339f",
+    "title": "When you don’t have time for your next steps..."
+   },
+   {
+    "url": "https://beehiiv-publication-files.s3.amazonaws.com/uploads/downloadables/9b0b3ceb-8cb4-4501-870a-c01ea420c6b3/1eb0c3b8-fd4e-40ad-9784-36fa436f5e57/How_to_Save_10_Hours_of_Sales_Prep_SalesDaily.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCMHTQSE2JGAGXHJ%2F20260519%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260519T165031Z&X-Amz-Expires=604800&X-Amz-Signature=4430c18f32a0b738ac7c0c8bf263dc11ccb4cdd2ddb7af8b0d2fd4a91cfd2a4b&X-Amz-SignedHeaders=host",
+    "title": "How to Save 10 Hours of"
+   },
+   {
+    "url": "https://www.farmcredit.info/FCF/Conference/docs/2024AISlides.pdf",
+    "title": "welcome to brighter"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=r0MQlmoC6EE",
+    "title": "AI Meeting Agent That Turns Notes Into Tasks Automatically | Ask Fellow Demo - YouTube"
+   },
+   {
+    "url": "https://www.axios.com/2026/11/10/anthropic-claude-meetings-knowledge-work",
+    "title": "Anthropic wants Claude to join your meetings"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-replaced-my-morning-news-scroll-with-a-20-minute-ceo-brief-power-prompt-and-im-never-going-back",
+    "title": "I swapped my aimless morning news scroll for a 20-minute AI-generated 'CEO brief' using a specific power prompt, and it has completely changed how I start my day for the better"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/7-gemini-features-that-can-save-you-hours-and-most-people-overlook-them",
+    "title": "7 Gemini features that can save you hours - and most people overlook them"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/i-tried-googles-cc-productivity-agent-in-workspace-and-its-the-personal-assistant-i-cant-afford",
+    "title": "I tried Google's CC productivity agent in Workspace, and it's the personal assistant I can't afford"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/googles-cc-ai-agent-is-a-morning-brief-for-early-birds-that-taps-into-workspace",
+    "title": "Google's CC AI agent is a morning brief for early birds that taps into Workspace"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-gave-muse-access-to-my-personal-data-and-now-i-know-why-personal-agents-are-probably-going-to-change-the-world",
+    "title": "I gave Muse access to my personal data, and now I know why personal agents are probably going to change the world"
+   },
+   {
+    "url": "https://www.reddit.com/r/LLMDevs/comments/1wth14f/meetgieok/",
+    "title": "MeetGieok"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30192,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 215,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "52e437ae6480e197",
+ "privacy": "clear"
+}

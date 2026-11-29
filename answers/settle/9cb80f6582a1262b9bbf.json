@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "It's an /insight/ blog page on a company site promoting a D365 agent. The answer groups it with vendor sources selling these tools, not with news, review, forum or independent sites."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

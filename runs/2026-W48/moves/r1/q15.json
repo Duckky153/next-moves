@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/project-managers",
+  "headline": "Add a recap email FAQ to the PM page",
+  "detail": "In \"Good to know\", add a first question: \"Can Sauna email everyone a recap after our meetings?\" Answer: \"Yes. Give Sauna the meeting transcript and it drafts a clean recap email to attendees, then turns the follow-ups into assigned tickets. Nothing sends until you approve it.\" Next, check the weekly reads for q15. See whether any of them cite this page or name Sauna for meeting recap emails.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Turn a meeting transcript into assigned tickets and a clean recap email to attendees.",
+   "It drafts the nudges and updates; nothing sends until you approve it.",
+   "It pulls status from your tracker and meeting notes, flags stalled work before it slips, fans out meeting recaps into assigned tickets, and drafts the nudges"
+  ],
+  "evidence": [
+   "https://mixmax.com/why-mixmax/ai-meeting-recap-action-items-email",
+   "https://zapier.com/templates/details/send-ai-meeting-summaries-and-follow-ups-to-attendees",
+   "https://techcrunch.com/?p=2484388",
+   "https://guide.fireflies.ai/articles/7339665361-how-to-configure-meeting-recap-emails-and-privacy-settings"
+  ]
+ },
+ "input_sha": "f4776f98987ab4a9",
+ "candidates": [
+  "https://sauna.ai/use-cases/project-managers",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Turn a meeting transcript into assigned tickets and a clean recap email to attendees.",
+   "page": "https://sauna.ai/use-cases/project-managers"
+  },
+  {
+   "fact": "It drafts the nudges and updates; nothing sends until you approve it.",
+   "page": "https://sauna.ai/use-cases/project-managers"
+  },
+  {
+   "fact": "It pulls status from your tracker and meeting notes, flags stalled work before it slips, fans out meeting recaps into assigned tickets, and drafts the nudges",
+   "page": "https://sauna.ai/use-cases/project-managers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q15",
+ "round": 1,
+ "rules": "start"
+}

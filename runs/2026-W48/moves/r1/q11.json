@@ -1,0 +1,72 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/weekly-status-report",
+  "headline": "Publish a weekly status report page",
+  "detail": "Brief: the title and first two sentences answer the question: Sauna drafts your team's weekly status report. Then three steps: connect your project tool, ask Sauna to pull this week's activity by owner, then review the draft (shipped, blocked, next) and approve it. Quote the sample prompt. Link the page from /use-cases and the project tool integration pages. In later weekly reads, check whether q11 answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Pull a status report grouped by owner — shipped, blocked, next",
+   "Pull this week's Asana activity by owner and draft a status report.",
+   "Connect it in one click from the library, or just ask Sauna in chat.",
+   "waits for your approval before it writes anything."
+  ],
+  "evidence": [
+   "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+   "https://notion.com/product/ai/use-cases/automate-weekly-reporting",
+   "https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai",
+   "https://miro.com/templates/weekly-update-writer"
+  ]
+ },
+ "input_sha": "ff2076221c5fef55",
+ "candidates": [
+  "https://sauna.ai/integrations/asana",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Pull a status report grouped by owner — shipped, blocked, next",
+   "page": "https://sauna.ai/integrations/asana"
+  },
+  {
+   "fact": "Pull this week's Asana activity by owner and draft a status report.",
+   "page": "https://sauna.ai/integrations/asana"
+  },
+  {
+   "fact": "Connect it in one click from the library, or just ask Sauna in chat.",
+   "page": "https://sauna.ai/integrations/asana"
+  },
+  {
+   "fact": "waits for your approval before it writes anything.",
+   "page": "https://sauna.ai/integrations/asana"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [
+    "C7 names another product"
+   ],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  },
+  {
+   "attempt": 2,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q11",
+ "round": 1,
+ "rules": "start"
+}

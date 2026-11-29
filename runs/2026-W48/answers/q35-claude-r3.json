@@ -1,0 +1,98 @@
+{
+ "question_id": "q35",
+ "question_sha": "643407e9ee13663b",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:38:39Z",
+ "finished_at": "2026-11-25T22:38:56Z",
+ "duration_ms": 17490,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Short answer:** pick based on the mail system you use. If you use Gmail, start with Gemini. If you use Outlook, start with Copilot. If you want to hand off whole tasks, try Lindy.\n\nMost of the sources below are vendors' own blogs, so treat their rankings as a starting point.\n\n- **Built-in inbox help:** Gemini in Gmail is the most common recommendation. One guide calls it the best built-in assistant for Google Workspace. Copilot does a similar job for Outlook. Both are easy to try because there's nothing new to set up. See the [Jotform Gmail roundup](https://www.jotform.com/ai/agents/gmail-ai-assistant/) and the [Zapier guide](https://zapier.com/blog/best-ai-email-assistant/).\n- **Handing off admin:** Lindy is described as the best AI executive assistant for delegation. It handles proactive scheduling and reminders. See the [Jotform email assistant roundup](https://www.jotform.com/ai/best-ai-email-assistant/).\n- **Meetings and follow-ups:** Fyxer is recommended for meeting notes, summaries and follow-up email drafts. It works inside Gmail and Outlook. See [Fyxer's scheduling guide](https://www.fyxer.com/blog/best-ai-scheduling-assistant).\n- **Email, calendar and Slack in one place:** [Vellum's review](https://www.vellum.ai/blog/best-ai-assistant-for-email-calendar-slack) ranks its own assistant first. It describes one assistant with persistent memory across all three.\n- **Scheduling only:** The [Reply.io scheduling roundup](https://reply.io/blog/best-ai-scheduling-assistant/) compares dedicated tools. Check that a tool is still supported before you commit. The roundups say Clockwise shut down in March 2026 and Reclaim.ai was acquired by Dropbox.\n\n**How to choose:**\n1. Try the assistant built into your email first. It's usually the cheapest and lowest-effort option.\n2. If you still lose time to scheduling or meeting follow-ups, add a dedicated tool like Fyxer or Lindy.\n3. Check current pricing yourself, because some vendors don't publish it.\n4. Start with draft-only permissions, so the assistant doesn't send email on your behalf until you trust it.\n\nSources:\n- [Jotform: The 9 best AI email assistants of 2026](https://www.jotform.com/ai/best-ai-email-assistant/)\n- [Jotform: Best Gmail AI assistants in 2026](https://www.jotform.com/ai/agents/gmail-ai-assistant/)\n- [Vellum: Best AI assistant for email, calendar, Slack](https://www.vellum.ai/blog/best-ai-assistant-for-email-calendar-slack)\n- [Fyxer: Best AI scheduling assistant](https://www.fyxer.com/blog/best-ai-scheduling-assistant)\n- [Reply.io: Best AI scheduling assistants](https://reply.io/blog/best-ai-scheduling-assistant/)\n- [Zapier: Best AI email assistant](https://zapier.com/blog/best-ai-email-assistant/)",
+ "search": {
+  "queries": [
+   "best AI assistant for routine admin tasks email scheduling 2026"
+  ],
+  "results": [
+   {
+    "url": "https://www.jotform.com/ai/best-ai-email-assistant/",
+    "title": "The 9 best AI email assistants of 2026"
+   },
+   {
+    "url": "https://www.jotform.com/ai/agents/gmail-ai-assistant/",
+    "title": "My honest review of the 8 best Gmail AI assistants in 2026"
+   },
+   {
+    "url": "https://www.vellum.ai/md/blog/best-ai-assistant-for-email-calendar-slack",
+    "title": "best ai assistant for email calendar slack"
+   },
+   {
+    "url": "https://www.vellum.ai/blog/best-ai-assistant-for-email-calendar-slack",
+    "title": "← Back to blog"
+   },
+   {
+    "url": "https://resources.rework.com/tools/ai-tools/best-ai-email-tools-2026",
+    "title": "Best AI Email Tools in 2026: 13 AI Email Assistants Ranked by Job"
+   },
+   {
+    "url": "https://www.usecarly.com/blog/best-ai-assistants-for-email-and-calendar/",
+    "title": "Morning desk with an open laptop, a notebook and a cup of coffee, the day's email and meetings already in hand"
+   },
+   {
+    "url": "https://mailmeteor.com/blog/best-ai-email-assistant",
+    "title": "12 Best AI Email Assistants in 2026 (Tested & Reviewed)"
+   },
+   {
+    "url": "https://blog.superhuman.com/ai-email-platform/",
+    "title": "13 best AI email assistants"
+   },
+   {
+    "url": "https://blog.superhuman.com/best-ai-email-assistant/",
+    "title": "Best AI email assistant tools in 2026"
+   },
+   {
+    "url": "https://reply.io/blog/best-ai-scheduling-assistant/",
+    "title": "Best AI Scheduling Assistants for Busy Teams in 2026"
+   },
+   {
+    "url": "https://www.fyxer.com/blog/best-ai-scheduling-assistant",
+    "title": "Back to Blog"
+   },
+   {
+    "url": "https://geekflare.com/guides/best-ai-email-assistants/",
+    "title": "12 Best AI Email Assistants in 2026"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-email-assistant/",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://clean.email/blog/productivity/ai-email-assistant-tools",
+    "title": "10 Best AI Email Assistants in 2026, Including ChatGPT & Claude"
+   },
+   {
+    "url": "https://hiverhq.com/blog/ai-email-assistants",
+    "title": "Blog image"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1352,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 1874
+ },
+ "raw_sha256": "9407a1ed3b918910",
+ "privacy": "clear"
+}

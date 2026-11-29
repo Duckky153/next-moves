@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations",
+  "headline": "Add a plain intro to the integrations page",
+  "detail": "Under the H1, replace the subhead with page text (not an image): \"Sauna is an AI assistant that works with the apps you already use, like Gmail, Outlook and Slack. It pulls context from them, summarizes threads and drafts replies, and shows you the draft before any action writes to a tool.\" Keep the library and MCP line after it. In later weekly reads of q36, check whether any answer cites sauna.ai/integrations.",
+  "current_line": "One AI coworker, wired into your whole stack.",
+  "note": null,
+  "sauna_facts": [
+   "Connect thousands of apps from the library, or add your own with an API key or an MCP server — right from chat.",
+   "Email & messaging Gmail Outlook",
+   "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "summarize threads, draft replies, and pull context from the rest of your stack without leaving the conversation"
+  ],
+  "evidence": [
+   "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+   "https://claude.com/marketplace/connectors-plugins",
+   "https://glean.com/perspectives/top-10-ai-assistants-for-seamless-work-app-integration-in-2026"
+  ]
+ },
+ "input_sha": "aec1a6003c73c17a",
+ "candidates": [
+  "https://sauna.ai/integrations",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/use-cases"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Connect thousands of apps from the library, or add your own with an API key or an MCP server — right from chat.",
+   "page": "https://sauna.ai/integrations"
+  },
+  {
+   "fact": "Email & messaging Gmail Outlook",
+   "page": "https://sauna.ai/integrations"
+  },
+  {
+   "fact": "Any action that writes to Slack, Gmail, or another tool shows you the draft first and waits for your click.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "summarize threads, draft replies, and pull context from the rest of your stack without leaving the conversation",
+   "page": "https://sauna.ai/for-slack"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q36",
+ "round": "control",
+ "rules": "start"
+}

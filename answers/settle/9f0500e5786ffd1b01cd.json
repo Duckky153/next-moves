@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "handsontek.net is not Microsoft's site. The answer cites it only as an overview of Copilot's RSVP feature, which reads as an independent blog. Nothing shows it makes or sells software."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools",
+  "headline": "Ask TechnologyAdvice to consider Sauna",
+  "detail": "Send the note to TechnologyAdvice's editors through the site's editorial contact. The ask is to consider Sauna for their roundup of AI prospecting tools, with a link to the sales representatives use-case page. All six answers relied on roundups like this one. In a later weekly read, check one thing: whether the cited technologyadvice.com roundup lists Sauna.",
+  "current_line": null,
+  "note": "This is the Sauna team at Wordware, writing to the editors. Would you consider including Sauna in your roundup of AI prospecting tools? Sauna is an AI sales assistant for reps and account executives. Before a rep reaches out, it gives a one-screen read on a company and contact (what they do, recent news, the likely hook). It then drafts the first touch, and the rep decides what goes out. Details are at https://sauna.ai/use-cases/sales-representatives.",
+  "sauna_facts": [
+   "Sauna is an AI sales assistant for reps and account executives.",
+   "A one-screen read on a company and contact — what they do, recent news, the likely hook — before you reach out.",
+   "Draft the first touch and the follow-ups in your voice, grounded in what you actually know about them.",
+   "No. Sauna drafts the outreach and follow-ups; you decide what goes out."
+  ],
+  "evidence": [
+   "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools",
+   "https://blog.hubspot.com/sales/best-ai-prospecting-tools",
+   "https://pipeline.zoominfo.com/sales/ai-sales-prospecting-tools",
+   "https://cirrusinsight.com/blog/ai-sales-prospecting?hs_amp=true"
+  ]
+ },
+ "input_sha": "75f0eef023c83e4c",
+ "candidates": [
+  "https://sauna.ai/use-cases/sales-representatives",
+  "https://sauna.ai/use-cases/sales-engineers",
+  "https://sauna.ai/use-cases/sales-managers",
+  "https://sauna.ai/use-cases/sales-operations-managers"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna is an AI sales assistant for reps and account executives.",
+   "page": "https://sauna.ai/use-cases/sales-representatives"
+  },
+  {
+   "fact": "A one-screen read on a company and contact — what they do, recent news, the likely hook — before you reach out.",
+   "page": "https://sauna.ai/use-cases/sales-representatives"
+  },
+  {
+   "fact": "Draft the first touch and the follow-ups in your voice, grounded in what you actually know about them.",
+   "page": "https://sauna.ai/use-cases/sales-representatives"
+  },
+  {
+   "fact": "No. Sauna drafts the outreach and follow-ups; you decide what goes out.",
+   "page": "https://sauna.ai/use-cases/sales-representatives"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q30",
+ "round": 2,
+ "rules": "start+added"
+}

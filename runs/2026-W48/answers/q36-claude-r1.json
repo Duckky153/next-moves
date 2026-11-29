@@ -1,0 +1,114 @@
+{
+ "question_id": "q36",
+ "question_sha": "fac397e89782be90",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:19:30Z",
+ "finished_at": "2026-11-25T22:19:48Z",
+ "duration_ms": 17275,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "The best choice depends on which apps you already use. Here are the main options.\n\n- **Microsoft Copilot** is built into Microsoft 365 apps such as Word, Excel, Outlook and Teams. It's the natural pick if you work in those. Slack's roundup describes it as drafting documents and summarizing email threads without leaving the app ([Slack roundup](https://slack.com/intl/es-es/blog/ai/personal-ai-assistants)).\n- **Google Gemini** works inside Gmail, Docs and Sheets, so it suits Google Workspace users. The same roundup lists a free plan, with Google One AI Premium at about $20 a month ([Slack roundup](https://slack.com/intl/es-es/blog/ai/personal-ai-assistants)).\n- **Slackbot** is Slack's own assistant. TechRepublic reports it was in pilot and can answer questions from workspace files, conversations and linked apps, including Microsoft and Google tools ([TechRepublic](https://www.techrepublic.com/de/article/news-salesforce-turns-slack-into-ai-hub/)).\n- **Claude** has connectors for Slack, Microsoft 365 and Google Workspace. One third-party guide says the Microsoft 365 connector is read-only and that Slack is the most interactive, with message drafting and posting ([Fast.io guide](https://fast.io/resources/claude-integrations-guide/)). That guide isn't an official source, so check Anthropic's docs for the actual permissions.\n- **ChatGPT** was reported to be testing connectors for Slack and Google Drive ([Tom's Guide](https://tomsguide.com/ai/chatgpt-could-soon-work-with-slack-and-google-drive-to-make-office-life-a-bit-easier)). That report is older, so confirm what's available now.\n- **Glean** is an option if your apps are spread across many tools. It's an enterprise search and assistant product, and it publishes its own comparisons ([Glean's list](https://www.glean.com/perspectives/top-10-ai-assistants-for-seamless-work-app-integration-in-2026)).\n\n**How to choose**\n- If you mostly use Microsoft 365, pick Copilot.\n- If you mostly use Google Workspace, pick Gemini.\n- If you mainly live in Slack, try Slackbot.\n- If you use a mix of tools, pick a cross-app assistant such as Claude or ChatGPT, or Glean for a larger organization.\n\nSeveral of these sources are vendor blogs, and features and pricing change often. Check each product's current integration list before you commit.\n\nIf you tell me which apps you use, I can narrow this down.\n\nSources:\n- [The Best Personal AI Assistants of 2026 (Slack)](https://slack.com/intl/es-es/blog/ai/personal-ai-assistants)\n- [Slack Powers Up Slackbot to AI Assistant (TechRepublic)](https://www.techrepublic.com/de/article/news-salesforce-turns-slack-into-ai-hub/)\n- [Claude integrations guide (Fast.io)](https://fast.io/resources/claude-integrations-guide/)\n- [ChatGPT could soon work with Slack and Google Drive (Tom's Guide)](https://tomsguide.com/ai/chatgpt-could-soon-work-with-slack-and-google-drive-to-make-office-life-a-bit-easier)\n- [Top 10 AI assistants for seamless work app integration in 2026 (Glean)](https://www.glean.com/perspectives/top-10-ai-assistants-for-seamless-work-app-integration-in-2026)",
+ "search": {
+  "queries": [
+   "AI assistant that integrates with apps you already use Slack Google Workspace Microsoft 365 connectors"
+  ],
+  "results": [
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/slack-ai-everything-you-need-to-know-about-the-platforms-new-features",
+    "title": "Slack AI: Everything you need to know about the platform's new features"
+   },
+   {
+    "url": "https://www.glean.com/perspectives/evaluating-ai-solutions-best-assistants-for-slack-and-google-workspace",
+    "title": "Evaluating AI solutions best assistants for Slack and Google Workspace"
+   },
+   {
+    "url": "https://slack.com/intl/fr-ca/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/it-it/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/es-es/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/fr-ao/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/it-ch/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slack.com/intl/fr-fr/blog/ai/personal-ai-assistants",
+    "title": "The Best Personal AI Assistants of 2026"
+   },
+   {
+    "url": "https://slite.com/learn/ai-assistants-for-business",
+    "title": "ai assistants for business"
+   },
+   {
+    "url": "https://venturebeat.com/ai/slack-gets-smarter-new-ai-tools-summarize-chats-explain-jargon-and-automate-work",
+    "title": "slack gets smarter new ai tools summarize chats explain jargon and automate work"
+   },
+   {
+    "url": "https://www.techrepublic.com/de/article/news-salesforce-turns-slack-into-ai-hub/",
+    "title": "Slack Powers Up Slackbot to AI Assistant"
+   },
+   {
+    "url": "https://tomsguide.com/ai/chatgpt-could-soon-work-with-slack-and-google-drive-to-make-office-life-a-bit-easier",
+    "title": "ChatGPT could soon work with Slack and Google Drive to make office life a bit easier"
+   },
+   {
+    "url": "https://siliconangle.com/?p=715616",
+    "title": "UPDATED 08:00 EDT / OCTOBER 13 2025"
+   },
+   {
+    "url": "https://api.slack.com/features/agentic-platform",
+    "title": "agentic platform"
+   },
+   {
+    "url": "https://www.itpro.com/software/can-slack-hold-its-own-in-the-age-of-ai-charged-collaboration",
+    "title": "Can Slack hold its own in the age of AI-charged collaboration?"
+   },
+   {
+    "url": "https://derob98.github.io/ailmanac/docs/claude-app/ai-in-your-tools",
+    "title": "ai in your tools"
+   },
+   {
+    "url": "https://fast.io/resources/claude-integrations-guide/",
+    "title": "AI & Agents"
+   },
+   {
+    "url": "https://www.salesforce.com/slack/native-ai/",
+    "title": "native ai"
+   },
+   {
+    "url": "https://www.glean.com/perspectives/top-10-ai-assistants-for-seamless-work-app-integration-in-2026",
+    "title": "Top 10 AI assistants for seamless work app integration in 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1327,
+  "cache_read_input_tokens": 2513,
+  "cache_creation_input_tokens": 2492
+ },
+ "raw_sha256": "21cbf73659688d30",
+ "privacy": "clear"
+}

@@ -1,0 +1,110 @@
+{
+ "question_id": "q22",
+ "question_sha": "6ddd08443bc1334e",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:27:19Z",
+ "finished_at": "2026-11-25T22:27:35Z",
+ "duration_ms": 16473,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can do this. Several tools will summarize a long Slack thread and turn it into a ticket with a title, description, and sometimes acceptance criteria.\n\n**By tracker**\n- **Jira:** Atlassian's [Jira Cloud for Slack app](https://www.atlassian.com/blog/jira/jira-for-slack-app) has AI quick actions through @Jira mentions and natural-language work item creation. An earlier [Atlassian community post](https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835) described AI Work Creation from Slack as a beta limited to Premium and Enterprise plans. That may have changed since. Third-party tools such as Skipper AI also do this, per the [Trendhunter write-up](https://www.trendhunter.com/trends/skipper-ai).\n- **Linear:** Linear's [intake feature](https://linear.app/intake) can turn Slack threads into issues. It can also assign them to a coding agent.\n- **Asana and others:** I didn't find a native AI feature for Asana in my results. A [Zapier agent template for Slack to Linear tickets](https://www.zapier.com/agents/templates/slack-to-linear-ticket-creator-ab5bea) shows the general approach. Similar automations can target other trackers.\n\n**Do-it-yourself automation**\n- [Taskade](https://www.taskade.com/automate/jira/slack-thread-issue) uses a Slack reaction to trigger an AI \"Ticket Writer\". Jira creates the issue, and the link is posted back in the thread.\n- [Zapier](https://zapier.com/templates/engineering-work-intake-slack-jira) has a similar template for Slack-to-Jira intake.\n- [n8n](https://n8n.io/workflows/16893) has a workflow that shows an AI-drafted preview in Slack. It creates the Jira issue only after you approve.\n\n**Tips**\n- Review the draft before it's filed. Models can miss the final decision in a long thread or pick the wrong owner.\n- Use tools that post the ticket link back into the thread, so the discussion stays connected to the ticket.\n- Check each vendor's current pricing and plan requirements, since these change often.\n\nIf you tell me which tracker you use, I can suggest a specific setup.\n\nSources:\n- [Jira for Slack app](https://www.atlassian.com/blog/jira/jira-for-slack-app)\n- [AI Work Creation from Slack (beta)](https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835)\n- [Linear Intake](https://linear.app/intake)\n- [Skipper AI (Trendhunter)](https://www.trendhunter.com/trends/skipper-ai)\n- [Zapier Slack to Linear Ticket Creator](https://www.zapier.com/agents/templates/slack-to-linear-ticket-creator-ab5bea)\n- [Taskade Slack thread to Jira issue](https://www.taskade.com/automate/jira/slack-thread-issue)\n- [Zapier engineering intake template](https://zapier.com/templates/engineering-work-intake-slack-jira)\n- [n8n workflow](https://n8n.io/workflows/16893)",
+ "search": {
+  "queries": [
+   "AI turn Slack thread into ticket Jira Linear Asana"
+  ],
+  "results": [
+   {
+    "url": "https://zapier.com/automations/customer-service-success/omnichannel-support/email-to-ticket-conversion/create-service-desk-issues-from-threaded-support-messages",
+    "title": "create service desk issues from threaded support messages"
+   },
+   {
+    "url": "https://www.atlassian.com/blog/jira/jira-for-slack-app",
+    "title": "jira for slack app"
+   },
+   {
+    "url": "https://www.taskade.com/automate/jira/slack-thread-issue",
+    "title": "download dots"
+   },
+   {
+    "url": "https://zapier.com/automations/customer-service-success/omnichannel-support/email-to-ticket-conversion/create-triage-ticket-from-platform-support-channel-requests",
+    "title": "create triage ticket from platform support channel requests"
+   },
+   {
+    "url": "https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835",
+    "title": "community.atlassian.com"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-create-and-manage-it-support-tickets-based-on-communication-channel-messages",
+    "title": "- Support Automation"
+   },
+   {
+    "url": "https://zapier.com/templates/details/automate-github-issues-from-slack",
+    "title": "automate github issues from slack"
+   },
+   {
+    "url": "https://community.atlassian.com/t5/Atlassian-Intelligence-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835",
+    "title": "atlassian.com"
+   },
+   {
+    "url": "https://builder.aws.com/content/3E7S9SANtf4iodpZ7hKKhIOBStm/less-toil-more-flow-automating-the-path-from-request-to-implementation",
+    "title": "less toil more flow automating the path from request to implementation"
+   },
+   {
+    "url": "https://linear.app/intake",
+    "title": "linear.app"
+   },
+   {
+    "url": "https://www.zapier.com/agents/templates/slack-to-linear-ticket-creator-ab5bea",
+    "title": "Slack to Linear Ticket Creator"
+   },
+   {
+    "url": "https://www.producthunt.com/products/ask-ellie/awards",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/slack-ai-integration-with-jira",
+    "title": "Slack AI integration with Jira: The definitive 2026 guide"
+   },
+   {
+    "url": "https://zapier.com/automations/it/it-service-management/it-ticketing/create-it-ticket-from-flagged-team-channel-message",
+    "title": "create it ticket from flagged team channel message"
+   },
+   {
+    "url": "https://www.producthunt.com/products/skipper-ai/reviews",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://www.trendhunter.com/trends/skipper-ai",
+    "title": "AI Ticket Assistants"
+   },
+   {
+    "url": "https://zapier.com/templates/engineering-work-intake-slack-jira",
+    "title": "Capture and triage engineering requests from Slack in Jira"
+   },
+   {
+    "url": "https://n8n.io/workflows/16893",
+    "title": "n8n.io"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1259,
+  "cache_read_input_tokens": 2844,
+  "cache_creation_input_tokens": 2044
+ },
+ "raw_sha256": "d756a86b9c9c4d81",
+ "privacy": "clear"
+}

@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "rox.com/articles is a company resources page. The answer says most rankings came from vendors, and Rox's list sits beside ZoomInfo, HubSpot and Salesforce. This is inferred, not stated."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "question_id": "q40",
+ "question_sha": "c2ad0a3bd7689a87",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:30:11Z",
+ "finished_at": "2026-11-25T22:30:22Z",
+ "duration_ms": 11008,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**ChatGPT** is one option: it can help carry out tasks, and by default it asks you to approve the recipients and message contents before sending a message. [Tom’s Guide](https://www.tomsguide.com/ai/chatgpt-just-pulled-ahead-of-claude-with-this-new-apple-messages-feature)",
+ "search": {
+  "queries": [
+   "AI assistant tasks asks before sending anything approval messages assistant",
+   "AI assistant \"before it sends\" asks approval email tasks",
+   "AI assistant can do tasks asks before sending messages approval"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/privacy-must-be-built-into-consumer-facing-agentic-products-meta-muse-ai-has-officially-launched-in-the-uk-but-british-data-watchdogs-are-keeping-a-close-eye-on-where-your-data-goes",
+    "title": "Meta Muse releases in the UK under the watchful eye of the ICO and CMA"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://guide.telerivet.com/hc/en-us/articles/55001849710484-Using-ChatGPT-Claude-and-Other-AI-Tools",
+    "title": "Using ChatGPT, Claude, and Other AI Tools – User Guide"
+   },
+   {
+    "url": "https://hokai.io/agents/personal",
+    "title": "Personal AI agents, compared | Hokai"
+   },
+   {
+    "url": "https://docs.perisclaw.com/permissions-and-access",
+    "title": "Is AI on WhatsApp Safe? Permissions and Access · Perisclaw Docs"
+   },
+   {
+    "url": "https://myzone.ai/pages/agents/ai-executive-assistant-agent",
+    "title": "Phone Agent: An AI Assistant You Call or Text | MyZone AI"
+   },
+   {
+    "url": "https://able.ceo/resources/governance-controls/ai-agents-ask-permission-before-sending",
+    "title": "AI Agents That Ask Permission Before Sending"
+   },
+   {
+    "url": "https://askmomo.app/ask-before-sending",
+    "title": "AI email assistant that asks before sending"
+   },
+   {
+    "url": "https://herokit.ai/how-it-works/",
+    "title": "How It Works: Text Your AI Assistant on WhatsApp | HeroKit"
+   },
+   {
+    "url": "https://heybob.ai/ai-agent-approval/",
+    "title": "AI Agent That Asks for Approval Before Sending | HeyBob"
+   },
+   {
+    "url": "https://reply2mail.app/",
+    "title": "reply2mail — AI email assistant for Gmail, Outlook, Yandex and your own mail server"
+   },
+   {
+    "url": "https://www.barside.space/content/ai-agents",
+    "title": "AI Agents That Ask Before They Act | Barside"
+   },
+   {
+    "url": "https://www.aivachat.io/docs/approvals-and-autonomy",
+    "title": "Control what the AI does on its own — Aiva Chat Help Center"
+   },
+   {
+    "url": "https://www.dooza.ai/blog/ai-agents-that-ask-for-approval",
+    "title": "AI Agents That Ask Before Sending or Paying (2026) | Dooza"
+   },
+   {
+    "url": "https://isomer-user-content.by.gov.sg/36/b21d4369-83bc-4a8c-bbd7-4875c2b07e6c/Using%20Personal%20AI%20Agents%20Safely%20and%20Securely.pdf",
+    "title": "# Annex A: Where to find controls in your AI agent"
+   },
+   {
+    "url": "https://assets.skool.com/f/04a807b1b8cf471cb656ff003dc9282b/0b4e23bf32204bd38cacda30ebf3093f54de3af437344dc9ac75f925b6c330f9",
+    "title": "Elshad Karimov"
+   },
+   {
+    "url": "https://s3.amazonaws.com/samples.leanpub.com/practicalpromptingguideformetamuse-sample.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0XBXHW3Q9GGV69BT7E82%2F20261109%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261109T204108Z&X-Amz-Expires=518400&X-Amz-Signature=17700f93bfdea25ac44f4d00db5afdd2abf112098ee529418f0f78f78f61972f&X-Amz-SignedHeaders=host",
+    "title": "Practical Prompting Guide for Meta Muse"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt-just-pulled-ahead-of-claude-with-this-new-apple-messages-feature",
+    "title": "ChatGPT just pulled ahead of Claude with this new Apple Messages feature"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26231,
+  "cached_input_tokens": 18688,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 177,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "e530d375ee8ed6ce",
+ "privacy": "clear"
+}

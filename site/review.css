@@ -1,0 +1,26 @@
+.decide { margin-top: 28px; }
+.decide .in { padding-top: 22px; }
+.two { display: flex; gap: 12px; flex-wrap: wrap; }
+.big { min-height: 52px; padding: 12px 24px; border-radius: 8px; font: 500 16px/24px var(--body); cursor: pointer; }
+.big.go { background: var(--forest); color: #fff; border: 1px solid var(--forest); }
+.big.go:hover { background: var(--forest-hover); }
+.big.no { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+.big.no:hover { background: var(--window); }
+.done { font-size: 16px; line-height: 1.6; color: var(--forest); font-weight: 500; margin: 0 0 16px; }
+#rule { display: grid; gap: 10px; margin-top: 20px; max-width: 64ch; }
+#rule label { font-size: 15px; line-height: 1.5; color: var(--ink); font-weight: 500; }
+#reason { min-height: 52px; padding: 12px 14px; border: 1px solid var(--control); border-radius: 8px; font: 400 16px/1.4 var(--body); color: var(--ink); background: var(--card); }
+#rule .all { display: flex; gap: 8px; align-items: center; font-weight: 400; color: var(--sec); }
+.problems { margin: 0; color: #A33A2B; font-size: 14px; min-height: 1.2em; }
+#rule .big { justify-self: start; }
+details.fold { margin-top: 18px; border-top: 1px solid var(--div); padding-top: 14px; }
+details summary { cursor: pointer; font-size: 14px; line-height: 20px; color: var(--sec); list-style: none; display: inline-flex; align-items: center; gap: 8px; }
+details summary::-webkit-details-marker { display: none; }
+details summary::before { content: ""; width: 7px; height: 7px; border-right: 1.5px solid var(--meta); border-bottom: 1.5px solid var(--meta); transform: rotate(-45deg); transition: transform 150ms var(--ease); }
+details[open] summary::before { transform: rotate(45deg); }
+details summary:hover { color: var(--ink); }
+.facts { list-style: none; padding: 0; margin: 12px 0 0; }
+.facts li { padding: 10px 0; border-bottom: 1px solid var(--div); font-size: 15px; line-height: 1.55; color: var(--sec); }
+.atext { margin: 0; font-size: 15px; line-height: 1.6; color: var(--sec); overflow-wrap: anywhere; }
+details.std { margin-top: 22px; border-top: 1px solid var(--div); padding-top: 14px; }
+details.std ol { font-size: 14px; line-height: 1.6; color: var(--sec); padding-left: 22px; margin: 10px 0 0; }

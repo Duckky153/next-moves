@@ -1,0 +1,110 @@
+{
+ "question_id": "q33",
+ "question_sha": "760b09936bcdad63",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:22:08Z",
+ "finished_at": "2026-11-25T22:22:30Z",
+ "duration_ms": 21839,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can draft your front-desk schedule. Treat the result as a first draft that you review and approve. The search results were mostly vendor marketing, so their claims are unverified.\n\n**What AI does well here**\n- It can build a draft roster from your constraints: coverage for opening hours, peak call and check-in times, staff availability and time off, overtime limits, and preferences. [Enterprise DNA](https://enterprisedna.co/resources/blog/medical-automated-employee-scheduling) describes this kind of automated rota-building. It cites one orthodontic practice that cut a roughly 12-hour biweekly scheduling task to under ten minutes. That is a single vendor anecdote.\n- Dedicated scheduling tools work best when connected to your phone system, patient records, payroll, and front-desk workflow, per [Enterprise DNA's guide](https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation).\n\n**Two different things called \"AI scheduling\"**\n1. **Staff scheduling** is who works which shift. This is what you asked about.\n2. **Patient appointment scheduling** is AI that books, confirms, and reminds patients. Examples are [OmniMD's AI front desk](https://omnimd.com/ai-front-desk/) and [Curogram](https://curogram.com/blog/conversational-ai-for-patient-scheduling-in-clinics?hs_amp=true). It can reduce front-desk workload, which may change how many staff you need at certain hours. The [AAFP-sponsored article](https://www.aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access) recommends keeping human oversight.\n\n**Practical ways to start**\n- **Quick and free:** Give a general AI assistant your rules and availability and ask for a draft. Use first names or initials only, with no patient information. Then check the draft for coverage gaps, labor-law and break rules, and fairness.\n- **Dedicated software:** Scheduling tools with auto-scheduling features can handle recurring needs, shift swaps, and time-off requests.\n\n**What to include in your prompt**\n- Hours of operation and the minimum number of staff at each hour\n- Busiest times, such as Monday mornings and lunch\n- Each person's availability, time off, and maximum hours\n- Any role or skill needs, such as someone who handles insurance verification or speaks another language\n- Overtime, break, and fairness rules, such as rotating weekends\n\n**Cautions**\n- Check any tool's HIPAA position before it touches patient data. Staff scheduling alone doesn't need patient data.\n- The AI can miss local labor rules or unwritten team dynamics, so you should approve the final schedule.\n- The search results didn't compare products on price, HIPAA compliance, or EHR integration. Look at independent reviews before buying.\n\nSources:\n- [Enterprise DNA: automated employee scheduling](https://enterprisedna.co/resources/blog/medical-automated-employee-scheduling)\n- [Enterprise DNA: practice staff scheduling guide](https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation)\n- [OmniMD AI Front Desk](https://omnimd.com/ai-front-desk/)\n- [Curogram: conversational AI for scheduling](https://curogram.com/blog/conversational-ai-for-patient-scheduling-in-clinics?hs_amp=true)\n- [AAFP: How AI reduces front desk burden](https://www.aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access)",
+ "search": {
+  "queries": [
+   "AI staff scheduling medical office front desk scheduling software"
+  ],
+  "results": [
+   {
+    "url": "https://www.zocdoc.com/resources/blog/article/ai-appointment-setter/",
+    "title": "How AI Appointment Setters Free Up Staff and Improve Scheduling"
+   },
+   {
+    "url": "https://www.healthcare-brew.com/stories/how-ai-scheduling-systems-help-manage-hospital-operations",
+    "title": "how ai scheduling systems help manage hospital operations"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/medical-automated-employee-scheduling",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/medical-staff-scheduling-automation",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://www.aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access",
+    "title": "How AI reduces front desk burden: Improved scheduling, communication, and access"
+   },
+   {
+    "url": "https://curogram.com/blog/conversational-ai-for-patient-scheduling-in-clinics?hs_amp=true",
+    "title": "Curogram Blog"
+   },
+   {
+    "url": "https://practicesuite.com/?p=21050",
+    "title": "PracticeSuite Blog"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/medical-automate-staff-scheduling",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://www.myaifrontdesk.com/best-ai-appointment-scheduling-software/healthcare",
+    "title": "NewTake a 60 second quiz to get a free AI lead audit. Scan my Website"
+   },
+   {
+    "url": "https://www.clearwaveinc.com/blog/patient-scheduling-call-center-software-where-does-ai-fit-in/",
+    "title": "Patient Scheduling & Call Center Software: Where Does AI Fit In?"
+   },
+   {
+    "url": "https://omnimd.com/ai-front-desk/",
+    "title": "AI Front Desk Software for Medical Practices"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/medical-multi-location-scheduling",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://curogram.com/blog/ai-workflow-automation-medical-office-complete-guide?hs_amp=true",
+    "title": "Curogram Blog"
+   },
+   {
+    "url": "https://www.myaifrontdesk.com/ai-appointment-booking/medical-practices",
+    "title": "NewTake a 60 second quiz to get a free AI lead audit. Scan my Website"
+   },
+   {
+    "url": "https://www.clearwaveinc.com/?p=16998",
+    "title": "5 Voice AI Capabilities That Save Hours of Staff Time"
+   },
+   {
+    "url": "https://plus.healow.com/blog/automating-patient-scheduling-medical-appointment-reminders/",
+    "title": "healow Price Transparency shown on laptop"
+   },
+   {
+    "url": "https://www.keragon.com/blog/ai-scheduling-for-clinics",
+    "title": "ai scheduling for clinics"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1329,
+  "cache_read_input_tokens": 2852,
+  "cache_creation_input_tokens": 2179
+ },
+ "raw_sha256": "e009f6ddf343c5e0",
+ "privacy": "clear"
+}

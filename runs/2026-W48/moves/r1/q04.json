@@ -1,0 +1,60 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+  "headline": "Ask TechSifted to consider Sauna",
+  "detail": "Send the note to the TechSifted editors on dev.to. It asks them to consider Sauna for the next update of their AI inbox management roundup, and it links to sauna.ai/integrations/gmail. In later weekly reads for q04, check two things: whether the dev.to roundup lists Sauna, and whether reads that cite it now name Sauna alongside the triage and flagging details.",
+  "current_line": null,
+  "note": "This note is from the Sauna team to the TechSifted editors. Please consider Sauna for the next update of your AI inbox management roundup. Sauna is an AI assistant that connects to Gmail. It triages the inbox and flags what needs you with one-line context, and it drafts replies in your voice, grounded in the thread's history. You review and approve before anything goes out. The details are at sauna.ai/integrations/gmail.",
+  "sauna_facts": [
+   "Sauna is the AI assistant that learns how you work, remembers what matters, and builds you software to do it.",
+   "Triage the inbox and flag what needs you, with one-line context",
+   "Draft replies in your voice, grounded in the thread's history",
+   "Sauna works your Gmail: it triages what needs you, drafts replies in your voice, and runs the recurring sends — you review and approve before anything goes out."
+  ],
+  "evidence": [
+   "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo"
+  ]
+ },
+ "input_sha": "23e0e4b9b1b55082",
+ "candidates": [
+  "https://sauna.ai/integrations/gmail",
+  "https://sauna.ai/use-cases/learning-and-development-managers",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna is the AI assistant that learns how you work, remembers what matters, and builds you software to do it.",
+   "page": "https://sauna.ai/brand"
+  },
+  {
+   "fact": "Triage the inbox and flag what needs you, with one-line context",
+   "page": "https://sauna.ai/integrations/gmail"
+  },
+  {
+   "fact": "Draft replies in your voice, grounded in the thread's history",
+   "page": "https://sauna.ai/integrations/gmail"
+  },
+  {
+   "fact": "Sauna works your Gmail: it triages what needs you, drafts replies in your voice, and runs the recurring sends — you review and approve before anything goes out.",
+   "page": "https://sauna.ai/integrations/gmail"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q04",
+ "round": 1,
+ "rules": "start"
+}

@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/financial-analysts",
+  "headline": "Add a variance commentary FAQ entry",
+  "detail": "Make this the first question in Good to know: \"Can Sauna draft my monthly variance commentary?\" Answer in three short sentences. Sauna compares to last period, flags lines past your threshold and drafts the explanation in plain English. You check the figures and confirm the causes. Nothing goes out until you approve. In later weekly reads, check whether q27 answers cite this page or name Sauna as a first-draft option.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Compare to last period, flag the lines that moved beyond your threshold, and draft the explanation in plain English.",
+   "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://getaleph.com/answers/automate-month-end-close-commentary-ai",
+   "https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis",
+   "https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026",
+   "https://solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production"
+  ]
+ },
+ "input_sha": "5f5354c86f19e94a",
+ "candidates": [
+  "https://sauna.ai/use-cases/financial-analysts",
+  "https://sauna.ai/use-cases/financial-advisors",
+  "https://sauna.ai/use-cases/patient-financial-counselors",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Compare to last period, flag the lines that moved beyond your threshold, and draft the explanation in plain English.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  },
+  {
+   "fact": "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q27",
+ "round": 1,
+ "rules": "start"
+}

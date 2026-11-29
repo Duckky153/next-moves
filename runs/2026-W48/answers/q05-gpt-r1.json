@@ -1,0 +1,219 @@
+{
+ "question_id": "q05",
+ "question_sha": "9c18928169384a2b",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:07:42Z",
+ "finished_at": "2026-11-25T22:07:56Z",
+ "duration_ms": 14298,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want replies that learn from emails you’ve already sent, try **[Superhuman’s Email Assistant](https://superhuman.com/agents/email)**. It works with Gmail and Outlook, learns your writing style from sent emails, and can adapt replies to different recipients. You can review and edit its drafts before sending.\n\nIf you use **Gmail**, **[Gemini’s “Help me write”](https://support.google.com/mail/answer/13955415?hl=en-GB)** can use details from your emails and Drive to draft a reply that matches your tone and style. It requires an eligible Google AI or Workspace plan.\n\nFor **Outlook**, **[Copilot](https://www.microsoft.com/en-us/microsoft-365/outlook/ai-email-generator)** is built in and can draft or refine replies, though it may take more prompting to get your personal voice right.\n\n**My pick:** Start with the AI already in your email app. If its drafts still feel generic, try Superhuman, which specifically says it learns from your sent emails.",
+ "search": {
+  "queries": [
+   "AI email assistant drafts replies in your writing style personalized official Gmail Gemini help",
+   "AI email assistant writes in your tone learns style official Superhuman AI",
+   "AI email reply assistant personalized writing style official Outlook Copilot",
+   "AI email assistant drafts replies in your voice official product"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "AI Email Assistant for Gmail and Outlook"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005802896781-Personalization",
+    "title": "Personalization – Superhuman Help Center"
+   },
+   {
+    "url": "https://jace.ai/",
+    "title": "Jace AI | AI Email Assistant for Gmail & Outlook"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail",
+    "title": "Email Assistant by Superhuman Mail (Gmail) – Superhuman Help Center"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/13955415?hl=en-GB",
+    "title": "Draft emails with Gemini in Gmail - Computer - Gmail Help"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005557122957-Write-with-AI",
+    "title": "Write with AI – Superhuman Help Center"
+   },
+   {
+    "url": "https://blog.superhuman.com/introducing-email-assistant/",
+    "title": "Introducing: Email Assistant by Superhuman Mail"
+   },
+   {
+    "url": "https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/",
+    "title": "Superhuman Expands Go Across the Suite, Unveils Personal AI Assistant"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/ai-email-generator",
+    "title": "AI Email Generator: Transform Your Email Writing | Microsoft 365"
+   },
+   {
+    "url": "https://www.demi.ai/email",
+    "title": "Demi - AI Email Assistant for Gmail, Outlook, and Follow-Ups · Demi"
+   },
+   {
+    "url": "https://superhuman.com/email",
+    "title": "Write professional email replies in seconds"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005696690317-Superhuman-Mail-MCP-Server",
+    "title": "Superhuman Mail MCP Server – Superhuman Help Center"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_xYw25i9h_s",
+    "title": "Draft an Email and Refine the Tone with Copilot - YouTube"
+   },
+   {
+    "url": "https://storage.googleapis.com/email-assets.superhuman.com/Superhuman-AI-2026-Checklist-1.pdf",
+    "title": "SUPERHUMAN MAIL"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dLHLNb9ZNFg",
+    "title": "How-to guide for Copilot in Outlook - YouTube"
+   },
+   {
+    "url": "https://storage.googleapis.com/email-assets.superhuman.com/Top-10-Shortcuts-1.pdf",
+    "title": "# SUPERHUMAN MAIL"
+   },
+   {
+    "url": "https://static-web.grammarly.com/1e6ajr2k4140/6aciUJi2rkM8d64mUChpoR/1f6b404be904a3602da761cb0f803bf8/Superhuman_Platform_SOC_3.pdf",
+    "title": "# SUPERHUMAN"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final_linkedin.pdf",
+    "title": "# Use case: Develop customer relationships"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final.pdf?li_ed=CwEAAAGUJIUsV_Mu6knEGhtfv_VqOCljkHv4ZuypaDBuZShAa4D8bS7BUfUBVS3VbkFEnIYugAf4nqqMKwC4ZU_OL_knAPJrd_1Fvw",
+    "title": "You owe a response to a question, which you believe is best answered by a document in your Drive. You prompt Gemini in the Gmail side panel. You type:"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gws_gemini_marketing_handbook_final.pdf",
+    "title": "Google Workspace"
+   },
+   {
+    "url": "https://www.reddit.com/r/chrome_extensions/comments/1uj5r5p/i_built_a_chrome_extension_that_writes_emails_in/",
+    "title": "I built a Chrome extension that writes emails in your voice out of the box, and gets better with time"
+   },
+   {
+    "url": "https://www.reddit.com/r/businessemail/comments/1smxczs/which_ai_email_assistant_tool_is_used_the_most/",
+    "title": "Which AI email assistant tool is used the most?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1txle9t/i_built_an_inbox_system_that_sorts_your_email_and/",
+    "title": "I built an inbox system that sorts your email and drafts replies in your voice, you approve before anything sends"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1uenm86/i_built_forthwrite_ai_email_drafting_that_learns/",
+    "title": "I built ForthWrite: AI email drafting that learns your voice from every edit, not just a style prompt"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1qiw87j/email_client_with_ai_custom_knowledge_base/",
+    "title": "Email client with AI + custom knowledge base?"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Grammarly",
+    "title": "Grammarly"
+   },
+   {
+    "url": "https://www.reddit.com/r/GMail/comments/1qjbrxq/how_much_of_your_gmail_is_being_fed_into_gemini/",
+    "title": "How much of your Gmail is being fed into Gemini?"
+   },
+   {
+    "url": "https://www.reddit.com/r/AIbusiness/comments/1vqpwjp/would_like_to_get_some_feedback_about_my_idea/",
+    "title": "Would like to get some feedback about my idea."
+   },
+   {
+    "url": "https://www.reddit.com/r/productivity/comments/1ly3zvq",
+    "title": "Is there a voice controlled email assistant?"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.techradar.com/pro/gmail-is-adding-new-ai-tools-to-make-your-work-emails-sound-even-more-like-you",
+    "title": "Gmail is adding new AI tools to make your work emails sound even more like you"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/gmail/gmails-help-me-write-can-now-mimic-how-you-speak-to-create-emails-for-you",
+    "title": "Gmail's 'Help me write' can now mimic how you speak to create emails for you"
+   },
+   {
+    "url": "https://www.reddit.com/r/sales/comments/1k0pp7g",
+    "title": "Anyone know of an AI that'll actually learn how I write emails (based on the 2 years of Archived in my Gmail) and write new replies with one click?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1w1n734/drafting_email_using_copilot/",
+    "title": "Drafting email using copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/buildinpublic/comments/1xqjidn/talk_to_your_inbox_and_calendar/",
+    "title": "Talk to your inbox and calendar"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1eku7ou",
+    "title": "Training copilot"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/slashy-is-the-ai-email-app-replacing-notion-mail-heres-why",
+    "title": "Slashy is the AI email app replacing Notion Mail - here's why"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/google-gemini-ai-for-workspace-is-a-flawed-but-fast-enterprise-ai-heres-what-we-found-with-each-google-app",
+    "title": "Google Gemini AI for Workspace is a flawed but fast enterprise AI - here's what we found with each Google app"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Superhuman_%28email_client%29",
+    "title": "Superhuman (email client)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Copilot",
+    "title": "Microsoft Copilot"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spike_%28application%29",
+    "title": "Spike (application)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30257,
+  "cached_input_tokens": 10880,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 349,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "33b862b9413711d0",
+ "privacy": "clear"
+}

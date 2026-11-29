@@ -1,0 +1,206 @@
+{
+ "question_id": "q18",
+ "question_sha": "1759dfb0076b0b42",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:40:16Z",
+ "finished_at": "2026-11-25T22:40:27Z",
+ "duration_ms": 10656,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "For an out-of-the-box option, **[Orbit](https://docs.withorbit.ai/)** says it works over iMessage and can send a morning brief using connected email and calendar data. **[Zo](https://www.zo.computer/integrations/channels/text)** also supports iMessage or SMS and says it can deliver daily briefings and scheduled agent results by text.\n\nIf by “summary of my work” you mean a recap of your own tasks or project updates, check that the service can connect to the apps where that work lives before signing up—the examples above specifically mention email and calendar, and may not cover your work tools.\n\nYou can also build a custom version with Apple’s **[Shortcuts](https://support.apple.com/en-gb/guide/iphone/iph78c41eaf8/ios)**: Apple says Shortcuts can use an AI model to summarize text, and you can combine that with a scheduled automation and a Messages action. This takes setup, and Apple Intelligence availability depends on your iPhone, language, and region.",
+ "search": {
+  "queries": [
+   "AI daily work summary iMessage send daily summary",
+   "AI assistant daily briefing iMessage work summary",
+   "Shortcuts AI daily summary iMessage work automation"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://support.apple.com/en-gb/guide/iphone/iph78c41eaf8/ios",
+    "title": "Use Apple Intelligence in Shortcuts on iPhone – Apple Support (UK)"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dNASCxGFoHg",
+    "title": "How I use iMessage and AI to run my life - YouTube"
+   },
+   {
+    "url": "https://docs.withorbit.ai/",
+    "title": "Orbit Docs"
+   },
+   {
+    "url": "https://wwdc-quick-look.swiftgg.team/en/articles/wwdc2026-310/",
+    "title": "What's new in Shortcuts"
+   },
+   {
+    "url": "https://www.zo.computer/integrations/channels/text",
+    "title": "Text (SMS & iMessage) — Chat with Zo | Zo Computer"
+   },
+   {
+    "url": "https://www.moreaura.ai/ai-executive-assistant/ai-morning-briefing",
+    "title": "AI Daily Briefing by Text: What a Good Brief Contains | Aura"
+   },
+   {
+    "url": "https://libshortcut.com/shortcuts/daily-briefing/",
+    "title": "Daily Briefing with Apple Intelligence - Free iOS Shortcut"
+   },
+   {
+    "url": "https://multiply.sh/imessage-ai-assistant",
+    "title": "iMessage AI Assistant for Your Growth Team · Multiply"
+   },
+   {
+    "url": "https://hermesbrief.com/",
+    "title": "Hermes — AI Daily Brief"
+   },
+   {
+    "url": "https://hc.askjo.ai/",
+    "title": "jo — your private AI agent"
+   },
+   {
+    "url": "https://shortcuts.starbellysw.com/docs/ai-chat/",
+    "title": "AI Chat — Shortcuts Toolbox Docs"
+   },
+   {
+    "url": "https://www.arlo.sh/proactive",
+    "title": "The AI assistant that texts you first · Arlo"
+   },
+   {
+    "url": "https://trysorted.app/",
+    "title": "Sorted — AI Email Triage. Inbox Zero Without the Work."
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/m365-agent-templates/main/Plan%20My%20Day/Plan%20My%20Day%20Agent%20-%20Setup%20Guide.pdf",
+    "title": "Plan My Day Agent – Setup Guide"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1uqkvpw/getting_news_each_day_saved_to_notes/",
+    "title": "Getting news each day saved to notes"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1xvcclc/i_spent_a_month_building_an_iphone_capture/",
+    "title": "I spent a month building an iPhone “capture everything” shortcut. It partly works, but I need help simplifying and finishing it."
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1t0jrq1/work_summary/",
+    "title": "Work summary"
+   },
+   {
+    "url": "https://www.apple.com/sg/os/pdf/All_New_Features_macOS_Tahoe_Sept_2025.pdf",
+    "title": "All New Features_macOS Tahoe_Sept_2025-ws-SG-approved"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1uozzlj/i_saw_shortcuts_could_run_automatically_when_a/",
+    "title": "I saw Shortcuts could run automatically when a text arrives, so I built an app that logs my expenses by itself"
+   },
+   {
+    "url": "https://www.boomer.org/macintech/MiT_SIG_20240725.pdf",
+    "title": "2024-07-25_SIG"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1rkm3oq/made_a_stupid_shortcut_that_saves_all_texts_for/",
+    "title": "Made a stupid shortcut that saves all texts for no reason"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1m34qjw",
+    "title": "Create automation to read SMS"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1nm4mxb/has_anyone_made_a_useful_shortcut_using_apple/",
+    "title": "Has anyone made a useful shortcut using Apple Intelligence? (Specifically the action with which you can query one of the models)"
+   },
+   {
+    "url": "https://static1.squarespace.com/static/5678292dd82d5eb8caa458f1/t/6157394287f49025c5a335b9/1633106255630/iOS%2B%28Dynamo%29%2B-%2BInstallation%2Bguide%2Bv2.1_compressed.pdf",
+    "title": "iOS (Dynamo) - Installation guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dWyDKIKayLU",
+    "title": "20 NEW Shortcuts for Work, Play, and Everything Between - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/apple/comments/1u0qex1/whats_new_in_shortcuts/",
+    "title": "What’s new in Shortcuts"
+   },
+   {
+    "url": "https://fccid.io/m/017aa43503bb10ceedd80b7e5269a45d638ba3717ed2d8f1254b17fb8b93033a.pdf",
+    "title": "iPad User Guide"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/12/AI-powered-reminders-CSCW-2024.pdf",
+    "title": "AI-Powered Reminders for Collaborative Tasks: Experiences and Futures"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1d4u9ph",
+    "title": "I am prepared for the hate on this one, is there a way to set up shortcuts so it sends random checkin messages to my Mum"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/18mj4hx",
+    "title": "Text Automation"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1ody1hb",
+    "title": "Automation: I Just Reached Work — Sends Message, Activates Focus, and Saves Battery ⚡️📍"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1o93ym4/i_built_an_ai_shortcut_that_turns_my_input_into/",
+    "title": "I built an AI shortcut that turns my input into sorted reminders and notes"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shortcuts_%28Apple%29",
+    "title": "Shortcuts (Apple)"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/geminis-daily-brief-drops-its-subscription-fee-heres-what-you-get",
+    "title": "Gemini's Daily Brief drops its subscription fee - here's what you get"
+   },
+   {
+    "url": "https://www.tomsguide.com/phones/iphones/the-hidden-ios-27-2-upgrade-that-turns-messages-into-one-tap-actions",
+    "title": "Apple just added Suggested Actions to iOS 27.2 - Apple Intelligence upgrade scans your texts to create one-tap buttons for Calendar, Reminders, Notes, and Maps"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/i-tried-googles-cc-productivity-agent-in-workspace-and-its-the-personal-assistant-i-cant-afford",
+    "title": "I tried Google's CC productivity agent in Workspace, and it's the personal assistant I can't afford"
+   },
+   {
+    "url": "https://time.com/7294142/time-ai-audio-brief/",
+    "title": "How the TIME AI Audio Brief Was Built"
+   },
+   {
+    "url": "https://www.techradar.com/phones/ios/exactly-what-ive-been-waiting-for-ios-27-could-let-users-build-shortcuts-with-ai-and-im-glad-apple-is-finally-paying-attention-to-one-of-the-iphones-best-features",
+    "title": "'Exactly what I've been waiting for': iOS 27 could let users build Shortcuts with AI - and I'm glad Apple is finally paying attention to one of the iPhone's best features"
+   },
+   {
+    "url": "https://apnews.com/article/78fd9488e6a1ebc0840be8a0d1d42032",
+    "title": "One Tech Tip: Hidden iPhone keyboard shortcuts to raise your texting and typing game"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apple_Intelligence",
+    "title": "Apple Intelligence"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30239,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 320,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "f2ee12457f4ae3f2",
+ "privacy": "clear"
+}

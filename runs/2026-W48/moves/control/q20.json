@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/whatsapp-business",
+  "headline": "Retitle the WhatsApp FAQ in users' words",
+  "detail": "In \"Questions, answered\", change the first question to: \"Can Sauna summarize what I missed in busy WhatsApp Business chats?\" Keep the current answer, which already says it summarizes what you missed. Then add: \"It can catch you up on what you missed while away and flag what needs your decision.\" In later weekly reads for q20, check whether this page appears among the cited pages and whether any answer names Sauna.",
+  "current_line": "What can Sauna do with WhatsApp Business?",
+  "note": null,
+  "sauna_facts": [
+   "Sauna lives inside WhatsApp Business: it reads the threads that need you, summarizes what you missed, and posts back once you approve",
+   "Catch you up on what you missed while away",
+   "Summarize a channel or thread and flag what needs your decision, with the exact line quoted"
+  ],
+  "evidence": [
+   "https://macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai",
+   "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries",
+   "https://businesstoday.in/technology/news/story/whatsapp-is-using-meta-ai-to-read-your-group-chats-but-your-messages-are-still-private-481906-2025-06-26"
+  ]
+ },
+ "input_sha": "f549b5f752dce23b",
+ "candidates": [
+  "https://sauna.ai/integrations/whatsapp-business",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna lives inside WhatsApp Business: it reads the threads that need you, summarizes what you missed, and posts back once you approve",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  },
+  {
+   "fact": "Catch you up on what you missed while away",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  },
+  {
+   "fact": "Summarize a channel or thread and flag what needs your decision, with the exact line quoted",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q20",
+ "round": "control",
+ "rules": "start"
+}

@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/compliance-officers",
+  "headline": "Name regulatory deadlines in page summary",
+  "detail": "In the summary paragraph under the hero, replace current_line with: \"Sauna is an AI assistant that helps compliance officers track regulatory deadlines. It pulls obligations and due dates from regulations and filings into a tracked checklist, keeps a recurring view of what's due and overdue with reminders drafted, and flags updates to the rules you track.\" In later weekly reads of q32, check whether any answer cites this page or names Sauna.",
+  "current_line": "Sauna is an AI compliance assistant that turns oversight into a system, not memory. It summarizes regulations and filings into obligation checklists, tracks every deadline, drafts responses grounded in the source, and monitors rule changes.",
+  "note": null,
+  "sauna_facts": [
+   "Summarize a regulation, policy, or filing and pull the obligations and dates into a tracked checklist.",
+   "A recurring view of what's due and what's overdue across your obligations, with reminders drafted.",
+   "Watch for updates to the rules you track and flag what changed and what it means for you.",
+   "The AI agent for compliance officers"
+  ],
+  "evidence": [
+   "https://navex.com/en-us/platform/risk-governance/regulatory-change-management",
+   "https://thomsonreuters.com/en/institute/articles/ai-driven-regulatory-compliance",
+   "https://datagrid.com/blog/ai-agents-compliance-calendar-management",
+   "https://g2.com/discussions/which-regulatory-change-management-solutions-prevent-missed-compliance-deadlines"
+  ]
+ },
+ "input_sha": "c145510a9f2e56ac",
+ "candidates": [
+  "https://sauna.ai/use-cases/compliance-officers",
+  "https://sauna.ai/integrations/help-scout",
+  "https://sauna.ai/use-cases/clinical-research-regulatory-coordinators",
+  "https://sauna.ai/use-cases/compliance-analysts"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Summarize a regulation, policy, or filing and pull the obligations and dates into a tracked checklist.",
+   "page": "https://sauna.ai/use-cases/compliance-officers"
+  },
+  {
+   "fact": "A recurring view of what's due and what's overdue across your obligations, with reminders drafted.",
+   "page": "https://sauna.ai/use-cases/compliance-officers"
+  },
+  {
+   "fact": "Watch for updates to the rules you track and flag what changed and what it means for you.",
+   "page": "https://sauna.ai/use-cases/compliance-officers"
+  },
+  {
+   "fact": "The AI agent for compliance officers",
+   "page": "https://sauna.ai/use-cases/compliance-officers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q32",
+ "round": 1,
+ "rules": "start"
+}

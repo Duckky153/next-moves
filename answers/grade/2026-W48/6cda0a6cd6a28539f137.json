@@ -1,0 +1,14 @@
+{
+ "request_sha": "6cda0a6cd6a28539f137",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It renames the item and replaces its line, making two edits.",
+  "rule_19": "It describes the reminder emails and approval process without a contrast turn.",
+  "rule_20": "It checks whether the page is cited and whether Sauna is named."
+ }
+}

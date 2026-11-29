@@ -1,0 +1,301 @@
+{
+ "question_id": "q25",
+ "question_sha": "89770ec05bd09f0f",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:20:24Z",
+ "finished_at": "2026-11-25T22:20:39Z",
+ "duration_ms": 15469,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Look at **GoodTime** or **ModernLoop** if you need to coordinate multi-person interview panels and interview loops:\n\n- [GoodTime](https://goodtime.io/products/hire/zero-click-interview-scheduling/) automates panel and multi-day interview scheduling, and its Cori AI agent can handle scheduling and rescheduling.\n- [ModernLoop](https://www.modernloop.com/solutions/panel-interviews/) finds workable times across candidate and panelist calendars, considers time zones and interviewer workload, and helps replace a panelist who becomes unavailable.\n- [Paradox](https://www.paradox.ai/products/conversational-scheduling) is another option, especially if you want candidates to schedule through chat or text; it supports panel interviews and integrates with major ATS platforms.\n\nIf you want a starting point: **GoodTime or ModernLoop for complex panel loops; Paradox for conversational, candidate self-scheduling.** Check that any option integrates with your ATS and calendars before choosing.",
+ "search": {
+  "queries": [
+   "AI interview scheduling hiring panel recruiters interview scheduling product",
+   "recruiting interview scheduling panel AI official",
+   "candidate interview scheduling panel recruiting software AI official",
+   "site:goodtime.io interview scheduling panel scheduling AI Cori",
+   "ModernLoop Taylor AI panel interview scheduling official",
+   "Paradox interview scheduling panel scheduling official Workday recruiting"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/no-recruiting-team-can-talk-to-thousands-of-people-but-study-finds-90-percent-of-recruiters-admit-they-turned-away-real-candidates-they-thought-were-ai",
+    "title": "'No recruiting team can talk to thousands of people': But study finds 90% of recruiters admit they turned away real candidates they thought were AI"
+   },
+   {
+    "url": "https://www.newsprint.com/research/hiring-software/interview-scheduling/",
+    "title": "Interview scheduling and interview intelligence tools"
+   },
+   {
+    "url": "https://candidate.fyi/product/scheduling",
+    "title": "AI Interview Scheduling Software for Enterprise Teams | candidate.fyi"
+   },
+   {
+    "url": "https://offer.glider.ai/hubfs/Sales%20Collateral/Data%20Sheets%202025/Interview%20Panel%20Management%20%20Glider%20AI%20June%202025.pdf?hsLang=en",
+    "title": "Datasheets"
+   },
+   {
+    "url": "https://www.workday.com/content/dam/web/en-us/documents/datasheets/paradox-for-workday-recruiting.pdf",
+    "title": "Paradox for Workday Recruiting Datasheet"
+   },
+   {
+    "url": "https://anci.app/talent-acquisition",
+    "title": "Interview Scheduling for Talent Acquisition Teams | ANCI AI"
+   },
+   {
+    "url": "https://www.guide.co/",
+    "title": "Guide | AI-powered interview scheduling"
+   },
+   {
+    "url": "https://goodtime.io/",
+    "title": "GoodTime | Smarter Interview Scheduling, Better Experiences"
+   },
+   {
+    "url": "https://www.jobtalk.ai/features/smart-scheduling",
+    "title": "AI Interview Scheduling Software for Recruiters | JobTalk"
+   },
+   {
+    "url": "https://www.huntlo.ai/capabilities/ai-interview-scheduling",
+    "title": "AI Interview Scheduling Software | Huntlo"
+   },
+   {
+    "url": "https://exterview.ai/products/panel-interviews-and-scheduling",
+    "title": "Panel Interviews and Scheduling | Exterview"
+   },
+   {
+    "url": "https://www.zoho.com/bookings/solutions/job-interview-scheduler.html?src=simplify-team-bookings",
+    "title": "Free AI-powered interview scheduling software for recruiters"
+   },
+   {
+    "url": "https://showcase.synapex.io/agents/1671c0febfffb2b5564b.html",
+    "title": "Panel Interview Time Finder – AI agent | Synapex"
+   },
+   {
+    "url": "https://www.radancy.com/platform-overview/screening-and-scheduling/",
+    "title": "Agentic AI for Screening & Scheduling"
+   },
+   {
+    "url": "https://www.pilatusos.ai/agents/scheduler",
+    "title": "AI Interview Scheduler | Scheduler Agent"
+   },
+   {
+    "url": "https://support.peoplefluent.com/hc/en-us/article_attachments/9107169817881",
+    "title": "PeopleFluent Recruiting 22.07"
+   },
+   {
+    "url": "https://cdn2.hubspot.net/hubfs/4404232/whitepapers/interview%20scheduling%20report%202018.pdf",
+    "title": "WHAT WOULD YOU DO IF..."
+   },
+   {
+    "url": "https://assets.ctfassets.net/wyze6bs9tw5d/3MjiXU0LIhelL2jnwRp8dF/cc92d293e85ea62a22388305eafdae25/Workiva_Case_study.pdf",
+    "title": "# AI-powered screening accelerates recruiting speed"
+   },
+   {
+    "url": "https://info.oleeo.com/hubfs/Content/Oleeo%20Recruit%20%28ATS%29%20Datasheet.pdf?hsLang=en-gb",
+    "title": "OLEEO RECRUIT"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=S-9PcsGF9NU",
+    "title": "Introducing Amazon Connect Talent | Your AI-powered hiring solution | Amazon Web Services - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Oe3rNURkTS8",
+    "title": "Build Your First AI Teammate: Fireflies AI Recruiter | Webinar - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/recruitinghell/comments/1bnbfpc/does_it_sound_like_this_is_a_fake_interview/",
+    "title": "Does it sound like this is a fake interview? Olivia the “AI” schedule it."
+   },
+   {
+    "url": "https://www.reddit.com/r/recruitinghell/comments/1ijnk9h",
+    "title": "They are using AI now to book interviews"
+   },
+   {
+    "url": "https://www.reddit.com/r/ASML/comments/1sxvpzl/rex_from_asml/",
+    "title": "REX from ASML?"
+   },
+   {
+    "url": "https://apnews.com/article/7fe655dbba3b54416248edc07b238f47",
+    "title": "One Tech Tip: Your next job interview could be with an AI bot"
+   },
+   {
+    "url": "https://time.com/7306955/ai-job-interview-recruitment/",
+    "title": "When Your Job Interviewer Isn't Human"
+   },
+   {
+    "url": "https://apnews.com/article/a535a7932ff291a1998158d40cd82c4c",
+    "title": "One Tech Tip: Here's how AI can (and can't) help you in your job hunt"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/this-hiring-expert-says-ai-could-finally-fix-one-of-the-most-frustrating-parts-of-job-hunting",
+    "title": "This hiring expert says AI could finally fix one of the most frustrating parts of job hunting"
+   },
+   {
+    "url": "https://www.techradar.com/best/recruitment-platforms",
+    "title": "Best recruitment platform of 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/recruiting/comments/1r44jm7/how_much_of_a_role_does_ai_really_play_in_the/",
+    "title": "How much of a role does AI really play in the recruiting process these days? Is it being used to replace recruiter jobs? Is is being used to screen candidates?"
+   },
+   {
+    "url": "https://www.reddit.com/r/RecruitmentAgencies/comments/1w3i7g5/am_i_overthinking_this_or_is_it_actually_worth/",
+    "title": "Am I overthinking this, or is it actually worth trying an AI recruiter?"
+   },
+   {
+    "url": "https://www.reddit.com/r/RecruitmentAgencies/comments/1w59gzi/removed/",
+    "title": "[Removed]"
+   },
+   {
+    "url": "https://www.reddit.com/r/Workday_Community/comments/1m7e2mf/candidate_scheduling_tool_feedback/",
+    "title": "Candidate Scheduling Tool Feedback"
+   },
+   {
+    "url": "https://www.reddit.com/r/recruitinghell/comments/1g3k9bo/removed/",
+    "title": "[Removed]"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/HireVue",
+    "title": "HireVue"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_hirefast/comments/1u9tl3w/would_you_review_50_candidate_video_responses/",
+    "title": "Would you review 50 candidate video responses instead of scheduling 50 screening calls?"
+   },
+   {
+    "url": "https://www.reddit.com/r/hiretruffle/comments/1tjwejl/video_interview_software_cut_our_screening_time/",
+    "title": "Video interview software cut our screening time by 70%"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1t5yuy8/i_built_an_ai_that_runs_your_firstround/",
+    "title": "I built an AI that runs your first-round interviews so you don't have to. 50 recruiters testing it, looking for 10 more to break it"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ICIMS",
+    "title": "ICIMS"
+   },
+   {
+    "url": "https://www.reddit.com/r/humanresources/comments/1cmdnc4",
+    "title": "What is your interview scheduling process?"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Recruitee",
+    "title": "Recruitee"
+   },
+   {
+    "url": "https://paradox.helpjuice.com/en_US/scheduling/paradoxs-scheduling-options",
+    "title": "Paradox's scheduling options - Paradox"
+   },
+   {
+    "url": "https://www.modernloop.com/solutions/panel-interviews/",
+    "title": "Panel interview scheduling software | ModernLoop"
+   },
+   {
+    "url": "https://www.workday.com/content/dam/web/en-us/documents/datasheets/paradox-for-workday-recruiting.pdf",
+    "title": "Paradox for Workday Recruiting Datasheet"
+   },
+   {
+    "url": "https://paradox.helpjuice.com/complex-scheduling/panel-interviews?from_search=215118421",
+    "title": "Panel interviews - Paradox"
+   },
+   {
+    "url": "https://paradox.helpjuice.com/en_US/scheduling",
+    "title": "Scheduling - Paradox"
+   },
+   {
+    "url": "https://www.paradox.ai/partners/workday",
+    "title": "Workday — Paradox"
+   },
+   {
+    "url": "https://www.paradox.ai/products/conversational-scheduling",
+    "title": "Interview Scheduling Automation — Paradox"
+   },
+   {
+    "url": "https://www.modernloop.com/platform/ai-scheduling/",
+    "title": "AI interview scheduling: what it actually does | ModernLoop"
+   },
+   {
+    "url": "https://paradox.helpjuice.com/workday-implementation/workday-scheduling-integration",
+    "title": "Workday: Conversational Scheduling integration - Paradox"
+   },
+   {
+    "url": "https://paradox.helpjuice.com/en_US/workday-feature-descriptions/conversational-interview-scheduling",
+    "title": "Conversational Interview Scheduling - Paradox"
+   },
+   {
+    "url": "https://paradox.helpjuice.com/en_US/event-details/event-schedule",
+    "title": "Event Schedule - Paradox"
+   },
+   {
+    "url": "https://paradox.helpjuice.com/en_US/workday-integration-overview",
+    "title": "Workday integration overview - Paradox"
+   },
+   {
+    "url": "https://goodtime.io/products/hire/zero-click-interview-scheduling/",
+    "title": "Zero-Click Interview Scheduling | GoodTime"
+   },
+   {
+    "url": "https://assets.website-files.com/611dc730a416cbf8f5934ebc/6255b08155939e146478d0fe_updating-interviews.pdf",
+    "title": "# Updating Interviews"
+   },
+   {
+    "url": "https://articulateusercontent.com/rise/courses/Z8yqzR3fhUWkIPIa5qdAl4baFDIGgw5k/jt9aeAi2FkcznI7D-Paradox%2520Management%2520Directional%2520Guide.pdf",
+    "title": "Management Directional Guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8VMMOk49G8A",
+    "title": "Scheduling Interviews in 9 Seconds with Workday Paradox | Workday - YouTube"
+   },
+   {
+    "url": "https://info.paradox.ai/hubfs/Client%20impact%20stories/OneDigital%20Client%20Story.pdf",
+    "title": "OneDigital\n\n$120,000 saved in recruiting costs per"
+   },
+   {
+    "url": "https://assets.website-files.com/614e069ab072ea17a650ae4b/6304cc799b5ae67e9a2c89de_Case_Study_ModernLoop_2022_Ramp.pdf",
+    "title": "H"
+   },
+   {
+    "url": "https://newsroom.workday.com/2025-08-21-Workday-Signs-Definitive-Agreement-to-Acquire-Paradox%2C-the-AI-Company-Redefining-the-Frontline-Candidate-Experience?asPDF=1&refCamp=701VT00000W9aD8YAJ&sf228363657=1",
+    "title": "Workday Signs Definitive Agreement to Acquire Paradox, the AI Company Redefining the Frontline Candidate Experience - Aug 21, 2025"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=140Dk9MSZpc",
+    "title": "How Elevo cut interview scheduling time by 99.7% with Workday Paradox | Workday - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/workday/comments/1mwmu92/workday_announces_intent_to_acquire_paradox/",
+    "title": "Workday Announces Intent to Acquire Paradox"
+   },
+   {
+    "url": "https://www.reddit.com/r/workday/comments/1cvlqbb",
+    "title": "Paradox"
+   },
+   {
+    "url": "https://www.itpro.com/business/acquisition/workday-snaps-up-ai-powered-conversation-recruitment-platform-paradox",
+    "title": "Workday snaps up AI-powered conversation recruitment platform, Paradox"
+   },
+   {
+    "url": "https://www.reddit.com/r/workday/comments/1s300f0/workday_ats_implementation_tips/",
+    "title": "Workday ATS implementation tips?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57657,
+  "cached_input_tokens": 39296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 412,
+  "reasoning_output_tokens": 29
+ },
+ "raw_sha256": "2b45bedaf1700df8",
+ "privacy": "clear"
+}

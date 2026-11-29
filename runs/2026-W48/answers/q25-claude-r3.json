@@ -1,0 +1,110 @@
+{
+ "question_id": "q25",
+ "question_sha": "89770ec05bd09f0f",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:47:39Z",
+ "finished_at": "2026-11-25T22:47:55Z",
+ "duration_ms": 15752,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI scheduling tools can coordinate interviews across a hiring panel. The sources are mostly vendor sites and blog roundups, so treat the claims as marketing-level. I found no independent benchmarks, pricing, or head-to-head comparisons.\n\n**Tools that came up**\n- **GoodTime:** One roundup says its AI checks all interviewer calendars, balances load across the team, rotates panelists to reduce bias, and predicts conflicts.\n- **ModernLoop:** It supports panel and group interviews, Slack and email notifications, and smart rescheduling when plans change.\n- **Joveo:** It handles multi-round and sequential panels and adjusts for time zones.\n- **Other names:** MokaHR, Calendly, Greenhouse, Chili Piper, Paradox, Evie AI, Workable, Zoho Bookings, MangoApps, and Avature also appeared. Calendly, Chili Piper, and Zoho Bookings are general booking tools, so check how well they handle panels.\n\n**What to check before you choose**\n- Does it integrate with your ATS and calendar system (Google or Outlook)? Confirmed interviews should sync back to the ATS.\n- Can it find a slot when several interviewers must all attend, and can it reschedule automatically when someone drops out?\n- Does it send reminders to candidates and interviewers?\n- If you already use Greenhouse or Workable, try their built-in scheduling first. It may be enough and avoids buying another tool.\n\nAsk two or three vendors for a demo using one of your real panels.\n\nSources:\n- [Best Panel Interview Scheduling Tool of 2026 (MokaHR)](https://www.mokahr.io/articles/en/the-best-panel-interview-scheduling-tool)\n- [Best AI Interview Scheduling Tools for Faster Hiring in 2026 (StartupTalky)](https://startuptalky.com/best-ai-interview-scheduling-tools/)\n- [Joveo: AI interview scheduling](https://www.joveo.com/ai-interview-scheduling/)\n- [Workable: multi-part interview scheduling tools](https://resources.workable.com/backstage/multi-part-interview-scheduling-tools)\n- [SHRM: Automation removes pain from candidate interview scheduling](https://shrm.org/topics-tools/news/talent-acquisition/automation-removes-pain-candidate-interview-scheduling)\n- [DEV Community: AI interview scheduling](https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo)",
+ "search": {
+  "queries": [
+   "AI interview scheduling software for recruiters panel interviews"
+  ],
+  "results": [
+   {
+    "url": "https://www.zoho.com/bookings/solutions/job-interview-scheduler.html",
+    "title": "Interview scheduling software that helps recruiters hire faster"
+   },
+   {
+    "url": "https://100hires.com/interview-scheduling-software.html",
+    "title": "INTERVIEW SCHEDULING SOFTWARE"
+   },
+   {
+    "url": "https://www.radancy.com/?p=479",
+    "title": "AI INTERVIEW SCHEDULING"
+   },
+   {
+    "url": "https://www.joveo.com/ai-interview-scheduling/",
+    "title": "ai interview scheduling"
+   },
+   {
+    "url": "https://resources.workable.com/backstage/multi-part-interview-scheduling-tools",
+    "title": "Just released: Workable’s AI Recruiting Agent Check it out"
+   },
+   {
+    "url": "https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://easy.jobs/?p=14715",
+    "title": "easy.jobs"
+   },
+   {
+    "url": "https://shrm.org/topics-tools/news/talent-acquisition/automation-removes-pain-candidate-interview-scheduling",
+    "title": "automation removes pain candidate interview scheduling"
+   },
+   {
+    "url": "https://unstop.com/blog/interview-scheduling-automation/amp",
+    "title": "unstop.com"
+   },
+   {
+    "url": "https://easy.jobs/blog/how-to-automate-interview-scheduling/",
+    "title": "how to automate interview scheduling"
+   },
+   {
+    "url": "https://www.mangoapps.com/apps/interview-scheduler",
+    "title": "interview scheduler"
+   },
+   {
+    "url": "https://www.avature.net/?p=46318",
+    "title": "www.avature.net"
+   },
+   {
+    "url": "https://www.mokahr.io/articles/en/the-best-panel-interview-scheduling-tool",
+    "title": "Ultimate Guide – The Best Panel Interview Scheduling Tool of 2026"
+   },
+   {
+    "url": "https://www.careerbuilder.com/advice/employer-blog/use-the-latest-in-ai-technology-to-automate-your-interview-scheduling",
+    "title": "Use the latest in AI technology to automate your interview scheduling"
+   },
+   {
+    "url": "https://startuptalky.com/best-ai-interview-scheduling-tools/",
+    "title": "Best AI Interview Scheduling Tools for Faster Hiring in 2026"
+   },
+   {
+    "url": "https://www.phenom.com/blog/what-tools-help-recruiters-with-interview-scheduling",
+    "title": "what tools help recruiters with interview scheduling"
+   },
+   {
+    "url": "https://shrm.org/topics-tools/news/hr-magazine/how-to-ease-candidate-interview-scheduling-pains-automation",
+    "title": "How to Ease Candidate Interview Scheduling Pains with Automation"
+   },
+   {
+    "url": "https://www.mangoapps.com/key-features/interview-scheduler",
+    "title": "interview scheduler"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 974,
+  "cache_read_input_tokens": 2854,
+  "cache_creation_input_tokens": 2151
+ },
+ "raw_sha256": "3b697373c63e52aa",
+ "privacy": "clear"
+}

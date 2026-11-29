@@ -1,0 +1,14 @@
+{
+ "request_sha": "57657f4b759c506ec489",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "no",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It proposes one summary-line edit and adds no FAQ; the weekly-read check is part of the move.",
+  "rule_19": "The replacement says “tracks every deadline” and “watches the rules you track,” using contrast turns.",
+  "rule_20": "The weekly read checks only whether the page appears in the cited pages."
+ }
+}

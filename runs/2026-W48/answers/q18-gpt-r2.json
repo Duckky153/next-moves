@@ -1,0 +1,198 @@
+{
+ "question_id": "q18",
+ "question_sha": "1759dfb0076b0b42",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:19:17Z",
+ "finished_at": "2026-11-25T22:19:28Z",
+ "duration_ms": 11389,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Fieldy Sidekick** looks like a direct fit: it can send a scheduled daily recap to iMessage. You can ask it to set one up—for example, “Send me a daily summary of my work at 6 p.m.”—and specify which work sources or conversations you want included. Fieldy says Sidekick starts at **$50/month**. [Fieldy’s setup guide](https://www.fieldy.ai/blog/fieldy-daily-summary)\n\nFor a broader work assistant, **Orbit** says it can send a daily brief over iMessage based on connected work tools such as Gmail and Google Calendar. [Orbit documentation](https://docs.withorbit.ai/)\n\nCheck which apps each service can access before connecting your work accounts; the summary is only as useful as the data it can read.",
+ "search": {
+  "queries": [
+   "AI daily work summary delivered to iMessage app",
+   "AI assistant send daily summary iMessage automation",
+   "iMessage AI daily briefing work summary"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.getnodo.ai/",
+    "title": "Text it. Forget it. Nodo follows up."
+   },
+   {
+    "url": "https://www.fieldy.ai/blog/fieldy-daily-summary",
+    "title": "Fieldy Daily Summary: 3 Ways to Automate Your Recap"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DirGcMXm4zw",
+    "title": "How to turn iMessage into an AI executive assistant with Lindy - YouTube"
+   },
+   {
+    "url": "https://docs.withorbit.ai/",
+    "title": "Orbit Docs"
+   },
+   {
+    "url": "https://www.arlo.sh/imessage",
+    "title": "AI assistant in iMessage you can text · Arlo"
+   },
+   {
+    "url": "https://multiply.sh/imessage-ai-assistant",
+    "title": "iMessage AI Assistant for Your Growth Team · Multiply"
+   },
+   {
+    "url": "https://heydoti.co/",
+    "title": "Doti · The AI assistant you can text"
+   },
+   {
+    "url": "https://www.arlo.sh/proactive",
+    "title": "The AI assistant that texts you first · Arlo"
+   },
+   {
+    "url": "https://agentcomparison.net/compare/text-message-ai-assistants/",
+    "title": "AI assistants you can text, compared (verified table) | AgentComparison"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dNASCxGFoHg",
+    "title": "How I use iMessage and AI to run my life - YouTube"
+   },
+   {
+    "url": "https://meetlucas.ai/updates/",
+    "title": "Updates | MeetLucas"
+   },
+   {
+    "url": "https://www.tryopenclaw.ai/platforms/imessage/",
+    "title": "OpenClaw for iMessage - AI on Your iPhone | TryOpenClaw.ai"
+   },
+   {
+    "url": "https://www.tryarden.io/",
+    "title": "Arden - Your AI Assistant"
+   },
+   {
+    "url": "https://kevinbellco.com/morning-sync-with-my-ai/",
+    "title": "Morning sync with my AI"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/m365-agent-templates/main/Plan%20My%20Day/Plan%20My%20Day%20Agent%20-%20Setup%20Guide.pdf",
+    "title": "Plan My Day Agent – Setup Guide"
+   },
+   {
+    "url": "https://www.lacspc.org/UserFriendly/UF-2026-04.pdf",
+    "title": "The Los Angeles Computer Society"
+   },
+   {
+    "url": "https://appexchange.salesforce.com/partners/servlet/servlet.FileDownload?file=00PKX00000JMYlP2AX",
+    "title": "CloudSharks’ AI Automation Solution"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xekr0k/ai_botagent_for_end_of_day_emailmessagingtodo/",
+    "title": "AI bot/agent for end of day email/messaging/todo list review"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xg5f9u/has_anyone_built_a_personal_ai_agent_that_manages/",
+    "title": "Has anyone built a personal AI agent that manages texts, emails, and conversations with persistent memory and contextual replies?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1qz1f6n/i_built_an_ai_assistant_that_lives_in_imessage/",
+    "title": "I built an AI assistant that lives in iMessage. 250K users, no app store, just me."
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/12/AI-powered-reminders-CSCW-2024.pdf",
+    "title": "AI-Powered Reminders for Collaborative Tasks: Experiences and Futures"
+   },
+   {
+    "url": "https://olli.unt.edu/handouts/spring26/kavi_handout_1.pdf",
+    "title": "Handout-1"
+   },
+   {
+    "url": "https://device.report/m/7d0a44b965f3e90cb929671cc9988e7ae38f41d39db53d073a98274319e3b465.pdf",
+    "title": "Preview of iPhone-CrystalD (72 documents)"
+   },
+   {
+    "url": "https://www.reddit.com/r/Applelntelligence/comments/1u25n3x/question_siri_ai_morning_brief_can_it_do_this/",
+    "title": "[Question] Siri AI - Morning Brief? Can it do this?"
+   },
+   {
+    "url": "https://www.reddit.com/r/JrTrip/comments/1xeuwl1/my_730_pm_digital_shutdown_ritual_or_how_i_want/",
+    "title": "My 7:30 PM Digital Shutdown Ritual (Or: How I Want to Stop Being Haunted by Unread Badges)"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-can-text-claude-like-a-personal-assistant-now-this-iphone-shortcut-made-it-possible",
+    "title": "I can text Claude like a personal assistant now - this iPhone shortcut made it possible"
+   },
+   {
+    "url": "https://www.tomsguide.com/phones/iphones/the-hidden-ios-27-2-upgrade-that-turns-messages-into-one-tap-actions",
+    "title": "Apple just added Suggested Actions to iOS 27.2 - Apple Intelligence upgrade scans your texts to create one-tap buttons for Calendar, Reminders, Notes, and Maps"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-just-tried-chatgpts-new-scheduled-tasks-feature-and-its-the-closest-thing-yet-to-a-real-ai-assistant",
+    "title": "I just tried ChatGPT's new 'Scheduled Tasks' feature - and it's the closest thing yet to a real AI assistant"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1gngq61/i_put_an_ai_secretary_in_imessage/",
+    "title": "I put an AI secretary in iMessage"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/geminis-daily-brief-drops-its-subscription-fee-heres-what-you-get",
+    "title": "Gemini's Daily Brief drops its subscription fee - here's what you get"
+   },
+   {
+    "url": "https://www.axios.com/2025/01/14/chatgpt-tasks-openai-ai-assistant",
+    "title": "ChatGPT can remind you to do stuff now"
+   },
+   {
+    "url": "https://apnews.com/article/6b37a11b9cdd0e100c299e922d58b530",
+    "title": "Apple pulls error-prone AI-generated news summaries in its beta iPhone software"
+   },
+   {
+    "url": "https://www.reddit.com/r/HomePod/comments/1gokozq",
+    "title": "HomePod + iMessage AI secretary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apple_Intelligence",
+    "title": "Apple Intelligence"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/IMessage",
+    "title": "IMessage"
+   },
+   {
+    "url": "https://www.reddit.com/r/AskVibecoders/comments/1ue5epn/ive_tested_all_personal_ai_assistants_so_you_dont/",
+    "title": "I've tested all personal AI assistants so you don't have to"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1iinrkj",
+    "title": "Get your schedule and weather without looking at your screen: let AI assistant read it to you, just press Play."
+   },
+   {
+    "url": "https://www.reddit.com/r/FlowCoachAI/comments/1xc9hd3/i_built_a_free_ai_morning_briefing_that_tells_you/",
+    "title": "I built a free AI “morning briefing” that tells you what matters today. Looking for honest feedback"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30278,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 269,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "31b4be2fb8c1151f",
+ "privacy": "clear"
+}

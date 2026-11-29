@@ -1,0 +1,110 @@
+{
+ "question_id": "q05",
+ "question_sha": "9c18928169384a2b",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:37:04Z",
+ "finished_at": "2026-11-25T22:37:22Z",
+ "duration_ms": 17826,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "I'd start with a tool that learns from your sent mail and leaves drafts for you to review. Here are the main options from my search:\n\n- **Superhuman Email Assistant** learns how you write from emails you've already sent. Drafts stay in the thread, and nothing goes out until you approve it. ([Superhuman](https://superhuman.com/agents/email-assistant))\n- **Fyxer** drafts in your voice using your calendar and web research. One review calls it the best all-round choice for Gmail or Outlook, but it costs more than writing-only tools. ([Missive's roundup](https://missiveapp.com/blog/ai-email-assistant))\n- **Ellie** learns your style and drafts to your preferences. Reviewers say it needs some time to adapt. ([Geekflare](https://geekflare.com/guides/best-ai-email-assistants/))\n- **Serif and Mailwiz** both work with Gmail. Serif learns from your past emails. ([Geekflare](https://geekflare.com/guides/best-ai-email-assistants/))\n- **MailMaestro** focuses on clearer professional emails. It pulls context from your calendar and documents through Microsoft Graph, so it suits Outlook users. ([Jotform's roundup](https://www.jotform.com/ai/best-ai-email-assistant/))\n- **Jace** costs about $20/month with a 7-day trial, according to one comparison. ([Reply.io](https://reply.io/blog/ai-mail-drafters/))\n\n**Caveats**\n- No tool matches your style exactly. Expect to edit tone and nuance, and check for made-up details.\n- Many of these rankings come from vendors or affiliate-style sites, so check pricing and features yourself.\n- Before you connect your main inbox, check how each tool handles your data and drafts.\n\n**How to choose**\n1. Gmail or Outlook users who want a full inbox helper should try Superhuman or Fyxer.\n2. If you only want better writing, try MailMaestro or Serif.\n3. Use the free trial on real emails for a week and judge how closely the drafts match your voice.\n\n**A no-extra-app option:** you can paste 5–10 of your own sent emails into a general chatbot like Claude or ChatGPT. Ask it to describe your style, then use that description when you ask for replies. I didn't test this approach in my search.\n\nIf you tell me which email service you use and your budget, I can narrow this to one or two options.\n\nSources:\n- [Superhuman Email Assistant](https://superhuman.com/agents/email-assistant)\n- [Missive: 9 best AI email assistants](https://missiveapp.com/blog/ai-email-assistant)\n- [Geekflare: Best AI email assistants](https://geekflare.com/guides/best-ai-email-assistants/)\n- [Jotform: 9 best AI email assistants](https://www.jotform.com/ai/best-ai-email-assistant/)\n- [Reply.io: AI mail drafters](https://reply.io/blog/ai-mail-drafters/)",
+ "search": {
+  "queries": [
+   "best AI email assistant that drafts replies in your writing style"
+  ],
+  "results": [
+   {
+    "url": "https://www.shopify.com/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://www.shopify.com/au/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://www.shopify.com/id/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://geekflare.com/guides/best-ai-email-assistants/",
+    "title": "12 Best AI Email Assistants in 2026"
+   },
+   {
+    "url": "https://blog.superhuman.com/best-ai-for-writing-emails/",
+    "title": "7 Best AI for writing emails and saving at least 4 hours weekly"
+   },
+   {
+    "url": "https://www.jotform.com/ai/best-ai-email-assistant/",
+    "title": "The 9 best AI email assistants of 2026"
+   },
+   {
+    "url": "https://www.hostinger.com/au/tutorials/best-ai-email-assistant-tools/",
+    "title": "Hostinger sale: up to 80% off Claim deal"
+   },
+   {
+    "url": "https://www.salesmate.io/blog/best-ai-email-assistant",
+    "title": "1. Write smarter and faster"
+   },
+   {
+    "url": "https://geekflare.com/best/best-ai-email-assistants/",
+    "title": "best ai email assistants"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "Email Assistant by Superhuman Mail"
+   },
+   {
+    "url": "https://sourceforge.net/software/product/MailWiz/",
+    "title": "sourceforge.net"
+   },
+   {
+    "url": "https://www.usemotion.com/blog/best-ai-email-assistant",
+    "title": "Tired of drowning in emails?"
+   },
+   {
+    "url": "https://reply.io/blog/ai-mail-drafters/",
+    "title": "10 AI Mail Drafters: Write Emails 10x Faster in 2026"
+   },
+   {
+    "url": "https://missiveapp.com/blog/ai-email-assistant",
+    "title": "The 9 best AI email assistants in 2026: from inbox helpers to autonomous agents"
+   },
+   {
+    "url": "https://www.sourceforge.net/software/product/Eloquens-AI",
+    "title": "Perplexity Email Assistant"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=227630",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://zapier.com/es/blog/best-ai-email-assistant",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://sourceforge.net/software/product/Yapify/",
+    "title": "sourceforge.net"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1098,
+  "cache_read_input_tokens": 2844,
+  "cache_creation_input_tokens": 1914
+ },
+ "raw_sha256": "e163cd30d33dbd81",
+ "privacy": "clear"
+}

@@ -1,0 +1,110 @@
+{
+ "question_id": "q33",
+ "question_sha": "760b09936bcdad63",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:15:30Z",
+ "finished_at": "2026-11-25T22:15:48Z",
+ "duration_ms": 17979,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can draft your front-desk schedule. Treat the result as a draft that you review and approve.\n\n**What it can do well**\n- Build a first-pass rota from your inputs: staff availability, hours, PTO, clinic hours, and expected busy periods. A vendor, Enterprise DNA, describes a practice whose coordinator spent 12 hours every two weeks on the rota and says an AI agent now does it in under ten minutes ([Enterprise DNA](https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation)). That is a single vendor anecdote, not independent data.\n- Rework a schedule when someone calls out, or compare options such as different shift splits.\n\n**Limits**\n- **Human oversight:** A [TechTarget piece](https://www.techtarget.com/healthtechanalytics/feature/AI-fills-staffing-gaps-but-who-manages-the-AI) says practices that use AI to fill staffing gaps still have to budget for people to oversee it. It cites a survey in which 59% of practice executives named the ongoing need for human backup as a challenge.\n- **Evidence quality:** Most of what I found is vendor marketing. I found no independent data on how much time or money this saves.\n- **Rules the AI may not know:** Check the draft against labor law, break rules, overtime limits, fairness, and any coverage requirements your practice has.\n\n**Privacy**\n- For a staff schedule, you can give the AI first names or initials, availability, and shift patterns. You don't need to include any patient information.\n- If you later use AI tools that touch patient data, such as call-answering or booking tools, they need to be HIPAA-compliant. That means a signed business associate agreement (BAA) with the vendor.\n\n**Ways to do it**\n1. **A general AI assistant** such as Claude or ChatGPT. Paste in your constraints and ask for a weekly grid. This is free or cheap and works for small teams.\n2. **Dedicated scheduling software** with AI features. These handle recurring rules, shift swaps, and notifications. Choose one built for healthcare if you can.\n3. **AI for patient booking:** These tools answer calls and book appointments ([AAFP overview](https://www.aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access)). They are a different product from staff rostering, but they can lower call volume at the front desk.\n\n**A good first prompt**\n> Draft a Mon–Fri schedule for 4 front-desk staff. The office is open 8–5 with a lunch rush at noon. We need at least 2 people at opening and 2 at close. Here is each person's availability: …. Keep hours near 40 each, avoid back-to-back closing shifts, and flag any conflicts.\n\nReview the draft and ask the AI to revise it. Then have your team check it before you publish.\n\nSources:\n- [Enterprise DNA: medical practice staff scheduling automation](https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation)\n- [TechTarget: AI fills staffing gaps, but who manages the AI?](https://www.techtarget.com/healthtechanalytics/feature/AI-fills-staffing-gaps-but-who-manages-the-AI)\n- [AAFP: How AI reduces front desk burden](https://www.aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access)",
+ "search": {
+  "queries": [
+   "AI staff scheduling medical office front desk"
+  ],
+  "results": [
+   {
+    "url": "https://www.aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access",
+    "title": "How AI reduces front desk burden: Improved scheduling, communication, and access"
+   },
+   {
+    "url": "https://www.zocdoc.com/resources/blog/article/ai-appointment-setter/",
+    "title": "How AI Appointment Setters Free Up Staff and Improve Scheduling"
+   },
+   {
+    "url": "https://www.healthcare-brew.com/stories/how-ai-scheduling-systems-help-manage-hospital-operations",
+    "title": "how ai scheduling systems help manage hospital operations"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/medical-automated-employee-scheduling",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://www.techtarget.com/healthtechanalytics/feature/AI-fills-staffing-gaps-but-who-manages-the-AI",
+    "title": "mast3r - stock.adobe.com"
+   },
+   {
+    "url": "https://www.zocdoc.com/resources/blog/article/ai-appointment-scheduling-healthcare/",
+    "title": "AI Appointment Scheduling in Healthcare: What to Know"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/medical-automate-staff-scheduling",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://curogram.com/blog/conversational-ai-for-patient-scheduling-in-clinics?hs_amp=true",
+    "title": "Curogram Blog"
+   },
+   {
+    "url": "https://www.clearwaveinc.com/?p=16998",
+    "title": "5 Voice AI Capabilities That Save Hours of Staff Time"
+   },
+   {
+    "url": "https://www.myaifrontdesk.com/ai-appointment-booking/medical-practices",
+    "title": "NewTake a 60 second quiz to get a free AI lead audit. Scan my Website"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/medical-ai-appointment-rescheduling",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://practicesuite.com/?p=21050",
+    "title": "PracticeSuite Blog"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/medical-multi-location-scheduling",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://www.myaifrontdesk.com/blogs/transform-your-practice-the-power-of-an-ai-front-desk-for-medical-offices-a4ad9",
+    "title": "transform your practice the power of an ai front desk for medical offices a4ad9"
+   },
+   {
+    "url": "https://www.myaifrontdesk.com/ai-employee/medical-practices",
+    "title": "NewTake a 60 second quiz to get a free AI lead audit. Scan my Website"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/guides/medical-eliminate-phone-tag",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/insights/medical-ai-appointment-booking",
+    "title": "Enterprise DNA"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1258,
+  "cache_read_input_tokens": 2517,
+  "cache_creation_input_tokens": 2392
+ },
+ "raw_sha256": "2068f76802001803",
+ "privacy": "clear"
+}

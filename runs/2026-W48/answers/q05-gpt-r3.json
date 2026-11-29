@@ -1,0 +1,219 @@
+{
+ "question_id": "q05",
+ "question_sha": "9c18928169384a2b",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:30:27Z",
+ "finished_at": "2026-11-25T22:30:44Z",
+ "duration_ms": 16653,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you use **Gmail**, try Gemini’s **Suggested Replies**: Google says they use the tone and style of your past written emails. [Google’s Gmail Help page](https://support.google.com/mail/answer/15464729?hl=en_ph) explains the feature.\n\nIf you use **Outlook**, Copilot can follow custom writing instructions you set, such as “keep it short and friendly.” [Microsoft’s setup guide](https://support.microsoft.com/en-us/outlook/copilot-outlook/ask-copilot-to-make-email-drafts-sound-like-you) lists the steps and says the feature requires a Microsoft Copilot work license or Microsoft 365 subscription.\n\nFor drafts prepared automatically in your existing Gmail or Outlook inbox, **Superhuman Email Assistant** says it learns from emails you’ve sent and leaves replies for you to review and send. [Its product page](https://superhuman.com/agents/email-assistant) has details and offers a 30-day trial.\n\n**Quick pick:** Start with the AI built into your email service. Consider Superhuman if you want replies drafted automatically in the background.",
+ "search": {
+  "queries": [
+   "AI email assistant writes replies in your tone learns your writing style official",
+   "Gmail Help Gemini personalized replies style email official",
+   "Superhuman AI write in my voice email official",
+   "Microsoft Copilot Outlook personalize writing style email official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/ask-copilot-to-make-email-drafts-sound-like-you",
+    "title": "Ask Copilot to make email drafts sound like you | Microsoft Support"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-in-outlook-now-writes-like-you-personalize-drafts--email-compose-in-copi/4566782",
+    "title": "Copilot in Outlook now writes like you: Personalize drafts + email compose in Copilot Chat | Microsoft Community Hub"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005557122957-Write-with-AI",
+    "title": "Write with AI – Superhuman Help Center"
+   },
+   {
+    "url": "https://support.microsoft.com/en-au/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accessibility/copilot/use-copilot-in-outlook-with-a-screen-reader",
+    "title": "Use Copilot in Outlook with a screen reader | Microsoft Support"
+   },
+   {
+    "url": "https://support.google.com/mail/answer/15464729?hl=en_ph",
+    "title": "Use Suggested Replies in Gmail - Computer - Gmail Help"
+   },
+   {
+    "url": "https://superhuman.com/email",
+    "title": "Write professional email replies in seconds"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "AI Email Assistant for Gmail and Outlook"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_xYw25i9h_s",
+    "title": "Draft an Email and Refine the Tone with Copilot - YouTube"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005802896781-Personalization",
+    "title": "Personalization – Superhuman Help Center"
+   },
+   {
+    "url": "https://workspace.google.com/products/gmail/ai/?from=gafb-ai-def-en",
+    "title": "Gemini in Gmail - How to Use AI for Email | Google Workspace"
+   },
+   {
+    "url": "https://openai.com/business/plugins/superhuman-mail/",
+    "title": "Superhuman Mail plugin for ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/ai-email-generator",
+    "title": "AI Email Generator: Transform Your Email Writing | Microsoft 365"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/mcaps/dau/documents/fy25/Copilot-Draft-or-rewrite-an-email.pdf",
+    "title": "# Drafting or Rewriting an Email with Copilot"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dLHLNb9ZNFg",
+    "title": "How-to guide for Copilot in Outlook - YouTube"
+   },
+   {
+    "url": "https://storage.googleapis.com/email-assets.superhuman.com/Superhuman-AI-2026-Checklist-1.pdf",
+    "title": "SUPERHUMAN MAIL"
+   },
+   {
+    "url": "https://marketingassets.microsoft.com/gdc/gdcWeNfO1/original",
+    "title": "Top 10 things to try first with Microsoft 365 Copilot"
+   },
+   {
+    "url": "https://inclusive.microsoft.design/tools-and-activities/MentalHealthGuidebook.pdf?hss_channel=lcp-219573",
+    "title": "Inclusive \nDesign\nfor Mental\nHealth"
+   },
+   {
+    "url": "https://irstore.blob.core.windows.net/materials/3bb2b3a7-86af-4474-b728-f95553b4db9a.pdf",
+    "title": "# OUTLOOK & COPILOT"
+   },
+   {
+    "url": "https://info.microsoft.com/rs/157-GQE-382/images/JA-CNTNT-SkideDeck-SRGCM13400.pdf?version=0",
+    "title": "Copilot in Outlook"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1kb2c93/tip_found_the_new_location_of_microsoft_copilot/",
+    "title": "[Tip] Found the new location of Microsoft Copilot in Outlook Mobile"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1vtpm8u/did_outlook_replace_inline_rewrite_with_the/",
+    "title": "Did Outlook replace inline Rewrite with the Copilot pane for anyone else?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1w1n734/drafting_email_using_copilot/",
+    "title": "Drafting email using copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rsxdop/possible_to_train_m365_copilot_with_users_own/",
+    "title": "Possible to train M365 Copilot with user's own sent emails (or documents) in order to learn tone and style?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rrziwn/product_team_whats_going_on_with_copilot_on/",
+    "title": "Product team , what’s going on with copilot on outlook?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1eku7ou",
+    "title": "Training copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/GMail/comments/1qjbrxq/how_much_of_your_gmail_is_being_fed_into_gemini/",
+    "title": "How much of your Gmail is being fed into Gemini?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SuperhumanEmail/comments/1hzx089",
+    "title": "Everything is great, one show stopper"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rwy5o0/copilot_in_outlook_keeps_deleting_the_entire/",
+    "title": "Copilot in Outlook keeps deleting the entire draft when I click “Keep it” – anyone else?"
+   },
+   {
+    "url": "https://www.reddit.com/r/GMail/comments/1qofn6k/gemini_icon_disappeared_from_gmail_on_browsers/",
+    "title": "Gemini Icon disappeared from Gmail on browsers"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Superhuman_%28email_client%29",
+    "title": "Superhuman (email client)"
+   },
+   {
+    "url": "https://www.reddit.com/r/gsuite/comments/1xvvsb9/gemini_in_gmail_duplicate_signoffs_and/",
+    "title": "Gemini in Gmail: duplicate sign-offs and underwhelming email rewrites"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1w58e0a/microsoft_365_copilot_in_outlook_shows_speech/",
+    "title": "Microsoft 365 Copilot in Outlook shows speech bubble icon instead of pen (\"Draft with Copilot\") icon"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Copilot",
+    "title": "Microsoft Copilot"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/gmail/gmails-help-me-write-can-now-mimic-how-you-speak-to-create-emails-for-you",
+    "title": "Gmail's 'Help me write' can now mimic how you speak to create emails for you"
+   },
+   {
+    "url": "https://www.itpro.com/software/google-is-overhauling-gmail-with-new-gemini-ai-features-heres-how-to-turn-them-off",
+    "title": "New Gemini features are coming to Gmail, but don't worry, you can switch them off - Google says they're not a 'forced requirement' and users can opt for the classic version"
+   },
+   {
+    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-11-10/gemini-tiene-una-funcion-oculta-que-te-ahorrara-mucho-tiempo-asi-puedes-ensenarle-como-quieres-que-responda.html",
+    "title": "Gemini tiene una función oculta que te ahorrará mucho tiempo: así puedes enseñarle cómo quieres que responda"
+   },
+   {
+    "url": "https://www.techradar.com/pro/perplexity-launches-an-ai-assistant-for-your-inbox-but-you-wont-believe-how-much-it-costs",
+    "title": "Perplexity launches an AI assistant for your inbox - but you won't believe how much it costs"
+   },
+   {
+    "url": "https://time.com/5613419/gmail-tips-tricks-email/",
+    "title": "10 Can't-Miss Gmail Tips and Tricks That Will Change the Way You Email"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/History_of_Gmail",
+    "title": "History of Gmail"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005802896781-Personalization",
+    "title": "Personalization – Superhuman Help Center"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/ask-copilot-to-make-email-drafts-sound-like-you",
+    "title": "Ask Copilot to make email drafts sound like you | Microsoft Support"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "AI Email Assistant for Gmail and Outlook"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55472,
+  "cached_input_tokens": 29568,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 416,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "377cc5db5a22cc7f",
+ "privacy": "clear"
+}

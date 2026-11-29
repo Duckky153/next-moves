@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/google-sheets",
+  "headline": "Add a monthly report FAQ to Sheets page",
+  "detail": "In the Good to know FAQ, after 'What can Sauna do with Google Sheets?', add: 'Can Sauna build the monthly metrics report I make by hand?' Answer: 'Yes. Connect Google Sheets and Sauna builds a one-pager or report, exports it as a PDF, and runs a recurring metrics pack on a schedule. It spots the trend or the anomaly and explains it in plain English.' In a later weekly read, check whether any q12 read cites this page.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "02 Build a one-pager or report and export it as a PDF",
+   "03 Run a recurring metrics pack on a schedule",
+   "04 Spot the trend or the anomaly and explain it in plain English",
+   "Connect Google Sheets and Sauna queries your data and hands back the answer"
+  ],
+  "evidence": [
+   "https://dashthis.com/blog/how-to-use-ai-to-write-monthly-client-reports",
+   "https://thebricks.com/resources/how-to-automate-monthly-reports-with-ai",
+   "https://zapier.com/automation/reporting-automation/ai-monthly-reporting",
+   "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt"
+  ]
+ },
+ "input_sha": "8482cf484f0b206f",
+ "candidates": [
+  "https://sauna.ai/integrations/google-sheets",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "02 Build a one-pager or report and export it as a PDF",
+   "page": "https://sauna.ai/integrations/google-sheets"
+  },
+  {
+   "fact": "03 Run a recurring metrics pack on a schedule",
+   "page": "https://sauna.ai/integrations/google-sheets"
+  },
+  {
+   "fact": "04 Spot the trend or the anomaly and explain it in plain English",
+   "page": "https://sauna.ai/integrations/google-sheets"
+  },
+  {
+   "fact": "Connect Google Sheets and Sauna queries your data and hands back the answer",
+   "page": "https://sauna.ai/integrations/google-sheets"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q12",
+ "round": 2,
+ "rules": "start+added"
+}

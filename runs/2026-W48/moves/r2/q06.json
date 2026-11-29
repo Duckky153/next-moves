@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/",
+  "headline": "Add an inbox zero FAQ to the homepage",
+  "detail": "In the homepage's \"Questions, answered.\" section, add one FAQ. Q: \"Can Sauna help me get to inbox zero every day?\" A: \"Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice. It runs in the cloud around the clock, so your inbox keeps moving while you're offline.\" For the weekly read: check whether any q06 answer cites https://sauna.ai/.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Email Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "You don't have to be online for work to move forward."
+  ],
+  "evidence": [
+   "https://getinboxzero.com/ai-email-assistant",
+   "https://jotform.com/ai/best-ai-email-assistant",
+   "https://zapier.com/blog/best-ai-email-assistants",
+   "https://zapier.com/blog/inbox-zero-zapier-agents"
+  ]
+ },
+ "input_sha": "b3343028855a04b2",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare",
+  "https://sauna.ai/compare/character-ai"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Email Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "You don't have to be online for work to move forward.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q06",
+ "round": 2,
+ "rules": "start+added"
+}

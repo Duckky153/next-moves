@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/daily-briefing",
+  "headline": "Publish a daily briefing use-case page",
+  "detail": "Brief: a page titled \"Daily briefing: a morning brief of your day\". Open by saying what arrives each morning (calendar, inbox, Slack, tickets, meeting notes), when it arrives and where (phone, iMessage, Slack, email). Add setup steps, the copyable prompt from the use-cases card and a sample brief. Link to it from /learn/use-cases and /learn/web-app/scheduled. In later weekly reads, check whether answers to q10 cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "Wherever you work: the web app, iOS, iMessage, Slack, or email. One agent, the same memory, on every surface.",
+   "Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone."
+  ],
+  "evidence": [
+   "https://gemini.google/us/overview/daily-brief",
+   "https://zapier.com/automations/personal-productivity/personal-administration/daily-routine-automation/create-weekday-morning-calendar-briefing-for-your-day",
+   "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141",
+   "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+  ]
+ },
+ "input_sha": "4c2f1c1cb19e8556",
+ "candidates": [
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Wherever you work: the web app, iOS, iMessage, Slack, or email. One agent, the same memory, on every surface.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+   "page": "https://sauna.ai/learn/use-cases"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q10",
+ "round": 1,
+ "rules": "start"
+}

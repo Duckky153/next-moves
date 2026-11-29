@@ -1,0 +1,102 @@
+{
+ "question_id": "q25",
+ "question_sha": "89770ec05bd09f0f",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:18:00Z",
+ "finished_at": "2026-11-25T22:18:18Z",
+ "duration_ms": 17366,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI tools can schedule interviews across a hiring panel. Which one fits depends on your company size and hiring volume.\n\n**Best-known options**\n- **GoodTime** is the one most often recommended for panels. One review says its AI checks all interviewer calendars, balances load across the team, rotates panel members to reduce bias, and predicts conflicts before they happen. It's usually positioned for enterprise teams.\n- **ModernLoop** is also cited for coordinating panel interviews.\n- **Paradox (Olivia)** is a conversational assistant. It's aimed at high-volume hiring, where candidates book themselves through chat.\n- **Pin** appears in 2026 roundups as an AI recruiting tool that includes scheduling.\n- **Calendly** is generally positioned for smaller teams. It offers round-robin and group scheduling at about $10–16 per seat per month. GoodTime and most enterprise tools use custom quotes.\n\n**What to check before you buy**\n- Whether it integrates with your ATS (Greenhouse, Lever, Workday and so on).\n- Whether it can book multi-interviewer panels and multi-stage loops in one pass.\n- Whether it balances interviewer load.\n- Whether candidates can self-schedule, and whether rescheduling is automated.\n- Whether pricing is transparent.\n\n**Caveats**\n- Most of my sources are vendor blogs and listicles, so treat claims like \"General Motors cut scheduling from 5–7 days to 29 minutes\" or Paradox's three-minute average booking time as marketing, not independent results.\n- Confirm current pricing and features with each vendor.\n- Your ATS may already have a built-in scheduler. Lever, for example, publishes its own comparison, so check that first.\n\nIf you tell me your ATS and roughly how many interviews you run each month, I can narrow this down.\n\nSources:\n- [10 Best Interview Scheduling Software Tools for Growing Teams in 2026 (Lever)](https://www.lever.co/insights/best-interview-scheduling-software)\n- [Best AI Interview Scheduling Tools (Pin)](https://www.pin.com/blog/best-ai-interview-scheduling-tools/)\n- [What tools help recruiters with interview scheduling (Phenom)](https://www.phenom.com/blog/what-tools-help-recruiters-with-interview-scheduling)\n- [AI Interview Scheduling (DEV Community)](https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo)\n- [Best Interview Scheduling Software (Cal.com)](https://cal.com/blog/best-interview-scheduling-software)\n- [AI Interview Scheduling (Joveo)](https://www.joveo.com/ai-interview-scheduling/)",
+ "search": {
+  "queries": [
+   "AI interview scheduling tools for recruiters panel interviews"
+  ],
+  "results": [
+   {
+    "url": "https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.lever.co/insights/best-interview-scheduling-software",
+    "title": "10 Best Interview Scheduling Software Tools for Growing Teams in 2026"
+   },
+   {
+    "url": "https://www.phenom.com/blog/what-tools-help-recruiters-with-interview-scheduling",
+    "title": "what tools help recruiters with interview scheduling"
+   },
+   {
+    "url": "https://cal.com/blog/best-interview-scheduling-software",
+    "title": "best interview scheduling software"
+   },
+   {
+    "url": "https://www.mangoapps.com/apps/interview-scheduler",
+    "title": "interview scheduler"
+   },
+   {
+    "url": "https://www.pin.com/blog/best-ai-interview-scheduling-tools/",
+    "title": "best ai interview scheduling tools"
+   },
+   {
+    "url": "https://shrm.org/topics-tools/news/talent-acquisition/automation-removes-pain-candidate-interview-scheduling",
+    "title": "automation removes pain candidate interview scheduling"
+   },
+   {
+    "url": "https://shrm.org/topics-tools/news/hr-magazine/how-to-ease-candidate-interview-scheduling-pains-automation",
+    "title": "How to Ease Candidate Interview Scheduling Pains with Automation"
+   },
+   {
+    "url": "https://cal.com/de/blog/best-interview-scheduling-software",
+    "title": "best interview scheduling software"
+   },
+   {
+    "url": "https://cal.com/fr/blog/best-interview-scheduling-software",
+    "title": "best interview scheduling software"
+   },
+   {
+    "url": "https://unstop.com/blog/interview-scheduling-automation/amp",
+    "title": "unstop.com"
+   },
+   {
+    "url": "https://easy.jobs/?p=14715",
+    "title": "easy.jobs"
+   },
+   {
+    "url": "https://cal.com/pl/blog/best-interview-scheduling-software",
+    "title": "Best Interview Scheduling Software: Ranked and Reviewed"
+   },
+   {
+    "url": "https://learn.g2.com/best-interview-scheduling-software?hs_amp=true",
+    "title": "Learn Hub | G2"
+   },
+   {
+    "url": "https://www.joveo.com/ai-interview-scheduling/",
+    "title": "ai interview scheduling"
+   },
+   {
+    "url": "https://www.4cornerresources.com/blog/interview-scheduling-tools/",
+    "title": "interview scheduling tools"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1042,
+  "cache_read_input_tokens": 2518,
+  "cache_creation_input_tokens": 2297
+ },
+ "raw_sha256": "b2306f07ea8be071",
+ "privacy": "clear"
+}

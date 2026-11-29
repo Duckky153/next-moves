@@ -1,0 +1,114 @@
+{
+ "question_id": "q09",
+ "question_sha": "3d4428f8bfc94d9f",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:15:08Z",
+ "finished_at": "2026-11-25T22:15:25Z",
+ "duration_ms": 17386,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, AI can write reminder emails for late invoices, and it does this well. The sources I found are mostly blogs, forums, and vendor pages, so treat their claims as anecdotal.\n\n**How to do it**\n- **Use a chatbot with a good prompt.** Give it the client name, invoice number, amount, due date, days overdue, and a payment link. Emails written with real invoice details read as if you wrote them. [Lilach Bullock's guide](https://www.lilachbullock.com/ai-chase-late-invoices-script/) covers this.\n- **Ask for a staged sequence.** One [Jeff Bullas forum thread](https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/) suggests three emails:\n  - a friendly reminder on the due date\n  - a firmer one about 8–14 days late\n  - a final notice after about 22 days\n  \n  It asks for emails under 120 words, each with a clear call to action.\n- **Use a template tool.** [Taskade's generator](https://www.taskade.com/generate/freelancing/payment-reminder) writes reminders from your invoice and payment-term details.\n- **Automate the sending.** [This n8n workflow](https://n8n.io/workflows/10111-ai-powered-invoice-reminder-and-payment-tracker-for-finance-and-accounting/) uses AI to write reminders and sends them on rules you set, such as 7 days overdue.\n\n**Things to watch**\n- **Tone.** AI drafts tend to be too apologetic. Tell it explicitly to be polite but firm, with no apologies, and to ask one direct question. Bullock's example prompt limits the email to 80 words.\n- **Legal claims.** If you mention statutory interest or fees, check them yourself. For UK business-to-business debts, one source gives interest at 8% above the Bank of England base rate, plus fixed compensation of £40 to £100. Don't call a draft a legal letter unless a solicitor has reviewed it.\n- **Human review.** Read each email before it goes out, especially final notices and emails to clients you have a sensitive relationship with. Check the amounts, dates, and names. Also check whether the client has already paid or has a dispute open.\n\nSources:\n- [Lilach Bullock – AI chase late invoices script](https://www.lilachbullock.com/ai-chase-late-invoices-script/)\n- [Jeff Bullas thread – AI to automate invoices and late payment reminders](https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/)\n- [Taskade AI Payment Reminder Generator](https://www.taskade.com/generate/freelancing/payment-reminder)\n- [n8n AI-powered invoice reminder workflow](https://n8n.io/workflows/10111-ai-powered-invoice-reminder-and-payment-tracker-for-finance-and-accounting/)",
+ "search": {
+  "queries": [
+   "AI write payment reminder emails late invoices"
+  ],
+  "results": [
+   {
+    "url": "https://www.taskade.com/generate/freelancing/payment-reminder",
+    "title": "💼 AI Payment Reminder Generator"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/",
+    "title": "how can i use ai to automate invoices and late payment reminders for a small business"
+   },
+   {
+    "url": "https://n8n.io/workflows/10111-ai-powered-invoice-reminder-and-payment-tracker-for-finance-and-accounting/",
+    "title": "10111 ai powered invoice reminder and payment tracker for finance and accounting"
+   },
+   {
+    "url": "https://startups.co.uk/accounting/ai-invoicing/",
+    "title": "ai invoicing"
+   },
+   {
+    "url": "https://www.taskade.com/prompts/invoicing-and-payments/write-overdue-invoice-reminder-sequence",
+    "title": "write overdue invoice reminder sequence"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=90851",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=92410",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-invoices-script/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-paying-clients-small-business/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-payment-reminders-late-paying-clients/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://fiverr.com/hugomoai/write-follow-up-emails-for-late-payments-and-client-ghosting",
+    "title": "I will write late payment follow up emails for overdue invoices"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=90918",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://n8n.io/workflows/10111",
+    "title": "Back to Templates"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/practical-ways-to-use-ai-to-automate-invoicing-and-late-payment-reminders",
+    "title": "Win At Business And Life In An AI World"
+   },
+   {
+    "url": "https://www.smallbusinesscommissioner.gov.uk/?p=4648",
+    "title": "Using AI to outrun late payments"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-paying-clients/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/can-ai-help-automate-invoicing-payment-reminders-and-collections-for-my-small-business/",
+    "title": "can ai help automate invoicing payment reminders and collections for my small business"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-invoices-small-business/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.jeffbullas.com/reply/124738/",
+    "title": "Win At Business And Life In An AI World"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1102,
+  "cache_read_input_tokens": 2512,
+  "cache_creation_input_tokens": 2456
+ },
+ "raw_sha256": "394e4d53ffa90f03",
+ "privacy": "clear"
+}

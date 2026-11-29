@@ -1,0 +1,170 @@
+{
+ "question_id": "q01",
+ "question_sha": "a8b80c8c736207a7",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:15:03Z",
+ "finished_at": "2026-11-25T22:15:14Z",
+ "duration_ms": 11073,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Calendly’s Callie** sounds like the closest match: you can add it to an email thread, and it coordinates a time with the other people and keeps your calendar updated. It’s currently listed for English-language users on Calendly’s Standard Plus and Teams Plus plans. [Callie overview](https://calendly.com/help/callie-ai-assistant-overview)\n\nIf you want an AI that can schedule directly on your calendar from a request, **Reclaim.ai** can find time across attendees and create meetings with Google Calendar or Outlook. It asks you to review and approve calendar changes before they’re applied. [Reclaim AI assistant](https://reclaim.ai/features/ai-assistant)\n\nFor a recurring team meeting, **Reclaim Smart Meetings** can automatically find and maintain a time that works for attendees. [Smart Meetings](https://reclaim.ai/features/smart-meetings)",
+ "search": {
+  "queries": [
+   "AI scheduling assistant finds time works for everyone book meeting official",
+   "AI meeting scheduling assistant automatically schedules books meetings official Calendly",
+   "AI assistant schedule meetings with attendees availability book meeting official Reclaim.ai"
+  ],
+  "results": [
+   {
+    "url": "https://help.reclaim.ai/en/articles/17124965-reclaim-chat-overview-ai-assistant-for-your-calendar",
+    "title": "Reclaim Chat overview: AI assistant for your calendar | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://reclaim.ai/features/ai-assistant",
+    "title": "AI Assistant for Google Calendar and Outlook Calendar | Reclaim.ai"
+   },
+   {
+    "url": "https://calendly.com/help/ai-at-calendly",
+    "title": "AI at Calendly | Calendly Help"
+   },
+   {
+    "url": "https://calendly.com/help/callie-ai-assistant-overview",
+    "title": "AI Scheduling Assistant (Callie) overview | Calendly Help"
+   },
+   {
+    "url": "https://help.reclaim.ai/en/articles/17507693-scheduling-links-overview-share-flexible-availability-for-meetings",
+    "title": "Scheduling Links overview: Share flexible availability for meetings | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://help.reclaim.ai/en/articles/15280604-reclaim-2-0-faq",
+    "title": "Reclaim 2.0 FAQ | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://reclaim.ai/pricing",
+    "title": "Pricing - Pick the right plan for you"
+   },
+   {
+    "url": "https://help.reclaim.ai/en/articles/5604990-smart-meetings-overview-automatically-schedule-your-recurring-meetings",
+    "title": "Smart Meetings Overview: Automatically schedule your recurring meetings | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://reclaim.ai/integrations/chatgpt",
+    "title": "Manage Your Calendar from ChatGPT"
+   },
+   {
+    "url": "https://help.reclaim.ai/en/articles/17125102-smart-meetings-agent-overview-schedule-recurring-meetings-at-the-best-time",
+    "title": "Smart Meetings Agent overview: Schedule recurring meetings at the best time | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://help.reclaim.ai/en/articles/14846468-how-to-get-started-with-reclaim",
+    "title": "How to get started with Reclaim | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://reclaim.ai/features/smart-meetings?view=Schedule",
+    "title": "Smart Meetings app | AI Meeting Agents for Teams | Reclaim"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uWdLrmM0Fj8",
+    "title": "Introducing the New Calendly - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCwTQJzfTzrxHQ0IcySGY6nQ",
+    "title": "Calendly - YouTube"
+   },
+   {
+    "url": "https://assets.ctfassets.net/a4zep9yar86b/6sVlEIBlnVeObshuOTxvxx/3533ab2e46215aa259cac1b8e6318adb/eBook-The-ultimate-time-savings-playbook.pdf",
+    "title": "# Reclaim\n\nRemember all that talk about burnout? W"
+   },
+   {
+    "url": "https://academy.kronologic.ai/hubfs/How%20to%20Guides/Kronologic%20How%20To%20Guide%20-%20AI%20Time%20Scheduling.pdf",
+    "title": "Kronologic How To Guide - AI Time Scheduling"
+   },
+   {
+    "url": "https://lib.iitta.gov.ua/id/eprint/744227/1/%D0%97%D0%B1%D1%96%D1%80%D0%BD%D0%B8%D0%BA%20%E2%84%961%20%D0%A2%D0%BE%D0%BC1%20%D0%A8%D0%86%20%D0%B2%20%D0%B4%D1%96%D1%8F%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%96%20%D0%BF%D0%B5%D0%B4%D0%B0%D0%B3%D0%BE%D0%B3%D0%B0.pdf",
+    "title": "<visual_element id=\"e1\">"
+   },
+   {
+    "url": "https://www.reddit.com/r/calendly/comments/1vssbz5/meet_the_new_calendly/",
+    "title": "Meet the New Calendly!"
+   },
+   {
+    "url": "https://storage.googleapis.com/support-kms-prod/57083C1A9712F3759621700C3C014004EA17",
+    "title": "G Suite\n\n# Save time with smart scheduling in Goog"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/calendar-dot-help-1.pdf",
+    "title": "Calendar.help: Designing a Workflow-Based  Scheduling Agent with Humans in the Loop"
+   },
+   {
+    "url": "https://olli.unt.edu/handouts/spring26/kavi_handout_1.pdf",
+    "title": "Handout-1"
+   },
+   {
+    "url": "https://www.reddit.com/r/calendly/comments/1rsshtd/change_log_march_13_2026/",
+    "title": "Change Log: March 13, 2026"
+   },
+   {
+    "url": "https://www.techradar.com/pro/googles-new-help-me-schedule-let-gemini-coordinate-your-calendar",
+    "title": "Google's new 'Help Me Schedule' lets Gemini coordinate your calendar"
+   },
+   {
+    "url": "https://www.techradar.com/pro/geminis-new-google-calendar-tool-might-finally-help-me-get-through-the-pain-of-organizing-my-meetings",
+    "title": "Gemini's new Google Calendar tool might finally help me get through the pain of organizing my meetings"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-agent-to-plan-my-weekend-errands-and-it-even-booked-a-haircut-for-me",
+    "title": "ChatGPT planned my weekend errands - and even booked my haircut"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters",
+    "title": "Microsoft AI can now fix your meeting conflicts - and finally prioritize the work that matters"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Doodle_%28website%29",
+    "title": "Doodle (website)"
+   },
+   {
+    "url": "https://www.reddit.com/r/DigitalPlanner/comments/1vi6cjp/i_made_an_opensource_scheduling_assistant_you/",
+    "title": "I made an open-source scheduling assistant you talk to (it books meetings across all your calendars)"
+   },
+   {
+    "url": "https://www.reddit.com/r/IMadeThis/comments/1vh20c8/i_made_an_opensource_scheduling_assistant_you/",
+    "title": "I made an open-source scheduling assistant you talk to (it books meetings across all your calendars)"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1vhtsmn/i_made_an_opensource_scheduling_assistant_you/",
+    "title": "I made an open-source scheduling assistant you talk to (it books meetings across all your calendars)"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiAutomations/comments/1s5ikoz/need_to_autobook_client_meetings/",
+    "title": "Need to Auto-Book Client Meetings"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30244,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 297,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "4c15ca17f088170c",
+ "privacy": "clear"
+}

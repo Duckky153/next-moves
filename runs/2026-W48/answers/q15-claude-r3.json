@@ -1,0 +1,110 @@
+{
+ "question_id": "q15",
+ "question_sha": "0d27af9feb434343",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:45:05Z",
+ "finished_at": "2026-11-25T22:45:23Z",
+ "duration_ms": 17912,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, several tools do this. How automatic they are varies.\n\n- **Otter.ai (OtterPilot):** This is the most hands-off option. It joins your meeting, then emails an AI summary to invitees or an Otter group. The summary includes links to key moments. ([TechCrunch](https://techcrunch.com/?p=2484388))\n- **Webex AI Assistant:** With the assistant on, the post-meeting email includes an AI overview, summary, and action items. ([Webex help](https://help.webex.com/en-us/article/nl0bttab/Post-meeting-email))\n- **Zoom AI Companion:** It can email summaries, but one community thread reports the summary going only to the host, even when everyone was on the invite. Guests outside the host's organization may need to be added manually. ([Zoom community](https://community.zoom.com/meetings-2/meeting-ai-summary-only-emailing-host-even-when-all-attendees-are-in-invite-73800))\n- **Microsoft Dynamics 365 (Copilot for Sales):** It drafts a follow-up email with a summary and action items, but you send it yourself. ([Microsoft Learn](https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/sales/microsoft-copilot-sales/create-meeting-follow-up-emails-meeting-summary))\n- **Mixmax:** It generates recap and action-item emails and sends them from Gmail. ([Mixmax](https://www.mixmax.com/why-mixmax/ai-meeting-recap-action-items-email/))\n- **Do-it-yourself automation:** Zapier and n8n templates can detect a finished meeting and email the AI summary to participants. You have to set them up yourself. ([Zapier](https://zapier.com/templates/details/send-ai-meeting-summaries-and-follow-ups-to-attendees), [n8n](https://n8n.io/workflows/5197-automated-meeting-recording-and-ai-summaries-with-google-calendar-vexa-and-llama-32/))\n\n**Which to pick:** If you use Webex, turn on its built-in assistant. Otherwise Otter.ai is the most direct way to get a recap to every attendee without touching anything. If you're on Zoom or Teams, check the sharing settings first, especially for external guests.\n\nI didn't check current pricing or plan limits, so confirm those before you commit. Tell me which meeting platform you use (Zoom, Teams, Meet or Webex) and I can narrow this down.\n\nSources:\n- [Otter.ai new meeting assistant – TechCrunch](https://techcrunch.com/?p=2484388)\n- [Webex post-meeting email](https://help.webex.com/en-us/article/nl0bttab/Post-meeting-email)\n- [Zoom community thread](https://community.zoom.com/meetings-2/meeting-ai-summary-only-emailing-host-even-when-all-attendees-are-in-invite-73800)\n- [Microsoft Learn](https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/sales/microsoft-copilot-sales/create-meeting-follow-up-emails-meeting-summary)\n- [Mixmax](https://www.mixmax.com/why-mixmax/ai-meeting-recap-action-items-email/)\n- [Zapier template](https://zapier.com/templates/details/send-ai-meeting-summaries-and-follow-ups-to-attendees)\n- [n8n workflow](https://n8n.io/workflows/5197-automated-meeting-recording-and-ai-summaries-with-google-calendar-vexa-and-llama-32/)",
+ "search": {
+  "queries": [
+   "AI meeting assistant automatically emails recap summary to all attendees after meeting"
+  ],
+  "results": [
+   {
+    "url": "https://www.adobe.com/in/acrobat/generative-ai-pdf/how-to-videos/send-a-quick-meeting-recap.html",
+    "title": "send a quick meeting recap"
+   },
+   {
+    "url": "https://www.adobe.com/kw_en/acrobat/generative-ai-pdf/how-to-videos/send-a-quick-meeting-recap.html",
+    "title": "send a quick meeting recap"
+   },
+   {
+    "url": "https://www.adobe.com/au/acrobat/generative-ai-pdf/how-to-videos/send-a-quick-meeting-recap.html",
+    "title": "send a quick meeting recap"
+   },
+   {
+    "url": "https://techcrunch.com/?p=2484388",
+    "title": "Otter.ai new meeting assistant"
+   },
+   {
+    "url": "https://zapier.com/templates/details/send-ai-meeting-summaries-and-follow-ups-to-attendees",
+    "title": "Send AI meeting summaries and follow-ups to attendees"
+   },
+   {
+    "url": "https://zapier.com/automations/personal-productivity/ai-assisted-productivity/ai-meeting-summaries/send-ai-meeting-summaries-to-session-attendees-and-clients",
+    "title": "send ai meeting summaries to session attendees and clients"
+   },
+   {
+    "url": "https://help.webex.com/en-us/nl0bttab/View-a-Webex-Post-Meeting-Summary",
+    "title": "In this article"
+   },
+   {
+    "url": "https://help.webex.com/en-us/article/nl0bttab",
+    "title": "In this article"
+   },
+   {
+    "url": "https://help.webex.com/article/nl0bttab/Post-meeting-email",
+    "title": "In this article"
+   },
+   {
+    "url": "https://help.webex.com/en-us/article/nl0bttab/View-a-Webex-Post-Meeting-Summary",
+    "title": "In this article"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-compile-and-send-meeting-summaries",
+    "title": "- Meeting Automation"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/sales/microsoft-copilot-sales/create-meeting-follow-up-emails-meeting-summary",
+    "title": "create meeting follow up emails meeting summary"
+   },
+   {
+    "url": "https://n8n.io/workflows/5197-automated-meeting-recording-and-ai-summaries-with-google-calendar-vexa-and-llama-32/",
+    "title": "5197 automated meeting recording and ai summaries with google calendar vexa and llama 32"
+   },
+   {
+    "url": "https://help.webex.com/en-us/article/gkzgoe",
+    "title": "Webex App | Post-meeting summaries with Cisco AI Assistant"
+   },
+   {
+    "url": "https://www.mixmax.com/why-mixmax/ai-meeting-recap-action-items-email/",
+    "title": "ai meeting recap action items email"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/knowledgebase/meeting-ai-automatic-research-delivery",
+    "title": "meeting ai automatic research delivery"
+   },
+   {
+    "url": "https://www.producthunt.com/@nightcro/activity",
+    "title": "All activity"
+   },
+   {
+    "url": "https://community.zoom.com/meetings-2/meeting-ai-summary-only-emailing-host-even-when-all-attendees-are-in-invite-73800",
+    "title": "Meeting AI summary only emailing host even when all attendees are in invite | Community"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1334,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 2169
+ },
+ "raw_sha256": "5db951477dbd36ba",
+ "privacy": "clear"
+}

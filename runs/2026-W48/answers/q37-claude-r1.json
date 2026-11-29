@@ -1,0 +1,114 @@
+{
+ "question_id": "q37",
+ "question_sha": "320a6741e545df52",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:19:53Z",
+ "finished_at": "2026-11-25T22:20:07Z",
+ "duration_ms": 14675,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several AI assistants offer team plans with shared workspaces, admin controls, and billing for a whole group. I only found third-party comparison articles, not vendor pages, so check current prices and features with each vendor before you buy.\n\n**Main options**\n- **Microsoft 365 Copilot** is usually the first pick if your team already uses Microsoft 365, because it works with the permissions you already have. Pricing is often quote-based.\n- **Google Workspace with Gemini** suits teams that work in Gmail, Docs, Drive, and Meet. Business Standard, which includes Gemini, is listed at about $14 per user per month on annual billing, or $16.80 monthly.\n- **ChatGPT Business** (formerly ChatGPT Team) is described as the most general-purpose, cross-platform option. It is listed at about $25 per user per month on annual billing, or $30 monthly.\n- **Claude Team** is recommended when long documents, shared projects, and shared knowledge bases matter most. Sources disagree on price, from about $20 to $30 per user per month.\n\n**Sharing limits to know about**\n- In ChatGPT Business, memories can't be shared with other users, even in the same workspace.\n- In Claude Team, memory is off by default and private to each user. A shared chat is only a snapshot link. A shared project's knowledge and instructions are shared with the team.\n\n**How to choose:** Start with the tools your team already uses, which usually means Microsoft or Google. If you want a standalone assistant, compare ChatGPT Business and Claude Team on a short trial with a few people.\n\nSources:\n- [How to choose an AI assistant subscription for your team in 2026](https://www.positioniseverything.net/how-to-choose-an-ai-assistant-subscription-for-your-team-in-2026/)\n- [Which AI assistant should your whole team use?](https://hackceleration.com/labs/best/conversational-ai-assistant-business)\n- [Claude Team vs ChatGPT Team (Enterprise DNA)](https://enterprisedna.co/resources/blog/claude-team-vs-chatgpt-team)\n- [ChatGPT Team review (2026)](https://www.eesel.ai/blog/chatgpt-teams)\n- [What is Claude for Business (Tech.co)](https://tech.co/ai/what-is-claude-for-business)",
+ "search": {
+  "queries": [
+   "AI assistant for teams shared workspace plans (Claude Team, ChatGPT Team/Business, Gemini, Copilot)"
+  ],
+  "results": [
+   {
+    "url": "https://www.itechguides.com/how-to-choose-an-ai-assistant-subscription-for-your-team/",
+    "title": "how to choose an ai assistant subscription for your team"
+   },
+   {
+    "url": "https://www.mexc.com/news/695263",
+    "title": "www.mexc.com"
+   },
+   {
+    "url": "https://www.positioniseverything.net/how-to-choose-an-ai-assistant-subscription-for-your-team-in-2026/",
+    "title": "how to choose an ai assistant subscription for your team in 2026"
+   },
+   {
+    "url": "https://www.mexc.com/it-IT/news/695263",
+    "title": "www.mexc.com"
+   },
+   {
+    "url": "https://www.techbloat.com/how-to-choose-an-ai-assistant-subscription-for-your-team.html",
+    "title": "how to choose an ai assistant subscription for your team"
+   },
+   {
+    "url": "https://particula.tech/blog/best-ai-workspace-for-teams",
+    "title": "best ai workspace for teams"
+   },
+   {
+    "url": "https://hackceleration.com/labs/best/conversational-ai-assistant-business",
+    "title": "Which AI assistant should <em>your whole team</em> use?"
+   },
+   {
+    "url": "https://team-gpt.com/?p=18967",
+    "title": "team gpt"
+   },
+   {
+    "url": "https://www.searchenginejournal.com/anthropic-claude-team-plan/515365/",
+    "title": "Webinar: AI Cites Your Brand. Now What? Turn AI Visibility Data Into Actions"
+   },
+   {
+    "url": "https://www.lilachbullock.com/best-generative-ai-assistants-small-teams/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://team-gpt.com/?p=10777",
+    "title": "Choose a plan that fits your needs"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=128459",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://tech.co/ai/what-is-claude-for-business",
+    "title": "what is claude for business"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/blog/claude-team-vs-chatgpt-team",
+    "title": "Enterprise DNA"
+   },
+   {
+    "url": "https://geekchamp.com/?p=810167",
+    "title": "geekchamp.com"
+   },
+   {
+    "url": "https://teamai.com/?p=5876",
+    "title": "teamai.com"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/chatgpt-teams",
+    "title": "ChatGPT Team review (2026): Business seats, shared work, and buying checks"
+   },
+   {
+    "url": "https://macmyths.com/how-to-choose-an-ai-assistant-subscription-for-your-team/",
+    "title": "how to choose an ai assistant subscription for your team"
+   },
+   {
+    "url": "https://team-gpt.com/?p=18924",
+    "title": "How our 2-person Marketing Team Does 10x the Work ?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 898,
+  "cache_read_input_tokens": 2507,
+  "cache_creation_input_tokens": 2412
+ },
+ "raw_sha256": "535593a54513f24e",
+ "privacy": "clear"
+}

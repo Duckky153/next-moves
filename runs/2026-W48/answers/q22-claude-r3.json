@@ -1,0 +1,106 @@
+{
+ "question_id": "q22",
+ "question_sha": "6ddd08443bc1334e",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:37:27Z",
+ "finished_at": "2026-11-25T22:37:47Z",
+ "duration_ms": 20506,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can do this. Several tools will turn a Slack thread into a ticket, and which one fits depends on your tracker.\n\n- **Jira:** Atlassian's [Jira for Slack app](https://www.atlassian.com/blog/jira/jira-for-slack-app) lets you mention @Jira in a thread. It reads the thread and channel context and fills in the work item type and fields. The earlier [AI Work Creation beta](https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835) was limited to Premium and Enterprise plans. Check which plan you need now.\n- **Linear:** Taskade has a [Slack-to-Linear bug capture automation](https://www.taskade.com/automate/linear/slack-bug-capture). An agent writes the issue and posts the link back in the thread. An AWS builder post describes a [custom pipeline](https://builder.aws.com/content/3E7S9SANtf4iodpZ7hKKhIOBStm/less-toil-more-flow-automating-the-path-from-request-to-implementation) that uses Slack Workflows, Linear's Slack integration and an AI skill running through the Linear MCP server.\n- **Jira with approval:** An [n8n workflow](https://n8n.io/workflows/16893) drafts the ticket with an AI model and shows a preview in Slack. It creates the issue only after you approve it.\n- **Zapier:** Zapier has a template that [summarizes Slack messages with ChatGPT and adds them to Jira](https://zapier.com/apps/jira-software-cloud/integrations/slack/255602309/create-summaries-of-slack-messages-with-chatgpt-and-add-them-to-jira-as-a-ticket-for-sprints). Its templates also cover other trackers such as GitHub.\n- **Asana:** My search found no AI thread-to-ticket product built specifically for Asana. A generic automation tool like Zapier is probably the route.\n\n**Tips**\n- Read the draft before you file it. AI summaries of long threads can miss context or get the owner or priority wrong. Approval-step setups like the n8n one help with this.\n- Check that the tool reads the whole thread, not just the message you triggered it on.\n- Link the ticket back to the thread so the original discussion stays easy to find.\n\nIf you tell me your tracker (Jira, Linear, Asana, GitHub or something else), I can suggest the simplest setup.\n\nSources:\n- [Jira for Slack app](https://www.atlassian.com/blog/jira/jira-for-slack-app)\n- [Introducing AI Work Creation from Slack (beta)](https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835)\n- [Taskade: Slack to Linear bug capture](https://www.taskade.com/automate/linear/slack-bug-capture)\n- [AWS: Less toil, more flow](https://builder.aws.com/content/3E7S9SANtf4iodpZ7hKKhIOBStm/less-toil-more-flow-automating-the-path-from-request-to-implementation)\n- [n8n workflow](https://n8n.io/workflows/16893)\n- [Zapier: ChatGPT summaries to Jira](https://zapier.com/apps/jira-software-cloud/integrations/slack/255602309/create-summaries-of-slack-messages-with-chatgpt-and-add-them-to-jira-as-a-ticket-for-sprints)",
+ "search": {
+  "queries": [
+   "AI turn Slack thread into ticket Jira Linear Asana"
+  ],
+  "results": [
+   {
+    "url": "https://www.atlassian.com/blog/jira/jira-for-slack-app",
+    "title": "jira for slack app"
+   },
+   {
+    "url": "https://www.producthunt.com/products/ask-ellie/launches",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://www.taskade.com/automate/jira/slack-thread-issue",
+    "title": "download dots"
+   },
+   {
+    "url": "https://zapier.com/automations/customer-service-success/omnichannel-support/email-to-ticket-conversion/create-service-desk-issues-from-threaded-support-messages",
+    "title": "create service desk issues from threaded support messages"
+   },
+   {
+    "url": "https://community.atlassian.com/forums/Atlassian-AI-Rovo-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835",
+    "title": "community.atlassian.com"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-create-and-manage-it-support-tickets-based-on-communication-channel-messages",
+    "title": "- Support Automation"
+   },
+   {
+    "url": "https://www.producthunt.com/@nesar_ns/activity",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://builder.aws.com/content/3E7S9SANtf4iodpZ7hKKhIOBStm/less-toil-more-flow-automating-the-path-from-request-to-implementation",
+    "title": "less toil more flow automating the path from request to implementation"
+   },
+   {
+    "url": "https://community.atlassian.com/t5/Atlassian-Intelligence-articles/Introducing-AI-Work-Creation-from-Slack-Now-in-Beta/ba-p/2909835",
+    "title": "atlassian.com"
+   },
+   {
+    "url": "https://n8n.io/workflows/16893",
+    "title": "n8n.io"
+   },
+   {
+    "url": "https://www.trendhunter.com/trends/skipper-ai",
+    "title": "AI Ticket Assistants"
+   },
+   {
+    "url": "https://zapier.com/templates/details/automate-github-issues-from-slack",
+    "title": "automate github issues from slack"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/slack-ai-integration-with-jira",
+    "title": "Slack AI integration with Jira: The definitive 2026 guide"
+   },
+   {
+    "url": "https://www.producthunt.com/products/ask-ellie/reviews",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://zapier.com/apps/jira-software-cloud/integrations/slack/255602309/create-summaries-of-slack-messages-with-chatgpt-and-add-them-to-jira-as-a-ticket-for-sprints",
+    "title": "Create summaries of Slack messages with ChatGPT and add them to Jira as a ticket for sprints"
+   },
+   {
+    "url": "https://zapier.com/templates/details/create-jira-ticket-from-inbound-customer-slack-message-99a418c4cc4e",
+    "title": "Create Jira ticket from inbound customer Slack message"
+   },
+   {
+    "url": "https://www.taskade.com/automate/linear/slack-bug-capture",
+    "title": "What does this automation do?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1334,
+  "cache_read_input_tokens": 2844,
+  "cache_creation_input_tokens": 2193
+ },
+ "raw_sha256": "891ab5c3e79a1b78",
+ "privacy": "clear"
+}

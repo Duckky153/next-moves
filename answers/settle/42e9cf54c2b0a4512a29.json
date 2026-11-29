@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "community.make.com is the forum Make runs on its own site, and Make sells automation software. Borderline: forums are excluded, but this one belongs to the vendor."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

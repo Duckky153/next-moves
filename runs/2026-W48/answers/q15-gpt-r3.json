@@ -1,0 +1,194 @@
+{
+ "question_id": "q15",
+ "question_sha": "0d27af9feb434343",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:33:50Z",
+ "finished_at": "2026-11-25T22:34:00Z",
+ "duration_ms": 10085,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **Otter.ai** and **Fireflies.ai** can generate a meeting recap and email it to attendees.\n\n- **Otter.ai** can send a summary—including topics and action items—to calendar guests after a recorded, synced meeting, if sharing with guests is enabled. Guests may need an Otter account to view the notes. [Otter’s meeting summary guide](https://help.otter.ai/hc/en-us/articles/9156381229079-Meeting-Summary-Overview)\n- **Fireflies.ai** lets you choose who receives recap emails, including meeting invitees. [Fireflies’ recap email settings](https://guide.fireflies.ai/articles/7339665361-how-to-configure-meeting-recap-emails-and-privacy-settings)\n\nSo yes: connect your calendar, have the assistant join or record the meeting, and configure recap sharing. Check the sharing settings first, since the recap may include a transcript or link to meeting content.",
+ "search": {
+  "queries": [
+   "AI meeting assistant automatically email meeting summary to attendees official",
+   "Otter AI automatically share meeting summary email attendees official",
+   "Fireflies AI automatically email meeting summary participants official"
+  ],
+  "results": [
+   {
+    "url": "https://help.otter.ai/hc/en-us/articles/9156381229079-Meeting-Summary-Overview",
+    "title": "Meeting Summary Overview – Help Center"
+   },
+   {
+    "url": "https://help.otter.ai/hc/en-us/articles/20424842990999-Manage-auto-share-settings",
+    "title": "Manage auto-share settings – Help Center"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/6140181106-how-to-share-meeting-transcripts-and-summaries-with-teammates-or-participants",
+    "title": "How to share meeting transcripts and summaries with teammates or participants"
+   },
+   {
+    "url": "https://help.otter.ai/hc/en-us/articles/44432914889879-Manage-Enterprise-Workspace-Settings",
+    "title": "Manage Enterprise Workspace Settings – Help Center"
+   },
+   {
+    "url": "https://worldnuclearassociation.freshdesk.com/support/solutions/articles/103000342444-how-to-configure-meeting-recap-emails-and-privacy-settings-fireflies",
+    "title": "How to Configure Meeting Recap Emails and Privacy Settings – Fireflies :"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/7339665361-how-to-configure-meeting-recap-emails-and-privacy-settings",
+    "title": "How to control who gets meeting recaps (Email Settings) and who can view them on Fireflies (Privacy Settings)"
+   },
+   {
+    "url": "https://help.otter.ai/hc/en-us/articles/17333080149911-Copy-summary-overview-action-items-outline-insights",
+    "title": "Copy summary (overview, action items, outline, insights) – Help Center"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/7665784907-fireflies-settings-complete-overview-configuration-guide",
+    "title": "Fireflies Settings: Complete Overview & Configuration Guide"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/9982734898-meeting-status-page-check-the-status-of-your-meetings-in-fireflies",
+    "title": "Meeting Status Page: Check the Status of Your Meetings in Fireflies"
+   },
+   {
+    "url": "https://fireflies.ai/privacy-policy?eco_features=ACCESS_CONTROLS_PERMISSIONS",
+    "title": "Privacy Policy | Fireflies.ai"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/2131961008-user-group-settings",
+    "title": "User Group Settings: How to Create and Manage Them for Specific User Groups"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/8198957772-learn-about-setting-up-fireflies-before-a-meeting",
+    "title": "Pre-Meeting Setup: All you need to do for the best meeting experience"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=imM10uONQg8",
+    "title": "Fireflies Meeting Settings: Auto-Record, Recaps, Privacy & Language - YouTube"
+   },
+   {
+    "url": "https://www.westernu.edu/media/cdhp/pdfs/otter.ai-quick-start-guide-04.24.26.pdf",
+    "title": "Otter.ai Quick Start Guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=u300cE-zWvY",
+    "title": "Fireflies Admin Settings Guide: Set Up & Manage Your Workspace - YouTube"
+   },
+   {
+    "url": "https://cdn.ymaws.com/naspd.com/resource/resmgr/okc_fall__23/2023_0922_-_naspd_fall_confe.pdf",
+    "title": "**Email**\n\n**Subject:** [EXTERNAL!] Shared with yo"
+   },
+   {
+    "url": "https://www.cisco.com/c/dam/en_us/training-events/events/cisco-connect-us/future-proofed-workplaces-enhancing-productivity-through-simplicity.pdf",
+    "title": "future-proofed-workplaces-enhancing-productivity-through-simplicity"
+   },
+   {
+    "url": "https://heliocentrix.co.uk/wp-content/uploads/2025/04/2504-Monthly-Webinars-Fireflies.pdf",
+    "title": "fireflies.ai"
+   },
+   {
+    "url": "https://trustportal.cisco.com/c/dam/r/ctp/docs/transparency/ai-transparency-in-meeting-summaries-ask-me-anything-technical-note.pdf",
+    "title": "In-Meeting Summaries and Ask Me Anything - AI Transparency Technical Note"
+   },
+   {
+    "url": "https://www.audiocodes.com/media/ofnpt4us/ai-summary-for-rxv-configuration-guide.pdf",
+    "title": "Live Platform Device Manager - AI Summary for RXV Devices Admin Guide"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiNoteTaker/comments/1y0ffme/firefliesai_joined_a_meeting_it_shouldnt_have/",
+    "title": "fireflies.ai joined a meeting it shouldnt have joined"
+   },
+   {
+    "url": "https://www.reddit.com/r/legaltech/comments/1w21n51/is_fireflies_legal_just_hosted_a_zoom_meeting/",
+    "title": "Is Fireflies legal? Just hosted a Zoom meeting which it was stated no audio or video recording. Meeting, private by invitation only. I’m in a California, two party state for audio/video. I was shocked, meeting ended, received an email from Fireflies with a link to an audio recording AI transcript."
+   },
+   {
+    "url": "https://www.reddit.com/r/buhaydigital/comments/1bcatxr/fathom_ai_vs_fireflies_ai_vs_otter_ai/",
+    "title": "Fathom AI vs Fireflies AI vs Otter AI"
+   },
+   {
+    "url": "https://www.reddit.com/r/wazomind/comments/1wsbms2/ai_meeting_assistant_that_answers_during_the_call/",
+    "title": "AI Meeting Assistant That Answers During the Call #Shorts"
+   },
+   {
+    "url": "https://www.reddit.com/r/wazomind/comments/1wt7bzs/ai_meeting_assistant_that_answers_during_the_call/",
+    "title": "AI Meeting Assistant That Answers During the Call"
+   },
+   {
+    "url": "https://www.reddit.com/r/projectmanagement/comments/1j0cfei",
+    "title": "Do not join Otter.Ai unless you want your whole company spammed."
+   },
+   {
+    "url": "https://www.reddit.com/r/sysadmin/comments/1i3rsds",
+    "title": "Otter.ai rant"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/16h6ybm",
+    "title": "Otter.ai vs. Fireflies.ai?"
+   },
+   {
+    "url": "https://www.reddit.com/r/CRMSoftware/comments/1vkn5m7/our_sales_calls_are_a_black_hole_nobody_takes/",
+    "title": "Our sales calls are a black hole. Nobody takes good notes and follow ups are inconsistent. How do you fix this?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1o3i2zw/removed/",
+    "title": "[Removed]"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otter.ai",
+    "title": "Otter.ai"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://www.axios.com/2026/11/10/anthropic-claude-meetings-knowledge-work",
+    "title": "Anthropic wants Claude to join your meetings"
+   },
+   {
+    "url": "https://www.techradar.com/pro/zoom-has-a-host-of-new-ai-tools-it-thinks-can-supercharge-your-productivity",
+    "title": "Zoom has a host of new AI tools it thinks can supercharge your productivity"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/7-gemini-features-that-can-save-you-hours-and-most-people-overlook-them",
+    "title": "7 Gemini features that can save you hours - and most people overlook them"
+   },
+   {
+    "url": "https://www.reddit.com/r/LovedByCreators/comments/1ldfznh/i_used_firefliesai_for_33_meetings_in_30_days/",
+    "title": "I used Fireflies.ai for 33 meetings in 30 days — here’s what it got right (and wrong)"
+   },
+   {
+    "url": "https://www.reddit.com/r/SaaS/comments/1q9lt94/how_do_you_handle_postmeeting_task_creation/",
+    "title": "How do you handle post-meeting task creation?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30196,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 305,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "82094726c9233f9a",
+ "privacy": "clear"
+}

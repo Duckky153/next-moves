@@ -1,0 +1,98 @@
+{
+ "question_id": "q35",
+ "question_sha": "643407e9ee13663b",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:23:48Z",
+ "finished_at": "2026-11-25T22:24:04Z",
+ "duration_ms": 16155,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Short answer:** Start with the assistant built into the suite you already use: Gemini for Google Workspace, or Microsoft Copilot for Outlook and Microsoft 365. If you want something more hands-off, try Fyxer or Lindy.\n\n**Options**\n- **Gemini or Copilot:** These are built into Gmail and Outlook. They summarize email threads and search your inbox in plain language. They add no new app to your workflow.\n- **Lindy:** It's picked as a top executive-assistant option. It handles scheduling, reminders and coordination across apps.\n- **Fyxer:** It works inside Gmail and Outlook. It creates scheduling links based on your real calendar availability, so you don't have to check a separate app.\n- **Clara:** It handles meeting-scheduling email threads in natural language.\n- **Shortwave, Superhuman and SaneBox:** These focus on inbox triage and organization. They're worth a look if email is your biggest admin load.\n\n**Caveats**\n- Most of the roundups I found were written by vendors who rank their own products first. Treat the rankings as a starting point and look for independent reviews.\n- The market is changing. One review says Clockwise shut down its product in March 2026 when the team joined Salesforce, and that Dropbox acquired Reclaim.ai. Check that a tool is still supported before you commit.\n- Pricing varies, and some vendors, such as Serif AI, don't publish it. Check each vendor's site.\n\n**What I'd do:** Try Gemini or Copilot first, since it's free to try if you already have the suite. If scheduling and follow-ups are still eating your time, trial Fyxer or Lindy on your own inbox for a couple of weeks.\n\nIf you tell me which email and calendar setup you use and which admin tasks take the most time, I can narrow this down.\n\nSources:\n- [The 9 best AI email assistants of 2026 (Jotform)](https://www.jotform.com/ai/best-ai-email-assistant/)\n- [Best AI assistant for email, calendar, Slack (Vellum)](https://www.vellum.ai/blog/best-ai-assistant-for-email-calendar-slack)\n- [Best AI scheduling assistant (Fyxer)](https://www.fyxer.com/blog/best-ai-scheduling-assistant)\n- [Best AI Scheduling Assistants for Busy Teams in 2026 (Reply.io)](https://reply.io/blog/best-ai-scheduling-assistant/)\n- [13 best AI email assistants (Superhuman)](https://blog.superhuman.com/ai-email-platform/)",
+ "search": {
+  "queries": [
+   "best AI assistant for routine admin tasks email scheduling 2026"
+  ],
+  "results": [
+   {
+    "url": "https://www.jotform.com/ai/best-ai-email-assistant/",
+    "title": "The 9 best AI email assistants of 2026"
+   },
+   {
+    "url": "https://www.jotform.com/ai/agents/gmail-ai-assistant/",
+    "title": "My honest review of the 8 best Gmail AI assistants in 2026"
+   },
+   {
+    "url": "https://www.vellum.ai/md/blog/best-ai-assistant-for-email-calendar-slack",
+    "title": "best ai assistant for email calendar slack"
+   },
+   {
+    "url": "https://www.vellum.ai/blog/best-ai-assistant-for-email-calendar-slack",
+    "title": "← Back to blog"
+   },
+   {
+    "url": "https://resources.rework.com/tools/ai-tools/best-ai-email-tools-2026",
+    "title": "Best AI Email Tools in 2026: 13 AI Email Assistants Ranked by Job"
+   },
+   {
+    "url": "https://www.usecarly.com/blog/best-ai-assistants-for-email-and-calendar/",
+    "title": "Morning desk with an open laptop, a notebook and a cup of coffee, the day's email and meetings already in hand"
+   },
+   {
+    "url": "https://mailmeteor.com/blog/best-ai-email-assistant",
+    "title": "12 Best AI Email Assistants in 2026 (Tested & Reviewed)"
+   },
+   {
+    "url": "https://blog.superhuman.com/ai-email-platform/",
+    "title": "13 best AI email assistants"
+   },
+   {
+    "url": "https://blog.superhuman.com/best-ai-email-assistant/",
+    "title": "Best AI email assistant tools in 2026"
+   },
+   {
+    "url": "https://reply.io/blog/best-ai-scheduling-assistant/",
+    "title": "Best AI Scheduling Assistants for Busy Teams in 2026"
+   },
+   {
+    "url": "https://www.fyxer.com/blog/best-ai-scheduling-assistant",
+    "title": "Back to Blog"
+   },
+   {
+    "url": "https://geekflare.com/guides/best-ai-email-assistants/",
+    "title": "12 Best AI Email Assistants in 2026"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-email-assistant/",
+    "title": "best ai email assistant"
+   },
+   {
+    "url": "https://clean.email/blog/productivity/ai-email-assistant-tools",
+    "title": "10 Best AI Email Assistants in 2026, Including ChatGPT & Claude"
+   },
+   {
+    "url": "https://hiverhq.com/blog/ai-email-assistants",
+    "title": "Blog image"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 963,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 1969
+ },
+ "raw_sha256": "ead612185b5d19bf",
+ "privacy": "clear"
+}

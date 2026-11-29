@@ -1,0 +1,72 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/meeting-prep",
+  "headline": "Publish a page on briefs before each call",
+  "detail": "Open with a direct answer: Sauna preps you for each meeting with who they are and what to expect. Then add short sections on what the brief covers, how Sauna runs in the cloud and delivers briefings, and how it reads only what you connect. Link the page from /use-cases and the calendar integration pages. In later weekly reads of q13, check whether this address gets cited or Sauna gets named.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Prep you for each meeting with who they are and what to expect",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "Sauna reads only what you connect, and acts only after you approve.",
+   "Sauna is an AI agent that learns how you and your team work, remembers everything that matters, and acts on your behalf."
+  ],
+  "evidence": [
+   "https://chilipiper.com/products/features/meeting-prep",
+   "https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting",
+   "https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep",
+   "https://lindy.ai/docs/features/meeting-assistant/meeting-prep"
+  ]
+ },
+ "input_sha": "b0e6e1a69cfa6a7b",
+ "candidates": [
+  "https://sauna.ai/integrations/microsoft-365",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Prep you for each meeting with who they are and what to expect",
+   "page": "https://sauna.ai/integrations/microsoft-365"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/integrations/microsoft-365"
+  },
+  {
+   "fact": "Sauna is an AI agent that learns how you and your team work, remembers everything that matters, and acts on your behalf.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [
+    "C7 names another product"
+   ],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  },
+  {
+   "attempt": 2,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q13",
+ "round": 1,
+ "rules": "start"
+}

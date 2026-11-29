@@ -1,0 +1,14 @@
+{
+ "request_sha": "4a9d911ece31f509d9a8",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ, while the rule prohibits an FAQ that repeats a rewritten line.",
+  "rule_19": "It describes Sauna's actions without contrast turns.",
+  "rule_20": "It names one later weekly read check: whether any q34 answer cites the page."
+ }
+}

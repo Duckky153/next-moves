@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/web-app/scheduled",
+  "headline": "Rewrite the Scheduled page's opening line",
+  "detail": "Replace the line under the Scheduled heading with: \"Sauna is an AI assistant that runs your recurring work tasks on a schedule. Pick a cadence (Once, Hourly, Daily, Weekdays or Weekly), write the prompt and choose where the result lands (Sauna, iMessage or Email). Sauna runs it in the cloud around the clock.\" In later weekly reads for q39, check whether this page appears among the cited pages and whether answers name Sauna.",
+  "current_line": "Recurring work that runs on a timer. Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+  "note": null,
+  "sauna_facts": [
+   "Recurring work that runs on a timer. Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+   "Five cadences available: Once , Hourly , Daily , Weekdays , Weekly .",
+   "Three options in the dropdown: Sauna (the web dashboard, default), iMessage , Email .",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings."
+  ],
+  "evidence": [
+   "https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents",
+   "https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules",
+   "https://learn.microsoft.com/azure/sre-agent/scheduled-tasks"
+  ]
+ },
+ "input_sha": "1f090a783cb4cefe",
+ "candidates": [
+  "https://sauna.ai/learn/web-app/scheduled",
+  "https://sauna.ai/compare/replit-agent",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Recurring work that runs on a timer. Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+   "page": "https://sauna.ai/learn/web-app/scheduled"
+  },
+  {
+   "fact": "Five cadences available: Once , Hourly , Daily , Weekdays , Weekly .",
+   "page": "https://sauna.ai/learn/web-app/scheduled"
+  },
+  {
+   "fact": "Three options in the dropdown: Sauna (the web dashboard, default), iMessage , Email .",
+   "page": "https://sauna.ai/learn/web-app/scheduled"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q39",
+ "round": 1,
+ "rules": "start"
+}

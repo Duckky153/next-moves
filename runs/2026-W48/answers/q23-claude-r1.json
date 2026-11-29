@@ -1,0 +1,106 @@
+{
+ "question_id": "q23",
+ "question_sha": "7248a6865c2179e7",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:16:57Z",
+ "finished_at": "2026-11-25T22:17:11Z",
+ "duration_ms": 13205,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. The closest match I found is Fyxer AI. You forward it an email with instructions in the body, and it creates a draft reply in your mail client for you to review. Forwarding the same email more than once may create duplicate drafts. See [Fyxer's help article on prompting it for a draft](https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me).\n\nOther tools work differently:\n- **Superhuman Email Assistant** drafts replies inside your inbox thread, and nothing is sent without your approval. See [Superhuman's page](https://superhuman.com/agents/email-assistant).\n- **IONOS AI Frontdesk** collects drafts for you to check and approve in its own interface, not by email. See [IONOS's guide](https://www.ionos.com/help/ai/ai-frontdesk/summaries-and-notifications/ai-frontdesk-checking-and-approving-email-drafts/).\n- **A dedicated agent address** is a developer-style setup. The assistant writes drafts for a person to review before anything is sent. See [Nylas's guide](https://cli.nylas.com/guides/personal-assistant-agent-account).\n\nMost AI email tools draft inside their own app or your inbox rather than by email round trip. Fyxer was the only one I found that works by forwarding. I only ran one search, so other options may exist.\n\nSources:\n- [Fyxer: Can I prompt Fyxer AI to create a draft reply for me](https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me)\n- [Superhuman Email Assistant](https://superhuman.com/agents/email-assistant)\n- [IONOS AI Frontdesk: Checking and approving email drafts](https://www.ionos.com/help/ai/ai-frontdesk/summaries-and-notifications/ai-frontdesk-checking-and-approving-email-drafts/)\n- [Nylas: personal assistant agent account](https://cli.nylas.com/guides/personal-assistant-agent-account)",
+ "search": {
+  "queries": [
+   "AI assistant forward emails get draft reply back by email"
+  ],
+  "results": [
+   {
+    "url": "https://intercom.help/submittalapp/en/articles/14423006-ai-draft-replies",
+    "title": "14423006 ai draft replies"
+   },
+   {
+    "url": "https://intercom.help/fyxerai-helpcenter/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me",
+    "title": "10766869 can i prompt fyxer ai to create a draft reply for me"
+   },
+   {
+    "url": "https://cli.nylas.com/guides/personal-assistant-agent-account",
+    "title": "personal assistant agent account"
+   },
+   {
+    "url": "https://academy.creatio.com/documents?id=2765",
+    "title": "academy.creatio.com"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "Email Assistant by Superhuman Mail"
+   },
+   {
+    "url": "https://academy.creatio.com/guides/creatio-apps/products/crm-tools/inbound-communications/communication-workflows/review-and-send-ai-email-replies",
+    "title": "review and send ai email replies"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/ai_email_writer_draft_agent_for_gmail/612270272347",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://www.ionos.com/help/ai/ai-frontdesk/summaries-and-notifications/ai-frontdesk-checking-and-approving-email-drafts/",
+    "title": "AI Frontdesk: Checking and approving email drafts"
+   },
+   {
+    "url": "https://www.jotform.com/help/how-to-review-ai-generated-email-drafts-before-sending-them",
+    "title": "How to Review AI-Generated Email Drafts Before Sending Them"
+   },
+   {
+    "url": "https://apps.talktalk.co.uk/appsuite/help/l10n/en_GB/ox.appsuite.user.sect.email.openai.reply.html",
+    "title": "User Guide > E-Mail > Using the AI Integration > Using AI functions when replying to email messages"
+   },
+   {
+    "url": "https://community.intercom.com/ideas/fin-ai-draft-email-replies-for-human-review-14419",
+    "title": "Fin AI: draft email replies for human review | Community"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-email-assistant/",
+    "title": "ai email assistant"
+   },
+   {
+    "url": "https://support.fyxer.com/en/articles/10766869-can-i-prompt-fyxer-ai-to-create-a-draft-reply-for-me",
+    "title": "10766869 can i prompt fyxer ai to create a draft reply for me"
+   },
+   {
+    "url": "https://www.servicenow.com/docs/r/xanadu/intelligent-experiences/enable-ai-experiences/email-recommendations-nacm.html",
+    "title": "Email recommendations using the Now Assist context menu"
+   },
+   {
+    "url": "https://www.chatlab.com/help/email-copilot-composing-and-sending/",
+    "title": "Help Center"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/sensbot_ai_email_assistant/754251005171",
+    "title": "workspace.google.com"
+   },
+   {
+    "url": "https://aptly.helpkit.so/aptly-ai-assistant/78kZWaaPkcoobGqvANgBW4/using-the-ai-assistant-to-draft-email-responses/78kZWaaPkcfpizCXTBuNfs",
+    "title": "How can we help? 👋"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 809,
+  "cache_read_input_tokens": 2516,
+  "cache_creation_input_tokens": 2225
+ },
+ "raw_sha256": "be0db191cc6c3b48",
+ "privacy": "clear"
+}

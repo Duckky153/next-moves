@@ -1,0 +1,106 @@
+{
+ "question_id": "q31",
+ "question_sha": "443b2bfea0a47da8",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:06:53Z",
+ "finished_at": "2026-11-25T22:07:15Z",
+ "duration_ms": 22327,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI tools do this. They're built for real estate, and they keep following up automatically until a lead responds or the sequence ends. These are the main options I found.\n\n- **[Ylopo](https://www.ylopo.com/real-estate-ai-for-lead-follow-up)**: Its AI texts leads. If a lead replies \"yes,\" the AI calls to set an appointment and can live-transfer the lead to you.\n- **[Luxury Presence](https://www.luxurypresence.com/blogs/ai-lead-nurturing)**: Describes AI nurturing that runs a follow-up cadence until the sequence finishes or the prospect converts.\n- **[REsimpli](https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up/)**: Says its AI follows up according to your campaign settings. That suits investor-style leads.\n- **[Lofty](https://lofty.com/blog/is-there-a-real-estate-crm-that-automatically-follows-up-with-leads)**: A real estate CRM with automatic follow-up built in.\n- **[Sierra Interactive](https://www.sierrainteractive.com/insights/blog/real-estate-task-automation-speed-to-lead/)**: A real estate CRM that offers automated speed-to-lead follow-up.\n- **[My AI Front Desk](https://www.myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents)**: Pitches personalized AI follow-ups for agents. It's an AI receptionist-style tool that isn't a full real estate CRM.\n\n**Choosing one**\n- If you already use a CRM, check whether it has an AI follow-up add-on before switching.\n- Ask each vendor whether the sequence stops when the lead replies and hands the conversation to you. The sources I found didn't clearly say how each tool handles this, so confirm it in a demo or in the docs.\n- Ask about texting compliance (opt-out handling, consent) and how many follow-up attempts the tool makes. Persistent automated texting carries legal risk if it isn't configured properly.\n- These tools handle timing and volume, not judgment or negotiation, so plan to take over once a lead engages ([Sierra Interactive makes this point](https://www.sierrainteractive.com/insights/blog/real-estate-task-automation-speed-to-lead/)).\n\nMost of what I found is vendor marketing, so treat the performance claims (response rates, conversion lifts) with caution. A trial or demo with your own leads is the best test.\n\nSources:\n- [Ylopo](https://www.ylopo.com/real-estate-ai-for-lead-follow-up)\n- [Luxury Presence](https://www.luxurypresence.com/blogs/ai-lead-nurturing)\n- [REsimpli](https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up/)\n- [Lofty](https://lofty.com/blog/is-there-a-real-estate-crm-that-automatically-follows-up-with-leads)\n- [Sierra Interactive](https://www.sierrainteractive.com/insights/blog/real-estate-task-automation-speed-to-lead/)\n- [My AI Front Desk](https://www.myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents)",
+ "search": {
+  "queries": [
+   "AI lead follow-up for real estate agents automated until lead replies"
+  ],
+  "results": [
+   {
+    "url": "https://www.skool.com/ai-automation-society/i-built-an-automated-follow-up-system-for-real-estate-agencies-heres-exactly-how-it-works",
+    "title": "i built an automated follow up system for real estate agencies heres exactly how it works"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/ai-real-estate-automate-lead-qualification-follow-up",
+    "title": "AI for Real Estate: Automate Lead Qualification and Follow-Up"
+   },
+   {
+    "url": "https://www.floridarealtors.org/news-media/news-articles/2026/10/ai-voice-tools-help-agents-follow-leads",
+    "title": "News & Media"
+   },
+   {
+    "url": "https://www.luxurypresence.com/blogs/ai-lead-nurturing",
+    "title": "AI Lead Nurturing in 2026: Automating Real Estate Follow-Up"
+   },
+   {
+    "url": "https://www.luxurypresence.com/?p=23836",
+    "title": "AI Lead Nurturing in 2026: Automating Real Estate Follow-Up"
+   },
+   {
+    "url": "https://lofty.com/blog/is-there-a-real-estate-crm-that-automatically-follows-up-with-leads",
+    "title": "is there a real estate crm that automatically follows up with leads"
+   },
+   {
+    "url": "https://www.netsmartz.com/blog/ai-agents-real-estate-follow-ups/",
+    "title": "Back to all posts"
+   },
+   {
+    "url": "https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up/",
+    "title": "Summarize and analyze this article with:"
+   },
+   {
+    "url": "https://www.callrail.com/blog/speed-lead-wins-real-estate",
+    "title": "Why speed to lead wins in real estate — and how to make it your competitive edge"
+   },
+   {
+    "url": "https://www.luxurypresence.com/blogs/real-estate-follow-up/",
+    "title": "The Real Estate Agent’s Guide to Lead Follow-Up in 2026"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-automation-for-real-estate/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.ylopo.com/real-estate-ai-for-lead-follow-up",
+    "title": "real estate ai for lead follow up"
+   },
+   {
+    "url": "https://dialzara.com/blog/how-ai-automates-real-estate-client-follow-ups/",
+    "title": "# How AI Automates Real Estate Client Follow-Ups"
+   },
+   {
+    "url": "https://www.ylopo.com/ylopo-ai-new",
+    "title": "ylopo ai new"
+   },
+   {
+    "url": "https://www.sierrainteractive.com/insights/blog/real-estate-task-automation-speed-to-lead/",
+    "title": "Speed-to-Lead in the AI Search Era: Why Automated Follow-Up Is Becoming the Default Real Estate Answer"
+   },
+   {
+    "url": "https://www.tomferry.com/agent-tools/automating-funnel-offer/",
+    "title": "Explore Tom Ferry's Authority Stack Act Now"
+   },
+   {
+    "url": "https://www.myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents",
+    "title": "NewTake a 60 second quiz to get a free AI lead audit. Scan my Website"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1382,
+  "cache_read_input_tokens": 2517,
+  "cache_creation_input_tokens": 2584
+ },
+ "raw_sha256": "ff359115a666e4d3",
+ "privacy": "clear"
+}

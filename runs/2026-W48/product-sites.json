@@ -1,0 +1,1661 @@
+{
+ "version": "reading-v2",
+ "status": "looked over before drafting; domains and names edited, every edit logged with its reason",
+ "domains": [
+  "adobe.com",
+  "agentmail.to",
+  "apollo.io",
+  "apple.com",
+  "arlo.sh",
+  "asana.com",
+  "atlassian.com",
+  "avoma.com",
+  "b12.io",
+  "bitrix24.com",
+  "buffer.com",
+  "calendly.com",
+  "chilipiper.com",
+  "cirrusinsight.com",
+  "citrix.com",
+  "clara.legal",
+  "clay.com",
+  "clickup.com",
+  "compliance.ai",
+  "contractbook.com",
+  "contractsafe.com",
+  "cronofy.com",
+  "dialpad.com",
+  "fellow.ai",
+  "fellow.app",
+  "fieldy.ai",
+  "fireflies.ai",
+  "flowsign.app",
+  "furtherai.com",
+  "fyxer.com",
+  "gemini.google",
+  "getclockwise.com",
+  "getfolk.app",
+  "getinboxzero.com",
+  "glean.com",
+  "gmelius.com",
+  "gong.io",
+  "goodsign.io",
+  "goodtime.io",
+  "google.com",
+  "grammarly.com",
+  "harvey.ai",
+  "hubspot.com",
+  "ionos.com",
+  "krisp.ai",
+  "lava.so",
+  "lawvu.com",
+  "lindy.ai",
+  "linear.app",
+  "lofty.com",
+  "luxurypresence.com",
+  "mailshake.com",
+  "mangoapps.com",
+  "metricstream.com",
+  "microsoft.com",
+  "mindstudio.ai",
+  "miro.com",
+  "mistral.ai",
+  "mixmax.com",
+  "modernloop.com",
+  "n8n.io",
+  "nexudus.com",
+  "notion.com",
+  "nylas.com",
+  "officernd.com",
+  "ohelloo.com",
+  "omnimd.com",
+  "otter.ai",
+  "pally.com",
+  "pandadoc.com",
+  "paradox.ai",
+  "pin.com",
+  "querysure.com",
+  "reclaim.ai",
+  "relevanceai.com",
+  "salesforce.com",
+  "sanebox.com",
+  "sarvam.ai",
+  "scdl.ai",
+  "servicenow.com",
+  "sharefile.com",
+  "shortwave.com",
+  "slack.com",
+  "solace.com",
+  "sparkmailapp.com",
+  "spoki.com",
+  "spotdraft.com",
+  "superhuman.com",
+  "taskade.com",
+  "textquinn.com",
+  "threadbox.ai",
+  "todoist.com",
+  "uipath.com",
+  "usecarly.com",
+  "useforesight.io",
+  "usemotion.com",
+  "webex.com",
+  "whatsappbusiness.com",
+  "withorbit.ai",
+  "wolterskluwer.com",
+  "wrasse.ai",
+  "ylopo.com",
+  "zapier.com",
+  "zoom.com",
+  "zoom.us",
+  "zoominfo.com"
+ ],
+ "names": [
+  "0n3 Desk Agent",
+  "6sense",
+  "Account IQ",
+  "Adobe Acrobat",
+  "Advanced Chat Privacy",
+  "Apollo AI Research",
+  "Apple Shortcuts",
+  "Applied Epic AI",
+  "Arlo",
+  "Asana Smart Status",
+  "Atlassian",
+  "Avoma",
+  "Azure SRE Agent",
+  "Bitrix24",
+  "BoloSign",
+  "Cal.com",
+  "Calendly’s Callie",
+  "Callum",
+  "Carly",
+  "ChatGPT",
+  "ChatGPT Business",
+  "ChatGPT Business or Enterprise",
+  "ChatGPT Deep Research",
+  "Chili Piper",
+  "Cirrus Insight",
+  "Clara",
+  "Claude Team",
+  "Claude Team or Enterprise",
+  "Claude with Gmail",
+  "Clean Email",
+  "ClickUp Brain",
+  "Clockwise",
+  "Companion. Zoom",
+  "Compliance.ai",
+  "Contractbook",
+  "Copilot Cowork",
+  "Copilot Tasks",
+  "Cronofy (Slack)",
+  "Dialpad",
+  "Dialpad AI Recaps",
+  "Ellie",
+  "Enrollsy",
+  "Exdion",
+  "Fieldy Sidekick",
+  "Fireflies.ai",
+  "FlowMail",
+  "Flowsign",
+  "Focused Inbox",
+  "ForthWrite",
+  "Frontdesk",
+  "FurtherAI",
+  "Fyxer",
+  "Fyxer AI",
+  "Gemini",
+  "Gemini Daily Brief",
+  "Gemini Tasks",
+  "Gemini in Gmail",
+  "Gemini or Copilot",
+  "Gemini’s Daily Brief",
+  "Gemini’s Tasks",
+  "Glean",
+  "Gmail Nudges",
+  "Gmail Tabs",
+  "GoodSign",
+  "GoodTime",
+  "Google Calendar with Gemini",
+  "Google Gemini",
+  "Google Gemini in Workspace",
+  "Google Workspace with Gemini",
+  "Grammarly",
+  "Gyde",
+  "IONOS AI Frontdesk",
+  "Krisp",
+  "LECG",
+  "Lindy",
+  "LinkedIn Sales Navigator",
+  "Luxury Presence",
+  "MailMaestro",
+  "Meta Business Agent",
+  "MetricStream",
+  "Microsoft 365 Copilot",
+  "Microsoft Copilot",
+  "Microsoft Copilot in Outlook",
+  "Microsoft Teams → Planner",
+  "MindStudio",
+  "Mistral's Work",
+  "Mixmax",
+  "ModernLoop",
+  "Motion",
+  "Nexudus",
+  "Notion AI",
+  "Notion AI Custom Agents",
+  "Nylas",
+  "OmniMD",
+  "Orbit",
+  "Otter.ai",
+  "Otter.ai and Fireflies.ai",
+  "Outlook Copilot",
+  "Outlook Focused Inbox",
+  "Outlook's Focused Inbox",
+  "Pally",
+  "Paradox (Olivia)",
+  "Perplexity",
+  "Persana AI",
+  "Priority Inbox",
+  "Private Processing",
+  "Quandri",
+  "Raven Sales Agent",
+  "Reclaim",
+  "Reclaim Smart Meetings",
+  "Reclaim.ai",
+  "Relevance AI",
+  "Salesforce Einstein",
+  "SaneBox",
+  "SaneBox's SaneDrafts",
+  "Sarvam Cowork",
+  "Seamless.AI",
+  "Seamless.ai",
+  "Self-hosted: OpenClaw",
+  "Serif, Mailwiz and Jace",
+  "Shortwave",
+  "Skej",
+  "Slack AI",
+  "Slackbot",
+  "Spark Mail",
+  "SpotDraft",
+  "Suggested Replies",
+  "Superhuman Email Assistant",
+  "Superhuman Mail",
+  "Taskade",
+  "TeamAI",
+  "TextQuinn",
+  "Wati",
+  "WeReport",
+  "Webex AI Assistant",
+  "Wolters Kluwer",
+  "Ylopo AI",
+  "Ylopo AI Texting",
+  "Zapier",
+  "Zapier Agents",
+  "Zero Email",
+  "Zoom AI Companion",
+  "Zoom → Zoom Tasks",
+  "ZoomInfo",
+  "alfred_",
+  "n8n",
+  "ohelloo",
+  "scdl.ai"
+ ],
+ "edits": [
+  {
+   "removed": "frc.org.uk",
+   "why": "a regulator's site, not a product",
+   "at": "2026-11-25T22:55:23Z"
+  },
+  {
+   "removed": "techtarget.com",
+   "why": "a technology publication, not a product",
+   "at": "2026-11-25T22:55:23Z"
+  },
+  {
+   "removed": "producthunt.com",
+   "why": "a community site; its pages are community pages",
+   "at": "2026-11-25T22:55:23Z"
+  },
+  {
+   "removed": "linkedin.com",
+   "why": "a social site; its pages are community pages",
+   "at": "2026-11-25T22:55:23Z"
+  },
+  {
+   "names_removed": 246,
+   "why": "looked over before drafting: Sauna's own integrations and surfaces, and bold labels that aren't product names",
+   "removed": [
+    {
+     "name": "$50/month",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "A broad range of work tools",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "A dedicated agent address",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "A general AI assistant",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "A general chatbot.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "A good first prompt",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "A mix of services",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "A practical approach",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "A practical setup",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "A practical starting point",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "A simple way to start",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "A workable process",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "A workflow that tends to work",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Accuracy",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "All-in-one assistants",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Anthropic",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Apollo",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Asana",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Ask for a staged sequence.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Ask for a structured output.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Auditability.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Automate it.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Automate the sending.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Automatic follow-up sequences",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Automation workflows.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Automation.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Availability",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Basic setup",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Be specific about tone.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Before you choose",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Before you start",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Block focus time first.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Built into your CMS",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Built-in assistants",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Built-in options",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Built-in tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "By tracker",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Calculations and charts.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Calendaring tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Calendaring tools.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Calendly",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Capture relative deadlines.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Catch up",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Causes need you.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Causes.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Cautions",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Caveats",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Channel and DM summaries",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Chasing updates",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "ChatGPT Pulse (OpenAI).",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "ChatGPT or Claude.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Check CRM integration.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Check cross-references.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Check the dates yourself.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Check your CRM first.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Choosing",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Choosing one",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Commitments.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Complex cases",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Compliance",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Confidentiality",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Confidentiality.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Confirmations",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Content packs and automation",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Contract-specific tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Cost",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Coverage",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "DIY on a Mac",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "DIY on your Mac (most control)",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Daily Brief",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Daily recaps",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Dashboards with AI commentary.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Data and policy",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Deadline handling",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Dedicated generators.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Dedicated scheduling software",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Dedicated software",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Demos versus production.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Design and visuals",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Do-it-yourself automation",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Document tools.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Docusign",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Draft and summarize.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Draft-based tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Draft-for-review tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Drafting",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Dropbox Sign",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Email-based tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Email-focused tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Email-in bots.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Enforcement matters.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Everyday tasks across apps",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Evidence quality",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "External guests",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Facts.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "First drafts and structure.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "First-draft commentary.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Follow-up tasks",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "For a one-time cleanup",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "For more automation in Outlook",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Formatting and delivery.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Free converters",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Free or built-in",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Gemini Daily Brief (Google).",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "General AI assistants.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "General AI chat tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "General use (any job)",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "General-purpose assistants.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Getting a good draft",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Give it the specifics.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Gmail",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Good options",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Good places to start",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Good starting points",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Google \"CC\" (experimental).",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Google Meet → Google Tasks",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Google Workspace? Try Gemini.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Handoff",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Hosted assistants (easiest)",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "How it usually works",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "How it works",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "How to begin",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "How to choose",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "How to do it",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "How to start",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Human approval",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Human oversight",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Human review",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Human review.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "IT policy",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "If it isn't available to you",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "If you use Apollo",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "If you use Gmail already",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "If you use HubSpot",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "If you use Jira",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "If you use Outlook",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "If you use Zoom",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Inside your CMS.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Integrations",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Jira",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Keep a human in the loop.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Keep audit trails.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Keep your current email app",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Later",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Lead sources",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Legal claims.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Limits",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Limits to expect",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Linear",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Look for buying signals.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Look for these features",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Lower-cost option",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Main options",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Match the tool to your volume.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Meeting platforms.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Meetings and notes",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Message Summaries",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Microsoft 365",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Microsoft Teams",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "More options",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Moves meetings automatically",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "My pick",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "My recommendation",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "My suggestion",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Neither",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Next step",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "No sense of materiality.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Note-taker apps",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Notion",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "OpenAI",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Options",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Options by type",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Options to look at",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Other agent tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Other options",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Other things to try",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Outlook",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "PandaDoc",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Panel-focused scheduling tools",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Protect client data.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Protect focus time.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Pulling and collecting data.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Quick and free",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Quick pick",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Relationships.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Rules the AI may not know",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Run a trial.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Scheduled workflows.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Sharing limits to know about",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Short answer",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Slack",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Source quality.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Superhuman",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Templates that refresh.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Things to keep in mind",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Tips",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Tips for any option",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Tips for better results",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Tips for long contracts",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Todoist",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "Tone.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Tools built for this.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Top picks",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Trial before you buy.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Unverified claims.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Upload the PDF to an AI tool.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Use a template tool.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Use an email-based AI service.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Verify against the source.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Webex",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "What AI can usually automate",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "What AI does well",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "What AI does well here",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "What AI tools can do now",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "What I'd do",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "What gets you to zero each day",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "What it can do",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "What it can do well",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "What it does well",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "What the tools do",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "What to check before choosing",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "What to check before you buy",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "What to do",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "What to expect",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "What to include in your prompt",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "What to keep human",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "What to look for",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Where it fails",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Where it falls short",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Where to be careful",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Where to start",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Which to choose",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Which to pick",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "Write your rules down.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Wrong numbers in good prose.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Wrong numbers.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Yes, most of it.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "Yes.",
+     "why": "a sentence or label, not a product name"
+    },
+    {
+     "name": "You'd rather stay in email",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Zoom",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "email",
+     "why": "a place Sauna works or one of its integrations, named on Sauna's own pages"
+    },
+    {
+     "name": "first draft",
+     "why": "a label an answer put in bold, not a product name"
+    },
+    {
+     "name": "one tool to start with",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "prepare you for a review",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "the task, owner, and due date",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "track dates and send reminders",
+     "why": "a phrase, not a product name"
+    }
+   ],
+   "at": "2026-11-28T19:35:41Z"
+  },
+  {
+   "names_removed": 73,
+   "why": "looked over before drafting: Sauna's own integrations and surfaces, and bold labels that aren't product names",
+   "removed": [
+    {
+     "name": "AI. It",
+     "why": "a link, an address or a fragment, not a product name"
+    },
+    {
+     "name": "Asana and others",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Best-known options",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Buffer",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Build your own",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Calendar support",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Citrix/ShareFile",
+     "why": "a link, an address or a fragment, not a product name"
+    },
+    {
+     "name": "Citrix/ShareFile e-signature",
+     "why": "a link, an address or a fragment, not a product name"
+    },
+    {
+     "name": "Claude",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Clay",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Dola",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Fellow",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Folk",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Foresight",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Gemini’s Tasks feature",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Gmail \"Help me write\"",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Google apps",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Kali",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Lava desktop agent",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Lofty",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Miro",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Mistral",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Mistral (Vibe/Work)",
+     "why": "a link, an address or a fragment, not a product name"
+    },
+    {
+     "name": "Otter",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Patient appointment scheduling",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Pin",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Policy risk",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Practical tips",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Practical ways to start",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Practice-management tools",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Privacy",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Project tools",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Ready-made options",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Recap",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Recommendation",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Roundups of other tools",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Sales and customer calls",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Scheduling-focused tools",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Several apps at once",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Skip for now",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Some attendees are external",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Sorting incoming mail",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Source checking",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Spark",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Staff scheduling",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Stopping rules",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Subject",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Suggested approach for today",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Summarize privately",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Summarizing threads",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "That",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Things to know",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Things to watch",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Tom",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "Tools aimed at renewals",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Tools built for insurance",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Tools that do this",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Tools that offer this",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Tools to consider",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Types of tools",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Vendor sources",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "Ways to do it",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "[Clara](https://clara.legal/)",
+     "why": "a link, an address or a fragment, not a product name"
+    },
+    {
+     "name": "asks before sending messages",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "e-signature tool",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "free@forwardloops.com",
+     "why": "a link, an address or a fragment, not a product name"
+    },
+    {
+     "name": "horizon scanning",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "not sent automatically",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "recommend",
+     "why": "an ordinary word, not a product name"
+    },
+    {
+     "name": "regulatory change management",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "sorting and drafting",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "“Summarize privately”",
+     "why": "a phrase, not a product name"
+    },
+    {
+     "name": "“Take notes for me”",
+     "why": "a phrase, not a product name"
+    }
+   ],
+   "at": "2026-11-28T19:36:01Z"
+  },
+  {
+   "names_removed": 20,
+   "why": "hand look-over before drafting",
+   "removed": [
+    {
+     "name": "Google",
+     "why": "the start of Sauna's own integrations (Google Calendar, Gmail, Google Drive); a draft may name them"
+    },
+    {
+     "name": "Microsoft",
+     "why": "the start of Sauna's own integrations (Microsoft 365, Outlook, Teams); a draft may name them"
+    },
+    {
+     "name": "Gmail or Outlook",
+     "why": "two of Sauna's own integrations, not a product"
+    },
+    {
+     "name": "Google Workspace",
+     "why": "the suite behind Sauna's own Google integrations"
+    },
+    {
+     "name": "Plans",
+     "why": "an ordinary word"
+    },
+    {
+     "name": "Recaps",
+     "why": "an ordinary word"
+    },
+    {
+     "name": "Scheduled",
+     "why": "an ordinary word"
+    },
+    {
+     "name": "Sources",
+     "why": "an ordinary word"
+    },
+    {
+     "name": "Summarise",
+     "why": "an ordinary word"
+    },
+    {
+     "name": "Tools",
+     "why": "an ordinary word"
+    },
+    {
+     "name": "Unreads",
+     "why": "an ordinary word"
+    },
+    {
+     "name": "AI assisted prospect research",
+     "why": "a phrase"
+    },
+    {
+     "name": "AI for patient booking",
+     "why": "a phrase"
+    },
+    {
+     "name": "General-purpose AI",
+     "why": "a phrase"
+    },
+    {
+     "name": "SMS only, not iMessage",
+     "why": "a phrase"
+    },
+    {
+     "name": "U.S. Treasury",
+     "why": "a government body, not a product"
+    },
+    {
+     "name": "through BenaVest",
+     "why": "a phrase"
+    },
+    {
+     "name": "formerly ChatGPT Team",
+     "why": "a phrase (ChatGPT stays on the list)"
+    },
+    {
+     "name": "Recommendation: ChatGPT agent",
+     "why": "a phrase (ChatGPT stays on the list)"
+    },
+    {
+     "name": "Inbox Zero",
+     "why": "a common phrase for an empty inbox; one of the questions uses it"
+    }
+   ],
+   "at": "2026-11-28T19:36:20Z"
+  }
+ ]
+}

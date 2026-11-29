@@ -1,0 +1,2 @@
+{"t": "2026-11-28T19:36:38Z", "step": "round1", "reason": "redraft the 22 moves whose drafts failed on the unreviewed product-name list (logged in CHANGES.md)"}
+{"t": "2026-11-29T00:38:08Z", "step": "measure", "reason": "amend-3: the own-rule count now covers every move with a change request; saved grades reused, no model call"}

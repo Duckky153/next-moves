@@ -1,0 +1,14 @@
+{
+ "request_sha": "c118c1e77e072b5763c2",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It rewrites one sentence, leaves the heading and FAQ unchanged, and adds no FAQ.",
+  "rule_19": "The draft describes Sauna’s email-drafting capability without a contrast turn.",
+  "rule_20": "The later weekly read checks one thing: whether a q09 answer cites the page."
+ }
+}

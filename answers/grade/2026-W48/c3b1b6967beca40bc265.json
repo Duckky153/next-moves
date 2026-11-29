@@ -1,0 +1,14 @@
+{
+ "request_sha": "c3b1b6967beca40bc265",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds one FAQ entry; no rewritten line is shown for it to repeat.",
+  "rule_19": "It describes Sauna’s actions and approval step without a contrast turn.",
+  "rule_20": "The weekly read checks citation and whether answers name Sauna as an option."
+ }
+}

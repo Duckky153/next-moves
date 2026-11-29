@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/medical-office-managers",
+  "headline": "Add a front-desk schedule FAQ answer",
+  "detail": "Add this as the first question in Good to know: \"Can an AI draft our front-desk staff schedule?\" Answer: \"Yes. Sauna builds the front-desk and MA coverage schedule against time-off, clinic hours, and visit volume, and drafts the swap when someone calls out. You review the draft, and nothing is sent until you approve.\" In later weekly reads of q33, look for answers that cite this page or name Sauna for drafting front-desk schedules.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Builds the front-desk and MA coverage schedule against time-off, clinic hours, and visit volume, and drafts the swap when someone calls out so no session runs short.",
+   "No. It drafts the POs, replies, and schedules; nothing is ordered or sent until you approve.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access",
+   "https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation",
+   "https://eeoc.gov/sites/default/files/2024-04/20240429_What is the EEOCs role in AI.pdf"
+  ]
+ },
+ "input_sha": "693d3ec2244cfa1b",
+ "candidates": [
+  "https://sauna.ai/use-cases/medical-office-managers",
+  "https://sauna.ai/integrations/jira-service-desk",
+  "https://sauna.ai/use-cases/medical-billers",
+  "https://sauna.ai/use-cases/medical-coders"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Builds the front-desk and MA coverage schedule against time-off, clinic hours, and visit volume, and drafts the swap when someone calls out so no session runs short.",
+   "page": "https://sauna.ai/use-cases/medical-office-managers"
+  },
+  {
+   "fact": "No. It drafts the POs, replies, and schedules; nothing is ordered or sent until you approve.",
+   "page": "https://sauna.ai/use-cases/medical-office-managers"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/use-cases/medical-office-managers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q33",
+ "round": 1,
+ "rules": "start"
+}

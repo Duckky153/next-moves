@@ -1,0 +1,12 @@
+{
+ "request_sha": "f499319616fc95acbaed",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_19": "It says to switch roundups if the guide updates without Sauna.",
+  "rule_20": "It checks guide citations, Sauna mentions, and whether any read names Sauna."
+ }
+}

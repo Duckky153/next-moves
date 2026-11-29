@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "Root of an ai. subdomain on a company's own domain (realm.realty), which looks like an AI product page. Not news, review, forum or video. The answer doesn't name Realm, so this is a judgment call."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

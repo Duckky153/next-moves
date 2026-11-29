@@ -1,0 +1,110 @@
+{
+ "question_id": "q08",
+ "question_sha": "5c45226f6dc1233d",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:11:22Z",
+ "finished_at": "2026-11-25T22:11:44Z",
+ "duration_ms": 22325,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can do this. Several tools now handle follow-ups for unanswered messages, and they work in different ways.\n\n**Built-in email features (simplest)**\n- **Superhuman** has [auto-reminders](https://help.superhuman.com/hc/en-us/articles/46005807905421-Reminders-on-Autopilot). Its AI detects when your last outgoing message needs a follow-up and reminds you if no reply has come. A related [Follow Up Faster](https://help.superhuman.com/hc/en-us/articles/45265917418259-Follow-Up-Faster) feature can also draft the follow-up.\n- **Gmail Nudges** surfaces unanswered emails. According to [eesel's guide](https://www.eesel.ai/blog/gmail-nudges-and-follow-up-reminders), you can only switch it on or off. You can't control when a nudge appears.\n\n**Automatic follow-up sequences**\n- [Mixmax](https://www.mixmax.com/why-mixmax/automated-follow-up-emails-gmail/) lets you set rules. For example, it can send a follow-up three days after your first email if there's no reply, then another two days later. Sequences stop when the person replies.\n\n**Draft-for-review tools**\n- [Followup Reminder](https://www.trendhunter.com/trends/followup-reminder) scans your sent mail for threads with no response. It then writes AI-assisted drafts for you to review before sending.\n\n**Build your own**\n- [Lindy](https://www.lindy.ai/templates/sent-email-follow-up-reminder), [Zapier](https://zapier.com/automations/personal-productivity/email-management/email-follow-up-reminders) and [n8n](https://n8n.io/workflows/11283-b2b-lead-follow-up-automation-with-gemini-ai-gmail-and-google-sheets/) can all be set up for this. The n8n template uses Gemini to write a casual reminder for leads who haven't replied within a set time. This route gives you the most control over timing and wording, but it takes more setup.\n\n**Choosing**\n- If you just want to stop forgetting, use a reminder tool like Superhuman or Gmail Nudges.\n- If you want the follow-ups sent for you, use Mixmax or a workflow builder.\n- If you're wary of AI sending messages in your name, use a draft-for-review tool.\n\nMost of these pages are vendor marketing, so check current pricing and privacy terms before connecting a work inbox.\n\nSources:\n- [Superhuman: Reminders on Autopilot](https://help.superhuman.com/hc/en-us/articles/46005807905421-Reminders-on-Autopilot)\n- [Superhuman: Follow Up Faster](https://help.superhuman.com/hc/en-us/articles/45265917418259-Follow-Up-Faster)\n- [eesel: Gmail Nudges guide](https://www.eesel.ai/blog/gmail-nudges-and-follow-up-reminders)\n- [Mixmax: automated follow-up emails](https://www.mixmax.com/why-mixmax/automated-follow-up-emails-gmail/)\n- [Followup Reminder (Trend Hunter)](https://www.trendhunter.com/trends/followup-reminder)\n- [Lindy template](https://www.lindy.ai/templates/sent-email-follow-up-reminder)\n- [Zapier email follow-up reminders](https://zapier.com/automations/personal-productivity/email-management/email-follow-up-reminders)\n- [n8n workflow](https://n8n.io/workflows/11283-b2b-lead-follow-up-automation-with-gemini-ai-gmail-and-google-sheets/)",
+ "search": {
+  "queries": [
+   "AI automatic follow-up reminders when no reply email"
+  ],
+  "results": [
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/45265917418259-Follow-Up-Faster",
+    "title": "45265917418259 Follow Up Faster"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005792082445-Follow-Up-Faster",
+    "title": "46005792082445 Follow Up Faster"
+   },
+   {
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005807905421-Reminders-on-Autopilot",
+    "title": "46005807905421 Reminders on Autopilot"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-send-reminders-for-followup-communications",
+    "title": "- Customer Automation"
+   },
+   {
+    "url": "https://help.officernd.com/en/articles/621914-ai-hub-configure-follow-up-sequences",
+    "title": "621914 ai hub configure follow up sequences"
+   },
+   {
+    "url": "https://www.lindy.ai/templates/sent-email-follow-up-reminder",
+    "title": "Sent Email Follow-Up Reminder"
+   },
+   {
+    "url": "https://n8n.io/workflows/11283-b2b-lead-follow-up-automation-with-gemini-ai-gmail-and-google-sheets/",
+    "title": "11283 b2b lead follow up automation with gemini ai gmail and google sheets"
+   },
+   {
+    "url": "https://together.trengo.com/de/changelog/send-a-reminder-when-there-s-no-reply-329599",
+    "title": "Back to Changelog"
+   },
+   {
+    "url": "https://www.mixmax.com/why-mixmax/automated-follow-up-emails-gmail/",
+    "title": "automated follow up emails gmail"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-send-reminders-for-followup-tasks",
+    "title": "- Notification Automation"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/gmail-nudges-and-follow-up-reminders",
+    "title": "A complete guide to Gmail Nudges and follow up reminders"
+   },
+   {
+    "url": "https://zapier.com/ja/automation/use-case/using-ai-send-reminders-for-followup-tasks",
+    "title": "- Notification Automation"
+   },
+   {
+    "url": "https://zapier.com/automations/personal-productivity/email-management/email-follow-up-reminders",
+    "title": "email follow up reminders"
+   },
+   {
+    "url": "https://zapier.com/automations/personal-productivity/email-management/email-follow-up-reminders/create-and-draft-follow-up-email-for-reviewed-contacts",
+    "title": "create and draft follow up email for reviewed contacts"
+   },
+   {
+    "url": "https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now",
+    "title": "create daily follow up drafts for unanswered prospects now"
+   },
+   {
+    "url": "https://www.mailbutler.io/?p=35168",
+    "title": "Close more deals with a smart follow-up workflow"
+   },
+   {
+    "url": "https://www.trendhunter.com/trends/followup-reminder",
+    "title": "Followup Reminder Identifies Unanswered Emails And Drafts Responses"
+   },
+   {
+    "url": "https://dearflow.featurebase.app/help/articles/1547937-follow-up",
+    "title": "1547937 follow up"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1328,
+  "cache_read_input_tokens": 2514,
+  "cache_creation_input_tokens": 2516
+ },
+ "raw_sha256": "1ebe676af488f46d",
+ "privacy": "clear"
+}

@@ -1,0 +1,162 @@
+{
+ "question_id": "q28",
+ "question_sha": "0d16c4ffcf16ff43",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:29:31Z",
+ "finished_at": "2026-11-25T22:29:44Z",
+ "duration_ms": 12755,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. There are AI tools that can help prepare for renewals, especially for commercial brokers. They can gather client updates and policy documents, flag missing or inconsistent information, compare last year’s submission with current details, and assemble a renewal pack for you to review. For example, [Nexibeo’s broker renewal preparation demo](https://nexibeo.com/solutions/broker-renewal-preparation/) shows that kind of workflow.\n\nOther products focus more on managing the renewal pipeline: [KYA Audit](https://kya-audit.com/solutions/insurance-brokers/) describes tracking upcoming expirations, drafting requests for missing client information, and putting carrier quotes side by side. [Airclerk](https://www.airclerk.ai/brokers/) describes assembling commercial renewal packs from expiring schedules, claims history, prior submissions, and client updates.\n\nThe right fit depends on what you sell and what systems you use. Check whether a tool integrates with your agency management system and carriers, and whether it prepares documents for your review or also contacts clients. Treat its output as a draft: verify coverage details, exclusions, and recommendations yourself.",
+ "search": {
+  "queries": [
+   "AI insurance renewal preparation broker client renewals software",
+   "insurance agency AI renewal prep client policy renewal platform",
+   "AI commercial insurance renewal submission preparation tool broker"
+  ],
+  "results": [
+   {
+    "url": "https://nexibeo.com/solutions/broker-renewal-preparation/",
+    "title": "Broker renewal preparation · AI solution for Insurance"
+   },
+   {
+    "url": "https://kya-audit.com/solutions/insurance-brokers/",
+    "title": "AI agents for insurance brokers – KYA Audit"
+   },
+   {
+    "url": "https://www.airclerk.ai/brokers/",
+    "title": "AI Implementation for Insurance Brokers | Airclerk"
+   },
+   {
+    "url": "https://www.genaya.com/industries/agencies/insurance-agencies",
+    "title": "Insurance Agency Software - Calls, Reviews, Fees | Genaya"
+   },
+   {
+    "url": "https://xebia.com/solutions/agentic-renewal-and-retention/",
+    "title": "Insurance Renewal Automation: Xebia Agentic Renewal & Retention"
+   },
+   {
+    "url": "https://nextsay.ai/insurance",
+    "title": "NextSay Insurance: Real-Time AI Copilot for Agents"
+   },
+   {
+    "url": "https://zen.software/solutions/renewals",
+    "title": "Policy renewals and retention: a system we build for insurers – Zen Software"
+   },
+   {
+    "url": "https://www.episcript.com/solutions/insurance-agency-management-system",
+    "title": "Insurance Agency Management System Singapore | Episcript"
+   },
+   {
+    "url": "https://beforenine.ai/for/insurance/",
+    "title": "AI assistant for insurance agents & small agencies — BeforeNine"
+   },
+   {
+    "url": "https://www.clientager.com/crm/insurance-agencies",
+    "title": "Insurance Agency CRM for Renewals, Quotes and Leads | Clientager"
+   },
+   {
+    "url": "https://getflow.fluxosuite.com/agents/policy-renewal-check-in",
+    "title": "Insurance Renewal Check-In Emails for Agencies · Fluxo Flow"
+   },
+   {
+    "url": "https://www.daysi.io/insurance-brokers",
+    "title": "Daysi — The AI Revenue Agent for Scaling Businesses"
+   },
+   {
+    "url": "https://resources.nice.com/wp-content/uploads/2024/03/contactengine-leavebehind-generic-2023.pdf",
+    "title": "Proactive AI Agent in action for insurance"
+   },
+   {
+    "url": "https://www.ltimindtree.com/wp-content/uploads/2025/02/How-technology-is-redefining-insurance-brokerage.pdf",
+    "title": "LTIMindtree Insights"
+   },
+   {
+    "url": "https://unmand.com/Unmand_Case_Study_Austbrokers_Countrywide.pdf",
+    "title": "# SOLUTION\n\nCountrywide chose Unmand because it co"
+   },
+   {
+    "url": "https://www.capco.com/-/media/CapcoMedia/CAPCO/Intelligence-2026/CE/PDFs/Whitepaper-Capco_Commercial-Insurance-Transformation_Article-2.ashx",
+    "title": "# SME\n\nIn this segment, the winning underwriting m"
+   },
+   {
+    "url": "https://info.patracorp.com/hubfs/_Service%20Line%20Overview%20Data%20Sheets/Patra%20PolicyChecking.AI.pdf",
+    "title": "PolicyChecking.AI The new industry-leading solution en the accuracy and quality of bound pol | surin icies | g --- | --- | --- PolicyChecking.AI | |PolicyChecking.AI"
+   },
+   {
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/apr-2024/1712556245343.pdf",
+    "title": "a. Advisor cross verifies KYC and other related documents."
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=348A-PL_KpE",
+    "title": "How to Automate Policy Renewal Outreach for an Insurance Agency with AI (n8n + Claude) - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=HBca3IMV50M",
+    "title": "Anupam Gupta, CPO at Applied Systems, reveals how AI streamlines insurance renewal prep - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceAgent/comments/1rr0jkb/horribly_inefficient_agency_workflows/",
+    "title": "Horribly inefficient agency workflows"
+   },
+   {
+    "url": "https://www.reddit.com/r/SaaSPlaybook/comments/1wht3kn/how_are_you_keeping_track_of_everything_before/",
+    "title": "how are you keeping track of everything before renewal season hits (insurance)"
+   },
+   {
+    "url": "https://www.reddit.com/r/InsuranceProfessional/comments/1of8fq1",
+    "title": "Post-Binder — Policy Checking"
+   },
+   {
+    "url": "https://www.reddit.com/r/Insurance/comments/1rgzl4t/independent_agents_what_does_your_renewal/",
+    "title": "Independent agents — what does your renewal tracking workflow actually look like?"
+   },
+   {
+    "url": "https://www.reddit.com/r/CRM/comments/1krlh0s/after_8_years_as_an_insurance_broker_i_finally/",
+    "title": "After 8 Years as an Insurance Broker, I Finally Built a CRM That Actually Works for Us"
+   },
+   {
+    "url": "https://www.reddit.com/r/Insurance/comments/1xmfk5c/agency_management_system_ai/",
+    "title": "Agency Management System AI"
+   },
+   {
+    "url": "https://www.techradar.com/computing/websites-apps/keep-forgetting-your-insurance-renewals-this-free-app-will-organise-them-for-you-and-could-save-you-money-in-the-process",
+    "title": "Keep forgetting your insurance renewals? This free app will organise them for you - and could save you money in the process"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/what-is-ai-insurance",
+    "title": "What is AI insurance?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1xnkw5x/built_a_saas_to_help_independent_insurance_agents/",
+    "title": "Built a SaaS to help independent insurance agents stop losing clients to missed renewals 🛡️ (Flutter + Firebase)"
+   },
+   {
+    "url": "https://www.reddit.com/r/VirtualCoworker/comments/1wunvjn/what_an_insurance_agency_virtual_assistant/",
+    "title": "What an insurance agency virtual assistant handles across the policy lifecycle"
+   },
+   {
+    "url": "https://www.kiplinger.com/retirement/medicare/how-advisers-can-rev-up-sales-with-medicare",
+    "title": "How Advisers Can Rev Up Sales With Medicare"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30146,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 344,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "616435897fcd2974",
+ "privacy": "clear"
+}

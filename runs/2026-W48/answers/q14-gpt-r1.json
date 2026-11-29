@@ -1,0 +1,325 @@
+{
+ "question_id": "q14",
+ "question_sha": "b37ad9fbdb1ab26c",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:17:07Z",
+ "finished_at": "2026-11-25T22:17:26Z",
+ "duration_ms": 18638,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Use an AI note taker to identify action items, then connect its output to your task app. The easiest route is usually the meeting platform and task manager you already use:\n\n- **Google Meet → Google Tasks:** Turn on **“Take notes for me”** for the meeting. Afterward, Meet can show suggested follow-up routines, including exporting action items to Google Tasks. The feature requires an eligible Google Workspace edition or Google AI plan, and availability may vary. [Google Meet’s post-meeting next steps](https://workspaceupdates.googleblog.com/2026/10/find-your-routine-next-steps-on-post-meeting-screen-in-Google-Meet.html) · [“Take notes for me” requirements](https://support.google.com/meet/answer/14754931?hl=en)\n- **Zoom → Zoom Tasks:** Ask your Zoom admin to enable AI task creation and **“Automatically generate tasks from meeting summaries.”** Zoom can then create tasks from meeting summaries. [Zoom’s setup instructions](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0078291)\n- **Microsoft Teams → Planner:** Add a **Follow-up tasks** list to the meeting notes. Tasks added there sync with a Planner plan and can include assignees and due dates. For action items found in a transcript, Microsoft also describes using Copilot to identify them and turn them into Planner tasks. [Teams meeting notes and tasks](https://support.microsoft.com/en-us/planner/add-a-task-list-to-meeting-notes) · [Planner capabilities with Copilot](https://support.microsoft.com/en-us/planner/planner-plugins-faq)\n\nIf your meeting app and task app don’t have a built-in connection, use an automation tool such as Zapier: trigger it when a meeting transcript or summary is ready, extract the action items, then create a task for each one. [Zapier’s meeting-transcript-to-task workflow](https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-task-from-meeting-transcript-with-action-items)\n\nFor reliable tasks, ask the meeting AI to capture **the task, owner, and due date**. Have it send uncertain items to a review list before creating tasks automatically.",
+ "search": {
+  "queries": [
+   "automatic meeting action items create tasks integration official Zoom AI Companion tasks",
+   "Microsoft Teams Copilot action items Planner tasks meeting official",
+   "Google Meet Gemini take notes action items Google Tasks official",
+   "site:support.microsoft.com Teams meeting action items tasks Planner meeting notes official",
+   "site:support.zoom.com tasks meeting summary create tasks automatically official",
+   "Zapier AI meeting notes action items create tasks integration official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/google-gemini-ai-gets-a-token-saving-update-that-anyone-can-appreciate-and-better-native-file-support",
+    "title": "Google Gemini AI gets a token saving update that anyone can appreciate - and better native file support"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-gemini-can-now-take-control-of-your-mac-but-you-might-not-want-to-give-it-full-access-to-everything",
+    "title": "Google Gemini can now perform agentic tasks on your Mac"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-to-do-survived-years-of-neglect-but-its-now-headed-to-the-microsoft-graveyard",
+    "title": "Microsoft's answer for personal Microsoft To Do users is an export button and a goodbye"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-tested-gpt-6-2-vs-gemini-4-hydrogen-on-5-tasks-it-wasnt-even-close",
+    "title": "I tested GPT-6.2 vs. Gemini 4 Hydrogen on 5 tasks - it wasn't even close"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/workspace/take-notes-for-me/",
+    "title": "Gemini can handle note-taking during Google Meet calls"
+   },
+   {
+    "url": "https://support.google.com/meet/answer/16024610?hl=En",
+    "title": "Ask Gemini in Google Meet - Computer - Google Meet Help"
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2026/10/find-your-routine-next-steps-on-post-meeting-screen-in-Google-Meet.html",
+    "title": "Google Workspace Updates: Find your routine next steps on the post-meeting screen in Google Meet"
+   },
+   {
+    "url": "https://workspace.google.com/intl/en/solutions/ai/ai-note-taking/",
+    "title": "AI Note taking and Take Notes for Me in Google Meet with Gemini | Google Workspace"
+   },
+   {
+    "url": "https://support.google.com/meet/answer/16024610?co=GENIE.Platform%3DDesktop&hl=en&trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Ask Gemini in Google Meet - Computer - Google Meet Help"
+   },
+   {
+    "url": "https://support.google.com/meet/answer/14754931?hl=en",
+    "title": "\"Take notes for me\" in Google Meet - Computer - Google Meet Help"
+   },
+   {
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0078291",
+    "title": "Enable task creation and management with AI"
+   },
+   {
+    "url": "https://support.google.com/meet/answer/14754931?co=GENIE.Platform%3DDesktop&hl=en-GI",
+    "title": "'Take notes for me' in Google Meet - Computer - Google Meet Help"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/copilot/create-new-tasks-with-copilot-in-planner-preview",
+    "title": "Create new tasks with Copilot in Planner (preview) | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/get-started-with-copilot-in-planner-preview",
+    "title": "Get started with Copilot in Planner (preview) | Microsoft Support"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Z43hV4xzqqE",
+    "title": "Stay focused and present with Gemini in Google Meet - YouTube"
+   },
+   {
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0078280",
+    "title": "Getting Started with Zoom Tasks"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/what-are-planner-capabilities-incopilot-newchat",
+    "title": "Planner capabilities in Microsoft 365 Copilot | Microsoft Support"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pCa8Zvf0XaE",
+    "title": "Take notes with Gemini in Google Meet - YouTube"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final.pdf?li_ed=CwEAAAGVPNRzpFZvUpeOwcbEznKl0rV7gqCQjifvZEDS4aXdsVVbreMNENI57cq9dGWrFmZkUTlojb4nSYTJIij2jIaeoo5j_lG0Dw",
+    "title": "As a follow up to the team meeting, you want to highlight different learning opportunities available. You open Google Sheets and prompt Gemini in the Sheets side panel. You type:"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_enterprise_guide.pdf",
+    "title": "# Gemini Enterprise app and Google Workspace"
+   },
+   {
+    "url": "https://8780124.fs1.hubspotusercontent-na1.net/hubfs/8780124/Blog/Google%20Cloud%20Next%2025%20Recap%20Slides%20_%20Y25.pdf",
+    "title": "Google Cloud Next '25 Recap Slides | Y25"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Unlock%2BAI%2BCompanion%27s%2BPotential/732c559290c911ef999ea686e1d9339f",
+    "title": "When you don’t have time for your next steps..."
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/quick_start_guide_to_google_ai_at_work.pdf",
+    "title": "Helpful Tips for using"
+   },
+   {
+    "url": "https://res.cdn.office.net/s01-community/assets/Other/Planner/Microsoft_Planner_FAQ_April_30.pdf",
+    "title": "Microsoft Planner Frequently Asked Questions"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1vadjlq/copilot_meeting_facilitator_feature_link_to/",
+    "title": "Co-Pilot Meeting Facilitator feature link to Planner"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftTeams/comments/1xxqti5/a_tutorial_video_on_how_to_use_new_and_updated/",
+    "title": "A tutorial video on how to use NEW and updated Facilitator in Teams meetings"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1kzhp32/does_anyone_use_gemini_pro_for_meeting_notes/",
+    "title": "Does anyone use Gemini Pro for meeting notes?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1iopruu",
+    "title": "How do I automatically create an MS Planner or To-Do task from Teams meetings follow-up items?"
+   },
+   {
+    "url": "https://www.reddit.com/r/tldrAI/comments/1ujxmzz/google_meet_adds_take_notes_for_me_for_ai_pro_and/",
+    "title": "Google Meet adds “Take notes for me” for AI Pro and Ultra subscribers"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1inykhu/how_do_i_get_my_gemini_to_automatically_takes/",
+    "title": "How do I get my Gemini to automatically takes notes for my teams weekly meeting?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xxqt4g/a_tutorial_video_on_how_to_use_new_and_updated/",
+    "title": "A tutorial video on how to use NEW and updated Facilitator in Teams meetings"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftLoop/comments/1q3z8xd/does_anyone_use_microsoft_loop_to_track_action/",
+    "title": "Does anyone use Microsoft Loop to track action items from Teams meetings?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1jod6iv",
+    "title": "Creating Tasks from Meeting Minutes"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1qr8mte/trouble_populating_a_meeting_minutes_report_with/",
+    "title": "Trouble Populating a Meeting Minutes Report with Transcription From Teams Meeting"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1x0ujos/start_managing_tasks_with_ai_using_planner_agent/",
+    "title": "Start managing tasks with AI using Planner Agent."
+   },
+   {
+    "url": "https://www.reddit.com/r/NL_ModernWork/comments/1wbdu6u/planner_tasks_are_now_natively_available_in/",
+    "title": "Planner tasks are now natively available in Copilot!"
+   },
+   {
+    "url": "https://www.techradar.com/pro/here-are-the-most-interesting-smaller-upgrades-google-workspace-got-at-google-cloud-next-2026",
+    "title": "Here are the most interesting smaller upgrades Google Workspace got at Google Cloud Next 2026"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/7-gemini-features-that-can-save-you-hours-and-most-people-overlook-them",
+    "title": "7 Gemini features that can save you hours - and most people overlook them"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-meets-ai-note-taking-feature-can-now-summarize-your-in-person-meetings-heres-how-it-works",
+    "title": "Google Meet's AI note-taking feature can now summarize your in-person meetings - here's how it works"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/google-huge-august-workspace-update-caught-up-faster-vids-gen-ai",
+    "title": "Google's huge August Workspace update gets you caught up faster, Vids gets Gen AI"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/google-gemini-ai-for-workspace-is-a-flawed-but-fast-enterprise-ai-heres-what-we-found-with-each-google-app",
+    "title": "Google Gemini AI for Workspace is a flawed but fast enterprise AI - here's what we found with each Google app"
+   },
+   {
+    "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-11-20/como-hacer-que-gemini-trabaje-por-ti-en-tu-mac-mientras-tu-te-dedicas-a-otras-cosas.html",
+    "title": "Cómo hacer que Gemini trabaje por ti en tu Mac mientras tú te dedicas a otras cosas"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/add-a-task-list-to-meeting-notes",
+    "title": "Add a task list to meeting notes | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/meetings/take-meeting-notes-in-microsoft-teams",
+    "title": "Take meeting notes in Microsoft Teams | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/frequently-asked-questions-about-microsoft-planner",
+    "title": "Frequently asked questions about Microsoft Planner | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/platform/create-a-task-from-a-teams-message",
+    "title": "Create a task from a Teams message | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/frequently-asked-questions-about-microsoft-planner?wt.mc_id=otc_planner",
+    "title": "Frequently asked questions about Microsoft Planner | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/planner-cowork-capabilities",
+    "title": "What you can do with Planner in Cowork | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/teams/getting-started-with-planner-in-teams?ad=us&rs=en-us&ui=en-us",
+    "title": "Getting started with Planner in Teams | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/planner/planner-plugins-faq",
+    "title": "Frequently asked questions | Microsoft Support"
+   },
+   {
+    "url": "https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-task-from-meeting-transcript-with-action-items",
+    "title": "Create task from meeting transcript with action items | Zapier"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/meetings-events/generate-meeting-notes",
+    "title": "Generate meeting notes | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/apps-service/stay-on-top-of-meetings-with-meet-in-microsoft-teams",
+    "title": "Stay on top of meetings with Meet in Microsoft Teams | Microsoft Support"
+   },
+   {
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080051",
+    "title": "Release notes for Zoom Tasks"
+   },
+   {
+    "url": "https://catalog.cloudblue.com/extensions/zapier/basic-concepts-3/?pdf=7364",
+    "title": "Basic Concepts"
+   },
+   {
+    "url": "https://cdn.zappy.app/7d0570566ad2b795081adcead489582d.pdf",
+    "title": "# GUIDE TO INTEGRATION IMPLEMENTATION"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=aVPTtXY1GPw",
+    "title": "AI Use Cases: Turn Your Ideas Into Action Items Using AI Voice Notes to Project Management - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=G4RGwkqjNaY",
+    "title": "Keep up with AI: Calendar Check | Build Along Workshop - YouTube"
+   },
+   {
+    "url": "https://b2saas.com/uploads/topics/files/zapier/1.pdf",
+    "title": "Getting Started"
+   },
+   {
+    "url": "https://www.fmb.org.uk/static/f324b788-e43b-4174-bbc110d9d50c5791/FMB-AI-webinar-workbook.pdf",
+    "title": "FMB AI Workbook"
+   },
+   {
+    "url": "https://dash.com.au/_doc/WEBSITE_SEIDO_HELP_AGF_020/Zapier%20Integration%20User%20Guide.pdf",
+    "title": "3.2 Keep track of the Tasks and Zaps"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/amazing-ai-tools-to-try-today",
+    "title": "The best AI tools for business to try today"
+   },
+   {
+    "url": "https://www.itpro.com/software/slackbot-just-got-a-big-update-with-mcp-and-desktop-access",
+    "title": "Slackbot just got a big update with MCP and desktop access"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-reclaimed-15-hours-this-week-with-ai-agents-here-is-the-exact-setup-i-used-to-automate-my-workflow",
+    "title": "I reclaimed 15 hours this week with AI Agents - here is the exact setup I used to automate my workflow"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   },
+   {
+    "url": "https://www.itpro.com/software/zoom-users-can-now-create-their-own-custom-ai-agents",
+    "title": "Zoom users can now create their own custom AI agents"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiNoteTaker/comments/1xpqcej/does_anyone_actually_do_anything_with_their_ai/",
+    "title": "Does anyone actually do anything with their AI meeting notes?"
+   },
+   {
+    "url": "https://www.reddit.com/r/zapier/comments/1l4pg5i/need_to_extract_a_list_of_action_items_from/",
+    "title": "Need to extract a list of action items from Fathom AI"
+   },
+   {
+    "url": "https://www.reddit.com/r/PlaudNoteUsers/comments/1jotz3a",
+    "title": "BETA - Plaud integration w/ Zapier"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55681,
+  "cached_input_tokens": 39296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 684,
+  "reasoning_output_tokens": 26
+ },
+ "raw_sha256": "36eeed2c195ec299",
+ "privacy": "clear"
+}

@@ -1,0 +1,199 @@
+{
+ "question_id": "q11",
+ "question_sha": "1df792ef8335096c",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:17:46Z",
+ "finished_at": "2026-11-25T22:18:00Z",
+ "duration_ms": 14126,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several tools can draft weekly team status reports from work that’s already tracked:\n\n- **Notion AI Custom Agents** can run on a weekly schedule, summarize project database updates, and create a report draft for review. There’s a [weekly status reporter template](https://www.notion.com/en-gb/custom-agent-templates/weekly-status-reporter).\n- **Asana Smart Status** can draft project status updates using activity in Asana, including potential blockers and open questions. You can edit the draft before posting. It’s available on [Asana’s listed paid plans](https://help.asana.com/s/article/smart-status?language=en_US).\n- **ChatGPT** can help draft a report from notes or updates you provide; what it can pull in automatically depends on the tools and data sources your team has connected.\n\nFor an automatically generated report, start with whichever tool already holds your team’s project updates. The draft will only be as useful as the underlying updates, so have someone check it for accuracy before sharing.",
+ "search": {
+  "queries": [
+   "AI generate weekly status report team from project management tools official",
+   "Asana AI status updates weekly status report official",
+   "Atlassian Intelligence project status report AI official",
+   "Notion AI weekly team updates status report official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/listening-to-the-people-doing-the-work-matters-alongside-the-numbers-dropbox-head-tells-us-why-your-business-needs-to-be-bold-in-taking-the-next-steps-in-its-ai-journey",
+    "title": "'Listening to the people doing the work matters alongside the numbers': Dropbox head tells us why your business needs to be bold in taking the next steps in its AI journey"
+   },
+   {
+    "url": "https://www.itpro.com/it-leadership/asana-names-natalie-kouzeleas-as-general-manager-for-emea",
+    "title": "Asana names Natalie Kouzeleas as general manager for EMEA"
+   },
+   {
+    "url": "https://help.asana.com/s/article/smart-status?language=en_US",
+    "title": "Asana Smart Status: AI-generated status updates | Help Center"
+   },
+   {
+    "url": "https://www.notion.com/webinars/ship-faster-in-notion-3-agent-powered-workflows",
+    "title": "Ship faster in Notion: 3 agent-powered workflows — Notion Webinars"
+   },
+   {
+    "url": "https://www.notion.com/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Automate weekly reporting"
+   },
+   {
+    "url": "https://forum.asana.com/t/asana-fall-2025-release-unlock-your-teams-full-potential-with-collaborative-ai-teammates-and-smarter-resource-management/1108498",
+    "title": "Asana Fall 2025 Release: Unlock your team's full potential with collaborative AI Teammates and smarter resource management - Product Announcements - Asana Community"
+   },
+   {
+    "url": "https://forum.asana.com/t/ability-to-use-ai-to-aggregate-analyze-project-and-portfolio-status-updates-for-reporting/1121607",
+    "title": "Ability to use AI to Aggregate & Analyze Project and Portfolio Status Updates for Reporting - Features Launched - Asana Community"
+   },
+   {
+    "url": "https://sistava.com/en/agents/executive-assistant/status-reports",
+    "title": "AI Status Reports for Teams and Leaders | Sistava"
+   },
+   {
+    "url": "https://asana.com/uses/ai-work-assistant",
+    "title": "AI work assistant that knows your work • Asana"
+   },
+   {
+    "url": "https://www.notion.com/product/ai?gspk=bWVybHluc2hlbGxleTY0NjQ&gsxid=sBL4nl9m6NP78Z&ps_partner_key=bWVybHluc2hlbGxleTY0NjQ&ps_xid=sBL4nl9m6NP78Z&pscd=affiliate.notion.so",
+    "title": "Meet your AI team | Notion"
+   },
+   {
+    "url": "https://www.notion.com/help/guides/use-ai-connectors-to-access-more-of-your-teams-knowledge?_ck=96b118330f51d334c638363ca3131e0cd8a2c0aa408e0868bfff5a4a3a3c7dff",
+    "title": "Use AI connectors to access more of your team’s knowledge"
+   },
+   {
+    "url": "https://help.asana.com/s/article/asana-ai-features-and-admin-controls?nocache=https%3A%2F%2Fhelp.asana.com%2Fs%2Farticle%2Fasana-ai-features-and-admin-controls%3Flanguage%3Din",
+    "title": "Asana AI features & admin controls | Help Center"
+   },
+   {
+    "url": "https://www.notion.com/releases?cookie_sync_completed_exp=true",
+    "title": "What’s New – Notion"
+   },
+   {
+    "url": "https://www.notion.com/en-gb/custom-agent-templates/weekly-status-reporter",
+    "title": "Weekly status reporter | Notion agent"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_1ZIgz9FOno",
+    "title": "Getting started with Notion: your AI workspace - YouTube"
+   },
+   {
+    "url": "https://investors.asana.com/static-files/d7cc204a-b181-487e-985d-2ce41cbba0ce",
+    "title": "Agentic Work Management"
+   },
+   {
+    "url": "https://investors.asana.com/static-files/aaa31e30-4bd2-4af8-8861-5165914a0638",
+    "title": "ASANA FY24 10-K"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Tdek5h5k6Io",
+    "title": "Build a Custom Agent with Notion’s Chief of Staff - YouTube"
+   },
+   {
+    "url": "https://cdck-file-uploads-us1.s3.dualstack.us-west-2.amazonaws.com/asana/original/4X/b/9/a/b9a36145ae8238bcd600271b326404218958eeb8.pdf",
+    "title": "# スマート〇〇！AIで賢くタスク管理"
+   },
+   {
+    "url": "https://s206.q4cdn.com/270053503/files/content_files/TEAM-Q1-2027-Shareholder-Letter.pdf",
+    "title": "Atlassian Q1 FY27 Shareholder Letter"
+   },
+   {
+    "url": "https://admin.must.edu.tw/files/%E5%B0%88%E9%A1%8C%E6%BC%94%E8%AC%9B2_%E4%B8%BB%E8%AC%9B%E4%BA%BA_%E7%B0%A1%E5%A0%B1_20241016223258.pdf",
+    "title": "PptxGenJS Presentation"
+   },
+   {
+    "url": "https://www.smartsheet.com/sites/default/files/2026-11/Smartsheet_AI_Whitepaper_Nov_2026.pdf",
+    "title": "Smartsheet AI Whitepaper (Nov 2026)"
+   },
+   {
+    "url": "https://www.reddit.com/r/Notion/comments/1xsfw4i/notion_ai_security_incident_how_to_check_if_youre/",
+    "title": "Notion AI security incident: how to check if you’re affected without clicking the email link"
+   },
+   {
+    "url": "https://www.reddit.com/r/Notion/comments/1on92w9",
+    "title": "How do you stay consistent with updating your personal Notion workspace?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rotdnz/m365_copilot_for_project_managers_12_prompts_i/",
+    "title": "M365 Copilot for project managers, 12 prompts I tested that actually pull from your Planner, Project, and Teams data"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-used-chatgpt-in-slack-to-turn-team-chats-into-weekly-status-reports",
+    "title": "I used ChatGPT in Slack to turn team chats into weekly status reports"
+   },
+   {
+    "url": "https://www.reddit.com/r/Notion/comments/1y0p0yv/project_and_task_tracking_as_a_team_in_notion/",
+    "title": "Project and task tracking as a team in Notion, ideas/experience?"
+   },
+   {
+    "url": "https://www.itpro.com/software/development/atlassian-introduces-always-on-capabilities-for-agentic-development-workflows",
+    "title": "Atlassian introduces 'always-on' capabilities for agentic development workflows"
+   },
+   {
+    "url": "https://www.reddit.com/r/Notion/comments/1skawbs/product_feedback_for_notion/",
+    "title": "🗳️ Product Feedback for Notion"
+   },
+   {
+    "url": "https://www.techradar.com/pro/working-with-ai-isnt-single-player-any-more-its-multiplayer-atlassian-ceo-mike-cannon-brookes-lays-out-what-your-business-needs-in-the-agentic-ai-age-and-why-agents-wont-replace-your-human-workers-anytime-soon",
+    "title": "'Working with AI isn't single player any more - it's multiplayer': Atlassian CEO Mike Cannon-Brookes lays out what your business needs in the agentic AI age, and why agents won't replace your human workers anytime soon"
+   },
+   {
+    "url": "https://www.reddit.com/r/notioncreations/comments/1onefxi",
+    "title": "AI Agents Collection"
+   },
+   {
+    "url": "https://www.reddit.com/r/Notion/comments/1ns3xlh/anyone_using_notion_to_generate_weekly_reports/",
+    "title": "Anyone using Notion to generate weekly reports?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Notion/comments/1fp5z2z",
+    "title": "Please, no more AI updates until it can fetch data from public APIs or other more useful tasks"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-went-hands-on-with-notions-custom-agents-without-seeing-a-use-case-now-im-convinced-theyre-the-future",
+    "title": "I went hands-on with Notion's Custom Agents without seeing a use case - now I'm convinced they're the future"
+   },
+   {
+    "url": "https://www.axios.com/sponsored/inside-atlassians-biggest-event-ever",
+    "title": "Inside Atlassian's biggest event ever"
+   },
+   {
+    "url": "https://www.reddit.com/r/Asana/comments/1wgatmf/how_do_you_keep_asana_goals_current_between/",
+    "title": "How do you keep Asana goals current between review cycles?"
+   },
+   {
+    "url": "https://time.com/article/2026/11/03/why-almost-every-corporate-ai-transformation-fails/",
+    "title": "Why Almost Every Corporate AI Transformation Fails"
+   },
+   {
+    "url": "https://www.reddit.com/r/projectmanagement/comments/1taz829/am_i_doing_this_right_status_reports/",
+    "title": "Am I doing this right? Status reports"
+   },
+   {
+    "url": "https://www.reddit.com/r/projectmanagement/comments/16dfwqf",
+    "title": "usage of project management apps"
+   },
+   {
+    "url": "https://www.reddit.com/r/Notion/comments/1r8yh9t/notion_new_features_mega_post/",
+    "title": "Notion new features mega post"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30270,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 326,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "e1053e0f0530bd5a",
+ "privacy": "clear"
+}

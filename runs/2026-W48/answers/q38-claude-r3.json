@@ -1,0 +1,106 @@
+{
+ "question_id": "q38",
+ "question_sha": "1193d9f880f332cc",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:52:01Z",
+ "finished_at": "2026-11-25T22:52:18Z",
+ "duration_ms": 16660,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You don't need anything technical. A general-purpose AI chat assistant is the easiest place to start. You type what you need in plain English, the way you'd ask a coworker.\n\n**Good starting points**\n- **ChatGPT** is the most common all-purpose pick. It's used for drafting, summarizing and brainstorming.\n- **Claude** is often rated highly for writing quality and research.\n- **Microsoft Copilot** fits best if your workplace uses Microsoft 365 (Word, Outlook, Teams).\n- **Gemini** fits best if you use Google Workspace (Gmail, Docs, Sheets).\n- **Perplexity** suits research, because it shows its sources.\n\n**Tools for one specific job**\n- Otter for meeting transcripts and summaries.\n- Shortwave for email.\n- Motion for scheduling.\n- Lindy, which is pitched as beginner-friendly with no coding or complex setup.\n\n**How to start**\n1. Pick one assistant. Choose the one that matches the software you already use, and use its free version.\n2. Give it a real task, such as \"Rewrite this email to sound friendlier,\" \"Summarize these notes into five bullet points,\" or \"Draft an agenda for a one-hour meeting.\"\n3. Give it context: who the audience is, what tone you want, and how long it should be.\n4. Check its output before you use it. AI can state wrong things confidently, so verify facts, numbers and names.\n5. Don't paste confidential company or customer information unless your employer has approved the tool.\n6. Add a specialized tool only if one task keeps being a hassle.\n\nMany of these \"best of\" lists come from companies that sell their own AI products, so treat the rankings with some caution. Features and prices also change often. If you tell me your job and the tasks that take up your time, I can suggest something more specific.\n\nSources:\n- [Techpoint Africa: best AI assistants](https://techpoint.africa/guide/best-ai-assistants/)\n- [Grammarly: best AI assistants](https://www.grammarly.com/blog/ai/best-ai-assistants/)\n- [ClickUp: best AI personal assistants for work](https://clickup.com/blog/ai-personal-assistants/)\n- [TechRepublic: best AI personal assistants](https://www.techrepublic.com/article/best-ai-personal-assistant/)\n- [TechRadar: 10 best free AI productivity tools](https://www.techradar.com/computing/artificial-intelligence/from-chatgpt-to-notebooklm-these-are-the-10-best-free-ai-productivity-tools-to-help-you-get-things-done)\n- [Lindy: AI virtual assistant](https://www.lindy.ai/tools/ai-virtual-assistant)",
+ "search": {
+  "queries": [
+   "best AI assistants for everyday work tasks non-technical users"
+  ],
+  "results": [
+   {
+    "url": "https://techpoint.africa/guide/best-ai-assistants/",
+    "title": "best ai assistants"
+   },
+   {
+    "url": "https://www.grammarly.com/blog/ai/best-ai-assistants/",
+    "title": "Grammarly Home"
+   },
+   {
+    "url": "https://techpoint.africa/?p=337748",
+    "title": "techpoint.africa"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-personal-assistants/",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2026"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-personal-assistant/",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2026"
+   },
+   {
+    "url": "https://www.techrepublic.com/pt/article/best-ai-personal-assistant/",
+    "title": "Best AI Personal Assistants for Work, Life & Productivity"
+   },
+   {
+    "url": "https://www.techrepublic.com/es/article/best-ai-personal-assistant/",
+    "title": "Best AI Personal Assistants for Work, Life & Productivity"
+   },
+   {
+    "url": "https://www.techrepublic.com/article/best-ai-personal-assistant/",
+    "title": "Best AI Personal Assistants for Work, Life & Productivity"
+   },
+   {
+    "url": "https://www.techrepublic.com/fr/article/best-ai-personal-assistant/",
+    "title": "Best AI Personal Assistants for Work, Life & Productivity"
+   },
+   {
+    "url": "https://clickup.com/blog/?p=444495",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2025"
+   },
+   {
+    "url": "https://www.lindy.ai/tools/ai-virtual-assistant",
+    "title": "ai virtual assistant"
+   },
+   {
+    "url": "https://monday.com/blog/ai-agents/ai-assistants/",
+    "title": "ai assistants"
+   },
+   {
+    "url": "https://www.elegantthemes.com/blog/business/best-ai-assistants",
+    "title": "17 Best AI Assistants to Make You More Productive in 2025"
+   },
+   {
+    "url": "https://www.lindy.ai/blog/the-5-best-ai-assistants-for-work-and-play.md",
+    "title": "the 5 best ai assistants for work and play"
+   },
+   {
+    "url": "https://www.techradar.com/computing/artificial-intelligence/from-chatgpt-to-notebooklm-these-are-the-10-best-free-ai-productivity-tools-to-help-you-get-things-done",
+    "title": "From ChatGPT to NotebookLM, these are the 10 best free AI productivity tools to help you get things done"
+   },
+   {
+    "url": "https://www.lindy.ai/templates/ai-virtual-assistant",
+    "title": "ai virtual assistant"
+   },
+   {
+    "url": "https://www.shopify.com/in/blog/ai-assistant-for-business",
+    "title": "ai assistant for business"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 996,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 1917
+ },
+ "raw_sha256": "420599ce51735a98",
+ "privacy": "clear"
+}

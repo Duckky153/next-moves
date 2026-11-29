@@ -1,0 +1,110 @@
+{
+ "question_id": "q13",
+ "question_sha": "5534e45536221876",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:30:17Z",
+ "finished_at": "2026-11-25T22:30:36Z",
+ "duration_ms": 18576,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "No single AI is the clear winner. The right choice depends on the kind of calls you take.\n\n**Sales and customer calls**\n- [Gong](https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep) shows prep for customer calls about 15 minutes before they start. It only generates summaries when there's earlier tracked activity with the account, such as calls or emails.\n- [Chili Piper's Meeting Prep](https://www.chilipiper.com/products/features/meeting-prep) is an AI agent that sends briefs to your calendar and Slack.\n- [Cirrus Insight's Meeting AI](https://www.cirrusinsight.com/features/meeting-ai) summarizes each external contact's role and relationship history every morning. It draws on Salesforce, public web data and third-party sources.\n\n**General use (any job)**\n- [Brief My Meeting](https://www.producthunt.com/products/brief-my-meeting) emails you a briefing before each meeting. It covers research on the attendees, your email history with them, past meetings and relevant attachments. One user gets it four hours ahead.\n- [Zapier's meeting prep template](https://zapier.com/templates/details/ai-meeting-prep-briefing) pulls from your calendar and past emails. For external meetings, it may also run a quick web search on the company or attendees.\n\n**If you already use a note-taker**\n- [Fireflies Meeting Prep](https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting) emails a briefing one hour before recurring meetings.\n\n**Which to pick**\n- Use Gong, Chili Piper or Cirrus Insight if you work in sales and have a CRM. They get the most from your existing account data.\n- Use Brief My Meeting or the Zapier template if you want something that works with your calendar and email.\n- Use Fireflies if you already record meetings with it.\n\n**Caveats**\n- Most of what I found is vendor marketing, so I couldn't compare accuracy between tools.\n- Tools that research people by name may mix up people with common names, so check the details.\n- Features and pricing may have changed, so check each vendor's page before you commit.\n\nSources:\n- [Gong: AI meeting prep](https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep)\n- [Chili Piper: Meeting Prep](https://www.chilipiper.com/products/features/meeting-prep)\n- [Cirrus Insight: Meeting AI](https://www.cirrusinsight.com/features/meeting-ai)\n- [Brief My Meeting on Product Hunt](https://www.producthunt.com/products/brief-my-meeting)\n- [Zapier: Prep for Any Meeting with AI](https://zapier.com/templates/details/ai-meeting-prep-briefing)\n- [Fireflies: Meeting Prep](https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting)",
+ "search": {
+  "queries": [
+   "AI meeting prep briefing before calls who you're meeting"
+  ],
+  "results": [
+   {
+    "url": "https://tally.so/r/5BqBvE",
+    "title": "Page 1 of 1"
+   },
+   {
+    "url": "https://zapier.com/templates/details/ai-meeting-prep-briefing",
+    "title": "Prep for Any Meeting with AI"
+   },
+   {
+    "url": "https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep",
+    "title": "Get ready for meetings with AI meeting prep"
+   },
+   {
+    "url": "https://www.producthunt.com/products/brief-my-meeting",
+    "title": "brief my meeting"
+   },
+   {
+    "url": "https://wisprflow.ai/notetaker/how-to-prepare-for-a-meeting-with-ai",
+    "title": "How to prepare for a meeting with AI"
+   },
+   {
+    "url": "https://www.producthunt.com/posts/brief-my-meeting",
+    "title": "Brief My Meeting"
+   },
+   {
+    "url": "https://help.gong.io/v1/docs/get-ready-for-meetings-with-ai-powered-meeting-prep",
+    "title": "Get ready for meetings with AI meeting prep"
+   },
+   {
+    "url": "https://www.taskade.com/automate/calendar/pre-meeting-brief-delivery",
+    "title": "Pre-Meeting Brief Delivery Automation with AI"
+   },
+   {
+    "url": "https://www.producthunt.com/products/brief-my-meeting?page=3",
+    "title": "brief my meeting"
+   },
+   {
+    "url": "https://www.producthunt.com/products/brief-my-meeting?page=6",
+    "title": "brief my meeting"
+   },
+   {
+    "url": "https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep.md",
+    "title": "get ready for meetings with ai powered meeting prep"
+   },
+   {
+    "url": "https://tally.so/r/9qrLlG",
+    "title": "Page 1 of 1"
+   },
+   {
+    "url": "https://www.chilipiper.com/products/features/meeting-prep",
+    "title": "AI Agent: Meeting Prep"
+   },
+   {
+    "url": "https://www.g2.com/products/brief-my-meeting/reviews",
+    "title": "www.g2.com"
+   },
+   {
+    "url": "https://help.gong.io/v1/docs/get-ready-for-meetings-with-the-ai-meeting-prep-page",
+    "title": "Documentation Index"
+   },
+   {
+    "url": "https://www.asianefficiency.com/technology/the-30-minute-meeting-prep-notification-that-replaces-your-executive-assistant/",
+    "title": "the 30 minute meeting prep notification that replaces your executive assistant"
+   },
+   {
+    "url": "https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting",
+    "title": "Meeting Prep: Get Briefed Before Every Meeting"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/features/meeting-ai",
+    "title": "meeting ai"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1116,
+  "cache_read_input_tokens": 2840,
+  "cache_creation_input_tokens": 2245
+ },
+ "raw_sha256": "2db5c11be0e5d218",
+ "privacy": "clear"
+}

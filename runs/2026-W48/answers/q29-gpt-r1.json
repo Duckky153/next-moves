@@ -1,0 +1,134 @@
+{
+ "question_id": "q29",
+ "question_sha": "fc8224cf41928faf",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:11:12Z",
+ "finished_at": "2026-11-25T22:11:28Z",
+ "duration_ms": 15724,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can turn a blog post into several draft social posts, tailored for different platforms. For example, HubSpot says its content agent can repurpose a blog post, and Buffer’s AI Assistant can adapt content for specific channels. ([HubSpot instructions](https://knowledge.hubspot.com/social/create-social-posts-with-content-agent?LanguageId=1), [Buffer AI Assistant guide](https://support.buffer.com/en-us/articles/using-buffers-ai-assistant-qbBulfw9sn))\n\nGive it the post and ask for a few distinct angles—such as a key takeaway, a surprising statistic, or a question for readers. Specify the platform, audience, tone, and whether you want a link or call to action. Then review the drafts for accuracy, voice, and platform fit before publishing; Buffer specifically recommends reviewing and fact-checking AI-generated content. ([Buffer guidance](https://support.buffer.com/articles/using-buffers-ai-assistant-qbBulfw9sn))",
+ "search": {
+  "queries": [
+   "AI repurpose blog post into social media posts official product blog to social media AI",
+   "HubSpot AI social media post generator blog post repurpose official",
+   "Buffer AI Assistant repurpose content social posts official"
+  ],
+  "results": [
+   {
+    "url": "https://support.buffer.com/en-us/articles/using-buffers-ai-assistant-qbBulfw9sn",
+    "title": "Help Center - Using Buffer's AI Assistant"
+   },
+   {
+    "url": "https://buffer.com/integrations/openai-ai-assistant",
+    "title": "OpenAI (AI Assistant) and Buffer Integration | Connect your favorite apps to Buffer"
+   },
+   {
+    "url": "https://knowledge.hubspot.com/social/create-social-posts-with-content-agent?LanguageId=1",
+    "title": "Create social posts with content agent"
+   },
+   {
+    "url": "https://www.hubspot.com/products/artificial-intelligence/AI-social",
+    "title": "AI Social Media Post Generator | HubSpot"
+   },
+   {
+    "url": "https://buffer.com/resources/introducing-buffers-ai-assistant/",
+    "title": "Introducing Buffer's AI Assistant"
+   },
+   {
+    "url": "https://buffer.com/resources/introducing-ai-made-for-social-media-buffers-ai-assistant/",
+    "title": "Introducing AI made for Social Media — Buffer’s AI Assistant"
+   },
+   {
+    "url": "https://knowledge.hubspot.com/social/use-hubspots-ai-assistant-to-create-social-posts?Page=blog",
+    "title": "Create and refine social posts with Breeze Assistant"
+   },
+   {
+    "url": "https://www.velocity.li/blog-to-social-media",
+    "title": "AI Agent to Repurpose Blog Posts for Social Media | Velocity"
+   },
+   {
+    "url": "https://buffer.com/ai-assistant?cta=bufferSite-globalNav-tools-aiAssistant-1%5C",
+    "title": "Social Media AI Tools for Content Creation | Buffer"
+   },
+   {
+    "url": "https://support.buffer.com/articles/using-buffers-ai-assistant-qbBulfw9sn",
+    "title": "Help Center - Using Buffer's AI Assistant"
+   },
+   {
+    "url": "https://help.enji.co/en/articles/11973126-how-to-repurpose-blogs-content-and-generate-social-media-content-from-blogs-and-other-content",
+    "title": "How to repurpose blogs/content and generate social media content from blogs and other content | Enji Help Center"
+   },
+   {
+    "url": "https://buffer.com/create?cta=bufferSite-globalNav-tools-create-1",
+    "title": "Social Media Content Tools for Effortless Creation | Buffer"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uFA3UzTSFO0",
+    "title": "How to use AI assistants to create social posts - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=43lXX5aiVMQ",
+    "title": "How I Use Buffer with Claude (Full MCP Setup) - YouTube"
+   },
+   {
+    "url": "https://assets.ctfassets.net/t21gix3kzulv/1zovvUYuMsmH34H0o5chAT/41c31d3a380a7dce50521190f6756863/CTCT_ContentRepurposing.pdf",
+    "title": "# Getting started with content repurposing"
+   },
+   {
+    "url": "https://citewake.com/data/editions/2026-11/ai-writing-assistants.pdf",
+    "title": "AI writing assistants: what AI recommends, November 2026"
+   },
+   {
+    "url": "https://www.pepperbroker.com.au/content/dam/aubroker/broker-au-documents-nc/resource-documents/social-media-toolkit/Pepper%20Money%20Social%20Media%20Toolkit%20-%20Module%202%20-%20Creating%20content%20that%20connects.pdf",
+    "title": "Using AI to create content"
+   },
+   {
+    "url": "https://www.hubspot.com/hubfs/Content%20Offers/AI-Marketing-Report-2023-V3.pdf?hubs_offer=offers.hubspot.com%2Fai-marketing&hubs_signup-cta=Download%2520Now&hubs_signup-url=offers.hubspot.com%2Fai-marketing",
+    "title": "AI for Repurposing Content"
+   },
+   {
+    "url": "https://digitalmarketingu.com/wp-content/uploads/2024/02/Session-3-20th-Feb-24.pdf",
+    "title": "# Examples of AI Prompts for Repurposing Content"
+   },
+   {
+    "url": "https://www.hubspot.com/hubfs/Customer%20_Webinars/SkillsSessionTakeaway_HSFM_Intermediate.pdf",
+    "title": "SkillsSessionTakeaway_HSFM_Intermediate"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/buffer",
+    "title": "Buffer review"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-use-googles-notebooklm-every-day-these-5-tricks-completely-changed-how-i-create-content",
+    "title": "I use Google's NotebookLM every day - these 5 tricks completely changed how I create content"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/ai-image-video/i-turned-a-pdf-into-a-video-in-under-5-minutes-heres-the-ai-tool-that-made-it-happen",
+    "title": "I turned a PDF into a video in under 5 minutes - here's the AI tool that made it happen"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/hubspot-crm-review",
+    "title": "HubSpot CRM review"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26173,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 313,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "734b00372dec1fed",
+ "privacy": "clear"
+}

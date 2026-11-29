@@ -1,0 +1,118 @@
+{
+ "question_id": "q26",
+ "question_sha": "66dd01df6eb69a78",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:19:33Z",
+ "finished_at": "2026-11-25T22:19:46Z",
+ "duration_ms": 13050,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "For this, look for **contract AI that extracts obligations and calculates dates**, rather than a general chatbot that only summarizes documents.\n\nA few options worth evaluating:\n\n- **[LawVu Workspace Intelligence](https://help.lawvu.com/en/articles/10455026-workspace-intelligence-standard)** extracts key dates and can infer a notice deadline from a renewal clause and effective date. It links dates to the relevant text for review, but its documented feature covers one main contract document at a time.\n- **[ContractSafe AI extraction](https://www.contractsafe.com/support/what-does-the-aissistant-tool-search-for)** suggests structured contract data, including a “Deadline to Nonrenew.” That may suit firms that want extracted dates in a contract register.\n- **[.legal AI Contract Obligations](https://www.dotlegal.com/en/product/ai-features/contract-obligations)** suggests obligations with descriptions and dates, which you can review and approve before creating tracked items.\n- **[LegalXross](https://lp.legal-xross.com/en/the-management/)** lists contract end dates and termination notice deadlines among its extractable fields, with deadline tracking.\n\nFor a lawyer’s workflow, test a few representative contracts that include renewal clauses, notice periods, extensions, and dates calculated from another event. Check whether the tool shows the supporting clause, handles relative deadlines correctly, and lets you review and correct results before they become calendar reminders. Treat extracted dates as a first pass: confirm each against the contract, including any defined terms, exceptions, and counting rules.",
+ "search": {
+  "queries": [
+   "AI contract review extract deadlines dates obligations legal contracts official",
+   "legal AI contract deadline extraction dates obligations official product",
+   "contract AI extract key dates deadlines contracts lawyer official"
+  ],
+  "results": [
+   {
+    "url": "https://www.dotlegal.com/en/product/ai-features/contract-obligations",
+    "title": "AI Contract Obligations | .legal"
+   },
+   {
+    "url": "https://help.lawvu.com/en/articles/10455026-workspace-intelligence-standard",
+    "title": "Workspace Intelligence Standard | LawVu Help Center"
+   },
+   {
+    "url": "https://help.lawvu.com/en/articles/7913065-run-ai-extraction-on-existing-contracts",
+    "title": "Run AI Extraction on Existing Contracts | LawVu Help Center"
+   },
+   {
+    "url": "https://help.dotlegal.com/en/knowledge-base/ai-contract-creation",
+    "title": "AI Contract Creation"
+   },
+   {
+    "url": "https://contractextract.com/",
+    "title": "ContractExtract - AI-Assisted Contract Extraction"
+   },
+   {
+    "url": "https://lp.legal-xross.com/en/the-management/",
+    "title": "The Management｜LegalXross"
+   },
+   {
+    "url": "https://www.advokatura.lv/sites/default/files/2025-05/CCBE_Guide-on_the_use_of_AI_based_tools_by_lawyers_law_firms_2022.pdf",
+    "title": "## 5.2.3. Analysis based on information extraction: extracting time, relations (citations), content of contractual provisions and facts"
+   },
+   {
+    "url": "https://www.agentra.io/solutions/contract-data-extraction/",
+    "title": "AI Contract Data Extraction for Legal Review · Agentra"
+   },
+   {
+    "url": "https://nationalaglawcenter.org/wp-content/uploads/assets/Conferences/2024/Ethics-CLE.pdf",
+    "title": "3. Contract Management."
+   },
+   {
+    "url": "https://www.lexisnexis.com/community/cfs-file/__key/docpreview-s/00-00-00-17-24/PG-Journal-2025-Edition-1-prospecting.pdf?srsltid=AfmBOorqihb5hueNUdLCGJtnS_4HtH5IsHm9ETazO-hht4OJUHZEtXk0",
+    "title": "WHAT LAWYERS"
+   },
+   {
+    "url": "https://www.windowanddoor.com/sites/wd/files/2025-08/DE_WD_JulAug2025.pdf",
+    "title": "Letter of the Law"
+   },
+   {
+    "url": "https://www.contractsafe.com/support/what-does-the-aissistant-tool-search-for",
+    "title": "What is [AI]ssistant? AI data extraction in ContractSafe"
+   },
+   {
+    "url": "https://www.clio.com/en-gb/resources/ai-for-lawyers/ai-contract-management/",
+    "title": "The Modern Law Firm's Guide to AI Contract Management Software"
+   },
+   {
+    "url": "https://www.dotlegal.com/en/product/ai-features/",
+    "title": ".legal | AI Compliance Features & Automation Tools"
+   },
+   {
+    "url": "https://support.pandadoc.com/en/articles/13376354-ai-data-extraction-for-contract-repository",
+    "title": "AI data extraction for Contract repository | Help Center"
+   },
+   {
+    "url": "https://info.sirionlabs.com/hubfs/Resources/ProductBrief/SirionLabs_Product_Brief_AI-driven_Contract_Extraction.pdf?hsLang=en",
+    "title": "2. ExtractAI"
+   },
+   {
+    "url": "https://solutions.unstract.com/legal/extract-data-from-contracts",
+    "title": "Contract Data Extraction & Contract OCR | Unstract"
+   },
+   {
+    "url": "https://www.contracts365.com/hubfs/Contracts%20365%20AI%20Extraction%20Companion.pdf",
+    "title": "# What is AI Extraction?"
+   },
+   {
+    "url": "https://www.techradar.com/pro/docusign-promises-a-new-generation-of-smarter-actionable-contracts-with-ai-powered-review-and-approval-tools",
+    "title": "Docusign promises 'a new generation of smarter, actionable contracts' with AI-powered review and approval tools"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Contract_management_software",
+    "title": "Contract management software"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30130,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 423,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "3c3943d11e3163c7",
+ "privacy": "clear"
+}

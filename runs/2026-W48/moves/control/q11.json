@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/weekly-status-report",
+  "headline": "Publish a weekly status report use case",
+  "detail": "Publish a use-case page titled \"Draft your team's weekly status report with Sauna\". Open with a one-line answer. Then show a sample report grouped by owner (shipped, blocked, next), a list of stalled items with who last touched each, and a Slack digest of decisions and open issues. Link to it from /use-cases, /for-slack and each project tool integration page. In later weekly reads of q11, check whether any answer cites this address or names Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Pull a status report grouped by owner — shipped, blocked, next",
+   "Flag stalled work with who last touched it and what they said",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "Sauna pulls out decisions, open issues, and what's specifically waiting on you."
+  ],
+  "evidence": [
+   "https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai",
+   "https://notion.com/product/ai/use-cases/automate-weekly-reporting",
+   "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+   "https://miro.com/templates/weekly-update-writer"
+  ]
+ },
+ "input_sha": "23c33ae475c6c72e",
+ "candidates": [
+  "https://sauna.ai/integrations/asana",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Pull a status report grouped by owner — shipped, blocked, next",
+   "page": "https://sauna.ai/integrations/asana"
+  },
+  {
+   "fact": "Flag stalled work with who last touched it and what they said",
+   "page": "https://sauna.ai/integrations/asana"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna pulls out decisions, open issues, and what's specifically waiting on you.",
+   "page": "https://sauna.ai/for-slack"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q11",
+ "round": "control",
+ "rules": "start"
+}

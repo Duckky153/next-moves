@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/meeting-prep",
+  "headline": "Publish a meeting prep page for Sauna",
+  "detail": "Page title: 'Meeting prep: a brief on who you're meeting before each call'. Open with a one-line answer. Then cover what the brief holds (who they are, what you last discussed, talking points), that briefings run in the cloud and reach you on web, Slack, email or iMessage, one sample ask, and an FAQ in the question's own words. Link it from /use-cases and the calendar integration pages. In later weekly reads, check whether q13 answers cite this address or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Prep you for each meeting with who they are and what to expect",
+   "Prep me for my next meeting on Microsoft 365: who they are, what we last discussed, and talking points.",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "Wherever you work: the web app, iOS, iMessage, Slack, or email. One agent, the same memory, on every surface."
+  ],
+  "evidence": [
+   "https://chilipiper.com/products/features/meeting-prep",
+   "https://guide.fireflies.ai/articles/3878280311-meeting-prep-get-briefed-before-every-meeting",
+   "https://help.gong.io/docs/get-ready-for-meetings-with-ai-powered-meeting-prep",
+   "https://multiplayer.work/features/meetings"
+  ]
+ },
+ "input_sha": "cb0e5caa00695234",
+ "candidates": [
+  "https://sauna.ai/integrations/microsoft-365",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Prep you for each meeting with who they are and what to expect",
+   "page": "https://sauna.ai/integrations/microsoft-365"
+  },
+  {
+   "fact": "Prep me for my next meeting on Microsoft 365: who they are, what we last discussed, and talking points.",
+   "page": "https://sauna.ai/integrations/microsoft-365"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Wherever you work: the web app, iOS, iMessage, Slack, or email. One agent, the same memory, on every surface.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q13",
+ "round": "control",
+ "rules": "start"
+}

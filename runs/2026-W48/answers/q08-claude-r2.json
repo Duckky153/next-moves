@@ -1,0 +1,114 @@
+{
+ "question_id": "q08",
+ "question_sha": "5c45226f6dc1233d",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:26:36Z",
+ "finished_at": "2026-11-25T22:26:55Z",
+ "duration_ms": 18072,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can do this. Several tools watch for emails that got no reply and then either draft a follow-up or send one for you.\n\n**Tools that draft follow-ups for you to review**\n- [Gmelius](https://help.gmelius.com/ai-draft/ai-follow-up) drafts follow-ups for unanswered emails that seem to need one. It puts them in your Gmail Drafts folder and skips the draft if the person replies first.\n- [Zapier](https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now) has templates that create daily follow-up drafts for unanswered prospects.\n\n**Tools that send follow-ups automatically**\n- [Lindy](https://www.lindy.ai/skills/gmail-automated-followup-emails) waits for a timeframe you set. If there's no response, it sends a follow-up from your Gmail.\n- [Autonoly](https://www.autonoly.com/automate/automate-follow-up-emails-no-reply) scans your sent folder for emails with no reply after a window you choose, such as 48 hours or 5 business days.\n- [Taskade](https://www.taskade.com/automate/gmail/chase-silent-threads) checks a thread three days after you label it as waiting. It sends a nudge only if nothing came back.\n- [Smartlead](https://www.smartlead.ai/automated-email-follow-ups) and [Mailshake](https://mailshake.com/features/follow-ups/) are built for sales outreach. They send timed follow-up sequences, and Smartlead stops them automatically when a lead replies.\n\n**Build your own**\n- This [n8n workflow](https://n8n.io/workflows/11283-b2b-lead-follow-up-automation-with-gemini-ai-gmail-and-google-sheets/) finds leads who haven't replied, has Gemini write a casual reminder, and sends it on the original thread.\n\n**Tips**\n- Start with draft-for-review mode. That way nothing goes out in your name that you haven't seen.\n- Keep follow-ups short. [Yesware](https://www.yesware.com/blog/automated-email-follow-up/) suggests about 50–125 words.\n- Make sure the sequence stops as soon as the person replies.\n- Don't send too many. [OfficeRND](https://help.officernd.com/en/articles/621914-ai-hub-configure-follow-up-sequences) suggests a day between emails and two or three messages at most.\n\nIf you only want a reminder and not an automatic send, Gmelius's draft approach is the lowest-risk way to start.\n\nSources:\n- [Gmelius AI follow-up](https://help.gmelius.com/ai-draft/ai-follow-up)\n- [Zapier follow-up drafts](https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now)\n- [Lindy](https://www.lindy.ai/skills/gmail-automated-followup-emails)\n- [Autonoly](https://www.autonoly.com/automate/automate-follow-up-emails-no-reply)\n- [Taskade](https://www.taskade.com/automate/gmail/chase-silent-threads)\n- [Smartlead](https://www.smartlead.ai/automated-email-follow-ups)\n- [Mailshake](https://mailshake.com/features/follow-ups/)\n- [n8n template](https://n8n.io/workflows/11283-b2b-lead-follow-up-automation-with-gemini-ai-gmail-and-google-sheets/)\n- [Yesware](https://www.yesware.com/blog/automated-email-follow-up/)\n- [OfficeRND](https://help.officernd.com/en/articles/621914-ai-hub-configure-follow-up-sequences)",
+ "search": {
+  "queries": [
+   "AI automatic follow-up emails when no reply"
+  ],
+  "results": [
+   {
+    "url": "https://help.officernd.com/en/articles/621914-ai-hub-configure-follow-up-sequences",
+    "title": "621914 ai hub configure follow up sequences"
+   },
+   {
+    "url": "https://datagrid.com/blog/automate-followup-emails-ai",
+    "title": "AI powered automation"
+   },
+   {
+    "url": "https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now",
+    "title": "create daily follow up drafts for unanswered prospects now"
+   },
+   {
+    "url": "https://n8n.io/workflows/11283-b2b-lead-follow-up-automation-with-gemini-ai-gmail-and-google-sheets/",
+    "title": "11283 b2b lead follow up automation with gemini ai gmail and google sheets"
+   },
+   {
+    "url": "https://www.yesware.com/blog/automated-email-follow-up/",
+    "title": "Automated Email Follow-Up: The Complete Guide to More Replies"
+   },
+   {
+    "url": "https://www.smartlead.ai/automated-email-follow-ups",
+    "title": "Automated email follow-up to turn cold leads into booked calls"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/automated-follow-up",
+    "title": "Automated follow-up: A practical guide to better sales and support in 2025"
+   },
+   {
+    "url": "https://www.taskade.com/automate/gmail/chase-silent-threads",
+    "title": "download dots"
+   },
+   {
+    "url": "https://help.gmelius.com/ai-draft/ai-follow-up",
+    "title": "ai follow up"
+   },
+   {
+    "url": "https://www.lindy.ai/skills/gmail-automated-followup-emails",
+    "title": "Send automated follow-up emails with GmailSend automated follow-up emails with Gmail"
+   },
+   {
+    "url": "https://yesware.com/blog/automated-sales-follow-ups",
+    "title": "Automated Sales Follow-Ups: How to Close More Deals with Less Effort"
+   },
+   {
+    "url": "https://www.lindy.ai/templates/sent-email-follow-up-reminder",
+    "title": "Sent Email Follow-Up Reminder"
+   },
+   {
+    "url": "https://microlaunch.net/h/how-to-automatically-follow-up-on-emails-without-manual-tracking",
+    "title": "How to automatically follow up on emails without manual tracking"
+   },
+   {
+    "url": "https://zapier.com/automations/sales/outbound-sales/sales-sequencing/send-ai-follow-ups-to-unresponsive-prospects-from-sheet",
+    "title": "send ai follow ups to unresponsive prospects from sheet"
+   },
+   {
+    "url": "https://mailchimp.com/resources/automated-email-follow-up/",
+    "title": "automated email follow up"
+   },
+   {
+    "url": "https://www.autonoly.com/automate/automate-follow-up-emails-no-reply",
+    "title": "automate follow up emails no reply"
+   },
+   {
+    "url": "https://mailshake.com/features/follow-ups/",
+    "title": "Increase Response Rates with Automated Follow-Ups"
+   },
+   {
+    "url": "https://www.simular.ai/use-cases/how-to-write-a-follow-up-email",
+    "title": "How to Write a Follow-Up Email: With Examples and Workflow Automation"
+   },
+   {
+    "url": "https://instantly.ai/blog/how-to-follow-up-on-sales-leads/",
+    "title": "How to Follow Up on Sales Leads & Automate the Process With AI"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1386,
+  "cache_read_input_tokens": 2846,
+  "cache_creation_input_tokens": 2690
+ },
+ "raw_sha256": "d416b0ed6f0b034a",
+ "privacy": "clear"
+}

@@ -1,0 +1,182 @@
+{
+ "question_id": "q02",
+ "question_sha": "c2b83eb2acdeb103",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:39:56Z",
+ "finished_at": "2026-11-25T22:40:11Z",
+ "duration_ms": 14929,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can help you sort meeting invites using rules such as who sent them, the topic, whether you’re free, and your working hours. For example, Outlook Copilot can follow instructions to accept meetings from your manager when you’re free, decline certain kinds of invites, or flag meetings for follow-up. You can review its actions and change the instructions later. [Microsoft’s guide to Copilot calendar instructions](https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot)\n\nA good way to start is to ask AI to **recommend** an RSVP based on your priorities, rather than letting it decide everything automatically. Give it criteria like:\n\n- Accept if you’re needed to make a decision or do specific work.\n- Decline if you’re only copied for awareness and a summary will do.\n- Keep tentative if the purpose or your role isn’t clear.\n- Flag conflicts or meetings without an agenda for your review.\n\nCheck the invite details and related emails before acting: AI can miss context, and a rule like “decline conflicts” may reject something important. Outlook lets you review Copilot’s recent accept, decline, and follow actions. Features and availability may depend on your Outlook version and Copilot license. [Microsoft’s Copilot FAQ](https://support.microsoft.com/en-us/outlook/frequently-asked-questions-about-copilot-in-outlook)",
+ "search": {
+  "queries": [
+   "AI meeting invite triage decide accept decline calendar AI scheduling assistant 2026",
+   "Google Calendar Gemini meeting invite summarize decline accept AI official",
+   "Microsoft Outlook Copilot meeting invitations accept decline AI official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-teams/microsoft-teams-is-getting-ai-powered-voice-phishing-detection-for-calls",
+    "title": "Microsoft Teams will use AI to detect suspicious calls"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot",
+    "title": "Calendar Instructions in Outlook and Copilot | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/office/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams",
+    "title": "Automatically reschedule events with Copilot in Microsoft Outlook and Microsoft Teams | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/create-a-meeting-agenda-with-copilot-in-outlook",
+    "title": "Create a meeting agenda with Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/Outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
+    "title": "Copilot in Outlook: New agentic experiences for email and calendar | Microsoft Community Hub"
+   },
+   {
+    "url": "https://support.microsoft.com/en-US/Outlook/calendar/show-a-declined-meeting-on-my-calendar-in-outlook",
+    "title": "Show a declined meeting on my calendar in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accessibility/outlook/use-a-screen-reader-to-read-and-reply-to-a-meeting-request-in-outlook",
+    "title": "Use a screen reader to read and reply to a meeting request in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/calendar/automatically-rebook-room-with-copilot",
+    "title": "Automatically rebook a room with Copilot | Microsoft Support"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?rl_entry=d13cfa942baf",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://academy.kronologic.ai/hubfs/How%20to%20Guides/Kronologic%20How%20To%20Guide%20-%20AI%20Time%20Scheduling.pdf",
+    "title": "Kronologic How To Guide - AI Time Scheduling"
+   },
+   {
+    "url": "https://commandline.microsoft.com/building-a-fully-autonomous-meeting-invite-capability-for-autopilot/",
+    "title": "Building a fully autonomous meeting invite capability for Autopilot - Command Line"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/outlook/frequently-asked-questions-about-copilot-in-outlook",
+    "title": "Frequently asked questions about Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://aclanthology.org/2026.acl-long.1547.pdf",
+    "title": "# PEARL: Self-Evolving Assistant for Time Management with Reinforcement Learning"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9QP-QEUf00o",
+    "title": "Making an Agenda for a Meeting Using Copilot in Outlook | Microsoft 365 - YouTube"
+   },
+   {
+    "url": "https://portal.ct.gov/-/media/OTT/OTT-Office-365-Online-Training/5Office365freeBookOutlook365.pdf",
+    "title": "1. **Open the email message.**"
+   },
+   {
+    "url": "https://its.fsu.edu/sites/default/files/2026-04/File_FSU-Microsoft-AI-Symposium-2026_Presentation_M365-Copilot-chat-session_accessible.pdf",
+    "title": "Microsoft AI Symposium 2026: M365 Copilot Chat Session Presentation"
+   },
+   {
+    "url": "https://aldridge.com/wp-content/uploads/2025/07/20250724-Copilot-in-Outlook-Teams-Handout.pdf",
+    "title": "Microsoft copilot in outlook & teams"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1swdgqq/auto_accept_and_decline_meetings_with_copilot_in/",
+    "title": "Auto Accept and Decline Meetings with Copilot in New Outlook"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=pCa8Zvf0XaE",
+    "title": "Take notes with Gemini in Google Meet - YouTube"
+   },
+   {
+    "url": "https://cdn.asp.events/CLIENT_CL_US_323E7AA7_5056_B733_8303D39C538813E0/sites/the-gathering-2025/media/Gathering-2025-App-Platform-Guide-1.pdf",
+    "title": "Mobile App & Platform Resource Guide"
+   },
+   {
+    "url": "https://www.reddit.com/r/sysadmin/comments/1ow852q",
+    "title": "Microsoft Issue - Workaround? Buy Copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1tv8r9z/help_with_autoprocessing_of_meeting_acceptances/",
+    "title": "Help with auto-processing of meeting acceptances (New Outlook)"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1sbd7g0/outlook_email_invitations_no_options_to_acept_or/",
+    "title": "Outlook email invitations - No options to acept or deny invitations"
+   },
+   {
+    "url": "https://www.reddit.com/r/Outlook/comments/1nde3hp/how_do_i_stop_spammers_from_populating_my_calendar/",
+    "title": "How do I stop spammers from populating my calendar?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft365/comments/1xgic3h/is_copilot_actually_any_good_at_managing_outlook/",
+    "title": "Is Copilot Actually Any Good at Managing Outlook Calendars? My Experience Has Been Frustrating."
+   },
+   {
+    "url": "https://www.techradar.com/pro/geminis-new-google-calendar-tool-might-finally-help-me-get-through-the-pain-of-organizing-my-meetings",
+    "title": "Gemini's new Google Calendar tool might finally help me get through the pain of organizing my meetings"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/7-gemini-features-that-can-save-you-hours-and-most-people-overlook-them",
+    "title": "7 Gemini features that can save you hours - and most people overlook them"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-is-moving-another-outlook-feature-behind-a-copilot-paywall",
+    "title": "Microsoft is moving another Outlook feature behind a Copilot paywall"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   },
+   {
+    "url": "https://www.tomsguide.com/computing/online-security/google-calendar-bug-uses-gemini-to-take-over-smart-home-devices-and-steal-user-data",
+    "title": "Google Calendar bug uses Gemini to take over smart home devices and steal user data"
+   },
+   {
+    "url": "https://www.reddit.com/r/Office365/comments/1loymak",
+    "title": "Automatically decline meeting in Outlook when there is another meeting in calendar"
+   },
+   {
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1inykhu/how_do_i_get_my_gemini_to_automatically_takes/",
+    "title": "How do I get my Gemini to automatically takes notes for my teams weekly meeting?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30224,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 401,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "8f306274362f7cf0",
+ "privacy": "clear"
+}

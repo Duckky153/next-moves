@@ -1,0 +1,12 @@
+{
+ "request_sha": "0d004eb50b448c5ab077",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_19": "It describes Sauna’s actions without using a contrast turn.",
+  "rule_20": "It names three later-read checks: citation status, reply-drafting text, and whether any read names Sauna."
+ }
+}

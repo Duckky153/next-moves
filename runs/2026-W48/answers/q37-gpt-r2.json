@@ -1,0 +1,198 @@
+{
+ "question_id": "q37",
+ "question_sha": "320a6741e545df52",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:18:41Z",
+ "finished_at": "2026-11-25T22:18:55Z",
+ "duration_ms": 13132,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several AI assistants offer team workspaces where people can use shared projects, files, or agents. For example, **ChatGPT Business** supports shared projects and workspace agents, and **Claude Team** lets members share projects with common instructions and files. Each teammate uses their own account; sharing a team plan generally doesn’t mean sharing one login.\n\n- [ChatGPT Business: teams and shared work](https://help.openai.com/en/articles/20001541-teams-in-chatgpt)\n- [ChatGPT workspace agents](https://openai.com/index/introducing-workspace-agents-in-chatgpt/)\n- [Claude project sharing](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)\n\nThe best fit depends on whether you want shared reference material, a reusable assistant for a workflow, or just team billing and admin controls.",
+ "search": {
+  "queries": [
+   "AI assistant shared with team team workspace ChatGPT Business official",
+   "Claude for Teams shared projects official",
+   "Microsoft Copilot team shared assistant official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-is-giving-plus-users-a-google-docs-style-workspace-for-interactive-pages-and-presentations-and-some-pages-can-even-update-themselves",
+    "title": "ChatGPT is giving Plus users a Google Docs-style workspace"
+   },
+   {
+    "url": "https://www.itpro.com/software-engineering/anthropics-new-claude-ship-service-hands-the-reins-to-agents-to-fix-and-review-code-changes-but-the-company-warns-it-may-miss-bugs-security-vulnerabilities-or-other-issues",
+    "title": "Anthropic's new Claude Ship service hands the reins to agents to fix and review code changes"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/claude-can-now-write-review-and-approve-its-own-code-heres-why-thats-a-big-deal",
+    "title": "Claude can now write, review and approve its own code - here's why that's a big deal"
+   },
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing",
+    "title": "Manage project visibility and sharing | Claude Help Center"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+    "title": "How can I create and manage projects? | Claude Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001541-teams-in-chatgpt",
+    "title": "Teams in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9517075-what-are-projects?trk=public_post_comment-text",
+    "title": "What are projects? | Claude Help Center"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9927533-control-project-sharing-for-your-organization",
+    "title": "Control project sharing for your organization | Claude Help Center"
+   },
+   {
+    "url": "https://www.anthropic.com/news/projects",
+    "title": "Collaborate with Claude on Projects \\ Anthropic"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9517075-what-are-projects?region=japan",
+    "title": "What are projects? | Claude Help Center"
+   },
+   {
+    "url": "https://ccn.web.tr/web-api/iframe-proxy?url=https%3A%2F%2Fsupport.claude.com%2Fen%2Farticles%2F9519177-how-can-i-create-and-manage-projects",
+    "title": "How can I create and manage projects? | Claude Help Center"
+   },
+   {
+    "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt/?_bhlid=03b4e8f1991c267306188e12444da04cf27a7e03",
+    "title": "Introducing workspace agents in ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+    "title": "ChatGPT Business release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://openai.com/index/more-ways-to-work-with-your-team/",
+    "title": "More ways to work with your team and tools in ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001538-setting-up-and-managing-chatgpt-in-slack-and-microsoft-teams",
+    "title": "Setting up and managing @ChatGPT in Slack and Microsoft Teams | OpenAI Help Center"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nbG2DO6Xsek",
+    "title": "Shareable Projects in Claude - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+    "title": "Introducing workspace agents in ChatGPT - YouTube"
+   },
+   {
+    "url": "https://peoplevine.blob.core.windows.net/media/397/c5730479-3b7c-4777-ae02-84c9a22c3e81/mHUB_x_Anthropic_Startup_Program.pdf",
+    "title": "mHUB x Anthropic Startup Program"
+   },
+   {
+    "url": "https://info.lse.ac.uk/current-students/digital-skills-lab/Assets/documents/Claude-Quickstart-Prompting-Guide-for-Edu-2.pdf",
+    "title": "Claude Quickstart - Prompting Guide for Edu"
+   },
+   {
+    "url": "https://www.evalcommunity.com/wp-content/uploads/2026/11/EvalCommunity-Guide-to-Claude.pdf",
+    "title": "The Evaluator’s & Development Professional’s Guide to Claude"
+   },
+   {
+    "url": "https://manzolo.github.io/claude-cheatsheets/en/claude-ai-8-app-projects-artifacts.pdf",
+    "title": "# Claude.ai: the app beyond code ◆"
+   },
+   {
+    "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/34783bca828d7fa331f515ced26f1c9232151b2c.pdf",
+    "title": "Chapter 1\n\n# Product overview\n\nClaude shows up to"
+   },
+   {
+    "url": "https://lineaamica.gov.it/docs/default-source/costruire-il-futuro-della-pa_ladidattica2024/s1-lad-1.pdf",
+    "title": "S1 - LADidattica - Formez - Dott. Andrea Tironi - Ai Laboratory - Sperimentare L'intelligenza Artificiale"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1tp75xn/problem_with_sharing_conversations_and_projects/",
+    "title": "Problem with sharing conversations and projects on team account"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xnmm0k/is_anyone_using_claude_team_plan_how_should_i_be/",
+    "title": "Is anyone using Claude Team Plan? How should I be using it?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1wk6vp4/new_beta_cc_feature_projects_coordinate_work/",
+    "title": "New Beta CC Feature: Projects coordinate work across multiple sessions from one conversation"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1flfyfg",
+    "title": "I have created a project and trained claude on hr policies. Now what"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1do8axh",
+    "title": "Claude Ai introduces a new feature for creating self-contained workspaces with their own chat history and knowledge bases: \"Projects\" (pro/team plans only)"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1qqoct6/updates_to_claude_team/",
+    "title": "Updates to Claude Team"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1v05gjx/how_have_you_structured_claude_projects_for_a/",
+    "title": "How have you structured Claude Projects for a small non-technical team?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1n6sv9p/sharing_claude_projects/",
+    "title": "Sharing Claude Projects"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1qercwq/claude_code_now_available_for_claude_teams/",
+    "title": "Claude Code now available for Claude Teams!"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1erwe2r",
+    "title": "This is how I am using Claude projects. Since many people asked for tips on this. Hoping Chatgpt implements a better one with higher context size and more capabilities."
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xuawrl/how_do_you_use_projects_in_claude_or_do_you_use/",
+    "title": "How do you use Projects in Claude (or do you use them at all?)"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1socryx/claude_team/",
+    "title": "Claude Team"
+   },
+   {
+    "url": "https://www.techradar.com/pro/openai-launches-chatgpt-spaces-to-help-humans-and-agents-work-together",
+    "title": "OpenAI launches ChatGPT Spaces to help humans and agents work together"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/four-things-you-need-to-know-about-openais-new-workspace-agents-for-chatgpt-including-how-to-build-your-own",
+    "title": "Four things you need to know about OpenAI's new workspace agents for ChatGPT - including how to build your own"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30114,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 288,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "1a4688dadc85c8c3",
+ "privacy": "clear"
+}

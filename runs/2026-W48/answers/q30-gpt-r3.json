@@ -1,0 +1,270 @@
+{
+ "question_id": "q30",
+ "question_sha": "7ea1da5d110fc799",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:42:43Z",
+ "finished_at": "2026-11-25T22:43:01Z",
+ "duration_ms": 18183,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want one tool to start with, try **Apollo AI Research**: it researches people or companies from your prospect lists, saves findings to their records, and lets you use those findings to qualify prospects and personalize outreach. [Apollo AI Research overview](https://knowledge.apollo.io/hc/en-us/articles/29193277882125-AI-Research-Overview)\n\nIf you want to automate more custom research—such as checking a company’s recent news, tech stack, or hiring signals and sending a brief to your CRM—look at **Clay**. It can run account research and create summaries for reps to review before outreach. [Clay account research](https://www.clay.com/use-cases/account-research)\n\nIf you already work in **Salesforce**, its Sales Account Research feature can gather company insights inside Salesforce and populate account or account plan fields. [Salesforce Sales Account Research](https://help.salesforce.com/s/articleView?id=sales.account_research.htm&language=en_US&type=5)\n\nWhichever you try, give it a consistent brief: *What changed at this company recently? What might matter to my contact? What’s one evidence-backed reason to reach out?* Review the sources and verify the key detail before using it in a message; a polished summary can still be wrong.",
+ "search": {
+  "queries": [
+   "AI sales prospect research account intelligence tool official prospect research AI personalization",
+   "official AI sales prospect research tool Clay account research",
+   "official Salesforce Sales AI prospect research account insights",
+   "official Apollo AI research sales prospecting account research",
+   "site:hubspot.com Breeze Prospecting Agent research prospects official",
+   "site:clay.com/use-cases account research sales prospects Clay official",
+   "site:apollo.io AI research prospecting official AI Research"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://www.techradar.com/pro/black-friday-2026-could-be-the-biggest-shopping-week-ever-seen-with-ai-agents-playing-a-bigger-role-than-ever",
+    "title": "Black Friday 2026 could be the biggest shopping week ever seen - with AI agents playing a bigger role than ever"
+   },
+   {
+    "url": "https://help.salesforce.com/s/articleView?id=sales.account_research.htm&language=en_US&type=5",
+    "title": "Sales Account Research"
+   },
+   {
+    "url": "https://help.salesforce.com/s/articleView?id=xcloud.airr_generate_insights.htm&language=en_US&type=5",
+    "title": "Generate AI Relationship Research Insights"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/29193277882125-AI-Research-Overview",
+    "title": "AI Research Overview – Apollo"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/29436100461837-Use-AI-Research-to-Qualify-and-Understand-Prospects",
+    "title": "Use AI Research to Qualify and Understand Prospects – Apollo"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/27155177775885-Research-and-Prioritize-Prospects-with-Apollo",
+    "title": "Research and Prioritize Prospects with Apollo – Apollo"
+   },
+   {
+    "url": "https://agent-docs.clay.com/faq/ai-sales-research-tool-plain-language-contacts-at-account",
+    "title": "Is there an AI sales research tool where a rep can ask..."
+   },
+   {
+    "url": "https://help.salesforce.com/s/articleView?id=sales.ai_powered_selling_prepare_sales_teams.htm&language=en_US&type=5",
+    "title": "Prepare Your Sales Teams for AI-Driven Selling"
+   },
+   {
+    "url": "https://www.clay.com/use-cases/account-research",
+    "title": "Automated Account Research for Sales Teams | Clay.com"
+   },
+   {
+    "url": "https://www.apollo.io/academy/ai-research",
+    "title": "AI Research for Sales: Accelerate Prospecting & Outreach | Apollo.io"
+   },
+   {
+    "url": "https://help.salesforce.com/s/articleView?id=sales.pc_find_your_next_customer.htm&language=en_US&type=5",
+    "title": "Find Your Next Customer With Prospecting Center"
+   },
+   {
+    "url": "https://www.clay.com/tools/find-sales-prospects",
+    "title": "How to Find Sales Prospects with AI — Sculptor by Clay"
+   },
+   {
+    "url": "https://university.clay.com/lessons/what-is-clay-mcp",
+    "title": "Introducing Clay MCP for Reps [Clay MCP for Reps] - Clay University"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7AwJGH8PVSw",
+    "title": "Hunter by Sales Cloud: AI Outbound Sales Agent Demo - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WLYRVzVGTgM",
+    "title": "How to Do Sales Prospecting the Right Way | Sales Cloud Prospecting - YouTube"
+   },
+   {
+    "url": "https://21165194.fs1.hubspotusercontent-na1.net/hubfs/21165194/Transcript%20_%20How%20to%20Use%20AI%20Power-ups%20to%20Accelerate%20Prospecting%20.pdf",
+    "title": "Transcript | How to Use AI Power-ups to Accelerate Prospecting"
+   },
+   {
+    "url": "https://assets.ctfassets.net/f1df9zr7wr1a/BO2AUHBAxAtgHyCASqT4m/1d9f52b0e18a7d3375b6fe801a561a7a/Default_-_Sacra_Interview.pdf",
+    "title": "<visual_element id=\"e1\">"
+   },
+   {
+    "url": "https://s205.q4cdn.com/626266368/files/doc_downloads/2025/Salesforce-Investor-Day_2025-10-15.pdf",
+    "title": "CRM Investor Day_2025"
+   },
+   {
+    "url": "https://www.dnb.com/content/dam/web/growth/sales/content/sales-acceleration-ebook/DnB_Sales-Acceleration_ebook.pdf",
+    "title": "Dun & Bradstreet | Spot, Score & Secure Your Best Buyers"
+   },
+   {
+    "url": "https://www.apollo.io/files/quick-start-guide.pdf",
+    "title": "Apollo’s Prospecting Features"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1ss0leg/21_prompts_that_run_the_full_apollo_outbound_loop/",
+    "title": "21 prompts that run the full Apollo outbound loop inside Claude (copy and paste ready)"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1td0lha/all_21_apollo_x_chatgpt_prompts_for_the_full/",
+    "title": "All 21 Apollo x ChatGPT prompts for the full outbound loop (copy and paste ready!)"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1s1i6ie/apollo_claude_workflows_that_are_actually_working/",
+    "title": "Apollo + Claude workflows that are actually working (prompts included)"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1pifi8p/what_ai_workflows_inside_apollo_are_you_actually/",
+    "title": "what ai workflows inside apollo are you actually using day-to-day?"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1tq7w61/how_i_built_a_weekly_account_prioritization/",
+    "title": "How I built a weekly account prioritization workflow with Claude + Apollo MCP that automatically scores a predefined book of business (full breakdown)"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/salesforce-ramps-up-agentic-ai-research-with-new-foundry-project",
+    "title": "Salesforce ramps up agentic AI research with new foundry project"
+   },
+   {
+    "url": "https://www.reddit.com/r/GrowthHacking/comments/1fabmp9",
+    "title": "What AI tools do you use for sales prospecting?"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/hubspot-crm-review",
+    "title": "HubSpot CRM review"
+   },
+   {
+    "url": "https://www.reddit.com/r/SaaS/comments/1rwj03o/outbound_research_is_killing_me_need/",
+    "title": "outbound research is killing me - need recommendations"
+   },
+   {
+    "url": "https://www.reddit.com/r/coldemail/comments/1p9qsr9/anyone_else_automating_their_prospect_research/",
+    "title": "Anyone else automating their prospect research instead of doing it all manually? I'm finally getting the hang of it"
+   },
+   {
+    "url": "https://www.reddit.com/r/sales/comments/1xckat8/whats_been_working_for_you_prospecting/",
+    "title": "What’s been working for you prospecting?"
+   },
+   {
+    "url": "https://www.reddit.com/r/B2BSaaS/comments/1xghsz7/six_ai_sales_and_marketing_tools/",
+    "title": "Six AI sales and marketing tools"
+   },
+   {
+    "url": "https://www.techradar.com/pro/can-you-make-money-online-with-lead-generation",
+    "title": "Can you make money online with lead generation?"
+   },
+   {
+    "url": "https://www.reddit.com/r/UseApolloIo/comments/1rpzy5l/how_to_use_apollo_inside_claude/",
+    "title": "how to use apollo inside claude"
+   },
+   {
+    "url": "https://www.reddit.com/r/sales/comments/1ujxy1n/how_have_you_automated_prospect_qualification/",
+    "title": "How have you automated prospect qualification?"
+   },
+   {
+    "url": "https://www.techradar.com/pro/software-services/attio-crm-review",
+    "title": "Attio CRM review"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   },
+   {
+    "url": "https://www.itpro.com/business/data-and-insights/were-delivering-a-dynamic-interface-that-thinks-reasons-and-acts-three-things-you-need-to-know-about-claudeforce",
+    "title": "'We're delivering a dynamic interface that thinks, reasons, and acts': Three things you need to know about Claudeforce"
+   },
+   {
+    "url": "https://www.clay.com/use-cases/account-research",
+    "title": "Automated Account Research for Sales Teams | Clay.com"
+   },
+   {
+    "url": "https://www.clay.com/customers",
+    "title": "Customer stories | Clay.com"
+   },
+   {
+    "url": "https://www.clay.com/about",
+    "title": "About | Clay.com"
+   },
+   {
+    "url": "https://ecosystem.hubspot.com/marketplace/listing/prospecting-agent",
+    "title": "Prospecting Agent - AI Agent for HubSpot | HubSpot"
+   },
+   {
+    "url": "https://www.clay.com/faq",
+    "title": "FAQ | Clay.com"
+   },
+   {
+    "url": "https://www.clay.com/sdr",
+    "title": "Clay for SDR | Clay.com"
+   },
+   {
+    "url": "https://www.clay.com/use-cases/outbound?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "AI Outbound | Clay.com"
+   },
+   {
+    "url": "https://www.clay.com/use-cases/tam-sourcing",
+    "title": "TAM Sourcing | Clay.com"
+   },
+   {
+    "url": "https://www.clay.com/customers/vanta",
+    "title": "How Vanta uses Clay to streamline RevOps and scale signal-based prospecting | Clay.com"
+   },
+   {
+    "url": "https://knowledge.apollo.io/hc/en-us/articles/29193277882125-AI-Research-Overview",
+    "title": "AI Research Overview – Apollo"
+   },
+   {
+    "url": "https://www.clay.com/customers/cmm",
+    "title": "How CMM builds self-improving GTM workflows for clients in Clay | Clay.com"
+   },
+   {
+    "url": "https://www.clay.com/demo",
+    "title": "Meet with one of our GTM Engineers | Clay.com"
+   },
+   {
+    "url": "https://www.hubspot.com/hubfs/Community_Webinars/%5BTake%20Home%20Slides%5D%20Meet%20Breeze%20Webinar%20_%2020241003.pdf",
+    "title": "[Take Home Slides] Meet Breeze Webinar | 20241003"
+   },
+   {
+    "url": "https://ir.hubspot.com/static-files/85e769b3-1ffa-4721-8e91-108780d1670e",
+    "title": "# EXECUTIVE COMPENSATION"
+   },
+   {
+    "url": "https://ir.hubspot.com/static-files/461e2acd-de5d-46c5-bded-798f6190b42d",
+    "title": "Analyst Day"
+   },
+   {
+    "url": "https://ir.hubspot.com/static-files/19a3f70b-7295-482f-ba02-76135229aa00",
+    "title": "Form DEF 14A for Hubspot INC filed 04/24/2025"
+   },
+   {
+    "url": "https://ir.hubspot.com/static-files/f6faa99e-10d4-47a1-ba30-6bb2ecd71fbc",
+    "title": "Q1'25 Investor Presentation"
+   },
+   {
+    "url": "https://offers.hubspot.com/hubfs/AI%20Agents%202026_Mindstream-1.pdf",
+    "title": "# TRANSFORM YOUR BUSINESS WITH BREEZE AI"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55450,
+  "cached_input_tokens": 39168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 533,
+  "reasoning_output_tokens": 61
+ },
+ "raw_sha256": "cfd7dc376d30b905",
+ "privacy": "clear"
+}

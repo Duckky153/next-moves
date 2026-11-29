@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/google-calendar",
+  "headline": "Add an agenda FAQ to the Calendar page",
+  "detail": "In 'Good to know Questions, answered.', add one FAQ after 'What can Sauna do with Google Calendar?'. Q: 'Can Sauna draft agendas for my meetings?' A: 'Yes. Once Google Calendar is connected, Sauna drafts the agenda and the follow-up, and preps you for each meeting with who they are and what to expect. It waits for your approval before it writes anything.' In a later weekly read, check whether any q16 answer cites this page.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "04 Draft the agenda and the follow-up",
+   "01 Prep you for each meeting with who they are and what to expect",
+   "Once Google Calendar is connected, Sauna reads and acts on it from plain language",
+   "and waits for your approval before it writes anything."
+  ],
+  "evidence": [
+   "https://support.microsoft.com/en-us/outlook/copilot-outlook/create-a-meeting-agenda-with-copilot-in-outlook",
+   "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0081706",
+   "https://fellow.app/blog/meetings/ai-generated-meeting-agendas",
+   "https://clickup.com/features/ai/meeting-agenda-generator"
+  ]
+ },
+ "input_sha": "5494fa443d3b14e0",
+ "candidates": [
+  "https://sauna.ai/integrations/google-calendar",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "04 Draft the agenda and the follow-up",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "01 Prep you for each meeting with who they are and what to expect",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "Once Google Calendar is connected, Sauna reads and acts on it from plain language",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "and waits for your approval before it writes anything.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q16",
+ "round": 2,
+ "rules": "start+added"
+}

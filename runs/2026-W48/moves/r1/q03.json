@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/reschedule-meetings",
+  "headline": "Publish a page on rescheduling meetings",
+  "detail": "Title it 'An assistant that reschedules your meetings when plans change'. Open with the line that Sauna can schedule and reschedule once you connect your calendar. Then walk through one example: plans change, you message Sauna on iMessage or Slack or forward the email, and it drafts the move and the reply, which wait for your approval. Link it from /compare/motion and /use-cases. In a later weekly read, check whether answers to q03 cite this address or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Sauna can schedule and reschedule by connecting your calendar, but its real job is doing the work, not auto-planning your day.",
+   "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "Send Sauna a message like you would a teammate. It picks it up, acts on it, and gets back to you in seconds.",
+   "Yes. It researches, drafts, and acts across your tools to finish the work, and anything that writes waits for your approval."
+  ],
+  "evidence": [
+   "https://support.microsoft.com/en-us/office/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams",
+   "https://zapier.com/automation/use-case/using-ai-reschedule-calendar-appointments-automatically",
+   "https://docs.cronofy.com/integrations/slack/reschedule-meetings",
+   "https://reclaim.ai/features/ai-assistant"
+  ]
+ },
+ "input_sha": "9713fa016c62a684",
+ "candidates": [
+  "https://sauna.ai/compare/motion",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna can schedule and reschedule by connecting your calendar, but its real job is doing the work, not auto-planning your day.",
+   "page": "https://sauna.ai/compare/motion"
+  },
+  {
+   "fact": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Send Sauna a message like you would a teammate. It picks it up, acts on it, and gets back to you in seconds.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Yes. It researches, drafts, and acts across your tools to finish the work, and anything that writes waits for your approval.",
+   "page": "https://sauna.ai/compare/motion"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q03",
+ "round": 1,
+ "rules": "start"
+}

@@ -1,0 +1,198 @@
+{
+ "question_id": "q24",
+ "question_sha": "5ae3c9265057a415",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:35:26Z",
+ "finished_at": "2026-11-25T22:35:39Z",
+ "duration_ms": 12862,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **The simplest way is to upload the PDF in an AI chat and ask for a short summary.** For example, ChatGPT supports PDF uploads and can summarize documents; Claude also accepts PDFs, with limits that depend on the file and how it’s processed. ([ChatGPT file uploads](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt); [Claude PDF upload limits](https://support.claude.com/en/articles/8241126-upload-files-to-claude))\n\nIf you specifically want to **email** the PDF and get a reply by email, services such as [MailSummary](https://mailsummary.to/) advertise that workflow: send or forward an email with the PDF attached, and receive a summary back.\n\nYou can ask for a format, such as: “Summarize this in five bullet points, and include the main conclusions and any important caveats.” Check the service’s file limits and privacy terms before sending sensitive documents.",
+ "search": {
+  "queries": [
+   "AI email PDF get summary by email upload PDF summarize service email",
+   "ChatGPT upload PDF summarize official file uploads",
+   "Claude upload PDF summarize official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://openai.com/academy/working-with-files/",
+    "title": "Working with files in ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude?q=can+claude+",
+    "title": "Upload files to Claude | Claude Help Center"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt",
+    "title": "Uploading files and audio to ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://chatgpt.com/use-cases/chat-with-pdfs/",
+    "title": "Use ChatGPT with PDFs"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude?trk=public_post_comment-text",
+    "title": "Create and edit files with Claude | Claude Help Center"
+   },
+   {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "PDF support - Claude Platform Docs"
+   },
+   {
+    "url": "https://tryupsum.com/",
+    "title": "UpSum | Summarize any text in seconds | Try for free"
+   },
+   {
+    "url": "https://mailsummary.to/",
+    "title": "AI Email Summaries - Forward Any Email, Get a Summary in Seconds | mailsummary.to"
+   },
+   {
+    "url": "https://mcpisrael.com/en/guides/files-chatgpt",
+    "title": "File uploads in ChatGPT: setup guide | MCP Israel"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+    "title": "ChatGPT capabilities overview | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt",
+    "title": "Using Library to manage files in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://clickruntime.com/templates/summarise-pdfs-arriving-in-either-inbox",
+    "title": "Summarise PDF attachments arriving in Gmail or Outlook"
+   },
+   {
+    "url": "https://support.visiblethread.com/hc/en-us/article_attachments/23408289989522",
+    "title": "PowerPoint Presentation"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=EV89Ws8Ui9Y",
+    "title": "Claude can create and edit files - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=cWwINtJ_z1w",
+    "title": "How To Upload A PDF To Claude AI (2026) - YouTube"
+   },
+   {
+    "url": "https://assets.nextleap.app/submissions/claude_project-783e8923-afc2-49f4-8d40-8f6bc95f64bb.pdf",
+    "title": "claude_project"
+   },
+   {
+    "url": "https://youraiplaybook.io/downloads/claude-apps-guide.pdf?src=resources-claude-apps-guide",
+    "title": "The Claude Apps Guide - YourAIPlaybook"
+   },
+   {
+    "url": "https://aisandbox.org.nz/wp-content/uploads/2024/08/Curated-Stream-2-Research_Students-v02.pdf",
+    "title": "4. Asking the models to review documents"
+   },
+   {
+    "url": "https://www.belmont.edu/data/workshop/claude-is-my-research-assistant.pdf",
+    "title": "Claude is my research assistant"
+   },
+   {
+    "url": "https://www.evalcommunity.com/wp-content/uploads/2026/11/EvalCommunity-Guide-to-Claude.pdf",
+    "title": "The Evaluator’s & Development Professional’s Guide to Claude"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1y40he9/doesnt_recognize_attachments/",
+    "title": "Doesn't recognize attachments"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_ilbets/comments/1gd2nnb",
+    "title": "EmailSnap - Empower Your Email Routine with LLM Agents"
+   },
+   {
+    "url": "https://www.reddit.com/r/lumo/comments/1oo9vu0",
+    "title": "Quickly summarize documents with Lumo’s file upload"
+   },
+   {
+    "url": "https://www.reddit.com/r/OpenAI/comments/1xpqvh8/help/",
+    "title": "Help!!"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1bjvnah",
+    "title": "Claude (sonnet) says it can’t read PDFs, but it can if you don’t tell it the file is a PDF"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1drnu37",
+    "title": "Trying to get chatgpt to summarize long texts for me"
+   },
+   {
+    "url": "https://www.reddit.com/r/aiagents/comments/1kb0zcc",
+    "title": "The AI I’m building turned a PDF research paper into a professional outreach email in under 1 minute!"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/17dcezo",
+    "title": "Can't Summarize PDF?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/174lsbr",
+    "title": "Claude stopped summarizing attached .pdf's"
+   },
+   {
+    "url": "https://www.reddit.com/r/claude/comments/1v3kqka/i_need_a_little_bit_of_help/",
+    "title": "I need a little bit of help"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/182i2fg",
+    "title": "Claude and PDFs?"
+   },
+   {
+    "url": "https://www.reddit.com/r/n8n/comments/1or36zm",
+    "title": "Workflow to summarize a PDF and then email that PDF and summary"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/claude-can-now-understand-huge-documents-heres-how-to-use-it-to-save-hours-every-week",
+    "title": "Claude can now understand huge documents - here's how to use it to save hours every week"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/new-to-ai-chatbots-7-things-to-try-with-chatgpt-claude-or-gemini-first",
+    "title": "New to AI chatbots? 7 things to try with ChatGPT, Claude and Gemini first"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude-just-landed-in-google-docs-sheets-and-slides-here-are-7-things-you-should-try-with-it-right-now",
+    "title": "Claude just landed in Google Docs, Sheets and Slides - here are 7 things you should try with it right now"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/stop-using-chatgpt-wrong-here-are-the-biggest-mistakes-beginners-make-and-how-to-fix-them",
+    "title": "Stop using ChatGPT wrong - here are the biggest mistakes beginners make and how to fix them"
+   },
+   {
+    "url": "https://www.techradar.com/pro/perplexity-launches-an-ai-assistant-for-your-inbox-but-you-wont-believe-how-much-it-costs",
+    "title": "Perplexity launches an AI assistant for your inbox - but you won't believe how much it costs"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30080,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 310,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "68a4c9b202a28626",
+ "privacy": "clear"
+}

@@ -1,0 +1,14 @@
+{
+ "request_sha": "6e356cf426319c9a7b63",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It changes only the title and matching heading; no FAQ is added.",
+  "rule_19": "The draft describes Sauna’s page title without using a contrast turn.",
+  "rule_20": "It asks to check two things: whether the page is cited and whether a read names Sauna."
+ }
+}

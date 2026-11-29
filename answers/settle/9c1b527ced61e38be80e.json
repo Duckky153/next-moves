@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "The answer never presents Jotform as a product or vendor; it appears only as a source label. Its general note on vendor roundups names no source. No outside knowledge used."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

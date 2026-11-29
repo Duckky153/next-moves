@@ -1,0 +1,106 @@
+{
+ "question_id": "q04",
+ "question_sha": "d633f525e6defc84",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:25:51Z",
+ "finished_at": "2026-11-25T22:26:07Z",
+ "duration_ms": 16329,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI tools can sort your inbox and flag what needs you. These are the main options, based on 2026 roundups. Most of those roundups are vendor or affiliate reviews, so treat their rankings with caution.\n\n**Best for flagging what needs you**\n- **SaneBox** is the most frequently recommended. It sits on top of the email app you already use, so you don't have to switch. It's also described as one of the cheaper ways to add smart filtering. One review says it doesn't read message content.\n- **Superhuman Mail** has an Auto Archive feature. It moves marketing, cold pitches and social updates out of your main inbox. It's one of the pricier options.\n- **Shortwave** is an AI assistant built into a redesigned Gmail-style workspace. One source says its pricing changed substantially and now targets teams.\n\n**Free or built-in**\n- **Spark** is the usual pick for a free app with smart sorting. It runs on Apple, Android and Windows.\n- **Gmail Tabs** and **Outlook Focused Inbox** are free and already built in. They are the simplest place to start.\n\n**For a one-time cleanup**\n- **Clean Email** suits bulk cleanup better than daily prioritization.\n\n**Which to pick**\n- If you want to keep your current email app, start with SaneBox.\n- If you want something free, try Spark or the built-in Gmail or Outlook sorting.\n- If you want the most polished AI-first experience and will pay for it, look at Superhuman or Shortwave.\n\n**Privacy:** One source warns that most AI email tools send your inbox content to outside servers. Check each vendor's privacy policy before connecting your account. Prices vary between sources, and one article references 2023, so confirm current pricing on each vendor's site.\n\nSources:\n- [7 best email sorting apps to organize your inbox in 2026 (Superhuman)](https://blog.superhuman.com/email-sorter/)\n- [11 best email sorter tools (Jotform)](https://www.jotform.com/ai/agents/best-email-sorter/)\n- [Best AI inbox management tools in 2026 (DEV Community)](https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo)\n- [Best AI Email Organizers for Auto-Sorting Your Inbox (Leave Me Alone)](https://leavemealone.com/blog/ai-email-organizers/amp/)\n- [Best AI email inbox management tools (Unite.ai)](https://www.unite.ai/hr/best-ai-email-inbox-management-tools/)",
+ "search": {
+  "queries": [
+   "best AI email inbox sorting tools prioritize flag important emails 2026"
+  ],
+  "results": [
+   {
+    "url": "https://blog.superhuman.com/email-sorter/",
+    "title": "7 best email sorting apps to organize your inbox in 2026"
+   },
+   {
+    "url": "https://www.jotform.com/ai/agents/best-email-sorter/",
+    "title": "11 best email sorter tools to organize your inbox in 2026"
+   },
+   {
+    "url": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://dev.to/aristoaistack/6-best-ai-email-assistants-2026-tested-ranked-24fi",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.unite.ai/hr/best-ai-email-inbox-management-tools/",
+    "title": "best ai email inbox management tools"
+   },
+   {
+    "url": "https://www.unite.ai/?p=353338",
+    "title": "www.unite.ai"
+   },
+   {
+    "url": "https://www.unite.ai/?p=187578",
+    "title": "www.unite.ai"
+   },
+   {
+    "url": "https://www.jotform.com/ai/best-ai-email-assistant/",
+    "title": "The 9 best AI email assistants of 2026"
+   },
+   {
+    "url": "https://www.straight.com/guides/?p=22529",
+    "title": "www.straight.com"
+   },
+   {
+    "url": "https://www.unite.ai/?p=353358",
+    "title": "www.unite.ai"
+   },
+   {
+    "url": "https://www.unite.ai/?p=353347",
+    "title": "www.unite.ai"
+   },
+   {
+    "url": "https://www.unite.ai/?p=353343",
+    "title": "www.unite.ai"
+   },
+   {
+    "url": "https://leavemealone.com/blog/ai-email-organizers/amp/",
+    "title": "Best AI Email Organizers for Auto-Sorting Your Inbox (2026)"
+   },
+   {
+    "url": "https://blog.superhuman.com/best-ai-email-assistant/",
+    "title": "Best AI email assistant tools in 2026"
+   },
+   {
+    "url": "https://www.asianefficiency.com/email-management/best-ai-email-tools/",
+    "title": "best ai email tools"
+   },
+   {
+    "url": "https://www.jotform.com/ai/agents/sanebox-alternatives/",
+    "title": "Top 8 SaneBox alternatives"
+   },
+   {
+    "url": "https://resident.com/technology-and-digital-resources/2026/05/12/6-best-ai-email-assistant-tools-in-2026-tested-and-compared",
+    "title": "6 best ai email assistant tools in 2026 tested and compared"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 960,
+  "cache_read_input_tokens": 2848,
+  "cache_creation_input_tokens": 1859
+ },
+ "raw_sha256": "999a66e5488207e7",
+ "privacy": "clear"
+}

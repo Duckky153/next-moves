@@ -1,0 +1,14 @@
+{
+ "request_sha": "3421ad38da07193a34e8",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It proposes one body replacement and adds no FAQ.",
+  "rule_19": "The replacement describes Sauna’s contract deadline features without a contrast turn.",
+  "rule_20": "The weekly read checks one thing: whether a q26 answer cites the page."
+ }
+}

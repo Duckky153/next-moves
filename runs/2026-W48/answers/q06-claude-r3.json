@@ -1,0 +1,98 @@
+{
+ "question_id": "q06",
+ "question_sha": "784aac6c53932e4f",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:48:21Z",
+ "finished_at": "2026-11-25T22:48:36Z",
+ "duration_ms": 14623,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, but no AI will reach inbox zero for you with no input from you. The tools can do most of the sorting, and you still have to decide what to do with the mail that matters.\n\n**Tools that help**\n- **Inbox Zero** ([getinboxzero.com](https://www.getinboxzero.com/ai-email-assistant)) is an AI assistant for Gmail and Outlook. It triages mail, drafts replies in your voice, bulk unsubscribes you from junk, and tracks what still needs a reply. It runs alongside your normal mail app, and the code is open source. One third-party listing says there's a free plan and paid plans from about $8/month. Reviews disagree on whether it supports Outlook and has a mobile app, so check those details before you pay.\n- **Perplexity Email Assistant** tags mail, for example as needing a reply or informational, to help you keep up ([listing](https://www.sourceforge.net/software/product/SkimAI)).\n- **Cora** screens incoming mail, drafts replies in your style, and sends short summaries of the rest. **SaneBox** offers smart folders and daily digests. Both appear in roundups like [Jotform's list of the best AI email assistants of 2026](https://www.jotform.com/ai/best-ai-email-assistant/).\n\n**What they can't do**\n- They can't decide which emails matter or do the tasks those emails ask for. They can sort, summarize, draft, and unsubscribe. You still review the drafts and send them.\n- Some sources suggest aiming for good triage rather than literal zero. On most days the real goal is not missing anything important.\n\n**A workable setup**\n1. Unsubscribe in bulk and auto-archive newsletters and notifications.\n2. Let the AI label mail as needs reply, FYI, or can wait.\n3. Spend 10–15 minutes once or twice a day approving drafts and archiving what's left.\n\nPricing and features come from vendor and aggregator pages, so check them yourself before you subscribe.\n\nSources:\n- [Inbox Zero – AI email assistant](https://www.getinboxzero.com/ai-email-assistant)\n- [Perplexity Email Assistant listing (SourceForge)](https://www.sourceforge.net/software/product/SkimAI)\n- [The 9 best AI email assistants of 2026 (Jotform)](https://www.jotform.com/ai/best-ai-email-assistant/)",
+ "search": {
+  "queries": [
+   "AI email assistant inbox zero every day"
+  ],
+  "results": [
+   {
+    "url": "https://390emails.shenshen.mit.edu",
+    "title": "Meet your AI email assistant that actually works"
+   },
+   {
+    "url": "https://slack.com/blog/transformation/transform-your-email-experience-with-an-ai-email-assistant&amp",
+    "title": "Planner and calendar, symbolizing AI email assistant"
+   },
+   {
+    "url": "https://slack.com/intl/en-in/blog/transformation/transform-your-email-experience-with-an-ai-email-assistant&amp",
+    "title": "Planner and calendar, symbolizing AI email assistant"
+   },
+   {
+    "url": "https://www.sourceforge.net/software/product/SkimAI",
+    "title": "Perplexity Email Assistant"
+   },
+   {
+    "url": "https://sourceforge.net/mirror/inbox-zero/",
+    "title": "inbox zero"
+   },
+   {
+    "url": "https://slack.com/intl/en-in/blog/transformation/transform-your-email-experience-with-an-ai-email-assistant",
+    "title": "Planner and calendar, symbolizing AI email assistant"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/blog/transformation/transform-your-email-experience-with-an-ai-email-assistant",
+    "title": "Planner and calendar, symbolizing AI email assistant"
+   },
+   {
+    "url": "https://www.jotform.com/ai/best-ai-email-assistant/",
+    "title": "The 9 best AI email assistants of 2026"
+   },
+   {
+    "url": "https://www.getinboxzero.com/?aff=B9LEK",
+    "title": "Meet your AI email assistant that actually works"
+   },
+   {
+    "url": "https://getinboxzero.com/small-business",
+    "title": "AI EMAIL ASSISTANT FOR SMALL BUSINESS"
+   },
+   {
+    "url": "https://www.getinboxzero.com/?aff=6NyDVn",
+    "title": "Meet your AI email assistant that actually works"
+   },
+   {
+    "url": "https://getinboxzero.com/ai-automation",
+    "title": "Automate your email with AI"
+   },
+   {
+    "url": "https://www.getinboxzero.com/ai-email-assistant",
+    "title": "AI EMAIL ASSISTANT"
+   },
+   {
+    "url": "https://aichief.com/ai-productivity-tools/inbox-zero/",
+    "title": "inbox zero"
+   },
+   {
+    "url": "https://topai.tools/t/inbox-zero",
+    "title": "What is Inbox Zero?"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 882,
+  "cache_read_input_tokens": 2838,
+  "cache_creation_input_tokens": 1798
+ },
+ "raw_sha256": "eea70b4c20eb9917",
+ "privacy": "clear"
+}

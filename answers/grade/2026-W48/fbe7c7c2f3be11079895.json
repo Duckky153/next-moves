@@ -1,0 +1,14 @@
+{
+ "request_sha": "fbe7c7c2f3be11079895",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It replaces one list item and adds an FAQ repeating that answer.",
+  "rule_19": "The replacement says “not just the last one,” a contrast turn.",
+  "rule_20": "It names two later-read checks: cited URL and naming Sauna for thread-to-ticket."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "request_sha": "9d0273aa73dd21be3858",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ and includes no current line to rewrite.",
+  "rule_19": "It describes Sauna’s features without a contrast turn.",
+  "rule_20": "The later read names two things: whether answers cite the page or name Sauna."
+ }
+}

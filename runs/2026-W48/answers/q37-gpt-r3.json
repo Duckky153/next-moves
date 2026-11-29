@@ -1,0 +1,106 @@
+{
+ "question_id": "q37",
+ "question_sha": "320a6741e545df52",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:38:09Z",
+ "finished_at": "2026-11-25T22:38:24Z",
+ "duration_ms": 15334,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **ChatGPT Business** is a shared ChatGPT workspace for teams, with centrally managed seats, billing, and admin controls. You can also share project Spaces and pages with teammates. Each person has their own seat; the whole team doesn’t share one login. [ChatGPT Business overview](https://help.openai.com/en/articles/8792828-chatgpt-business-overview) · [Teams in ChatGPT](https://help.openai.com/en/articles/20001541-teams-in-chatgpt)\n\nStandard seats are listed at **$25 per person per month**, or **$20 per person per month billed annually**, with a two-seat minimum. [ChatGPT Business FAQ](https://help.openai.com/en/articles/8801848)",
+ "search": {
+  "queries": [
+   "site:openai.com ChatGPT Business shared workspace team plan",
+   "site:anthropic.com Claude Team plan shared workspace team AI assistant",
+   "site:google.com Gemini for Google Workspace team AI assistant shared"
+  ],
+  "results": [
+   {
+    "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+    "title": "ChatGPT Business release notes | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8980713-sign-up-for-chatgpt-business",
+    "title": "Sign up for ChatGPT Business | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview",
+    "title": "ChatGPT Business overview | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001541-teams-in-chatgpt",
+    "title": "Teams in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8801848",
+    "title": "ChatGPT Business: General FAQ | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8542115-workspace-management-for-chatgpt-team.pdf",
+    "title": "ChatGPT Business: General FAQ | OpenAI Help Center"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8792828-what-is-chatgpt-business",
+    "title": "ChatGPT Business - Overview | OpenAI Help Center"
+   },
+   {
+    "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off?rd=1&visit_id=639263616832236563-691263165",
+    "title": "Turn access to Google Workspace with Gemini Beta on or off  |  Generative AI  |  Google Workspace Help"
+   },
+   {
+    "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off",
+    "title": "Turn access to Google Workspace with Gemini Beta on or off  |  Generative AI  |  Google Workspace Help"
+   },
+   {
+    "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/turn-access-to-google-workspace-with-gemini-beta-on-or-off?hl=en",
+    "title": "Turn access to Google Workspace with Gemini Beta on or off  |  Generative AI  |  Google Workspace Help"
+   },
+   {
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026?e=48754805",
+    "title": "Gemini at Work 2026: Introducing Gemini agent | Google Cloud Blog"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8980713",
+    "title": "Sign up for ChatGPT Business | OpenAI Help Center"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final.pdf?li_ed=CwEAAAGTEbN3fjJEl3FPDpBrKF_Uq6Et_HjESatbe4UvcN-Smrn_ZrpWIjdRnVK7z62AwBRWpkGErTSnYt2svtmfsU3kp30yTbzrEg",
+    "title": "# Introduction"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/skills_in_gemini_101_handbook_v4.pdf",
+    "title": "27987 Gemini Skills Handbook"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_glossary_uk.pdf",
+    "title": "Gemini Glossary"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_enterprise_guide.pdf",
+    "title": "# Gemini Enterprise app and Google Workspace"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/ae_guide_to_generative_ai_controls.pdf",
+    "title": "[Final] A Guide to Generative AI Controls"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26132,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 269,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "216e7a5901ca49da",
+ "privacy": "clear"
+}

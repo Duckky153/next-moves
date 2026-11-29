@@ -1,0 +1,182 @@
+{
+ "question_id": "q19",
+ "question_sha": "be6b4170a4d7b1ce",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:34:53Z",
+ "finished_at": "2026-11-25T22:35:05Z",
+ "duration_ms": 11769,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you mean **customer messages for your business**, the closest built-in option is [Meta Business Agent on WhatsApp](https://whatsappbusiness.com/products/business-app-ai-agent/). It can answer customer questions using information about your business, and hand a chat back to you when it can’t answer. Availability may depend on your region and account.\n\nFor more control, you can build or set up an AI responder through the official [WhatsApp Business Platform](https://whatsappbusiness.com/policy/). WhatsApp allows automation for customer replies, with clear ways for people to reach a human. Avoid tools that automate a regular personal account through an unofficial app or browser bot: WhatsApp’s [terms](https://www.whatsapp.com/legal/terms-of-service) restrict unauthorized auto-messaging.\n\nIf you mean **messages on your personal work account**, Meta AI can help draft replies when you paste a message into its chat, but that’s different from an AI that reads and answers your chats automatically. For work conversations, I’d start with AI-suggested drafts you review before sending; fully automatic replies can easily make mistakes or share something you didn’t intend.",
+ "search": {
+  "queries": [
+   "WhatsApp Business AI answer messages official Meta AI business messaging 2025",
+   "WhatsApp Business Platform AI customer support official docs AI chatbot",
+   "WhatsApp terms automated messaging unofficial bots policy"
+  ],
+  "results": [
+   {
+    "url": "https://www.t3.com/tech/ai/meta-muse-arrives-in-the-uk-just-in-time-to-help-with-your-black-friday-shopping-and-its-completely-free",
+    "title": "Meta Muse arrives in the UK just in time to help with your Black Friday shopping - and it's completely free"
+   },
+   {
+    "url": "https://www.whatsapp.com/legal/terms-of-service?lang=en&useCase=boost-sales",
+    "title": "Terms of Service"
+   },
+   {
+    "url": "https://www.whatsapp.com/legal/third-party-agents-terms",
+    "title": "Terms of Service for Use of Third Party Agents"
+   },
+   {
+    "url": "https://whatsappbusiness.com/policy/?tw_p=twt",
+    "title": "Business Policy | WhatsApp for Business"
+   },
+   {
+    "url": "https://www.whatsapp.com/legal/messaging-guidelines?lang=az&trk=public_post_comment-text",
+    "title": "WhatsApp Messaging Guidelines"
+   },
+   {
+    "url": "https://whatsappbusiness.com/products/business-app-ai-agent/",
+    "title": "Meta Business Agent on WhatsApp | WhatsApp for Business"
+   },
+   {
+    "url": "https://whatsappbusiness.com/policy/",
+    "title": "Business Policy | WhatsApp for Business"
+   },
+   {
+    "url": "https://whatsappbusiness.com/blog/business-ai-whatsapp/",
+    "title": "Business AIs helping you handle WhatsApp chats at scale | WhatsApp for Business"
+   },
+   {
+    "url": "https://en-gb.facebook.com/business/learn/setup-whatsapp-ai-agent",
+    "title": "How to set up the WhatsApp Meta Business Agent course | Meta for Business"
+   },
+   {
+    "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/",
+    "title": "Introducing Business AI on WhatsApp for Small Businesses in India"
+   },
+   {
+    "url": "https://ai.meta.com/learn/ai-basics/how-to-use-meta-ai-on-whatsapp/",
+    "title": "How to use Meta AI on WhatsApp | Meta AI"
+   },
+   {
+    "url": "https://whatsappbusiness.com/policy/?query=oauth",
+    "title": "Business Policy | WhatsApp for Business"
+   },
+   {
+    "url": "https://faq.whatsapp.com/810657551906035",
+    "title": "About Meta Business Agent behaviors in chats | WhatsApp Help Center"
+   },
+   {
+    "url": "https://datafication.space/wp-content/uploads/2021/10/WhatsApp-Terms-of-Service-as-of-27-March-2021.pdf",
+    "title": "Chapter 1.4  Acceptable use of our services"
+   },
+   {
+    "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/ef845079-5061-41c4-a86b-f7c78159753d",
+    "title": "WhatsApp\n\n1601 Willow Road | Menlo Park, Californi"
+   },
+   {
+    "url": "https://docs.publicnow.com/viewDoc?filename=76429%5CEXT%5C177D1D9CA2D5F3DE8151621A7CA8F3F3B0F8A901_8C91D767B4F501B02935759A5D67338EAC959F94.PDF",
+    "title": "META Q1 2025 Prepared Remarks"
+   },
+   {
+    "url": "https://docs.publicnow.com/viewDoc?filename=76429%5CEXT%5CC89E8B4B74BBAC2DA27623D332025073DAEC2A9D_05CE18ABBF8021EE334E2B7DCACB5295EDCFCBC4.PDF",
+    "title": "META Q4 2025 Prepared Remarks"
+   },
+   {
+    "url": "https://www.cesama.com.br/site/uploads/arquivos_editais/1581/159922786815154077423.pdf",
+    "title": "II - DA ILEGALIDADE DO OBJETO"
+   },
+   {
+    "url": "https://www.crowell.com/a/web/qAuG9DoeyJcG45Q2keb2ew/4TtkRm/new-rules-of-digital-marketing-avoiding-the-legal-regulatory-pitfalls.pdf",
+    "title": "New Rules of Digital Marketing - Avoiding the Legal & Regulatory Pitfalls"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=I8-rSW3UALs",
+    "title": "The Architecture of Meta Business Agent on WhatsApp - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VpbCqQClLt0",
+    "title": "How to use WhatsApp responsibly | WhatsApp - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/WhatsappBusinessAPI/comments/1x11niy/title_whatsapp_business_account_temporarily/",
+    "title": "Title: WhatsApp Business Account Temporarily Restricted — Coexistence Mode with Cloud API and Manual WhatsApp Web Messaging"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1xrv3pi/cloud_api_vs_whatsappwebjs_vs_thirdparty_providers/",
+    "title": "Cloud API vs. WhatsApp-web.js vs. Third-Party Providers"
+   },
+   {
+    "url": "https://www.reddit.com/r/WhatsappBusinessAPI/comments/1wwd4v4/whatsapp_business_account_got_randomly_banned/",
+    "title": "WhatsApp Business account got randomly banned while I was setting up my bot — anyone had this happen?"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1ovnlmn/ban_i_think_it_has_to_do_with_ip/",
+    "title": "Ban - I think it has to do with IP"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1jqgyae",
+    "title": "Meta just enabled API access to WhatsApp Business Mobile App!!"
+   },
+   {
+    "url": "https://www.techradar.com/pro/you-can-now-let-ai-handle-the-setup-of-your-meta-whatsapp-business-chats",
+    "title": "You can now let AI handle the setup of your Meta WhatsApp Business chats"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1x9coqu/whatsapp_banned_my_account_for_no_reason/",
+    "title": "Whatsapp banned my account for no reason ?????"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1ne1nhc",
+    "title": "Meta has been blocking my WhatsApp Business API account for 2 months – zero answers, endless copy-paste replies."
+   },
+   {
+    "url": "https://apnews.com/article/9a5f7565c969cbf04cf150dfc318cfae",
+    "title": "Meta launches WhatsApp 'incognito' mode to address privacy concerns for AI chats"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1ukh5fc/whatsapp_business_ai_option_missing_despite_being/",
+    "title": "WhatsApp Business AI Option Missing Despite Being Available for Others"
+   },
+   {
+    "url": "https://apnews.com/article/3a4572eb4cf4e95d8a0dfdad6e6ca065",
+    "title": "Meta launches personal AI agent, Muse, emphasizes safety and privacy"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/copilot-ai-wont-work-on-whatsapp-after-january-2026",
+    "title": "Copilot AI won't work on WhatsApp after January 2026, but it isn't Microsoft's fault - this is about Meta"
+   },
+   {
+    "url": "https://www.reddit.com/r/whatsapp/comments/1wgkx36/a_7yearold_whatsapp_account_was_permanently/",
+    "title": "A 7-year-old WhatsApp account was permanently disabled after <100 manual group additions — is automated enforcement becoming too aggressive?"
+   },
+   {
+    "url": "https://los40.com/2025/04/01/esto-es-todo-lo-que-puedes-hacer-con-la-nueva-herramienta-ai-que-ha-implementado-meta-en-whatsapp/",
+    "title": "Esto es todo lo que puedes hacer con la nueva herramienta AI que ha implementado Meta en Whatsapp"
+   },
+   {
+    "url": "https://www.lemonde.fr/en/pixels/article/2025/06/16/whatsapp-boss-meta-ai-doesn-t-see-your-conversations-only-the-messages-you-send-it_6742395_13.html",
+    "title": "WhatsApp boss: Meta AI doesn't see your conversations, 'only the messages you send it'"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30081,
+  "cached_input_tokens": 10880,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 342,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "8438d279300f2301",
+ "privacy": "clear"
+}

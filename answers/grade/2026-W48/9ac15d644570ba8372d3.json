@@ -1,0 +1,14 @@
+{
+ "request_sha": "9ac15d644570ba8372d3",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ and also directs checking two signals: citation and naming Sauna.",
+  "rule_19": "The answer describes Sauna’s capabilities without a contrast turn.",
+  "rule_20": "It asks readers to check both whether answers cite the page and name Sauna."
+ }
+}

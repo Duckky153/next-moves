@@ -1,0 +1,14 @@
+{
+ "request_sha": "4c7856257f940f724524",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It rewrites the lead and adds a first FAQ answer.",
+  "rule_19": "The current line says “not just discussed,” a contrast turn.",
+  "rule_20": "It names two things to check: a cited URL and Sauna beside the business number option."
+ }
+}

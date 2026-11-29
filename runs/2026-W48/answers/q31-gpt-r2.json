@@ -1,0 +1,233 @@
+{
+ "question_id": "q31",
+ "question_sha": "443b2bfea0a47da8",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:22:22Z",
+ "finished_at": "2026-11-25T22:22:40Z",
+ "duration_ms": 17317,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Look for a **conversational AI lead follow-up tool**: it sends messages, handles replies, and pauses its outreach when a lead responds so you can take over.\n\n- [Ylopo AI Texting](https://www.ylopo.com/ylopo-v2/raiya-texting-2-0) follows up by text, asks questions, and nurtures leads through ongoing conversations. It also integrates with Follow Up Boss.\n- [Raven Sales Agent](https://ai.realm.realty/) offers nurture sequences that stop when a lead replies, along with conversational responses and appointment booking.\n- [Mod AI](https://modai.org/) follows up by voice, text, and email using your instructions and connected CRM.\n\nIf you want one place to start, compare **Ylopo AI Texting** if you already use Follow Up Boss, and **Raven Sales Agent** if the key requirement is “stop the sequence when they reply.” Ask each vendor for a live demo using your lead sources and check which channels, CRM integrations, and handoff rules are included in the plan.",
+ "search": {
+  "queries": [
+   "AI real estate lead follow up until reply conversational AI CRM official",
+   "real estate AI lead nurture follow up SMS until response official",
+   "real estate AI assistant lead follow-up CRM official",
+   "site:structurely.com real estate AI follow up until lead responds",
+   "site:ylopo.com AI follow up leads texts real estate Raiya",
+   "site:modai.org real estate follow-up stops reply"
+  ],
+  "results": [
+   {
+    "url": "https://ai.realm.realty/",
+    "title": "Raven | AI Real Estate CRM, Transaction Management & Compliance"
+   },
+   {
+    "url": "https://www.realtor.com/marketing/wp-content/uploads/2025/03/realtor.com_Build-your-custom-pipeline.pdf",
+    "title": "realtor.com_Build your custom pipeline"
+   },
+   {
+    "url": "https://www.kendal.ai/",
+    "title": "Kendal AI | Your AI Workforce for Real Estate"
+   },
+   {
+    "url": "https://www.formule.io/",
+    "title": "Formule | The Real Estate AI Super App That Sells Properties"
+   },
+   {
+    "url": "https://www.listlio.com/",
+    "title": "Listlio — AI CRM & Marketing Assistant for Real Estate Agents"
+   },
+   {
+    "url": "https://modai.org/",
+    "title": "Real Estate AI Calling, Texting & Lead Follow-Up | Mod AI"
+   },
+   {
+    "url": "https://avexre.ai/",
+    "title": "AVEX RE: the all-in-one AI platform for real estate agents"
+   },
+   {
+    "url": "https://www.rexsoftware.com/uk/ai/rex-ai-assist",
+    "title": "Rex AI Assist - Your CRM Assistant for Estate Agents"
+   },
+   {
+    "url": "https://help.realvolve.com/hc/article_attachments/115017895346",
+    "title": "A​ ​REALVOLVE​ ​HOW-TO​ ​|​ ​By​ ​Mark​ ​Stepp"
+   },
+   {
+    "url": "https://www.relkoai.com/",
+    "title": "RelkoAI - AI Sales Command Center for Real Estate Agents"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=cUOWT3YdQKc",
+    "title": "AI Assistant for Real Estate CRM | Ask Your CRM Anything in Your Language | zeplot - YouTube"
+   },
+   {
+    "url": "https://dialedagent.com/crm",
+    "title": "Real Estate CRM with AI Follow-Up | Dialed Agent"
+   },
+   {
+    "url": "https://ai.residesuniversity.io/assets/REsides-AI-Lead-Follow-Up-Toolkit.pdf",
+    "title": "AI Lead Follow Up Toolkit"
+   },
+   {
+    "url": "https://realedge.ai/",
+    "title": "RealEdge: The voice-first CRM for real estate teams in Dubai"
+   },
+   {
+    "url": "https://jelliu.co/ai-agents/real-estate",
+    "title": "AI Agent for Real Estate: Lead Follow-Up & Showings 24/7"
+   },
+   {
+    "url": "https://my5thstar.com/",
+    "title": "Voice-Controlled AI CRM for Real Estate | My 5th Star"
+   },
+   {
+    "url": "https://www.sms-magic.com/wp-content/uploads/files/CaseStudies/Case_Study_Mortgage_Lender_Increases_Conversions_with_Messaging.pdf",
+    "title": "A Mortgage Lender Increases Conversions"
+   },
+   {
+    "url": "https://9039444.fs1.hubspotusercontent-na1.net/hubfs/9039444/LMS%20Images/rg-best-practices-for-online-leads.pdf",
+    "title": "Best Practices for Online Real Estate Lead Follow Up & Nurture"
+   },
+   {
+    "url": "https://elliman.com/media/FINAL_Press_Release_Elli_AI_App_Launch_10_07_25_3d8dfd5a68.pdf",
+    "title": "Douglas Elliman"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dF-vlo2oQrA",
+    "title": "7 Ways Claude Runs Your Real Estate CRM to Get More Closings (Full System) - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiAutomations/comments/1xti0ys/could_an_ai_assistant_actually_make_an_estate/",
+    "title": "Could an AI assistant actually make an estate agent's working day easier?"
+   },
+   {
+    "url": "https://www.reddit.com/r/aiagents/comments/1uhus5x/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.reddit.com/r/n8nbusinessautomation/comments/1uhurak/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.reddit.com/r/AiAutomations/comments/1uhup2k/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.techradar.com/best/the-best-crm-for-real-estate",
+    "title": "Best CRM for real estate of 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/n8n_ai_agents/comments/1uhumb8/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.techradar.com/reviews/zoho-crm-review",
+    "title": "Zoho CRM review 2026"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/realoffice360-crm-review",
+    "title": "RealOffice360 CRM review 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/u_assistiq/comments/1y26zzr/what_a_real_estate_virtual_assistant_actually/",
+    "title": "What a real estate virtual assistant actually does, and where the licensed line sits"
+   },
+   {
+    "url": "https://www.reddit.com/r/CRMSoftware/comments/1sta38e/using_the_same_crm_for_5_years_in_real_estate/",
+    "title": "Using the same CRM for 5 years in real estate wondering what others actually use now?"
+   },
+   {
+    "url": "https://www.reddit.com/r/realtors/comments/1qnfouw/trying_to_become_more_organised_in_2026_and_close/",
+    "title": "Trying to become more organised in 2026 and close more deals..."
+   },
+   {
+    "url": "https://www.axios.com/local/denver/2025/07/15/ridley-home-selling-platform-real-estate-ai",
+    "title": "Boulder startup Ridley aims to revolutionize home sales with AI"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/not-a-chatbot-sitting-on-the-sidelines-but-an-intelligent-system-helping-run-the-sale-ridley-ceo-talks-about-the-future-of-real-estate-in-the-ai-era",
+    "title": "'Not a chatbot on the sidelines': Ridley AI wants to automate your home sale and eliminate 6% commission fees"
+   },
+   {
+    "url": "https://www.axios.com/2024/02/20/ai-home-search-tools-tomo",
+    "title": "Exclusive: Ex Zillow exec launches AI-powered home search platform"
+   },
+   {
+    "url": "https://www.ylopo.com/ylopo-v2/lead-data-enhancements",
+    "title": "Lead Data Enhancements & Demographic Data, Likely to Buy/Sell Scores | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/ylopo-v2/raiya-texting-2-0",
+    "title": "Ylopo AI Texting 2-3x Upgrade! | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/blog/realtor-marketing",
+    "title": "Realtor Marketing Secrets to Draw Leads | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/direct-connect",
+    "title": "Direct Connect Sales | Ylopo"
+   },
+   {
+    "url": "https://help.structurely.com/en/articles/2760805-tasks",
+    "title": "Tasks | Structurely Help Portal"
+   },
+   {
+    "url": "https://www.ylopo.com/faq/how-ylopo-ai-works",
+    "title": "How does Ylopo's AI actually work — what does it say to my leads, and who controls the script? | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/success-stories/2023/4/27/client-spotlight-kirby-scofield-over-2000000-video-views",
+    "title": "Client Spotlight Kirby Scofield - Over 2,000,000 Video Views | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/lenders",
+    "title": "Ylopo + Lender Partners | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/seller",
+    "title": "Best Real Estate Seller Leads for Agents and Realtors | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/ylopo-v2/new-raiya-voice-features",
+    "title": "rAIya Voice Enhancements! | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/academy-live-1/2020/3/11/ylopo-academy-live-lead-follow-up",
+    "title": "MASTERING LEAD FOLLOW UP - A proven process to take complete control of your database and convert more leads. | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/academy-live-1/2020/3/11/how-to-get-more-seller-leads-",
+    "title": "HOW TO GENERATE MORE SELLER LEADS WITH YLOPO | Ylopo"
+   },
+   {
+    "url": "https://www.ylopo.com/s/AI-Advantage-Summit-II-Deck-Jeff-10-25-2023.pdf",
+    "title": "AI TArdavinainntga gDee Spuamrtmeitn 2t023 1  |  |  |  |  |"
+   },
+   {
+    "url": "https://www.ylopo.com/s/LCA-ChatGPT-Deck-Jeff-6-20-2023-share.pdf",
+    "title": "LCTAr CaihnaintGg DPTe pTarlktm Juennet 2023  |  |  | 1  |"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57482,
+  "cached_input_tokens": 39296,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 465,
+  "reasoning_output_tokens": 48
+ },
+ "raw_sha256": "acfb42d1a017ed76",
+ "privacy": "clear"
+}

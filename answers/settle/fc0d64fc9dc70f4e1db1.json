@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "The answer cites LawNext as a source about LawToolBox, not as a product. The dated article path reads like news coverage, not a vendor's own product, help or blog page."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

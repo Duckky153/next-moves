@@ -1,0 +1,154 @@
+{
+ "question_id": "q16",
+ "question_sha": "f6a1d8aeaa9b1b3d",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:08:01Z",
+ "finished_at": "2026-11-25T22:08:11Z",
+ "duration_ms": 9917,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft a meeting agenda from the meeting’s purpose, attendees, notes, and any relevant documents. For example, [Microsoft Copilot in Outlook](https://support.microsoft.com/en-us/outlook/copilot-outlook/create-a-meeting-agenda-with-copilot-in-outlook) can create a draft agenda, and [Zoom AI Companion](https://www.zoom.com/en/products/ai-assistant/) can create one using templates or previous meetings.\n\nGive it the meeting goal, the decisions or topics to cover, and the time available. Then review the draft for accuracy and adjust the timing or priorities before sharing it.",
+ "search": {
+  "queries": [
+   "AI draft meeting agenda official Microsoft Copilot meetings agenda",
+   "AI meeting agenda generator official Google Gemini Workspace agenda",
+   "AI agenda drafting meeting assistant official Zoom AI Companion"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.techradar.com/pro/salesforce-and-microsoft-team-up-for-copilotforce-bringing-a-new-world-of-ai-insights-to-your-customer-data",
+    "title": "Salesforce and Microsoft team up for 'Copilotforce', bringing a new world of AI insights to your customer data"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-teams/microsoft-teams-is-getting-ai-powered-voice-phishing-detection-for-calls",
+    "title": "Microsoft Teams will use AI to detect suspicious calls"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/create-a-meeting-agenda-with-copilot-in-outlook",
+    "title": "Create a meeting agenda with Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0081706",
+    "title": "Generating meeting agendas with AI"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accessibility/copilot/use-microsoft-365-copilot-in-outlook-calendar-with-a-screen-reader",
+    "title": "Use Microsoft Copilot in Outlook Calendar with a screen reader | Microsoft Support"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?rl_entry=3c0291df66d9",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-life-hacks/everyday-ai/time-saving-tips/how-to-organize-meetings-with-ai",
+    "title": "How to organize meetings with AI – Microsoft 365"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-gb/microsoft-365/copilot/release-notes",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://www.zoom.com/en/discover/notetaker/ai-meeting-assistant/",
+    "title": "AI Meeting Assistant | My Notes | Zoom"
+   },
+   {
+    "url": "https://www.zoom.com/en/products/collaborative-docs/features/ai-writing-assistant/",
+    "title": "AI Writing Assistant | Zoom"
+   },
+   {
+    "url": "https://www.zoom.com/en/products/ai-assistant/?device=c&keyword=ai+assistant+for+zoom+meetings&matchtype=e&network=g&zcid=13679",
+    "title": "Zoom’s smart AI assistant that empowers you | Zoom"
+   },
+   {
+    "url": "https://adoption.microsoft.com/en-gb/scenario-library/operations/conduct-a-business-review/",
+    "title": "Operations scenario: Conduct a business review (Copilot Scenario Library) – Microsoft Adoption"
+   },
+   {
+    "url": "https://dir.md/support.microsoft.com/en-us/office/create-a-meeting-agenda-with-copilot-in-outlook-31a44dfa-62bb-4751-82c4-14327a26759f/",
+    "title": "How to create a Meeting Agenda with Copilot in Outlook"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings?data=us",
+    "title": "Facilitator in Microsoft Teams meetings | Microsoft Support"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Unlock%2BAI%2BCompanion%27s%2BPotential/732c559290c911ef999ea686e1d9339f",
+    "title": "When you don’t have time for your next steps..."
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/QRG-Gather-team-feedback.pdf",
+    "title": "Using Copilot Business Chat in Teams"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9QP-QEUf00o",
+    "title": "Making an Agenda for a Meeting Using Copilot in Outlook | Microsoft 365 - YouTube"
+   },
+   {
+    "url": "https://www.techuk.org/static/442fdfdd-468a-4d8e-809dba92639ed7c3/240430-Zoom-Hybrid-Working-Briefing-Paper-for-PPCs.pdf",
+    "title": "240430 - Zoom - Hybrid Working Briefing Paper for PPCs"
+   },
+   {
+    "url": "https://investors.zoom.us/node/12246/pdf",
+    "title": "Zoom unveils AI-powered collaboration platform, Zoom Workplace, to reimagine teamwork"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/privacy-lifecycle-zoom-ai-companion.pdf/c6f5242e828b11f09c99e2983581c32e?ampDeviceId=fd634ab8-cd94-403f-9ac6-80821c35c3cb&ampSessionId=undefined",
+    "title": "# The privacy lifecycle of Zoom AI Companion"
+   },
+   {
+    "url": "https://investors.zoom.us/static-files/9eaa15aa-4ae4-4162-a2d8-32c1c9e8dddb",
+    "title": "Zoomtopia - FY25 Finance Presentation"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uLgGkXAmyDQ",
+    "title": "Create a Meeting Agenda in Seconds - YouTube"
+   },
+   {
+    "url": "https://www.axios.com/2026/11/10/anthropic-claude-meetings-knowledge-work",
+    "title": "Anthropic wants Claude to join your meetings"
+   },
+   {
+    "url": "https://www.itpro.com/software/zoom-users-can-now-create-their-own-custom-ai-agents",
+    "title": "Zoom users can now create their own custom AI agents"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1u0e58w/i_built_a_meeting_minutes_agent_for_free_copilot/",
+    "title": "I built a Meeting Minutes agent for free Copilot Chat that refuses to invent action owners. Full instruction block below."
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1un715o/workflow_for_daily_emailsmeetingstasks_summary/",
+    "title": "Workflow for daily emails/meetings/tasks summary"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1uv6fbb/with_my_colleagues_we_tested_18_m365_copilot/",
+    "title": "With my colleagues we tested 18 M365 Copilot meeting prompts as a full prep/live/follow-up system for two weeks, here are the 4 that saved the most time (team leads, chiefs of staff)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26205,
+  "cached_input_tokens": 10880,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 231,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "29cc32cba55f6b1d",
+ "privacy": "clear"
+}

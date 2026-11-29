@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/",
+  "headline": "Name team sharing in the homepage team FAQ",
+  "detail": "In the homepage FAQ, rewrite the answer under \"Can my whole team use Sauna together?\" to: \"Yes. Sauna is an AI assistant your whole team can share. Teammates share a Sauna's context and memory, so it can coordinate work across the team, with Spaces, Brain Access and Shared Folders.\" Leave the question as it is. In a later weekly read, look for one thing: whether any q37 answer cites https://sauna.ai/.",
+  "current_line": "Yes — Sauna is multiplayer. Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person.",
+  "note": null,
+  "sauna_facts": [
+   "Can my whole team use Sauna together? Yes — Sauna is multiplayer.",
+   "Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person.",
+   "Multiplayer: Spaces, Brain Access, Shared Folders.",
+   "Sauna is the AI assistant that learns how you work, remembers what matters, and builds you software to do it."
+  ],
+  "evidence": [
+   "https://help.openai.com/en/articles/20001541-teams-in-chatgpt",
+   "https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing",
+   "https://eesel.ai/blog/chatgpt-teams",
+   "https://openai.com/index/introducing-workspace-agents-in-chatgpt"
+  ]
+ },
+ "input_sha": "784603100d84d96e",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare",
+  "https://sauna.ai/compare/character-ai"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Can my whole team use Sauna together? Yes — Sauna is multiplayer.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Multiplayer: Spaces, Brain Access, Shared Folders.",
+   "page": "https://sauna.ai/compare/character-ai"
+  },
+  {
+   "fact": "Sauna is the AI assistant that learns how you work, remembers what matters, and builds you software to do it.",
+   "page": "https://sauna.ai/brand"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q37",
+ "round": 2,
+ "rules": "start+added"
+}

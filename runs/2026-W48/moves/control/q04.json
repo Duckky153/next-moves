@@ -1,0 +1,60 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+  "headline": "Ask dev.to roundup to review Sauna",
+  "detail": "Send the note to the dev.to roundup's editors through the site's contact or comment channel. The article is cited for q04 and covers inbox triage tools for busy professionals. In later weekly reads, check two things: whether the article now has a Sauna entry, and whether q04 answers that cite it name Sauna for sorting the inbox and flagging what needs the user. If the article doesn't change, don't follow up more than once.",
+  "current_line": null,
+  "note": "This is the Sauna team, writing to the editors of this roundup of AI inbox management tools. Would you consider testing Sauna for your next update? Sauna is an assistant by Wordware. It connects to Gmail, triages the inbox and flags what needs you with one-line context, and drafts replies in your voice. Nothing goes out until the user approves it. You can also forward emails to Sauna for triage. Details are at sauna.ai/integrations/gmail.",
+  "sauna_facts": [
+   "Triage the inbox and flag what needs you, with one-line context",
+   "Sauna works your Gmail: it triages what needs you, drafts replies in your voice, and runs the recurring sends — you review and approve before anything goes out.",
+   "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "Gmail is one of thousands of apps in Sauna's library."
+  ],
+  "evidence": [
+   "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo"
+  ]
+ },
+ "input_sha": "23e0e4b9b1b55082",
+ "candidates": [
+  "https://sauna.ai/integrations/gmail",
+  "https://sauna.ai/use-cases/learning-and-development-managers",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Triage the inbox and flag what needs you, with one-line context",
+   "page": "https://sauna.ai/integrations/gmail"
+  },
+  {
+   "fact": "Sauna works your Gmail: it triages what needs you, drafts replies in your voice, and runs the recurring sends — you review and approve before anything goes out.",
+   "page": "https://sauna.ai/integrations/gmail"
+  },
+  {
+   "fact": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Gmail is one of thousands of apps in Sauna's library.",
+   "page": "https://sauna.ai/integrations/gmail"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q04",
+ "round": "control",
+ "rules": "start"
+}

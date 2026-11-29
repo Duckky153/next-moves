@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "The answer calls this page an insurance agency's own write-up about using Exdion. That makes it a user's blog post, not the site of a company that makes or sells software."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

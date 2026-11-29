@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "This is a blog post on a generic Squarespace subdomain. The answer calls it only \"a write-up\" and names no company or product, so it reads as an independent blog."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

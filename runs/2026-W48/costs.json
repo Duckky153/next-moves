@@ -1,0 +1,19 @@
+{
+ "week": "2026-W48",
+ "note": "Totals copied from the private call and spend logs, so the README's cost line can be checked from the public repo. Claude Code and Claude Opus ran on a subscription with extra usage switched off: list-price equivalents, not bills. Codex ran on a free ChatGPT plan and reports no price. Jev's figure is the whole build, practice included.",
+ "calls": {
+  "claude_ask": 121,
+  "draft": 158,
+  "gpt_ask": 123,
+  "grade": 106
+ },
+ "list_price_usd": {
+  "claude_ask": 4.06,
+  "draft": 20.19
+ },
+ "jev_whole_build": {
+  "input_tokens": 211166,
+  "usd": 0.0089,
+  "cap_usd": 0.5
+ }
+}

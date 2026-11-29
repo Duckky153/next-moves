@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "Path /ai/agents/ suggests the site offers AI agents, so this looks like a software company's resources page. The answer itself only calls Jotform a roundup publisher, so this is an inference."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "no",
+  "reason": "The answer cites TechnologyAdvice only as a source of buying advice and never presents it as a product. It reads as a review or advice site, not a software vendor's website."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

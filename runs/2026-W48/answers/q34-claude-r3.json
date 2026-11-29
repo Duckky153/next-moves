@@ -1,0 +1,114 @@
+{
+ "question_id": "q34",
+ "question_sha": "ee1cdb7ac407a763",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:52:23Z",
+ "finished_at": "2026-11-25T22:52:42Z",
+ "duration_ms": 18911,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, AI can write supplier delay emails, and drafting them is one of its more established uses in procurement. Most of the evidence I found comes from vendors, so treat the performance claims cautiously. I found no independent studies on how well AI-drafted delay emails work.\n\n**What AI does well**\n- **Drafting.** Generative AI can write supplier messages, confirm specifications and ask for quotes. It can also draft escalation messages and turn supplier updates into plain-language summaries. See [TechTarget](https://www.techtarget.com/enterprise-software/tip/5-top-generative-AI-use-cases-in-procurement?amp=1) and [EazyStock](https://www.eazystock.com/blog/how-generative-ai-helps-supply-chain-and-purchasing-teams/).\n- **Automated follow-ups.** Some ERP tools do this inside the system. Microsoft's [Dynamics 365 Supplier Communications Agent](https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/supplier-com-agent-overview) can send follow-up emails to vendors on purchase orders. An admin has to turn on automatic sending.\n- **Spotting delays early.** Some vendors say their AI flags orders likely to be late before the supplier tells you, and sends exception notifications ([Cofactr](https://cofactr.com/blog/the-role-of-artificial-intelligence-ai-in-procurement-and-supply-chain)).\n\n**Cautions**\n- **Review before sending.** Sources recommend human review, especially for low-confidence cases. Grounding the AI in your own data reduces made-up details but doesn't remove the need to check ([Sikich](https://www.sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent/)).\n- **Data and access.** Use access controls and audit trails when supplier data is involved. Don't paste confidential contract terms or pricing into public chatbots unless your company policy allows it.\n- **Mixed adoption.** Gartner reportedly places generative AI in procurement in the \"trough of disillusionment,\" because of integration, data and change-management problems ([SCMR](https://www.scmr.com/article/gen-ai-in-procurement)).\n\n**A practical approach**\n1. Give the AI the facts: PO number, items, original and new dates, cause of the delay, and what you need from the supplier.\n2. State the tone and the goal, such as a firm but collaborative request for a recovery plan and a confirmed date.\n3. Check dates, quantities and commitments before sending. Wrongly implied concessions or penalties are the main risk.\n4. Keep a template library for common cases: minor slip, critical shortage, and a delay on your side.\n5. Send sensitive or relationship-critical messages yourself, and use AI only for a first draft.\n\nFor routine delay notices and follow-ups, AI saves real time. For escalations and negotiations, you should still make the judgment calls.\n\nSources:\n- [TechTarget: 5 top generative AI use cases in procurement](https://www.techtarget.com/enterprise-software/tip/5-top-generative-AI-use-cases-in-procurement?amp=1)\n- [EazyStock: How generative AI helps supply chain and purchasing teams](https://www.eazystock.com/blog/how-generative-ai-helps-supply-chain-and-purchasing-teams/)\n- [Microsoft Learn: Supplier Communications Agent overview](https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/supplier-com-agent-overview)\n- [Cofactr: The role of AI in procurement and supply chain](https://cofactr.com/blog/the-role-of-artificial-intelligence-ai-in-procurement-and-supply-chain)\n- [Sikich: Supplier Communications Agent](https://www.sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent/)\n- [SCMR: Gen AI in procurement](https://www.scmr.com/article/gen-ai-in-procurement)",
+ "search": {
+  "queries": [
+   "using generative AI to write supplier delay emails procurement supply chain communication"
+  ],
+  "results": [
+   {
+    "url": "https://cofactr.com/blog/the-role-of-artificial-intelligence-ai-in-procurement-and-supply-chain",
+    "title": "The Role of Artificial Intelligence (AI) in Procurement and Supply Chain"
+   },
+   {
+    "url": "https://www.sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent/",
+    "title": "from inbox chaos to proactive procurement meet the d365 finance supply chain management supplier communications agent"
+   },
+   {
+    "url": "https://www.cofactr.com/articles/the-role-of-artificial-intelligence-ai-in-procurement-and-supply-chain",
+    "title": "the role of artificial intelligence ai in procurement and supply chain"
+   },
+   {
+    "url": "https://gmelius.com/ja/blog/agentic-email-in-supply-chains",
+    "title": "agentic email in supply chains"
+   },
+   {
+    "url": "https://gmelius.com/blog/agentic-email-in-supply-chains",
+    "title": "Table of contents"
+   },
+   {
+    "url": "https://www.sikich.com/?p=35956",
+    "title": "www.sikich.com"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/supplier-com-agent-overview",
+    "title": "supplier com agent overview"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/faq-supplier-communications-agent",
+    "title": "faq supplier communications agent"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/logistics-procurement-process-automation-to-reduce-supplier-communication-delays",
+    "title": "Logistics Procurement Process Automation to Reduce Supplier Communication Delays"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/retail-procurement-process-automation-to-reduce-supplier-delays-and-manual-follow-up",
+    "title": "Retail Procurement Process Automation to Reduce Supplier Delays and Manual Follow-Up"
+   },
+   {
+    "url": "https://www.techtarget.com/enterprise-software/tip/5-top-generative-AI-use-cases-in-procurement?amp=1",
+    "title": "5 top generative AI use cases in procurement"
+   },
+   {
+    "url": "https://gmelius.com/blog/global-supply-chains-ai-communication",
+    "title": "Are Global Supply Chains Ready to Embed AI into Their Communication Systems?"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/manufacturing-procurement-automation-to-reduce-supplier-response-delays-and-expedite-requests",
+    "title": "Manufacturing Procurement Automation to Reduce Supplier Response Delays and Expedite Requests"
+   },
+   {
+    "url": "https://procurementaiagents.pages.dev/blog/genai-supplier-communication-procurement-emails",
+    "title": "Business communication and supplier emails"
+   },
+   {
+    "url": "https://sysgenpro.com/automation/manufacturing-procurement-automation-to-reduce-supplier-delays-and-manual-follow-ups",
+    "title": "Manufacturing Procurement Automation to Reduce Supplier Delays and Manual Follow-Ups"
+   },
+   {
+    "url": "https://gmelius.com/ja/blog/global-supply-chains-ai-communication",
+    "title": "Are Global Supply Chains Ready to Embed AI into Their Communication Systems?"
+   },
+   {
+    "url": "https://www.scmr.com/article/gen-ai-in-procurement",
+    "title": "Gen AI in procurement: From hype to hard truths"
+   },
+   {
+    "url": "https://www.eazystock.com/blog/how-generative-ai-helps-supply-chain-and-purchasing-teams/",
+    "title": "how generative ai helps supply chain and purchasing teams"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-sg/dynamics365/supply-chain/faq-supplier-communications-agent",
+    "title": "faq supplier communications agent"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1512,
+  "cache_read_input_tokens": 2856,
+  "cache_creation_input_tokens": 2680
+ },
+ "raw_sha256": "f37712db14aafad2",
+ "privacy": "clear"
+}

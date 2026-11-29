@@ -1,0 +1,186 @@
+{
+ "question_id": "q21",
+ "question_sha": "70ed942b5875863b",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:24:21Z",
+ "finished_at": "2026-11-25T22:24:32Z",
+ "duration_ms": 11031,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes—**Slack AI’s recap feature is made for this**. It can create a customized summary of unread channels, covering several days if you’ve been away longer. In Slack, look for **Recaps** and choose the channels you want included. You can also open a channel or DM and choose **Summarise** to recap unread messages, the last seven days, or a custom date range. [Slack’s guide to AI features](https://slack.com/intl/en-gb/help/articles/25076892548883-Guide-to-AI-features-in-Slack)\n\nIf you don’t see Recaps or summaries, your workspace may not have the feature enabled or available on its plan—check with your Slack admin. For a manual pass, Slack’s **Unreads** view on desktop or **Catch up** on mobile gathers unread conversations, but it isn’t itself an AI summary. [Slack’s unread messages guide](https://slack.com/help/articles/226410907-View-all-your-unread-messages)",
+ "search": {
+  "queries": [
+   "site:slack.com AI catch up channel summaries unread messages Slack AI",
+   "Slack AI catch up vacation summarize channels official",
+   "AI Slack catch up messages vacation third party Slack app"
+  ],
+  "results": [
+   {
+    "url": "https://slack.com/help/articles/226410907-View-all-your-unread-messages",
+    "title": "View all your unread messages | Slack"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://slack.com/blog/news/feature-drop",
+    "title": "Slack Feature Drops | Slack"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/help/articles/27918234552979-Tips-for-working-with-AI-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://slack.com/resources/slack-for-admins/slack-ai-launch-communications",
+    "title": "Slack AI: Launch communications | Slack"
+   },
+   {
+    "url": "https://uit.stanford.edu/service/slack/stanford-slackai",
+    "title": "Stanford Slack AI | University IT"
+   },
+   {
+    "url": "https://slack.com/help/articles/32843655109395-Use-AI-to-build-Slack-workflows",
+    "title": "Use AI to build Slack workflows | Slack"
+   },
+   {
+    "url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes",
+    "title": "Slack updates and changes | Slack"
+   },
+   {
+    "url": "https://catchupslack.com/",
+    "title": "Catch Up for Slack: AI Summaries of Channels, Threads & DMs"
+   },
+   {
+    "url": "https://slack.com/help/articles/360058495594-Focus-on-what-matters-to-you",
+    "title": "Focus on what matters to you | Slack"
+   },
+   {
+    "url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes/",
+    "title": "Slack updates and changes | Slack"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/help/articles/32843655109395-Use-AI-to-build-Slack-workflows",
+    "title": "Use AI to build Slack workflows | Slack"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/How-Slack-AI-drives-productivity-with-institutional-knowledge-1.pdf",
+    "title": "Time-saving tools powered by AI"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/How-Slack-AI-moves-work-forward-faster-1.pdf",
+    "title": "SLACK\n\n## Conversation summaries\n\nImagine you’re j"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/The-future-of-intelligent-productivity-powered-by-eBook-en-GB.pdf",
+    "title": "Coming soon: Slack AI"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YzpLi3Lshzk",
+    "title": "How to summarize conversations with AI in Slack - YouTube"
+   },
+   {
+    "url": "https://web-assets.bcg.com/89/52/e00e57364d46a72559a6f1cc3dee/mmai-s9-e2-solving-real-user-problems-with-generative-ai-slacks-jackie-rocca-episode-transcript.pdf",
+    "title": "BCG + MIT Sloan Management Review"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Slack-Workforce-Lab_New-trends-in-AI-use-among-IT-professionals_Spring-FY25.pdf",
+    "title": "JUNE - Slack Workforce Lab - New trends in AI use among IT professionals - PROOFED"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Iq7XQG9fc9U",
+    "title": "Introducing 11.ai for Slack - Listen to Your Messages on the Go - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/indiebiz/comments/1aujulf",
+    "title": "Holiday Mode for Slack - Get up to speed with the things you missed on Slack while on holiday!"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1aujt4t",
+    "title": "Holiday Mode for Slack - Get up to speed with the things you missed on Slack while on holiday!"
+   },
+   {
+    "url": "https://www.reddit.com/r/EntrepreneurRideAlong/comments/1aujwjo",
+    "title": "Holiday Mode for Slack - Get up to speed with the things you missed on Slack while on holiday!"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1hqf45q",
+    "title": "I need help using AI to summarize channel activity."
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1jlvje1",
+    "title": "Can we get slack mobile Catch-Up feature on Desktop/web?"
+   },
+   {
+    "url": "https://www.reddit.com/r/indiehackers/comments/1aujvd5",
+    "title": "[SHOW IH] Holiday Mode for Slack - Get up to speed with the things you missed on Slack while on holiday!"
+   },
+   {
+    "url": "https://www.reddit.com/r/newproducts/comments/1aujs20",
+    "title": "Holiday Mode for Slack - Get up to speed with the things you missed on Slack while on holiday!"
+   },
+   {
+    "url": "https://www.reddit.com/r/alphaandbetausers/comments/1aujy7i",
+    "title": "Holiday Mode for Slack - Get up to speed with the things you missed on Slack while on holiday!"
+   },
+   {
+    "url": "https://www.reddit.com/r/thesidehustle/comments/1auju5h",
+    "title": "Holiday Mode for Slack - Get up to speed with the things you missed on Slack while on holiday!"
+   },
+   {
+    "url": "https://www.reddit.com/r/alphaandbetausers/comments/1wn1cas/looking_for_a_few_slack_teams_to_beta_test_a/",
+    "title": "Looking for a few Slack teams to beta test a leave/PTO management app"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1p05av4/i_built_a_slack_bot_because_people_on_my_team/",
+    "title": "I built a Slack bot because people on my team kept getting overwhelmed after vacations. I would love to get your feedback."
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1c5nhmq",
+    "title": "How do you guys use slack to catch up after a vacation?"
+   },
+   {
+    "url": "https://www.axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+    "title": "Slack taps AI to summarize your long-winded co-workers"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-used-chatgpt-in-slack-to-turn-team-chats-into-weekly-status-reports",
+    "title": "I used ChatGPT in Slack to turn team chats into weekly status reports"
+   },
+   {
+    "url": "https://www.itpro.com/software/slackbot-just-got-a-big-update-with-mcp-and-desktop-access",
+    "title": "Slackbot just got a big update with MCP and desktop access"
+   },
+   {
+    "url": "https://apnews.com/article/775c5c7e74f95b8d55508e7adb153d61",
+    "title": "Keeping work from spoiling a vacation takes planning and the right phone settings"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-put-claude-inside-slack-figma-and-asana-heres-what-actually-happened",
+    "title": "I put Claude inside Slack, Figma and Asana - here's what actually happened"
+   },
+   {
+    "url": "https://omni.se/a/qP2wLL",
+    "title": "Slack gör om Slackbot till personlig AI-assistent"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30234,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 319,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "c6b87cc752a7d18b",
+ "privacy": "clear"
+}

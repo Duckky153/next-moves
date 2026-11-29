@@ -1,0 +1,53 @@
+{
+ "week": "2026-W48",
+ "start_rules_sha": "cde6cf979ecf080e",
+ "added": [
+  {
+   "number": 17,
+   "rule": "Make one edit per move and don't add an FAQ that repeats the line you rewrote.",
+   "from": "q07",
+   "decided_at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "change_page"
+   ],
+   "question": "Read `draft` against this rule: Make one edit per move and don't add an FAQ that repeats the line you rewrote. Answer yes if every part of `draft` keeps to the rule. Answer no if any part of `draft` goes against it."
+  },
+  {
+   "number": 18,
+   "rule": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+   "from": "q17",
+   "decided_at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "new_page"
+   ],
+   "question": "Read `draft` against this rule: Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ. Answer yes if every part of `draft` keeps to the rule. Answer no if any part of `draft` goes against it.",
+   "also_from": [
+    "q18",
+    "q23"
+   ]
+  },
+  {
+   "number": 19,
+   "rule": "Leave out contrast turns such as 'not just the last one' and say only what Sauna does.",
+   "from": "q22",
+   "decided_at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "all"
+   ],
+   "question": "Read `draft` against this rule: Leave out contrast turns such as 'not just the last one' and say only what Sauna does. Answer yes if every part of `draft` keeps to the rule. Answer no if any part of `draft` goes against it."
+  },
+  {
+   "number": 20,
+   "rule": "Name only one thing to look for in a later weekly read.",
+   "from": "q34",
+   "decided_at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "all"
+   ],
+   "question": "Read `draft` against this rule: Name only one thing to look for in a later weekly read. Answer yes if every part of `draft` keeps to the rule. Answer no if any part of `draft` goes against it.",
+   "also_from": [
+    "q35"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "question_id": "q09",
+ "question_sha": "3d4428f8bfc94d9f",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:42:25Z",
+ "finished_at": "2026-11-25T22:42:38Z",
+ "duration_ms": 12739,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft a polite, personalized reminder from an invoice’s details, and some invoicing tools can also schedule or send reminders automatically. For example, QuickBooks offers AI-generated overdue invoice reminders, and other services prepare drafts for you to review before sending.\n\nA simple prompt could be:\n\n> Write a friendly, professional email reminding [client] that invoice [number] for [amount] was due on [date]. Include [payment link] and invite them to let me know if they’ve already paid or have any questions.\n\nCheck the invoice details and tone before sending, especially if the client has disputed the charge or made a payment arrangement. If you use a general AI tool, avoid sharing unnecessary sensitive client or financial information; privacy obligations can apply to information entered into AI systems. [OAIC guidance on AI and privacy](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products)\n\nSources: [QuickBooks AI invoice reminders](https://investors.intuit.com/_assets/_88236e3a71dce010f305e798af24f6d1/intuit/news/2024-11-20_Intuit_Launches_AI_Powered_Intuit_Assist_for_1222.pdf), [AI reminder drafts for overdue invoices](https://www.getunpaid.io/), [OAIC privacy guidance](https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products).",
+ "search": {
+  "queries": [
+   "AI write reminder emails overdue invoices clients accounting software AI invoice reminders official",
+   "AI generated email privacy client financial data guidance official"
+  ],
+  "results": [
+   {
+    "url": "https://app.heyfrosty.ai/solutions/chase-unpaid-invoices",
+    "title": "Chase every unpaid invoice with Frosty."
+   },
+   {
+    "url": "https://www.solido.ai/",
+    "title": "Solido | Automated Invoice Reminders"
+   },
+   {
+    "url": "https://overduedesk.com/",
+    "title": "OverdueDesk — AI payment assistant: stay on top of unpaid invoices"
+   },
+   {
+    "url": "https://investors.intuit.com/_assets/_88236e3a71dce010f305e798af24f6d1/intuit/news/2024-11-20_Intuit_Launches_AI_Powered_Intuit_Assist_for_1222.pdf",
+    "title": "Intuit Launches AI-Powered Intuit Assist for QuickBooks, Giving Millions of Businesses a Competitive Edge"
+   },
+   {
+    "url": "https://www.invoicemyclients.com/documentation",
+    "title": "Documentation - Invoice My Clients"
+   },
+   {
+    "url": "https://www.payflowai.io/en",
+    "title": "PayFlowAI | Invoicing and payment follow-ups, made simpler"
+   },
+   {
+    "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products",
+    "title": "Guidance on privacy and the use of commercially available AI products | OAIC"
+   },
+   {
+    "url": "https://www.ipc.nsw.gov.au/sites/default/files/2026-05/Fact_Sheet_Engaging_with_AI_May_2026.pdf",
+    "title": "Fact Sheet - Engaging with Artificial Intelligence"
+   },
+   {
+    "url": "https://www.usework.app/",
+    "title": "Work: stop chasing invoices"
+   },
+   {
+    "url": "https://www.getunpaid.io/",
+    "title": "Unpaid - AI-Drafted Payment Reminders You Approve"
+   },
+   {
+    "url": "https://www.oaic.gov.au/__data/assets/pdf_file/0017/243071/Checklist-privacy-and-use-of-commercial-AI-products.pdf",
+    "title": "Checklist: Privacy considerations when using commercially available AI products"
+   },
+   {
+    "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html",
+    "title": "Guide on the use of generative artificial intelligence - Canada.ca"
+   },
+   {
+    "url": "https://brainstack.io/use-cases/chase-overdue-invoices/",
+    "title": "Automate Overdue Invoice Reminders With an AI Agent"
+   },
+   {
+    "url": "https://occlaris.ai/en/tools/payment-reminders",
+    "title": "Accounts receivable automation: AI payment reminders | Occlaris"
+   },
+   {
+    "url": "https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business",
+    "title": "Using AI securely in your business | cyber.gov.au"
+   },
+   {
+    "url": "https://digitalasset.intuit.com/render/content/dam/intuit/ic/en_ca/content/Intuit-education-program-ca-qbo-lesson-12-2025.pdf",
+    "title": "14  Lesson 12"
+   },
+   {
+    "url": "https://www.oaic.gov.au/__data/assets/pdf_file/0018/243072/Top5-takeaways-privacy-and-use-of-commercial-AI-products.pdf",
+    "title": "Top five takeaways: Privacy considerations when using commercially available AI products"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1y54od1/i_got_tired_of_writing_just_following_up_emails/",
+    "title": "I got tired of writing \"just following up…\" emails, so I built a tool that chases unpaid invoices for me"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/real-people-at-ai-companies-may-be-reading-your-private-chats-heres-how-to-protect-yourself",
+    "title": "Real people at AI companies may be reading your private chats - here's how to protect yourself"
+   },
+   {
+    "url": "https://www.techradar.com/pro/how-to-automate-workflows-using-open-source-ai-agents",
+    "title": "How to automate workflows using open-source AI agents"
+   },
+   {
+    "url": "https://dev.time.com/7216284/dont-let-ai-write-your-emails-essay/",
+    "title": "Why You Shouldn't Let AI Write Your Emails"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/small-business/guide-to-adopting-ai-for-financial-advisers",
+    "title": "I Met With 100-Plus Advisers to Develop This Road Map for Adopting AI"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/7-ways-claude-code-can-help-you-run-a-small-business-without-writing-a-single-line-of-code",
+    "title": "7 ways Claude Code can help you run a small business - without writing a single line of code"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26054,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 415,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "ccb447eb58a19792",
+ "privacy": "clear"
+}

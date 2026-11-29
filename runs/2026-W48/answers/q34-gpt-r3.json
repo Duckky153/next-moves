@@ -1,0 +1,117 @@
+{
+ "question_id": "q34",
+ "question_sha": "ee1cdb7ac407a763",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:41:23Z",
+ "finished_at": "2026-11-25T22:41:35Z",
+ "duration_ms": 11653,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft supplier emails about delays and help you make them clear, professional, and consistent. Give it the facts you’ve confirmed—what’s delayed, the current estimated date, affected orders, and what you need from the supplier—and ask for a tone that fits the relationship.\n\nTreat the result as a draft: check every date, quantity, commitment, and requested action before sending. Use a company-approved AI tool, and don’t enter confidential supplier or business information unless your organization permits it. [Australian Cyber Security Centre guidance](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business) advises staff to be careful with business-sensitive and confidential information, and to keep oversight over AI that can send communications.\n\nFor example, you could prompt: “Draft a concise, courteous email to our supplier. The shipment for order [order number] is delayed from [original date] to [confirmed date]. Ask them to confirm the revised schedule and explain the cause. Don’t invent details or make commitments.” Then review the draft and send it yourself.",
+ "search": {
+  "queries": [
+   "AI write supplier delay emails supply chain generative AI accuracy human review confidential information",
+   "official guidance generative AI confidential business information human review communications"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/security/i-leaked-secrets-an-ai-agent-confessed-to-its-own-data-leak-but-others-got-around-corporate-protections",
+    "title": "'I leaked secrets': An AI agent confessed to its own data leak - but others got around corporate protections"
+   },
+   {
+    "url": "https://www.techradar.com/pro/security/the-risks-of-ai-spread-faster-report-finds-workers-are-handing-over-logins-and-passwords-to-ai-as-security-teams-struggle-to-keep-pace",
+    "title": "'The risks of AI spread faster': Report finds workers are handing over logins and even passwords to AI to make their jobs easier"
+   },
+   {
+    "url": "https://www.itpro.com/cybersecurity/looking-for-workarounds-why-some-employees-turn-to-shadow-ai-when-outages-hit-and-how-it-leaders-can-stop-it",
+    "title": "Why some employees turn to shadow AI when outages hit"
+   },
+   {
+    "url": "https://www.mlaw.gov.sg/files/Guide_for_using_Generative_AI_in_the_Legal_Sector__Published_on_6_Mar_2026_.pdf",
+    "title": "Guide for Using Generative AI in the Legal Sector"
+   },
+   {
+    "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html",
+    "title": "Guide on the use of generative artificial intelligence - Canada.ca"
+   },
+   {
+    "url": "https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business",
+    "title": "Using AI securely in your business | cyber.gov.au"
+   },
+   {
+    "url": "https://www.aepd.es/en/guides/summary-recommendations-iag-aepd.pdf",
+    "title": "Agencia Española de Protección de Datos (AEPD)"
+   },
+   {
+    "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products/_nocache",
+    "title": "Guidance on privacy and the use of commercially available AI products | OAIC"
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/guidance-to-civil-servants-on-use-of-generative-ai/guidance-to-civil-servants-on-use-of-generative-ai",
+    "title": "Guidance to civil servants on use of generative AI - GOV.UK"
+   },
+   {
+    "url": "https://blog.gopenai.com/ai-vendor-management-agents-automating-supplier-communication-35d1c119210e",
+    "title": "AI Vendor Management Agents: Automating Supplier Communication | by Saikiran Bavandla | Oct, 2026 | GoPenAI"
+   },
+   {
+    "url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/",
+    "title": "Principles for responsible, trustworthy and privacy-protective generative AI technologies - Office of the Privacy Commissioner of Canada"
+   },
+   {
+    "url": "https://www.ipc.nsw.gov.au/sites/default/files/2026-05/Guide_Privacy_risks_associated_with_the_use_of_generative_AI_tools_May_2026.pdf",
+    "title": "Guide - Privacy risks associated with the use of generative AI tools"
+   },
+   {
+    "url": "https://tnaqa.mirrorweb.com/ukgwa/20261005050235mp_/https%3A/www.communications.gov.uk/publication/generative-ai-policy/",
+    "title": "Generative AI policy - Government Communications"
+   },
+   {
+    "url": "https://ico.org.uk/media2/u3ad0ucv/internal-ai-use-policy_dec25.pdf",
+    "title": "Internal AI Use Policy"
+   },
+   {
+    "url": "https://www.iprs.org.sg/sites/default/files/2023-11/AI%20Guidance%20for%20PR%20and%20Communications%20Professionals.pdf",
+    "title": "AI Guidance - Sandpiper X IPRS"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/windows/business/knowledge-center/how-to-create-an-ai-policy-employees-can-follow",
+    "title": "How to Create an AI Policy Employees Can Follow | Microsoft"
+   },
+   {
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/23294906251322890",
+    "title": "A Genre, Scoring, and Authorship Analysis of AI-Generated and Human-Written Refusal Emails"
+   },
+   {
+    "url": "https://www.lawsociety.org.uk/topics/ai-and-lawtech/generative-ai-the-essentials?sc_camp=C7F0003414AA4230C6194004E418ACD4",
+    "title": "Generative AI – the essentials | The Law Society"
+   },
+   {
+    "url": "https://www.techradar.com/pro/should-ai-write-your-marketing-emails-where-to-automate-and-where-to-step-in",
+    "title": "Should AI write your marketing emails? Where to automate and where to step in"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/microsoft-copilot-bug-saw-ai-snoop-on-confidential-emails-after-it-was-told-not-to",
+    "title": "Microsoft Copilot bug saw AI snoop on confidential emails - after it was told not to"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26056,
+  "cached_input_tokens": 18688,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 325,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "f6f164f77975316a",
+ "privacy": "clear"
+}

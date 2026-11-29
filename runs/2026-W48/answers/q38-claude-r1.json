@@ -1,0 +1,114 @@
+{
+ "question_id": "q38",
+ "question_sha": "1193d9f880f332cc",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:10:07Z",
+ "finished_at": "2026-11-25T22:10:28Z",
+ "duration_ms": 21242,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You don't need technical skills for this. The easiest way in is a general-purpose chatbot, which you use by typing plain-English requests.\n\n**Good starting points**\n- **ChatGPT** is the most widely recommended all-rounder. One guide says it covers the widest range of everyday tasks.\n- **Claude** is described as a careful option. It suits long documents and careful writing, and it is cautious about making things up.\n- **Gemini** is a good fit if you already use Google tools (Gmail, Docs, Drive), because it blends into that workflow.\n- **Microsoft Copilot** is worth a look if your workplace uses Microsoft 365. One guide warns that its most useful features often need a business or enterprise subscription.\n\n**Specialist tools, if you have one recurring need**\n- **Meetings and notes:** Otter.ai transcribes meetings. One comparison lists it at $16.99 per user per month.\n- **Design and visuals:** Canva generates elements that stay editable.\n- **Everyday tasks across apps:** Lindy is pitched as needing no code or complex setup.\n- **Skip for now:** Zapier, which one source ranks last for beginners because of the friction with permissions, testing and errors.\n\n**How to start**\n1. Pick one general assistant and try the free version.\n2. Give it a real task, such as drafting an email, summarizing a long document, planning a project, or tidying meeting notes.\n3. Explain the situation, who the audience is, and what you want back. One source says clear communication matters more than coding skill.\n4. Check the output before you use it. Chatbots can make mistakes, so be careful with facts, numbers and anything sensitive.\n5. Check your employer's AI policy before pasting in confidential company or client information.\n\nMost of these rankings are written by vendors that sell the tools they list. I also found no head-to-head testing or current pricing, so check each vendor's site before you pay for anything.\n\nIf you tell me what your work involves (writing, spreadsheets, customer emails, and so on), I can suggest a more specific pick.\n\nSources:\n- [Getting started with AI: 11 easy tools for non-tech professionals](https://aisally.substack.com/p/beginner-ai-tools-non-tech-professionals)\n- [5 Beginner AI Tools That Will Actually Make Your Life Easier | eWeek](https://www.eweek.com/news/ai-productivity-tools-for-beginners/)\n- [8 best AI assistants I'm using in 2026 (free + paid)](https://www.gumloop.com/blog/best-ai-assistant)\n- [Best AI Personal Assistants for Work, Life & Productivity | TechRepublic](https://www.techrepublic.com/article/best-ai-personal-assistant/)\n- [10 Best AI Personal Assistants for Work to Boost Productivity in 2026 | ClickUp](https://clickup.com/blog/ai-personal-assistants/)\n- [Grammarly: best AI assistants](https://www.grammarly.com/blog/ai/best-ai-assistants/)",
+ "search": {
+  "queries": [
+   "best AI assistants for work tasks beginners non-technical"
+  ],
+  "results": [
+   {
+    "url": "https://aisally.substack.com/p/beginner-ai-tools-non-tech-professionals",
+    "title": "Getting started with AI: 11 easy tools for non-tech professionals"
+   },
+   {
+    "url": "https://www.grammarly.com/blog/ai/best-ai-assistants/",
+    "title": "Grammarly Home"
+   },
+   {
+    "url": "https://www.newsday.co.zw/opinion/article/200051288/working-with-ai-assistants-practical-guide",
+    "title": "working with ai assistants practical guide"
+   },
+   {
+    "url": "https://monday.com/blog/ai-agents/ai-assistants/",
+    "title": "ai assistants"
+   },
+   {
+    "url": "https://www.eweek.com/news/ai-productivity-tools-for-beginners/",
+    "title": "5 Beginner AI Tools That Will Actually Make Your Life Easier | eWeek"
+   },
+   {
+    "url": "https://monday.com/blog/wp-json/wp/v2/posts/360092",
+    "title": "monday.com"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-personal-assistants/",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2026"
+   },
+   {
+    "url": "https://clickup.com/blog/ai-personal-assistant/",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2026"
+   },
+   {
+    "url": "https://www.eweek.com/fr/news/ai-productivity-tools-for-beginners/",
+    "title": "5 Beginner AI Tools That Will Actually Make Your Life Easier | eWeek"
+   },
+   {
+    "url": "https://www.eweek.com/de/news/ai-productivity-tools-for-beginners/",
+    "title": "5 Beginner AI Tools That Will Actually Make Your Life Easier | eWeek"
+   },
+   {
+    "url": "https://editorialge.com/?p=317887",
+    "title": "12 Best AI Tools for Non-Technical Users in 2026"
+   },
+   {
+    "url": "https://clickup.com/blog/?p=444495",
+    "title": "10 Best AI Personal Assistants for Work to Boost Productivity in 2025"
+   },
+   {
+    "url": "https://www.civic.com/news/best-llm-models-for-beginners",
+    "title": "best llm models for beginners"
+   },
+   {
+    "url": "https://www.techrepublic.com/article/best-ai-personal-assistant/",
+    "title": "Best AI Personal Assistants for Work, Life & Productivity"
+   },
+   {
+    "url": "https://www.lindy.ai/tools/ai-virtual-assistant",
+    "title": "ai virtual assistant"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-personal-assistant.md",
+    "title": "ai personal assistant"
+   },
+   {
+    "url": "https://officechai.com/learn/ai-tools-for-beginners/",
+    "title": "AI Tools For Beginners: 21 Best Options"
+   },
+   {
+    "url": "https://www.gumloop.com/blog/best-ai-assistant",
+    "title": "8 best AI assistants I'm using in 2026 (free + paid)"
+   },
+   {
+    "url": "https://www.techrepublic.com/es/article/best-ai-personal-assistant/",
+    "title": "Best AI Personal Assistants for Work, Life & Productivity"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1098,
+  "cache_read_input_tokens": 2512,
+  "cache_creation_input_tokens": 2419
+ },
+ "raw_sha256": "4dab94df0695f2bf",
+ "privacy": "clear"
+}

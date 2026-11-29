@@ -1,0 +1,35 @@
+{
+ "version": "nm-jq1",
+ "read": "2026-11-25",
+ "bars": {
+  "rewrite": "0.75 or more on both reads",
+  "unsure": "between"
+ },
+ "rewritten": [],
+ "kept_unsure": [
+  {
+   "id": "q17",
+   "reads": [
+    0.48,
+    0.53
+   ],
+   "reason": "An assistant you text on iMessage is a kind of product: today's test answers to a near copy of this question named five different products (Poke, Lindy, Pally, Dana, Homer)."
+  },
+  {
+   "id": "q20",
+   "reads": [
+    0.36,
+    0.28
+   ],
+   "reason": "Summarising WhatsApp groups is a kind of product: today's test answers on WhatsApp named several different tools (Zapia, TheLibrarian.io, Talqui, n8n templates)."
+  },
+  {
+   "id": "p03",
+   "reads": [
+    0.38,
+    0.35
+   ],
+   "reason": "Practice only; same reasoning as q17."
+  }
+ ]
+}

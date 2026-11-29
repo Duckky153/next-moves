@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/use-cases",
+  "headline": "Reword the Daily briefing card",
+  "detail": "In the Comms section, change the Daily briefing card's description to: \"Every morning, Sauna puts together a briefing on your day from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes, and delivers it to your phone before you wake up.\" Keep the tags and the Copy prompt button as they are. In a later weekly read, check one thing: whether any q10 answer cites sauna.ai/learn/use-cases.",
+  "current_line": "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+  "note": null,
+  "sauna_facts": [
+   "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+   "Scheduled · daily",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings."
+  ],
+  "evidence": [
+   "https://gemini.google/us/overview/daily-brief",
+   "https://zapier.com/automations/personal-productivity/personal-administration/daily-routine-automation/create-weekday-morning-calendar-briefing-for-your-day",
+   "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141",
+   "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+  ]
+ },
+ "input_sha": "8106de4b736a69cd",
+ "candidates": [
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Scheduled · daily",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q10",
+ "round": 2,
+ "rules": "start+added"
+}

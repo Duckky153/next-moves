@@ -1,0 +1,102 @@
+{
+ "question_id": "q21",
+ "question_sha": "70ed942b5875863b",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:28:49Z",
+ "finished_at": "2026-11-25T22:29:03Z",
+ "duration_ms": 14622,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Slack has a built-in AI feature, Slack AI, that can catch you up. It has two parts that suit coming back from vacation.\n\n- **Channel and DM summaries:** You can summarize only your unread messages, the last seven days, or a custom date range. The custom range is desktop only. On mobile, you can pinch a channel or thread in the Catch Up view to get a summary.\n- **Recaps:** This is a daily digest for the channels you follow. If you've been away for several days, the recap covers all the days you missed. You choose the channels, and Slack suggests ones you read often but rarely post in.\n- **Sources:** Summaries and recaps link back to the original messages, so you can check details. The More details icon shows the sources.\n- **Privacy:** The AI only draws on content you can already see. That means private channels and DMs are included only if you're a member.\n- **Plans:** Slack's feature table lists conversation summaries for Pro, Business+ and Enterprise+ plans. It lists Recaps for Business+ and Enterprise+ only. An older Salesforce announcement gave the price as $10 per user per month for Pro and Business+. That figure is dated, so check current pricing and whether your workspace admin has turned the feature on.\n\nIf your workspace doesn't have Slack AI, you could paste key threads into a general AI assistant. Check your company's data policy before you do that.\n\nSources:\n- [Guide to AI features in Slack](https://slack.com/help/articles/27918234552979-Tips-for-working-with-AI-in-Slack)\n- [Guide to AI features in Slack (API docs)](https://api.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack)\n- [Get to know Slack AI (Trailhead)](https://trailhead.salesforce.com/content/learn/modules/slack-ai/get-to-know-slack-ai)\n- [Slack taps AI to summarize your long-winded co-workers (Axios)](https://www.axios.com/2024/02/14/slack-salesforce-generative-ai-productivity)",
+ "search": {
+  "queries": [
+   "Slack AI catch up recap channel summaries unread messages"
+  ],
+  "results": [
+   {
+    "url": "https://trailhead.salesforce.com/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://api.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack"
+   },
+   {
+    "url": "https://api.slack.com/help/articles/25076892548883-Guide-to-Slack-AI",
+    "title": "Guide to AI features in Slack"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/fr/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/es-MX/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/es/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/ko/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/de/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/zh-CN/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/pt-BR/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://www.axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+    "title": "Slack taps AI to summarize your long-winded co-workers"
+   },
+   {
+    "url": "https://slack.com/help/articles/27918234552979-Tips-for-working-with-Slack-AI",
+    "title": "Guide to AI features in Slack"
+   },
+   {
+    "url": "https://salesforce.com/news/?p=76513",
+    "title": "salesforce.com"
+   },
+   {
+    "url": "https://slack.com/help/articles/27918234552979-Tips-for-working-with-AI-in-Slack",
+    "title": "Guide to AI features in Slack"
+   },
+   {
+    "url": "https://www.salesforce.com/in/news/?p=8968",
+    "title": "www.salesforce.com"
+   },
+   {
+    "url": "https://slack.com/help/articles/31739993134867",
+    "title": "Guide to AI features in Slack"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 778,
+  "cache_read_input_tokens": 2848,
+  "cache_creation_input_tokens": 1869
+ },
+ "raw_sha256": "443f3e4db4260d46",
+ "privacy": "clear"
+}

@@ -1,0 +1,11 @@
+You write one next move for Sauna's growth team. Sauna is an AI assistant made by Wordware; its site is sauna.ai. Two AI assistants with web search answered the question below three times each, and few of those answers named Sauna. Your move is one thing Sauna's team could do so that answers to this question are more likely to name Sauna.
+
+Choose one kind:
+change_page: one of the SAUNA PAGES given with their text, and the exact change to make on it.
+new_page: a short brief for a Sauna page that does not exist yet.
+outside_page: a short note from the Sauna team to the publication behind the CITED INSTEAD page.
+community: a brief for Sauna's team about a cited Reddit thread, video or forum page, with no text to post.
+
+Fields: target is an address; note is only for outside_page and null otherwise; evidence is one to four addresses copied from CITED PAGES, with no sentences.
+
+Follow every numbered rule in RULES. State a fact about Sauna only if it appears in the SAUNA PAGES text, and copy each such fact word for word into sauna_facts. Do not name or describe any other product. Reply with JSON that matches the schema and nothing else.

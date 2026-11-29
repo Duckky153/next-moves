@@ -1,0 +1,114 @@
+{
+ "question_id": "q40",
+ "question_sha": "c2ad0a3bd7689a87",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:20:39Z",
+ "finished_at": "2026-11-25T22:20:54Z",
+ "duration_ms": 15583,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several assistants work this way, and Claude is a clear example.\n\n- **Claude:** Its Gmail integration asks for your approval by default before it sends, replies or forwards an email. [9to5Google's August 2026 report](https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval/) says Team and Enterprise owners can let members skip that approval step. I only saw the search summary of that article, not the full text, so check Claude's settings for your plan.\n- **Mistral (Vibe/Work):** It pauses for approval before any action that creates, changes, sends, posts or deletes. See [Mistral's safety and approvals docs](https://docs.mistral.ai/vibe/work/safety-and-approvals).\n- **Other agent tools:** Platforms such as [Composio](https://composio.dev/content/introducing-enhanced-controls-beta) let you set rules. For example, an agent can read freely, confirm before writing, and be blocked from destructive actions.\n\n**Enforcement matters.** A prompt instruction like \"always confirm before sending\" relies on the model following it every time, as [this DEV Community post](https://dev.to/rills_stephen/your-ai-agent-can-send-that-email-did-you-approve-it-5hlo) points out. An approval step built into the software is more reliable. [Zapier's article](https://zapier.com/blog/how-much-should-ai-decide-without-asking/) adds that too many prompts can lead you to approve without reading.\n\nIf you want an assistant that does the work but waits for your OK before anything goes out, Claude with its default approvals is a good choice.\n\nSources:\n- [Claude can now send emails in Gmail even without your approval (9to5Google)](https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval/)\n- [Safety and approvals (Mistral)](https://docs.mistral.ai/vibe/work/safety-and-approvals)\n- [Introducing Enhanced Controls (Composio)](https://composio.dev/content/introducing-enhanced-controls-beta)\n- [Your AI agent can send that email. Did you approve it? (DEV Community)](https://dev.to/rills_stephen/your-ai-agent-can-send-that-email-did-you-approve-it-5hlo)\n- [How much should AI decide without asking (Zapier)](https://zapier.com/blog/how-much-should-ai-decide-without-asking/)",
+ "search": {
+  "queries": [
+   "AI assistant does tasks for you but asks permission before sending emails or taking actions"
+  ],
+  "results": [
+   {
+    "url": "https://www.bluehost.com/help/article/bh-ai-agent-permissions",
+    "title": "AI Agent Permissions & Approval Prompts"
+   },
+   {
+    "url": "https://www.pcworld.com/article/3276905/my-ai-agents-sent-emails-without-my-ok-this-simple-prompt-stops-it.html",
+    "title": "my ai agents sent emails without my ok this simple prompt stops it"
+   },
+   {
+    "url": "https://zapier.com/blog/how-much-should-ai-decide-without-asking.md",
+    "title": "how much should ai decide without asking"
+   },
+   {
+    "url": "https://zapier.com/blog/how-much-should-ai-decide-without-asking/",
+    "title": "how much should ai decide without asking"
+   },
+   {
+    "url": "https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval/",
+    "title": "claude can now send emails in gmail even without your approval"
+   },
+   {
+    "url": "https://9to5google.com/?p=727271",
+    "title": "9to5google.com"
+   },
+   {
+    "url": "https://dev.to/micelclaw/designing-an-ai-approval-system-when-should-your-agent-ask-for-permission-k94",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://contra.com/p/262QgbZY-ai-operations-agent-with-permission-gated",
+    "title": "AI operations agent with permission-gated by Jon OsaghaeAI operations agent with permission-gated by Jon Osaghae"
+   },
+   {
+    "url": "https://dev.to/kristoffer_nordstrom/i-called-them-suggestions-2c0c",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://gumloop.com/blog/human-in-the-loop",
+    "title": "Agents that know when to ask"
+   },
+   {
+    "url": "https://docs.mistral.ai/vibe/work/safety-and-approvals",
+    "title": "Safety and approvals"
+   },
+   {
+    "url": "https://realpython.com/lessons/agents-101-what-agent-can-touch/",
+    "title": "Locked learning resources"
+   },
+   {
+    "url": "https://www.getmailbird.com/ai-email-agents-what-they-can-actually-do-today/",
+    "title": "AI Email Agents: What They Can Actually Do Today"
+   },
+   {
+    "url": "https://www.producthunt.com/p/general/what-can-your-ai-agent-do-without-asking-you-first",
+    "title": "What can your AI agent do without asking you first?"
+   },
+   {
+    "url": "https://composio.dev/content/introducing-enhanced-controls-beta",
+    "title": "Introducing Enhanced Controls (Beta)"
+   },
+   {
+    "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course/tool-approval-fjpd0",
+    "title": "tool approval fjpd0"
+   },
+   {
+    "url": "https://dev.to/rills_stephen/your-ai-agent-can-send-that-email-did-you-approve-it-5hlo",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.producthunt.com/p/kurio-ai-money-assistant/how-do-you-decide-when-an-ai-assistant-should-just-act-versus-ask-you-first",
+    "title": "How do you decide when an AI assistant should just act, versus ask you first?"
+   },
+   {
+    "url": "https://www.mailbutler.io/blog/inside-mailbutler/what-you-can-accomplish-with-mailbutlers-smart-assistant/",
+    "title": "Inside Mailbutler"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1012,
+  "cache_read_input_tokens": 2515,
+  "cache_creation_input_tokens": 2493
+ },
+ "raw_sha256": "69bfc4f6fa39d953",
+ "privacy": "clear"
+}

@@ -1,0 +1,28 @@
+{
+ "version": "pass-v3",
+ "note": "Written before any scored read. A bar missed is reported as missed, with its result.",
+ "reread": {
+  "max_misread_per_question": 1,
+  "min_answers_for_check": 6
+ },
+ "product_sites": {
+  "max_misses": 1
+ },
+ "H": {
+  "what": "On kept-back moves with a code-valid draft of the same kind in both arms, drafts written with the new rules that break at least one new rule are at most half of the drafts written without them that break at least one. Not testable below 6 such pairs or below 3 breaks without the new rules. The all-pairs counts and kind switches are reported beside it.",
+  "max_ratio_num": 1,
+  "max_ratio_den": 2,
+  "min_moves": 6,
+  "min_control_breaks": 3
+ },
+ "P2": {
+  "what": "Of the moves with a change request, at least 3 in 4 have a redraft that follows the rule their request created; a redraft that changed kind is reported as changed kind. Not applicable when no rule was added.",
+  "num": 3,
+  "den": 4
+ },
+ "validity": {
+  "what": "Of the round-1 drafts with a change request, how many Jev says break their own rule; under 3 in 4 and the README calls the correction result weak.",
+  "num": 3,
+  "den": 4
+ }
+}

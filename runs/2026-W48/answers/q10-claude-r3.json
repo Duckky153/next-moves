@@ -1,0 +1,175 @@
+{
+ "question_id": "q10",
+ "question_sha": "349f8ca21e3093bd",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:44:15Z",
+ "finished_at": "2026-11-25T22:44:35Z",
+ "duration_ms": 20118,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You have three kinds of option. Which one fits depends on where your calendar and email live and how much setup you want to do.\n\n**1. Built-in assistant features (least setup)**\n- **Gemini Daily Brief.** It's generated each morning from your email, calendar and past Gemini chats. You can't set the time. It needs a personal Google account, Memory turned on, and Gmail and Calendar connected. It was reported as free in the US. See [Google's overview](https://gemini.google/us/overview/daily-brief/?hl=en-US) and [MindStudio's write-up](https://www.mindstudio.ai/blog/google-gemini-daily-brief-ai-morning-digest/).\n- **ChatGPT Scheduled Tasks.** These run a recurring prompt at a time you choose. Search results say OpenAI retired ChatGPT Pulse in June 2026 and pointed users to Scheduled Tasks instead. You can ask ChatGPT to set up a daily briefing from your interests, past chats and connected apps. Free accounts reportedly get up to three active tasks, though one source says fewer. See [OpenAI's help page on Pulse](https://help.openai.com/articles/12293630-chatgpt-pulse), [Gigazine](https://gigazine.net/gsc_news/en/20260619-chatgpt-scheduled-tasks/) and [TechRadar's hands-on](https://techradar.com/ai-platforms-assistants/i-just-tried-chatgpts-new-scheduled-tasks-feature-and-its-the-closest-thing-yet-to-a-real-ai-assistant).\n- **Claude scheduled tasks.** These can reportedly run hourly, daily, on weekdays or weekly, on paid plans. The source I found for this is older, so check Anthropic's current documentation. See [MindStudio's comparison](https://www.mindstudio.ai/blog/ai-agent-automations-claude-chatgpt-grok-comparison).\n- **Caveat on news.** One reviewer found Gemini's scheduled news prompts returned stories that weren't from the last 24 hours ([Tom's Guide](https://www.tomsguide.com/ai/google-gemini/gemini-now-rivals-chatgpt-in-another-key-feature-heres-how-to-schedule-ai-tasks)). Ask for \"last 24 hours only\" and check the results.\n\n**2. No-code automation (more control)**\nThese tools pull your calendar, unread email, tasks, weather and news. They have an AI write the summary and send it by email, Slack or WhatsApp at a fixed time, such as 7:00 on weekdays.\n- [n8n template](https://n8n.io/workflows/15116)\n- [Make guide](https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141)\n- [Zapier calendar briefing](https://zapier.com/automations/personal-productivity/personal-administration/daily-routine-automation/create-weekday-morning-calendar-briefing-for-your-day)\n\n**3. Tips for any option**\n- Grant read-only access to your calendar, email and task apps where you can.\n- Keep a word limit and ask for the top 3 priorities. A briefing you won't read is useless.\n- Keep facts (meetings, tasks, weather) separate from AI suggestions so you can check them. That's the design in the [AWS Builder Center post](https://builder.aws.com/content/3LMwiDn33mNSBjB2orogUYf49Ix/i-dont-need-another-ai-chatbot-i-need-one-email-that-organizes-my-day).\n\n**My suggestion:** If you use Google, turn on Gemini Daily Brief today. If you want a set time or a specific format, create a ChatGPT or Claude scheduled task with a prompt like this: \"Every weekday at 7:00, summarize today's calendar, urgent unread email and tasks in under 150 words, and list my top 3 priorities.\" Move to n8n or Make only if you need delivery to Slack or WhatsApp, or to tools the assistants can't reach.\n\nMost of these sources are blogs and news articles. I didn't verify current pricing or plan limits, so check each company's official page before you commit.",
+ "search": {
+  "queries": [
+   "AI daily morning briefing automated scheduled tasks calendar email summary",
+   "ChatGPT Pulse daily briefing OR Gemini scheduled actions OR Claude scheduled tasks morning briefing"
+  ],
+  "results": [
+   {
+    "url": "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141.md",
+    "title": "# How to Build an AI Executive Assistant in Make That Emails and Slacks You a Morning Brief"
+   },
+   {
+    "url": "https://builder.aws.com/content/3LMwiDn33mNSBjB2orogUYf49Ix/i-dont-need-another-ai-chatbot-i-need-one-email-that-organizes-my-day",
+    "title": "AWS Builder Center"
+   },
+   {
+    "url": "https://n8n.io/workflows/15116",
+    "title": "Back to Templates"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/how-can-i-set-up-an-ai-powered-daily-briefing-from-my-email-calendar-and-tasks",
+    "title": "Win At Business And Life In An AI World"
+   },
+   {
+    "url": "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141",
+    "title": "How to Build an AI Executive Assistant in Make That Emails and Slacks You a Morning Brief"
+   },
+   {
+    "url": "https://n8n.io/workflows/4385",
+    "title": "Back to Templates"
+   },
+   {
+    "url": "https://zapier.com/automations/personal-productivity/personal-administration/daily-routine-automation/create-weekday-morning-calendar-briefing-for-your-day",
+    "title": "create weekday morning calendar briefing for your day"
+   },
+   {
+    "url": "https://clickup.com/brain/agents/templates/listings/daily-briefer",
+    "title": "Daily Briefer Agent"
+   },
+   {
+    "url": "https://docs.sarvam.ai/work-agents/use-cases/morning-briefings.md",
+    "title": "morning briefings"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/chatgpt-scheduled-tasks-daily-briefings-email-automation/",
+    "title": "chatgpt scheduled tasks daily briefings email automation"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/google-gemini-daily-brief-ai-morning-digest/",
+    "title": "google gemini daily brief ai morning digest"
+   },
+   {
+    "url": "https://gemini.google/am/overview/daily-brief/?hl=en",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://docs.sarvam.ai/cowork/use-cases/morning-briefings.md",
+    "title": "morning briefings"
+   },
+   {
+    "url": "https://ai-retreat.umd.edu/scheduled-tasks-exercise.html",
+    "title": "University of Maryland"
+   },
+   {
+    "url": "https://www.taskade.com/automate/cal-com/daily-booking-brief",
+    "title": "Send a Daily Booking Brief with AI"
+   },
+   {
+    "url": "https://dev.to/daniel_automation/the-morning-routine-that-makes-ai-work-for-you-160i",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://gemini.google/us/overview/daily-brief/?hl=en-US",
+    "title": "daily brief"
+   },
+   {
+    "url": "https://community.openai.com/t/what-has-chatgpt-pulse-done-to-help-you/1371024/30",
+    "title": "What has ChatGPT Pulse done to help you?"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=164335",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://gigazine.net/gsc_news/en/20260619-chatgpt-scheduled-tasks/",
+    "title": "20260619 chatgpt scheduled tasks"
+   },
+   {
+    "url": "https://help-lb.openai.com/en/articles/12293630-chatgpt-pulse",
+    "title": "12293630 chatgpt pulse"
+   },
+   {
+    "url": "https://www.mindstudio.ai/blog/ai-agent-automations-claude-chatgpt-grok-comparison",
+    "title": "ai agent automations claude chatgpt grok comparison"
+   },
+   {
+    "url": "https://techradar.com/ai-platforms-assistants/i-just-tried-chatgpts-new-scheduled-tasks-feature-and-its-the-closest-thing-yet-to-a-real-ai-assistant",
+    "title": "I just tried ChatGPT's new 'Scheduled Tasks' feature — and it's the closest thing yet to a real AI assistant"
+   },
+   {
+    "url": "https://help.openai.com/articles/12293630-chatgpt-pulse",
+    "title": "12293630 chatgpt pulse"
+   },
+   {
+    "url": "https://www.geeky-gadgets.com/chatgpt-pulse/",
+    "title": "chatgpt pulse"
+   },
+   {
+    "url": "https://rkalani1.github.io/agent-builder-field-guide/no-code-automations/",
+    "title": "no code automations"
+   },
+   {
+    "url": "https://siecledigital.fr/2026/06/22/beaucoup-lignorent-chatgpt-dispose-dune-fonction-discrete-pour-vous-faire-gagner-un-temps-precieux/",
+    "title": "beaucoup lignorent chatgpt dispose dune fonction discrete pour vous faire gagner un temps precieux"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/gemini-now-rivals-chatgpt-in-another-key-feature-heres-how-to-schedule-ai-tasks",
+    "title": "Gemini just caught up to ChatGPT in one key way — here’s how to schedule AI tasks"
+   },
+   {
+    "url": "https://dantaylorwatt.substack.com/p/using-ai-to-create-a-personalised",
+    "title": "Using AI to create a personalised daily briefing"
+   },
+   {
+    "url": "https://www.newsbytesapp.com/news/science/openai-introduces-scheduled-tasks-feature-for-chatgpt/story",
+    "title": "ChatGPT can now automate your recurring tasks"
+   },
+   {
+    "url": "https://www.digitbin.com/chatgpt-scheduled-tasks-monitor-apps/",
+    "title": "chatgpt scheduled tasks monitor apps"
+   },
+   {
+    "url": "https://christopheralarcon.com/blog/ai-morning-brief",
+    "title": "ai morning brief"
+   },
+   {
+    "url": "https://www.datamation.com/artificial-intelligence/openai-chatgpt-pulse/",
+    "title": "OpenAI Unveils ChatGPT Pulse for Proactive Updates | Datamation"
+   },
+   {
+    "url": "https://enterprisedna.co/resources/news/openai-chatgpt-scheduled-tasks-autonomous-business-automation-2026",
+    "title": "openai chatgpt scheduled tasks autonomous business automation 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1637,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 4269
+ },
+ "raw_sha256": "281bfce11d0d8cc4",
+ "privacy": "clear"
+}

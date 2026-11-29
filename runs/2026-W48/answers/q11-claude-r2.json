@@ -1,0 +1,102 @@
+{
+ "question_id": "q11",
+ "question_sha": "1df792ef8335096c",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:32:16Z",
+ "finished_at": "2026-11-25T22:32:30Z",
+ "duration_ms": 13913,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several AI tools can draft a weekly status report. Most of them work by reading the place where your team already tracks work.\n\n- **Notion AI** has a [weekly reporting use case](https://www.notion.com/product/ai/use-cases/automate-weekly-reporting). It builds status updates from your team's project tracker and tags team members to review their own sections.\n- **Taskade** has a [Weekly Status Report app](https://www.taskade.com/app/weekly-status-report-kvwukihd11gqlewe?action=clone). Its automations include high-risk alerts, a Monday team report email, and Friday status drafts. A separate [flow](https://www.taskade.com/automate/notion/generate-weekly-notion-report) can read a Notion project database each week and write the report.\n- **ClickUp Brain** has [AI status report prompts](https://clickup.com/p/ai-prompts/status-reports). It pulls out achievements and blockers from raw input. ClickUp also has a [guide to automating the weekly report](https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai/).\n- **Miro** has a [Weekly Update Writer template](https://miro.com/templates/weekly-update-writer/). It takes the latest data from a project table and turns it into a formatted summary.\n\n**If you don't use any of those tools:** you can paste your notes, tickets, or commit lists into a general AI assistant and ask for a draft. This [dev.to guide](https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k) says the AI won't write the update better than you can. What it does is get you past the blank page, so you should still review and edit the draft.\n\n**Choosing:** pick the tool that matches where your team already tracks work, whether that's Notion, ClickUp, Taskade, or Miro. The AI can only report what's in the tracker, so the report will only be as good as the tracker's data.\n\nI ran a single search, so I didn't compare pricing or check how well each tool works.\n\nSources:\n- [Notion: automate weekly reporting](https://www.notion.com/product/ai/use-cases/automate-weekly-reporting)\n- [Taskade Weekly Status Report](https://www.taskade.com/app/weekly-status-report-kvwukihd11gqlewe?action=clone)\n- [Taskade: weekly Notion report](https://www.taskade.com/automate/notion/generate-weekly-notion-report)\n- [ClickUp AI status report prompts](https://clickup.com/p/ai-prompts/status-reports)\n- [ClickUp: automate weekly status report with AI](https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai/)\n- [Miro Weekly Update Writer](https://miro.com/templates/weekly-update-writer/)\n- [DEV: use AI to write weekly team updates](https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k)",
+ "search": {
+  "queries": [
+   "AI tool to automatically write team weekly status report"
+  ],
+  "results": [
+   {
+    "url": "https://clickup.com/blog/how-to-automate-weekly-status-report-with-ai/",
+    "title": "How to Automate Weekly Status Report With AI and Save Hours"
+   },
+   {
+    "url": "https://clickup.com/blog/wp-json/wp/v2/posts/509794",
+    "title": "clickup.com"
+   },
+   {
+    "url": "https://www.notion.com/en-gb/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Back to all use cases"
+   },
+   {
+    "url": "https://www.notion.com/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Back to all use cases"
+   },
+   {
+    "url": "https://www.notion.com/th/product/ai/use-cases/automate-weekly-reporting",
+    "title": "automate weekly reporting"
+   },
+   {
+    "url": "https://www.notion.com/id/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Kembali ke semua kasus penggunaan"
+   },
+   {
+    "url": "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://clickup.com/p/ai-prompts/status-reports",
+    "title": "AI Tools for Status Reporting"
+   },
+   {
+    "url": "https://www.notion.com/it/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Torna a tutti i casi d'uso"
+   },
+   {
+    "url": "https://www.notion.com/de/product/ai/use-cases/automate-weekly-reporting",
+    "title": "Zurück zu allen Anwendungsfällen"
+   },
+   {
+    "url": "https://www.taskade.com/generate/internal-tools/internal-project-status-report",
+    "title": "internal project status report"
+   },
+   {
+    "url": "https://www.taskade.com/app/weekly-status-report-kvwukihd11gqlewe?action=clone",
+    "title": "Weekly Status Report"
+   },
+   {
+    "url": "https://miro.com/templates/weekly-update-writer/",
+    "title": "All templates"
+   },
+   {
+    "url": "https://clickup.com/p/ai/prompts/status-reports",
+    "title": "AI Status Report Assistant"
+   },
+   {
+    "url": "https://www.taskade.com/automate/notion/generate-weekly-notion-report",
+    "title": "Generate Weekly Notion Status Report With AI"
+   },
+   {
+    "url": "https://www.taskade.com/generate/project-management-agent/ai-project-report-generator-agent",
+    "title": "ai project report generator agent"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1090,
+  "cache_read_input_tokens": 2840,
+  "cache_creation_input_tokens": 1737
+ },
+ "raw_sha256": "595a7a4a675db386",
+ "privacy": "clear"
+}

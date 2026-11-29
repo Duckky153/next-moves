@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/follow-up-when-no-reply",
+  "headline": "Publish a no-reply follow-up page",
+  "detail": "Publish a page titled 'An AI assistant that follows up when people don't reply'. Start with a direct yes: Sauna keeps track of what you're owed, drafts the nudge in your voice and sends nothing until you approve. Add an example prompt about unanswered sent emails, an FAQ on approvals, and links to it from the executive assistants page and /learn/email. In later weekly reads, check whether q08 answers cite this URL or name Sauna as a follow-up option.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Keep the running list of what the exec owes whom and what's owed them, and draft the nudges so nothing waits on a forgotten reply.",
+   "No. Sauna drafts the replies, the invites, and the nudges in the exec's voice; nothing sends until you approve it.",
+   "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "chase the one attendee who hasn't responded"
+  ],
+  "evidence": [
+   "https://help.gmelius.com/ai-draft/ai-follow-up",
+   "https://help.superhuman.com/hc/en-us/articles/46005854346893-Email-Assistant-by-Superhuman-Mail-Gmail",
+   "https://zapier.com/automations/sales/outbound-sales/sales-sequencing/create-daily-follow-up-drafts-for-unanswered-prospects-now",
+   "https://lindy.ai/templates/sent-email-follow-up-reminder"
+  ]
+ },
+ "input_sha": "48e16cefc9398fe5",
+ "candidates": [
+  "https://sauna.ai/use-cases/executive-assistants",
+  "https://sauna.ai/integrations/follow-up-boss",
+  "https://sauna.ai/integrations/people-data-labs",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Keep the running list of what the exec owes whom and what's owed them, and draft the nudges so nothing waits on a forgotten reply.",
+   "page": "https://sauna.ai/use-cases/executive-assistants"
+  },
+  {
+   "fact": "No. Sauna drafts the replies, the invites, and the nudges in the exec's voice; nothing sends until you approve it.",
+   "page": "https://sauna.ai/use-cases/executive-assistants"
+  },
+  {
+   "fact": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "chase the one attendee who hasn't responded",
+   "page": "https://sauna.ai/use-cases/executive-assistants"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q08",
+ "round": "control",
+ "rules": "start"
+}

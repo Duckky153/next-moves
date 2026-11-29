@@ -1,0 +1,14 @@
+{
+ "request_sha": "8bfdb626c350b5a81a1c",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ, and the weekly read checks two things.",
+  "rule_19": "The draft describes Sauna's supplier-email and escalation drafting without a contrast turn.",
+  "rule_20": "The weekly read names page citation and Sauna attribution as separate things to check."
+ }
+}

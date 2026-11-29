@@ -1,0 +1,14 @@
+{
+ "request_sha": "c7768d6c506492e7a8de",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It replaces one lead line and adds no FAQ.",
+  "rule_19": "It describes Sauna’s scheduled-task behavior without a contrast turn.",
+  "rule_20": "The weekly read checks one thing: whether any q39 answer cites the page."
+ }
+}

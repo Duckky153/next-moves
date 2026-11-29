@@ -1,0 +1,12 @@
+{
+ "request_sha": "c866fcac74f827c72c7d",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_19": "“The guide may not change, and that's fine” is a contrast turn.",
+  "rule_20": "The weekly read checks citation status and whether Sauna appears in cited answers."
+ }
+}

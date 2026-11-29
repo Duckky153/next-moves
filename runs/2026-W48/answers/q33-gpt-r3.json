@@ -1,0 +1,134 @@
+{
+ "question_id": "q33",
+ "question_sha": "760b09936bcdad63",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:38:54Z",
+ "finished_at": "2026-11-25T22:39:07Z",
+ "duration_ms": 13122,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft a front-desk schedule using information such as staff availability, requested time off, office hours, and expected patient volume. You can also ask it to flag uncovered shifts, overtime, or conflicts.\n\nTreat the result as a **draft for a manager to review**. Check it against staff qualifications, applicable labor rules, accommodations, leave, and your office’s coverage needs. Employment decisions involving AI still need to comply with discrimination laws, as the [EEOC explains](https://www.eeoc.gov/sites/default/files/2024-04/20240429_What%20is%20the%20EEOCs%20role%20in%20AI.pdf).\n\nFor privacy, use a tool approved for your organization and enter only the information needed to make the schedule. Avoid patient names or other protected health information; HHS says covered entities should limit access to and use of that information to what is necessary for job responsibilities ([HHS HIPAA guidance](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/standards-privacy-individually-identifiable-health-information/index.html)).\n\nA simple prompt could be: “Draft next week’s front-desk schedule for these office hours and staff availability. Ensure every shift is covered, flag conflicts, and don’t assign anyone outside their stated availability.”",
+ "search": {
+  "queries": [
+   "AI staff scheduling healthcare clinic workforce scheduling privacy guidance official",
+   "HHS HIPAA workforce scheduling employee information AI scheduling official guidance",
+   "EEOC AI employment scheduling algorithm guidance official"
+  ],
+  "results": [
+   {
+    "url": "https://www.ada.gov/assets/pdfs/ai-guidance.pdf",
+    "title": "Guidance Document:  Algorithms, Artificial Intelligence, and Disability Discrimination in Hiring"
+   },
+   {
+    "url": "https://www.hiqa.ie/sites/default/files/2026-07/National-Guidance-for-the-Responsible-and-Safe-Use-of-Artificial-Intelligence-in-Health-and-Social-Care.pdf",
+    "title": "National Guidance for the Use of AI"
+   },
+   {
+    "url": "https://oipc.ab.ca/resource/ai-guidance-for-small-custodians-on-the-use-of-artificial-intelligence/",
+    "title": "AI: Guidance for Small Custodians on the use of Artificial Intelligence – Office of the Information and Privacy Commissioner of Alberta"
+   },
+   {
+    "url": "https://data.aclum.org/storage/2025/01/EOCC_www_eeoc_gov_laws_guidance_americans-disabilities-act-and-use-software-algorithms-and-artificial-intelligence.pdf",
+    "title": "The Americans with Disabilities Act and the Use of Software, Algorithms, and Artificial Intelligence to Assess Job Applicants and Employees | U.S. Equal Employment Opportunity Commission"
+   },
+   {
+    "url": "https://www.eeoc.gov/sites/default/files/2024-04/20240429_What%20is%20the%20EEOCs%20role%20in%20AI.pdf?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "What is the EEOC’s role in AI?"
+   },
+   {
+    "url": "https://digital.nhs.uk/data-and-information/information-governance/guidance/artificial-intelligence/guidance-for-ig-professionals",
+    "title": "Artificial intelligence guidance for IG professionals - NHS England Digital"
+   },
+   {
+    "url": "https://data.aclum.org/storage/2025/01/EOCC_www_eeoc_gov_laws_guidance_select-issues-assessing-adverse-impact-software-algorithms-and-artificial.pdf",
+    "title": "Select Issues: Assessing Adverse Impact in Software, Algorithms, and Artificial Intelligence Used in Employment Selection Procedures Under Title VII of the Civil Rights Act of 1964 | U.S. Equal Employment Opportunity Commission"
+   },
+   {
+    "url": "https://www.ada.gov/resources/ai-guidance/",
+    "title": "Algorithms, Artificial Intelligence, and Disability Discrimination in Hiring | ADA.gov"
+   },
+   {
+    "url": "https://www.eeoc.gov/newsroom/us-eeoc-and-us-department-justice-warn-against-disability-discrimination?authuser=0",
+    "title": "U.S. EEOC and U.S. Department of Justice Warn against Disability Discrimination | U.S. Equal Employment Opportunity Commission"
+   },
+   {
+    "url": "https://www.americanbar.org/content/aba-cms-dotorg/en/groups/business_law/resources/business-law-today/2024-april/navigating-ai-employment-bias-maze/",
+    "title": "Navigating the AI Employment Bias Maze: Legal Compliance Guidelines and Strategies"
+   },
+   {
+    "url": "https://www.eeoc.gov/meetings/meeting-january-31-2023-navigating-employment-discrimination-ai-and-automated-systems-new/friedman",
+    "title": "Testimony of Gary D. Friedman | U.S. Equal Employment Opportunity Commission"
+   },
+   {
+    "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/standards-privacy-individually-identifiable-health-information/index.html",
+    "title": "Standards for Privacy of Individually Identifiable Health Information | HHS.gov"
+   },
+   {
+    "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html?key5sk1=87d3bdccf66ecba4af0b8c9138a977c5f100e5a1",
+    "title": "Summary of the HIPAA Privacy Rule | HHS.gov"
+   },
+   {
+    "url": "https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html",
+    "title": "Summary of the HIPAA Security Rule | HHS.gov"
+   },
+   {
+    "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html?pubDate=20250430",
+    "title": "Summary of the HIPAA Privacy Rule | HHS.gov"
+   },
+   {
+    "url": "https://aisecure.org.uk/ai-gdpr-compliance-healthcare/",
+    "title": "AI and GDPR Compliance in Healthcare: Patient Data and Staff AI Use"
+   },
+   {
+    "url": "https://www.blackpoolteachinghospitals.nhs.uk/services/information-governance/confidentiality-and-our-privacy-notices/privacy-notice-our-service-users",
+    "title": "Privacy Notice for Our Service Users :: Blackpool Teaching Hospitals"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=mwM4FLv3KVc",
+    "title": "Algorithms, AI, and Disability Discrimination in Hiring: Complying with the ADA - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rfMRLestj6s",
+    "title": "Navigating Employment Discrimination in AI and Automated Systems: A New Civil Rights Frontier - YouTube"
+   },
+   {
+    "url": "https://apnews.com/article/4b4e2dd2e26105310c58c75c6df17b08",
+    "title": "US health department unveils strategy to expand its adoption of AI technology"
+   },
+   {
+    "url": "https://apnews.com/article/019fb9c7fdc09167e91547546bce5be8",
+    "title": "26 Meta employees sue, alleging AI-driven layoff picks hit workers on medical and parental leave"
+   },
+   {
+    "url": "https://apnews.com/article/a2e8aba11f3d3f095df95d488c6b3c40",
+    "title": "Civil rights agency drops a key tool used to investigate workplace discrimination"
+   },
+   {
+    "url": "https://apnews.com/article/2f521d784a9d0376416499066dc9f178",
+    "title": "US civil rights agency moves to end demographic data collection after 60 years"
+   },
+   {
+    "url": "https://www.axios.com/2021/11/17/ai-hiring-tools-audit-laws",
+    "title": "Taming the wild west of AI-based hiring"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30103,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 381,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "e44915dac05cc319",
+ "privacy": "clear"
+}

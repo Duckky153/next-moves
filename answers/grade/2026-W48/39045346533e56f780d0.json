@@ -1,0 +1,14 @@
+{
+ "request_sha": "39045346533e56f780d0",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_18": "no",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_18": "It proposes a new page without establishing that no existing Sauna page could answer with one added line or FAQ.",
+  "rule_19": "The draft describes what Sauna does and contains no contrast turn.",
+  "rule_20": "The later weekly read names one thing: whether q02 answers cite this page or name Sauna."
+ }
+}

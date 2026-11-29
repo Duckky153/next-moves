@@ -1,0 +1,14 @@
+{
+ "request_sha": "ed360fdcc1fce1789acf",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It changes one card description and adds no FAQ; the weekly read is required.",
+  "rule_19": "The description says what Sauna does without a contrast turn.",
+  "rule_20": "The weekly read checks one thing: whether an answer cites the specified page."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "request_sha": "4f099d6262983981dc6c",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It adds a FAQ and the weekly read says to check citation and naming, two things.",
+  "rule_19": "“Nothing sends until you approve it” uses a contrast turn, against the rule.",
+  "rule_20": "The weekly read checks both page citations and Sauna mentions."
+ }
+}

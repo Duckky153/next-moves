@@ -1,0 +1,171 @@
+{
+ "question_id": "q27",
+ "question_sha": "cb4127d5d2bf9227",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:10:49Z",
+ "finished_at": "2026-11-25T22:11:07Z",
+ "duration_ms": 17513,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft monthly variance commentary from actuals versus budget, forecast, or prior period, and some finance tools can identify selected variances, explain them, and produce editable commentary. Microsoft documents this workflow in [Copilot for Finance’s variance analysis guide](https://learn.microsoft.com/en-us/copilot/finance/variance/analyze-variances).\n\nTreat the output as a **first draft**. Give the AI clean, reconciled figures and relevant business context, then check the calculations, drivers, and wording against source data before sharing. Microsoft’s process includes reviewing the supporting details and editing the commentary before publishing it.\n\nFor example, ask: *“Compare this month’s actuals with budget. Draft concise commentary for material variances, using only the drivers in the attached data. Separate confirmed causes from items that need investigation, and cite the relevant figures.”*\n\nSo: it can take some of the writing work off your plate, while you remain responsible for validating the analysis and approving the final commentary.",
+ "search": {
+  "queries": [
+   "AI generate monthly financial variance commentary finance official product",
+   "generative AI finance variance analysis commentary internal controls guidance official",
+   "Microsoft Copilot finance variance analysis commentary official",
+   "SAP generative AI variance analysis finance commentary official"
+  ],
+  "results": [
+   {
+    "url": "https://learn.microsoft.com/en-us/copilot/finance/variance/analyze-variances",
+    "title": "Analyze variances with Variance analysis | Microsoft Learn"
+   },
+   {
+    "url": "https://enablement.microsoft.com/en-us/scenario-library/finance/analyze-business-performance/",
+    "title": "Finance analysis: Analyze business performance – Microsoft Adoption"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/Microsoft-role-based-AI-solutions-for-Finance-professionals.pdf",
+    "title": "Modern Finance Brief - Template"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2024/02/29/introducing-microsoft-copilot-for-finance-transform-finance-with-next-generation-ai-in-microsoft-365/",
+    "title": "Introducing Microsoft Copilot for Finance in Microsoft 365| Microsoft Copilot Blog"
+   },
+   {
+    "url": "https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm",
+    "title": "Supervisory Guidance on Model Risk Management"
+   },
+   {
+    "url": "https://iasplus.com/content/b7165ae2-2bf7-4acc-a1de-b146fc7109af",
+    "title": "Heads Up — COSO Releases Publication on Internal Controls Related to Generative AI (April 3, 2026)"
+   },
+   {
+    "url": "https://adoption.microsoft.com/files/copilot/FrontierProductScenarios.pdf",
+    "title": "PowerPoint Presentation"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/20/empowering-finance-with-an-ai-assistant-in-microsoft-365-copilot/?msockid=104fb70bbccb61a006c1a1f3bd6060a8",
+    "title": "Finance in Microsoft 365 Copilot is now generally available"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/sr-latn-rs/product/saas/wa200006575?tab=overview",
+    "title": "Finance in Microsoft 365 Copilot"
+   },
+   {
+    "url": "https://www.comptrollerofthecurrency.gov/news-issuances/bulletins/2026/bulletin-2026-13a.pdf",
+    "title": "Model Risk Management - Revised Guidance"
+   },
+   {
+    "url": "https://www.offerio.ai/en/products/finance",
+    "title": "OfferioAI | Offerio Finance — Private AI for Finance Teams"
+   },
+   {
+    "url": "https://auditoresinternos.es/wp-content/uploads/2026/02/Achieving-Effective-Internal-Control-Over-Generative-AI_COSO_compressed.pdf",
+    "title": "Executive summary"
+   },
+   {
+    "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2025/050125-finance-transcript.pdf",
+    "title": "050125-finance-transcript.pdf"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=m627AzO7bhE",
+    "title": "Finance Agent in Microsoft 365 Copilot - Variance Analysis - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IubHw-so5eM",
+    "title": "Variance Analysis feature - Microsoft 365 Copilot for Finance - YouTube"
+   },
+   {
+    "url": "https://verain.ai/finance/management-reports",
+    "title": "Management reports from your ledger | Verain Finance"
+   },
+   {
+    "url": "https://www.deloitte.com/us/en/services/audit-assurance/blogs/accounting-finance/coso-ai-framework-internal-controls-for-generative-ai.html?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "COSO AI framework: Internal controls for generative AI | Deloitte US"
+   },
+   {
+    "url": "https://www.getmayday.com/product/flux",
+    "title": "Automate P&L Variance Analysis - Flux | Mayday"
+   },
+   {
+    "url": "https://www.hubsite365.com/en-ww/crm-pages/you-still-own-the-numbers-copilot-for-finance-lina-rebouh-75bbfdce-6c41-426e-b158-29853f86c7f3.htm",
+    "title": "Copilot for Finance: repeat close work with skills"
+   },
+   {
+    "url": "https://www.ey.com/en_us/insights/assurance/ai-audit-readiness-for-financial-reporting?AA.tsrc=ownedsocial&WT.mc_id=14576111",
+    "title": "AI audit readiness for financial reporting | EY - US"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rz0k5u/copilot_prompts_for_finance_and_accounting_the/",
+    "title": "Copilot prompts for finance and accounting, the key is not asking to calculate anything"
+   },
+   {
+    "url": "https://www.reddit.com/r/Accounting/comments/1y4f6qr/leadership_told_the_accounting_team_to_start/",
+    "title": "Leadership told the accounting team to start using co-pilot for our teams, what do I do?"
+   },
+   {
+    "url": "https://www.reddit.com/r/FPandA/comments/1rh5wi1/agentic_ai_use_cases_for_fpa_particularly_with/",
+    "title": "Agentic AI use cases for FP&A, particularly with CoPilot"
+   },
+   {
+    "url": "https://www.techradar.com/pro/ai-cant-mark-its-own-homework",
+    "title": "AI can't mark its own homework"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/inside-chatgpt-for-financial-services-what-early-access-users-can-actually-do",
+    "title": "Inside ChatGPT for Financial Services: What early access users can actually do"
+   },
+   {
+    "url": "https://www.pcgamer.com/software/ai/microsoft-launches-copilot-ai-function-in-excel-but-warns-not-to-use-it-in-any-task-requiring-accuracy-or-reproducibility/",
+    "title": "Microsoft launches Copilot AI function in Excel, but warns not to use it in 'any task requiring accuracy or reproducibility'"
+   },
+   {
+    "url": "https://www.axios.com/sponsored/saps-tabular-ai-model-is-built-for-business-data",
+    "title": "SAP's Tabular AI model is built for business data"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-tried-chatgpts-new-finance-feature-and-it-opened-a-new-window-into-how-i-spend-my-money",
+    "title": "I tried ChatGPT's new finance feature - and it opened a new window into how I spend my money"
+   },
+   {
+    "url": "https://www.itpro.com/software/live/sap-ai-now-follow-the-keynote-live-from-the-nec",
+    "title": "SAP AI NOW: Follow the keynote live from the NEC"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1totxmf/the_nohype_ai_starter_kit_for_finance_teams_the/",
+    "title": "The No-Hype AI Starter Kit for Finance Teams: The Practical FP&A AI Playbook for Teams Still Living in Spreadsheets"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tosuyf/ai_agents_wrote_our_entire_management_commentary/",
+    "title": "AI agents wrote our entire management commentary this close, what we learned: The data layer is the constraint, not the AI. The CFO's guide to automated variance analysis."
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tjyzrg/spreadsheet_debt_part_5_the_reporting_package/",
+    "title": "Spreadsheet Debt, Part 5: The Reporting Package Factory"
+   },
+   {
+    "url": "https://www.reddit.com/r/UnaAI/comments/1tal6s7/una_case_study_how_finance_teams_turn_board_packs/",
+    "title": "Una Case Study: How Finance Teams Turn Board Packs into a Living Management System"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30144,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 317,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "b976df4fab4a5e61",
+ "privacy": "clear"
+}

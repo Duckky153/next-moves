@@ -1,0 +1,14 @@
+{
+ "request_sha": "5ef042cecf9979aa7b39",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It rewrites the H1 and adds app descriptions plus a link, combining multiple edits.",
+  "rule_19": "The draft describes what Sauna does without using a contrast turn.",
+  "rule_20": "The later weekly read checks one thing: whether the page is cited and Sauna is named."
+ }
+}

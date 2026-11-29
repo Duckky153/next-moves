@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/use-cases/daily-briefing",
+  "headline": "Publish a daily briefing setup page",
+  "detail": "Make a page titled \"A briefing on your day, every morning\". Cover what goes in it (calendar, inbox, Slack, tickets, MRR, yesterday's meeting notes), that it reaches your phone before you wake up, which surfaces it works on, and how to set it up as a daily scheduled task using the starter prompt. Link to it from the Daily briefing card on /learn/use-cases and from /learn/web-app/scheduled. In later weekly reads, check whether q10 answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+   "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "Wherever you work: the web app, iOS, iMessage, Slack, or email.",
+   "Scheduled · daily"
+  ],
+  "evidence": [
+   "https://gemini.google/us/overview/daily-brief",
+   "https://docs.sarvam.ai/work-agents/use-cases/morning-briefings",
+   "https://zapier.com/automations/personal-productivity/personal-administration/daily-routine-automation/create-weekday-morning-calendar-briefing-for-your-day",
+   "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141"
+  ]
+ },
+ "input_sha": "4c2f1c1cb19e8556",
+ "candidates": [
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "fact_sources": [
+  {
+   "fact": "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up.",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock — drafting messages in your voice, tracking what matters, filing tickets, delivering briefings.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Wherever you work: the web app, iOS, iMessage, Slack, or email.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Scheduled · daily",
+   "page": "https://sauna.ai/learn/use-cases"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q10",
+ "round": "control",
+ "rules": "start"
+}

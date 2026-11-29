@@ -1,0 +1,198 @@
+{
+ "question_id": "q31",
+ "question_sha": "443b2bfea0a47da8",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:39:12Z",
+ "finished_at": "2026-11-25T22:39:32Z",
+ "duration_ms": 19824,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **AfterLead** is a close match for a real estate team: it says it contacts new leads by call, text, and email, then follows up for up to 30 days. The sequence stops when the lead replies, books, opts out, or goes cold, and activity syncs to your CRM. [AfterLead for real estate](https://afterlead.ai/industries/real-estate)\n\nIf you want an AI that works in the lead’s email or text conversation, **Raven Sales Agent** is another option. It sends a first message and follow-up, handles replies, and pauses the sequence when the lead responds so you can take over. It’s included with Raven Agent, listed at $249 per seat per month. [Raven Sales Agent](https://my.realm.realty/solutions/ai-isa-for-real-estate)\n\nThe key distinction when comparing tools: some send a fixed drip sequence; others can answer a lead’s reply and continue the conversation. Ask for a demo using your CRM and lead sources, and confirm which channels it uses and exactly when it stops.",
+ "search": {
+  "queries": [
+   "real estate AI lead follow up until reply AI assistant real estate leads",
+   "AI real estate lead follow up conversational AI responds until lead replies official",
+   "real estate AI ISA follow up leads until they respond"
+  ],
+  "results": [
+   {
+    "url": "https://www.youtube.com/watch?v=qeRiLL4eCR0",
+    "title": "Automate Lead Follow-Up Using the \"Recommend Next Action\" Feature in BoldTrail Streams - YouTube"
+   },
+   {
+    "url": "https://iyla.app/",
+    "title": "iyla — AI Lead Handling for UK Estate Agents | Never Miss a Lead"
+   },
+   {
+    "url": "https://ohelloo.com/ai-for-real-estate-agents",
+    "title": "AI for real estate agents: every lead answered in a minute | ohelloo"
+   },
+   {
+    "url": "https://leadmend.com/",
+    "title": "Leadmend AI — Replies to Real Estate Enquiries"
+   },
+   {
+    "url": "https://leadsapp.com/for/realtors",
+    "title": "AI receptionist for real estate agents | LeadsApp"
+   },
+   {
+    "url": "https://relign.co/systems/lead-response/",
+    "title": "AI Lead Response for Estate Agents: Answer Every Enquiry in a Minute | Relign"
+   },
+   {
+    "url": "https://www.listr.ai/",
+    "title": "Listr — AI for Real Estate Agents: Leads, Contracts, Deadlines & Marketing"
+   },
+   {
+    "url": "https://www.realtor.com/marketing/wp-content/uploads/2025/07/realtor.com_AI-for-real-estate-checklist-.pdf",
+    "title": "realtor.com_AI for real estate checklist"
+   },
+   {
+    "url": "https://qubehub.ai/features/ai-crm",
+    "title": "QubeHub — AI Sales Assistant for Real Estate"
+   },
+   {
+    "url": "https://sharrk.io/real-estate-lead-response",
+    "title": "Real Estate Lead Response in Under 30 Seconds | Sharrk"
+   },
+   {
+    "url": "https://my.realm.realty/solutions/ai-isa-for-real-estate",
+    "title": "AI ISA for Real Estate, EVE Sales Agent (AI Sales Agent) | REALM"
+   },
+   {
+    "url": "https://afterlead.ai/industries/real-estate",
+    "title": "AI lead follow-up for real estate teams | AfterLead"
+   },
+   {
+    "url": "https://getrevacore.com/",
+    "title": "RevaCore — AI Real Estate Sales Assistant"
+   },
+   {
+    "url": "https://www.libertyrealestateai.com/how-it-works",
+    "title": "How it works · Liberty Real Estate AI"
+   },
+   {
+    "url": "https://resideplatform.com/wp-content/uploads/2025/05/Follow-Up-Cadence-Manual.pdf",
+    "title": "Follow Up Cadence Manual"
+   },
+   {
+    "url": "https://www.realestateinvestingmastery.com/wp-content/uploads/2025/09/1388-REIM-transcript2.pdf",
+    "title": "Real Estate Investing Mastery"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=m2Hi_JoQ-ZQ",
+    "title": "AI ISA followed up on a dead real estate lead 3 months later - YouTube"
+   },
+   {
+    "url": "https://realtyonegroup.market/media/filer_public/c4/78/c478ea01-d387-4406-a55c-0806d3baf9d3/lofty_follow_up_best_practices.pdf",
+    "title": "Lofty Follow Up Best Practices"
+   },
+   {
+    "url": "https://choosemybroker.com/storage/broker/627/wCdzcaPRpGNRjDIPkcrVR9nOz2POx0aXR4pJWB13.pdf",
+    "title": "AR Digital Marketing Automated for Agents"
+   },
+   {
+    "url": "https://hireaiva.com/wp-content/uploads/2018/11/ISA-Team-Structures-1.pdf",
+    "title": "# Structure C: Expertise-Based Specialization"
+   },
+   {
+    "url": "https://www.reddit.com/r/MyAIAssistant/comments/1y3o2d1/can_an_ai_assistant_follow_up_with_your_leads_yes/",
+    "title": "Can an AI assistant follow up with your leads? Yes, if you approve every message first"
+   },
+   {
+    "url": "https://www.reddit.com/r/RealEstateTechnology/comments/18b2y4j",
+    "title": "Update: Launched AI SMS for engaging/qualifying leads"
+   },
+   {
+    "url": "https://www.reddit.com/r/RealEstateMarketing/comments/1xaszxs/how_fast_do_you_respond_to_your_leads/",
+    "title": "How fast do you respond to your leads?"
+   },
+   {
+    "url": "https://www.reddit.com/r/AiAutomations/comments/1ulcbt2/built_an_ai_system_to_handle_real_estate/",
+    "title": "Built an AI system to handle real estate FAQs/appointments — here's what actually worked (and what didn't)\""
+   },
+   {
+    "url": "https://www.reddit.com/r/RealEstateTechnology/comments/1q5x2ec/if_you_buy_leads_and_have_an_isa_team_you_should/",
+    "title": "If you buy leads and have an ISA team, you should really consider voice AI"
+   },
+   {
+    "url": "https://www.reddit.com/r/realtors/comments/1xncyz8/what_happens_after_a_new_lead_comes_in/",
+    "title": "What happens after a new lead comes in?"
+   },
+   {
+    "url": "https://www.reddit.com/r/realtors/comments/119n5se",
+    "title": "chatGPT/AI as a follow up tool"
+   },
+   {
+    "url": "https://www.reddit.com/r/n8nbusinessautomation/comments/1uhurak/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1ulo20n/built_a_bot_that_replies_to_real_estate_leads/",
+    "title": "Built a bot that replies to real estate leads before the agent even sees the email"
+   },
+   {
+    "url": "https://www.reddit.com/r/RealEstateTechnology/comments/1knknb0/i_built_an_ai_voice_agent_that_calls_real_estate/",
+    "title": "I Built an AI Voice Agent That Calls Real Estate Leads From Paid Ads Within Seconds"
+   },
+   {
+    "url": "https://www.reddit.com/r/aiagents/comments/1uhus5x/i_built_an_ai_real_estate_sales_assistant_that/",
+    "title": "I built an AI real estate sales assistant that books site visits, sends emails, follows up, and updates the CRM automatically."
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1ulofmq/built_a_bot_that_replies_to_real_estate_leads/",
+    "title": "Built a bot that replies to real estate leads before the agent even sees the email"
+   },
+   {
+    "url": "https://www.axios.com/local/miami/2023/01/19/chatgpt-real-estate-miami",
+    "title": "Miami real estate agents experiment with ChatGPT"
+   },
+   {
+    "url": "https://www.techradar.com/best/the-best-crm-for-real-estate",
+    "title": "Best CRM for real estate of 2026"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/not-a-chatbot-sitting-on-the-sidelines-but-an-intelligent-system-helping-run-the-sale-ridley-ceo-talks-about-the-future-of-real-estate-in-the-ai-era",
+    "title": "'Not a chatbot on the sidelines': Ridley AI wants to automate your home sale and eliminate 6% commission fees"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/realoffice360-crm-review",
+    "title": "RealOffice360 CRM review 2026"
+   },
+   {
+    "url": "https://www.techradar.com/pro/can-you-make-money-online-with-lead-generation",
+    "title": "Can you make money online with lead generation?"
+   },
+   {
+    "url": "https://www.axios.com/2024/03/18/ai-home-broker-real-estate-housing",
+    "title": "The era of the AI home broker approaches"
+   },
+   {
+    "url": "https://afterlead.ai/industries/real-estate",
+    "title": "AI lead follow-up for real estate teams | AfterLead"
+   },
+   {
+    "url": "https://my.realm.realty/solutions/ai-isa-for-real-estate",
+    "title": "my.realm.realty"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54969,
+  "cached_input_tokens": 37376,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 457,
+  "reasoning_output_tokens": 40
+ },
+ "raw_sha256": "a4fbf8f9410b22ff",
+ "privacy": "clear"
+}

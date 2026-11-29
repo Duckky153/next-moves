@@ -1,0 +1,106 @@
+{
+ "question_id": "q15",
+ "question_sha": "0d27af9feb434343",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:24:32Z",
+ "finished_at": "2026-11-25T22:24:45Z",
+ "duration_ms": 13089,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several AI meeting tools can email a recap to attendees after a meeting. Check which one works with the video platform you already use.\n\n- **Dialpad:** Its [AI Recaps](https://www.dialpad.com/uk/blog/ai-meeting-assistant/) generate a summary automatically when a call ends and send it to attendees.\n- **Webex:** With AI Assistant turned on, the [post-meeting email](https://help.webex.com/article/nslyqzx) includes the summary and action items. It also includes the recording link if recording is on. If the host has enabled sharing with delegates, the delegates get the email too.\n- **Otter.ai:** Its [OtterPilot assistant](https://techcrunch.com/?p=2484388) can share notes with everyone invited to the meeting or with a chosen group.\n- **Mixmax:** It [writes recaps with action items and sends follow-ups from Gmail](https://www.mixmax.com/why-mixmax/automate-meeting-recaps-follow-ups/). A [review step before sending](https://www.mixmax.com/why-mixmax/ai-meeting-recap-action-items-email/) may be available, but I didn't confirm that.\n- **Build your own:** A [Zapier template](https://zapier.com/templates/details/send-ai-meeting-summaries-and-follow-ups-to-attendees) can send AI summaries and follow-ups to attendees. An [n8n workflow](https://n8n.io/workflows/5197-automated-meeting-recording-and-ai-summaries-with-google-calendar-vexa-and-llama-32/) can record, transcribe, summarize and email participants.\n\nThe search results didn't say how these tools handle external guests. They also didn't say whether each one can send without a review step. Check both before relying on one, because an unreviewed summary could go to people outside your company.\n\nSources:\n- [Dialpad AI meeting assistant](https://www.dialpad.com/uk/blog/ai-meeting-assistant/)\n- [Webex AI summaries](https://help.webex.com/article/nslyqzx)\n- [Otter.ai meeting assistant (TechCrunch)](https://techcrunch.com/?p=2484388)\n- [Mixmax: automate meeting recaps](https://www.mixmax.com/why-mixmax/automate-meeting-recaps-follow-ups/)\n- [Mixmax: AI meeting recap action items email](https://www.mixmax.com/why-mixmax/ai-meeting-recap-action-items-email/)\n- [Zapier template](https://zapier.com/templates/details/send-ai-meeting-summaries-and-follow-ups-to-attendees)\n- [n8n workflow](https://n8n.io/workflows/5197-automated-meeting-recording-and-ai-summaries-with-google-calendar-vexa-and-llama-32/)",
+ "search": {
+  "queries": [
+   "AI meeting assistant automatically emails recap summary to all attendees after meeting"
+  ],
+  "results": [
+   {
+    "url": "https://www.adobe.com/kw_en/acrobat/generative-ai-pdf/how-to-videos/send-a-quick-meeting-recap.html",
+    "title": "send a quick meeting recap"
+   },
+   {
+    "url": "https://www.adobe.com/in/acrobat/generative-ai-pdf/how-to-videos/send-a-quick-meeting-recap.html",
+    "title": "send a quick meeting recap"
+   },
+   {
+    "url": "https://www.adobe.com/au/acrobat/generative-ai-pdf/how-to-videos/send-a-quick-meeting-recap.html",
+    "title": "send a quick meeting recap"
+   },
+   {
+    "url": "https://techcrunch.com/?p=2484388",
+    "title": "Otter.ai new meeting assistant"
+   },
+   {
+    "url": "https://zapier.com/templates/details/send-ai-meeting-summaries-and-follow-ups-to-attendees",
+    "title": "Send AI meeting summaries and follow-ups to attendees"
+   },
+   {
+    "url": "https://zapier.com/automations/personal-productivity/ai-assisted-productivity/ai-meeting-summaries/send-ai-meeting-summaries-to-session-attendees-and-clients",
+    "title": "send ai meeting summaries to session attendees and clients"
+   },
+   {
+    "url": "https://www.dialpad.com/uk/blog/ai-meeting-assistant/",
+    "title": "Dialpad Logo"
+   },
+   {
+    "url": "https://www.dialpad.com/fr/blog/ai-meeting-assistant/",
+    "title": "Dialpad Logo"
+   },
+   {
+    "url": "https://dev.to/qasim157/meeting-follow-ups-without-a-human-in-the-loop-1m84",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.mixmax.com/why-mixmax/ai-meeting-recap-action-items-email/",
+    "title": "ai meeting recap action items email"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/knowledgebase/meeting-ai-automatic-research-delivery",
+    "title": "meeting ai automatic research delivery"
+   },
+   {
+    "url": "https://n8n.io/workflows/5197-automated-meeting-recording-and-ai-summaries-with-google-calendar-vexa-and-llama-32/",
+    "title": "5197 automated meeting recording and ai summaries with google calendar vexa and llama 32"
+   },
+   {
+    "url": "https://www.producthunt.com/@nightcro/activity",
+    "title": "All activity"
+   },
+   {
+    "url": "https://www.mixmax.com/why-mixmax/automate-meeting-recaps-follow-ups/",
+    "title": "automate meeting recaps follow ups"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-compile-and-send-meeting-summaries",
+    "title": "- Meeting Automation"
+   },
+   {
+    "url": "https://help.webex.com/article/nslyqzx",
+    "title": "Webex App | AI generated meeting summaries and transcripts in recordings"
+   },
+   {
+    "url": "https://help.webex.com/en-us/article/nl0bttab",
+    "title": "In this article"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1055,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 1991
+ },
+ "raw_sha256": "f5c9851dc15f2ca0",
+ "privacy": "clear"
+}

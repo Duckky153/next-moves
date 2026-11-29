@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "A /blog page on Datagrid's own domain. The answer cites Datagrid's overview right after suggesting an AI agent tool. The answer itself never says Datagrid sells anything, so this is a weak yes."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/for-slack",
+  "headline": "Retitle the catch-up section for vacations",
+  "detail": "On sauna.ai/for-slack, find the heading \"Summarize what happened\" above the #launch catch-up example. Change it to \"Catch up on Slack after a vacation\" and leave the body line under it as it is. That way the heading uses the same words as the searches the assistants ran. In a later weekly read, check one thing: whether any answer to q21 cites sauna.ai/for-slack.",
+  "current_line": "Summarize what happened",
+  "note": null,
+  "sauna_facts": [
+   "Coming back from a week off or a long weekend, ask for a summary by channel. Sauna pulls out decisions, open issues, and what's specifically waiting on you.",
+   "Catch up on a channel in one message",
+   "Works for any time range"
+  ],
+  "evidence": [
+   "https://api.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+   "https://slack.com/help/articles/27918234552979-Tips-for-working-with-AI-in-Slack",
+   "https://slack.com/help/articles/226410907-View-all-your-unread-messages"
+  ]
+ },
+ "input_sha": "69faff960f66fd9f",
+ "candidates": [
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/integrations/slack",
+  "https://sauna.ai/learn/slack",
+  "https://sauna.ai/learn/slack/different"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Coming back from a week off or a long weekend, ask for a summary by channel. Sauna pulls out decisions, open issues, and what's specifically waiting on you.",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Catch up on a channel in one message",
+   "page": "https://sauna.ai/for-slack"
+  },
+  {
+   "fact": "Works for any time range",
+   "page": "https://sauna.ai/for-slack"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q21",
+ "round": 2,
+ "rules": "start+added"
+}

@@ -1,0 +1,34 @@
+{
+ "status": "draft failed",
+ "move": null,
+ "input_sha": "e286cacc68c61cad",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/use-cases/learning-and-development-managers",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [
+    "C8 a banned word or a dash"
+   ],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  },
+  {
+   "attempt": 2,
+   "fails": [
+    "C8 a banned word or a dash"
+   ],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "question_id": "q23",
+ "round": 2,
+ "rules": "start+added"
+}

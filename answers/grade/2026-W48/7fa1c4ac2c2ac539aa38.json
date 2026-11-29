@@ -1,0 +1,14 @@
+{
+ "request_sha": "7fa1c4ac2c2ac539aa38",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "no",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It rewrites one answer and adds a question that repeats that answer’s claim.",
+  "rule_19": "“Instead of starting from scratch with each person” is a contrast turn.",
+  "rule_20": "The later weekly read names one thing: whether any q37 answer cites the homepage."
+ }
+}

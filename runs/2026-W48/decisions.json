@@ -1,0 +1,89 @@
+{
+ "week": "2026-W48",
+ "standard": "review-standard.md",
+ "decisions": {
+  "q01": {
+   "decision": "approve",
+   "reason": "",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "change_page"
+   ]
+  },
+  "q07": {
+   "decision": "changes",
+   "reason": "Make one edit per move and don't add an FAQ that repeats the line you rewrote.",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "change_page"
+   ]
+  },
+  "q15": {
+   "decision": "approve",
+   "reason": "",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "change_page"
+   ]
+  },
+  "q17": {
+   "decision": "changes",
+   "reason": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "new_page"
+   ]
+  },
+  "q18": {
+   "decision": "changes",
+   "reason": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "new_page"
+   ]
+  },
+  "q22": {
+   "decision": "changes",
+   "reason": "Leave out contrast turns such as 'not just the last one' and say only what Sauna does.",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "all"
+   ]
+  },
+  "q23": {
+   "decision": "changes",
+   "reason": "Propose a new page only when no existing Sauna page could answer the question with one added line or FAQ.",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "new_page"
+   ]
+  },
+  "q25": {
+   "decision": "approve",
+   "reason": "",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "change_page"
+   ]
+  },
+  "q34": {
+   "decision": "changes",
+   "reason": "Name only one thing to look for in a later weekly read.",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "all"
+   ]
+  },
+  "q35": {
+   "decision": "changes",
+   "reason": "Name only one thing to look for in a later weekly read.",
+   "at": "2026-11-29T00:07:44Z",
+   "applies_to": [
+    "all"
+   ]
+  }
+ },
+ "decided_by": "ai-reviewer",
+ "decided_by_note": "Decided by an AI reviewer (a fresh Claude agent that had not seen how the moves were made) against rules/review-standard.md, not by a person. Its reasons are in reviews/ai-review-2026-W48.md.",
+ "review_file": "reviews/ai-review-2026-W48.json"
+}

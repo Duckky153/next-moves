@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "The domain name points to a company selling AI consulting services, and this page is its blog. The answer calls it an industry guide, so this is a borderline call."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

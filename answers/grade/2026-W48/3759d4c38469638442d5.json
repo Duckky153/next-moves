@@ -1,0 +1,14 @@
+{
+ "request_sha": "3759d4c38469638442d5",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "no",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It renames and rewrites the FAQ answer, then adds a link and multiplayer FAQ content.",
+  "rule_19": "The answer contrasts asking without interruption, and the current line contrasts coordination with starting from scratch.",
+  "rule_20": "The weekly read check names one thing: whether a read cites either listed Sauna URL."
+ }
+}

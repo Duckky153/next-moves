@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/web-app/scheduled",
+  "headline": "Name scheduled tasks in the lead line",
+  "detail": "Under the Scheduled heading, replace the lead with: \"Scheduled tasks let Sauna, your AI assistant, run recurring work tasks on a schedule. Pick a cadence (Once, Hourly, Daily, Weekdays or Weekly), write the prompt, choose where the result lands, and Sauna runs it in the cloud around the clock.\" In a later weekly read, check one thing: whether any q39 answer cites sauna.ai/learn/web-app/scheduled.",
+  "current_line": "Recurring work that runs on a timer. Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+  "note": null,
+  "sauna_facts": [
+   "Recurring work that runs on a timer. Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+   "Five cadences available: Once , Hourly , Daily , Weekdays , Weekly .",
+   "Sauna runs in the cloud around the clock",
+   "Sauna is an AI agent that learns how you and your team work, remembers everything that matters, and acts on your behalf."
+  ],
+  "evidence": [
+   "https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules",
+   "https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents",
+   "https://learn.microsoft.com/azure/sre-agent/scheduled-tasks",
+   "https://docs.sarvam.ai/cowork/build/scheduled-tasks"
+  ]
+ },
+ "input_sha": "56c4f2f93dacae73",
+ "candidates": [
+  "https://sauna.ai/learn/web-app/scheduled",
+  "https://sauna.ai/compare/replit-agent",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Recurring work that runs on a timer. Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own.",
+   "page": "https://sauna.ai/learn/web-app/scheduled"
+  },
+  {
+   "fact": "Five cadences available: Once , Hourly , Daily , Weekdays , Weekly .",
+   "page": "https://sauna.ai/learn/web-app/scheduled"
+  },
+  {
+   "fact": "Sauna runs in the cloud around the clock",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna is an AI agent that learns how you and your team work, remembers everything that matters, and acts on your behalf.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q39",
+ "round": 2,
+ "rules": "start+added"
+}

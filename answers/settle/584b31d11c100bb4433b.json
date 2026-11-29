@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "The answer lists GPT for Work with Asana, Slack and Zapier and calls most sources vendor-written listicles. The page sits on that company's own /blog path."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

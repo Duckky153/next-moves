@@ -1,0 +1,129 @@
+{
+ "question_id": "q03",
+ "question_sha": "dce19563ed92fdc9",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:32:24Z",
+ "finished_at": "2026-11-25T22:32:31Z",
+ "duration_ms": 7503,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Microsoft Copilot in Outlook** can automatically reschedule eligible personal appointments and one-on-one meetings when conflicts arise. You set acceptable times, and Outlook notifies you when Copilot moves an event. [Microsoft’s setup and feature details](https://support.microsoft.com/en-us/office/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams)",
+ "search": {
+  "queries": [
+   "AI assistant reschedule meetings when plans change calendar assistant reschedule meetings",
+   "assistant automatically reschedule meetings when plans change AI calendar"
+  ],
+  "results": [
+   {
+    "url": "https://support.microsoft.com/en-us/office/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams",
+    "title": "Automatically reschedule events with Copilot in Microsoft Outlook and Microsoft Teams | Microsoft Support"
+   },
+   {
+    "url": "https://chromewebstore.google.com/detail/flexcal-ai-scheduling-ass/amlhnfleepgkeemaamjfiheoacnmfoho",
+    "title": "FlexCal: AI Scheduling Assistant - Chrome Web Store"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/copilot-can-reschedule-conflicting-events-in-outlook/4471514/replies/4526087",
+    "title": "Copilot can reschedule conflicting events in Outlook | Microsoft Community Hub"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/ai-scheduling-assistant",
+    "title": "AI Scheduling Assistant for Outlook | Microsoft 365"
+   },
+   {
+    "url": "https://help.claralabs.com/en/articles/16162635-best-practices",
+    "title": "Best Practices | Clara AI Help Center"
+   },
+   {
+    "url": "https://help.calendarbridge.com/user-docs/using-your-ai-scheduling-assistant/",
+    "title": "Using Your AI Scheduling Assistant - CalendarBridge Help"
+   },
+   {
+    "url": "https://sistava.com/en/use-cases/personal-assistant/calendar-scheduling",
+    "title": "AI Scheduling Assistant | Calendar, Timezones, Meeting Prep | Sistava"
+   },
+   {
+    "url": "https://sarra.ai/ai-agent-for-scheduling-meetings",
+    "title": "AI Agent for Scheduling Meetings | Sarra"
+   },
+   {
+    "url": "https://www.heymarin.ai/docs/features/calendar",
+    "title": "Marin | AI Email Assistant"
+   },
+   {
+    "url": "https://help.reclaim.ai/en/articles/6207587-how-reclaim-manages-your-schedule-automatically",
+    "title": "How Reclaim manages your schedule automatically | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://support.read.ai/hc/en-us/articles/49436786643731-Ada-Scheduling",
+    "title": "Ada - Scheduling – Read Help Center"
+   },
+   {
+    "url": "https://get-alfred.ai/blog/reschedule-meetings-by-text",
+    "title": "Can I Reschedule Meetings by Texting an AI Assistant? | alfred_"
+   },
+   {
+    "url": "https://help.oncehub.com/help/pdfexport/id/6a17d4ea4ed7cc8a74002832",
+    "title": "28 May 2026: OnceHub MCP For AI Assistants, Integrating"
+   },
+   {
+    "url": "https://assets.ctfassets.net/a4zep9yar86b/6sVlEIBlnVeObshuOTxvxx/3533ab2e46215aa259cac1b8e6318adb/eBook-The-ultimate-time-savings-playbook.pdf",
+    "title": "# Clockwise"
+   },
+   {
+    "url": "https://portal.ct.gov/-/media/OTT/OTT-Office-365-Online-Training/5Office365freeBookOutlook365.pdf",
+    "title": "# Canceling and rescheduling meetings"
+   },
+   {
+    "url": "https://people.kth.se/~maguire/DEGREE-PROJECT-REPORTS/100325-Alexander_Riedel-with-cover.pdf",
+    "title": "Collaborative scheduling using"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/calendar-dot-help-1.pdf",
+    "title": "Calendar.help: Designing a Workflow-Based  Scheduling Agent with Humans in the Loop"
+   },
+   {
+    "url": "https://www.techriver.com/wp-content/uploads/2026/01/Microsoft-O365-November-2025-Updates.pdf",
+    "title": "Microsoft Word - Microsoft O365 November 2025 Updates.docx"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3NR9gViCsKw",
+    "title": "Reclaim.ai Smart Meetings | Auto-schedule team meetings at the best time for everyone - YouTube"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-just-launched-a-new-ai-agent-that-runs-your-inbox-heres-what-cc-actually-does",
+    "title": "Google just launched a new AI agent that runs your inbox: Here's what CC actually does"
+   },
+   {
+    "url": "https://www.techradar.com/pro/the-era-of-copilot-execution-is-here-microsofts-copilot-cowork-is-here-with-anthropic-ai-to-conquer-all-your-biggest-work-tasks",
+    "title": "'The era of Copilot execution is here': Microsoft's Copilot Cowork is here with Anthropic AI to conquer all your biggest work tasks"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters",
+    "title": "Microsoft AI can now fix your meeting conflicts - and finally prioritize the work that matters"
+   },
+   {
+    "url": "https://www.techradar.com/computing/websites-apps/timo",
+    "title": "How the iPhone app of the year finally fixed my daily focus problems"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26175,
+  "cached_input_tokens": 9344,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 173,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "ea9579abd64aefb8",
+ "privacy": "clear"
+}

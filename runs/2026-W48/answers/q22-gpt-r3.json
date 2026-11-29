@@ -1,0 +1,186 @@
+{
+ "question_id": "q22",
+ "question_sha": "6ddd08443bc1334e",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:30:49Z",
+ "finished_at": "2026-11-25T22:31:01Z",
+ "duration_ms": 12651,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **An AI can turn a long Slack thread into a ticket**, though the exact steps depend on your ticketing system and what your workspace has enabled.\n\nFor Jira, Atlassian’s Slack app can create a work item from a Slack message, and its AI issue creation feature can help draft the issue from a message or thread. You can also sync the thread’s replies into Jira comments. See [Atlassian’s guide to creating and updating Jira work from Slack](https://support.atlassian.com/jira-software-cloud/docs/create-and-update-jira-work-from-slack/).\n\nSlack’s built-in AI can summarize a thread, but summarizing alone doesn’t create a ticket. Slack lists thread summaries among its AI features; creating the ticket requires a connected app or workflow. See [Slack’s AI feature guide](https://slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack) and [Atlassian’s Jira–Slack integration overview](https://support.atlassian.com/jira-software-cloud/docs/use-jira-cloud-for-slack/).\n\nIn practice, you can select the thread, use the Jira action, review the drafted title and details, then create the ticket. Your Slack and Jira admins may need to install or enable the integration.",
+ "search": {
+  "queries": [
+   "Slack AI turn thread into ticket create Jira issue Slack thread official",
+   "Slack integrations create ticket from message thread official Jira Slack",
+   "Slack AI summarize thread action create ticket official"
+  ],
+  "results": [
+   {
+    "url": "https://app.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://hub.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/create-and-update-jira-work-from-slack/",
+    "title": "Create and update Jira work from Slack | Jira Cloud | Atlassian Support"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/12525822-using-slack-in-chatgpt",
+    "title": "Using Slack in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://confluence.atlassian.com/cloud/blog/2025/03/atlassian-cloud-changes-mar-17-to-mar-24-2025",
+    "title": "Atlassian Cloud changes Mar 17 to Mar 24, 2025 | Atlassian Cloud | Atlassian Documentation"
+   },
+   {
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/use-jira-cloud-for-slack/",
+    "title": "Integrate Jira Cloud and Slack | Jira Cloud | Atlassian Support"
+   },
+   {
+    "url": "https://slack.com/intl/en-gb/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack | Slack"
+   },
+   {
+    "url": "https://confluence.atlassian.com/cloud/blog/2025/06/atlassian-cloud-changes-may-26-to-jun-2-2025",
+    "title": "Atlassian Cloud changes May 26 to Jun 2, 2025 | Atlassian Cloud | Atlassian Documentation"
+   },
+   {
+    "url": "https://slack.com/features/ai",
+    "title": "Slack AI Features & AI Assistants | Slack"
+   },
+   {
+    "url": "https://confluence.atlassian.com/cloud/blog/2025/06/atlassian-cloud-changes-jun-9-to-jun-16-2025",
+    "title": "Atlassian Cloud changes Jun 9 to Jun 16, 2025 | Atlassian Cloud | Atlassian Documentation"
+   },
+   {
+    "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-issues-in-slack/",
+    "title": "Create work items in Slack | Jira Service Management Cloud | Atlassian Support"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=inKKyjvYaSM",
+    "title": "How to Turn Slack Threads into Jira Work Items with the Jira for Slack App - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zRExmi1INjs",
+    "title": "How to Create and Sync Jira Work Items from Slack Threads - YouTube"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/24SLA0523-Workflow-Builder-eBook-EP-FIN_.en-GB.pdf",
+    "title": "Workflows for engineering"
+   },
+   {
+    "url": "https://assets.swoogo.com/uploads/735135-5f9f803654dc1.pdf",
+    "title": "Helping teams stay connected and work moving forward"
+   },
+   {
+    "url": "https://support.deskpro.com/en-US/news/posts/pdf/let-anyone-create-tickets-in-slack",
+    "title": "Let Anyone Create Tickets in Slack - News / Product / Product (Agent) - Deskpro Support"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/30-Ways-to-Automate-Work-in-Slack.pdf",
+    "title": "30 ways to automate work in Slack"
+   },
+   {
+    "url": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/7StepstoMoreEffectiveTeamworkwithAtlassianandSlack_eBook-1.pdf",
+    "title": "Jeffrey B. says,"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1g9niuu/i_automated_creating_jira_tickets_from_slack/",
+    "title": "I automated creating Jira tickets from Slack"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1jvjnuo",
+    "title": "Automate message sending by Thread"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1n7bdkw/is_there_any_way_for_external_users_to_be_able_to/",
+    "title": "Is there any way for external users to be able to use Slack apps in my workspace without them being multi-channel guests?"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1wislcv/looking_for_a_proper_slack_jira_twoway_sync_setup/",
+    "title": "Looking for a proper Slack ↔ Jira two-way sync setup"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/szjl1r",
+    "title": "Jira integration inquiry"
+   },
+   {
+    "url": "https://www.reddit.com/r/Slack/comments/1rsylwi/how_does_your_team_keep_jira_in_sync_with_whats/",
+    "title": "How does your team keep Jira in sync with what's being discussed in Slack?"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1jqrgtw/automation_process_slack_jira/",
+    "title": "Automation process Slack + Jira"
+   },
+   {
+    "url": "https://www.reddit.com/r/sysadmin/comments/1vha0gq/slack_based_ticket_creation_outside_slack/",
+    "title": "Slack based ticket creation outside slack"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1tc803p/the_official_slackjira_app_is_basically_a/",
+    "title": "The official Slack-Jira app is basically a forwarder. How are folks actually bridging Slack-to-JSM properly?"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1dj5c94/sync_slack_thread_to_jira/",
+    "title": "sync Slack thread to Jira"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1jl4sja",
+    "title": "Transcribing notes to Jira tasks"
+   },
+   {
+    "url": "https://www.reddit.com/r/jira/comments/1cbap72/slackjira_integration/",
+    "title": "Slack/Jira integration"
+   },
+   {
+    "url": "https://www.axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+    "title": "Slack taps AI to summarize your long-winded co-workers"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-used-chatgpt-in-slack-to-turn-team-chats-into-weekly-status-reports",
+    "title": "I used ChatGPT in Slack to turn team chats into weekly status reports"
+   },
+   {
+    "url": "https://www.techradar.com/pro/bringing-claude-tag-into-slack-is-about-making-ai-multiplayer-you-can-now-tag-claude-directly-in-slack",
+    "title": "'Bringing Claude Tag into Slack is about making AI multiplayer': You can now tag Claude directly in Slack"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-put-claude-inside-slack-figma-and-asana-heres-what-actually-happened",
+    "title": "I put Claude inside Slack, Figma and Asana - here's what actually happened"
+   },
+   {
+    "url": "https://www.itpro.com/software/slack-is-now-the-key-to-salesforces-agentic-ai-plans",
+    "title": "Slack is now the key to Salesforce's agentic AI plans"
+   },
+   {
+    "url": "https://omni.se/a/qP2wLL",
+    "title": "Slack gör om Slackbot till personlig AI-assistent"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30143,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 373,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "b033693b51813e90",
+ "privacy": "clear"
+}

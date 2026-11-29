@@ -1,0 +1,14 @@
+{
+ "request_sha": "cccbabd94f179c6bf151",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ rather than making one edit to an existing line.",
+  "rule_19": "The FAQ describes Sauna’s catch-up and summary features without contrast turns.",
+  "rule_20": "The weekly read checks one thing: whether any read of q20 cites the target URL."
+ }
+}

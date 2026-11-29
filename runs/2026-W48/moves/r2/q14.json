@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/use-cases",
+  "headline": "Reword the meeting recap card as tasks",
+  "detail": "In the Operations section, on the Meeting recap fan-out card, replace the description with: \"Each evening, the action items from today's meeting transcripts become tasks in your project tracker for the named owner, and attendees get a clean recap email.\" This puts the question's own words (action items, tasks) on the card and keeps its claim. In a later weekly read of q14, check whether any read cites sauna.ai/learn/use-cases.",
+  "current_line": "Each evening, today's meetings turn into tickets for the named owner and a clean recap email to attendees.",
+  "note": null,
+  "sauna_facts": [
+   "Each evening, today's meetings turn into tickets for the named owner and a clean recap email to attendees.",
+   "Meeting transcripts Project tracker Email Scheduled · daily",
+   "Create issues and tasks from a thread, with the conversation as context"
+  ],
+  "evidence": [
+   "https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h",
+   "https://asana.com/features/project-management/meetings",
+   "https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026",
+   "https://zapier.com/automation/use-case/generate-tasks-from-action-items-identified-in-meetings-or-discussions"
+  ]
+ },
+ "input_sha": "150d1f033fbea845",
+ "candidates": [
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Each evening, today's meetings turn into tickets for the named owner and a clean recap email to attendees.",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Meeting transcripts Project tracker Email Scheduled · daily",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Create issues and tasks from a thread, with the conversation as context",
+   "page": "https://sauna.ai/integrations/google-tasks"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q14",
+ "round": 2,
+ "rules": "start+added"
+}

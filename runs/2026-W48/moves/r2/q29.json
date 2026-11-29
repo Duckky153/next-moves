@@ -1,0 +1,53 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/content-marketers",
+  "headline": "Add a blog-to-social FAQ for marketers",
+  "detail": "In the Good to know section, add one FAQ above \"Will it publish to my site on its own?\". Q: \"Can it turn one blog post into social posts?\" A: \"Yes. Give Sauna a published article and it drafts a LinkedIn carousel, a thread, a newsletter blurb, and three social posts, each rewritten for its channel. Publishing waits for your approval.\" In a later weekly read, check whether this page shows up in q29's cited pages.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Turn a published article into a LinkedIn carousel, a thread, a newsletter blurb, and three social posts — each rewritten for the channel, not just truncated.",
+   "Sauna drafts, schedules, and stages the post in your CMS; publishing waits for your approval."
+  ],
+  "evidence": [
+   "https://planable.io/repurpose-blog-post-into-social-media-post",
+   "https://zapier.com/blog/repurpose-content-for-social-with-ai",
+   "https://copy.ai/blog/ai-for-social-media",
+   "https://semrush.com/blog/content-repurposing-tools"
+  ]
+ },
+ "input_sha": "30e783a33742a2a2",
+ "candidates": [
+  "https://sauna.ai/use-cases/content-marketers",
+  "https://sauna.ai/use-cases/content-operations-managers",
+  "https://sauna.ai/use-cases/content-strategists",
+  "https://sauna.ai/use-cases/content-writers"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Turn a published article into a LinkedIn carousel, a thread, a newsletter blurb, and three social posts — each rewritten for the channel, not just truncated.",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  },
+  {
+   "fact": "Sauna drafts, schedules, and stages the post in your CMS; publishing waits for your approval.",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q29",
+ "round": 2,
+ "rules": "start+added"
+}

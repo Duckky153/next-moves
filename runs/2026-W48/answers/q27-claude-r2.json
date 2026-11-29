@@ -1,0 +1,78 @@
+{
+ "question_id": "q27",
+ "question_sha": "cb4127d5d2bf9227",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:28:22Z",
+ "finished_at": "2026-11-25T22:28:44Z",
+ "duration_ms": 21661,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can draft your monthly variance commentary. It works best as a first-draft tool, and you should still review every draft.\n\n**What it does well**\n- It turns numbers you supply into clear, consistently structured prose for standard P&L lines.\n- It saves time on repetitive month-over-month and budget-versus-actual write-ups.\n\n**Where it fails**\n- **Wrong numbers in good prose.** Commentary can read well while the figures are off, such as saying 14% growth when the actual figure is 15% ([FP&A practitioner write-up](https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis)).\n- **Causes need you.** A calculation engine can reliably supply the size and breakdown of a variance. Explaining why it happened takes someone with operating knowledge ([same source](https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis)).\n- **Omissions and softened wording.** The AI may mention a large favorable item and skip an equal unfavorable one. It may also water down serious language about control issues ([AFP on catching AI errors](https://www.financialprofessionals.org/training-resources/resources/articles/Details/how-to-catch-ai-errors-before-they-become-business-problems)).\n- **No sense of materiality.** Without thresholds, it may give a $2,000 variance the same detail as a $2 million one ([Rework](https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis)).\n- **Demos versus production.** Impressive demos often break down on real data ([Solver](https://www.solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production)).\n\n**A workable process**\n1. Calculate the variances yourself, in Excel or your planning tool. Give the AI only those certified figures, and don't let it compute them ([FloQast guide](https://www.floqast.com/blog/the-caos-guide-to-ai-powered-variance-analysis)).\n2. Set materiality thresholds in the prompt, for example a percentage and a dollar floor, so it comments only on variances that clear them.\n3. Give it your own business context: drivers, one-offs, and what operations told you. Ask it to flag anything it is guessing.\n4. Check every number in the draft against the source, and check that no large unfavorable item was skipped.\n5. Rewrite the explanations and the tone yourself before sign-off. Keep a record of the prompts, outputs, and your edits ([Fathom](https://www.fathomhq.com/blog/ai-in-financial-reporting-use-cases-risks-and-how-to-implement-guide)).\n\n**Data and policy**\nCheck your company's policy before pasting financial data into a public AI tool. Use an approved enterprise tool if one exists.\n\nMost of these sources are vendor or practitioner blogs rather than independent studies. Their advice agrees, but treat it as practical guidance, not proven research.\n\nSources:\n- [llm variance analysis](https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis)\n- [AI Variance Analysis and Management Commentary](https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis)\n- [Why Most AI-FP&A Demos Look Impressive, and Fall Apart in Production](https://www.solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production)\n- [AI in Financial Reporting 2026](https://www.fathomhq.com/blog/ai-in-financial-reporting-use-cases-risks-and-how-to-implement-guide)\n- [the caos guide to ai powered variance analysis](https://www.floqast.com/blog/the-caos-guide-to-ai-powered-variance-analysis)\n- [how to catch ai errors before they become business problems](https://www.financialprofessionals.org/training-resources/resources/articles/Details/how-to-catch-ai-errors-before-they-become-business-problems)",
+ "search": {
+  "queries": [
+   "AI generated variance commentary FP&A monthly reporting accuracy risks"
+  ],
+  "results": [
+   {
+    "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+    "title": "llm variance analysis"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis",
+    "title": "AI Variance Analysis and Management Commentary"
+   },
+   {
+    "url": "https://www.solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production",
+    "title": "Why Most AI-FP&A Demos Look Impressive, and Fall Apart in Production"
+   },
+   {
+    "url": "https://www.fathomhq.com/blog/ai-in-financial-reporting-use-cases-risks-and-how-to-implement-guide",
+    "title": "AI in Financial Reporting 2026: Use Cases, Risks & Tips"
+   },
+   {
+    "url": "https://www.floqast.com/blog/the-caos-guide-to-ai-powered-variance-analysis",
+    "title": "the caos guide to ai powered variance analysis"
+   },
+   {
+    "url": "https://www.floqast.com/fr/blog/the-caos-guide-to-ai-powered-variance-analysis",
+    "title": "the caos guide to ai powered variance analysis"
+   },
+   {
+    "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/how-to-catch-ai-errors-before-they-become-business-problems",
+    "title": "how to catch ai errors before they become business problems"
+   },
+   {
+    "url": "https://resources.rework.com/guides/financial-analyst-playbooks/ai-in-financial-analyst-workflow",
+    "title": "ai in financial analyst workflow"
+   },
+   {
+    "url": "https://www.gartner.com/en/documents/7407830",
+    "title": "Gartner Insights Abstract"
+   },
+   {
+    "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2025/10/15/modern-data-stack-fpa",
+    "title": "Beyond Excel: The AI-Augmented Finance Stack"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1499,
+  "cache_read_input_tokens": 2854,
+  "cache_creation_input_tokens": 1960
+ },
+ "raw_sha256": "f4ec25a5e09a6d14",
+ "privacy": "clear"
+}

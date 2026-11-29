@@ -1,0 +1,12 @@
+{
+ "request_sha": "9f6f3f06a46bb6a81fcb",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_19": "The note describes Sauna’s features without a contrast turn.",
+  "rule_20": "The weekly read names two things to check: listing and cited-read details."
+ }
+}

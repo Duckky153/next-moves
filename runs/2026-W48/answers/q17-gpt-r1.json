@@ -1,0 +1,198 @@
+{
+ "question_id": "q17",
+ "question_sha": "b39523b16fc8343e",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:18:05Z",
+ "finished_at": "2026-11-25T22:18:17Z",
+ "duration_ms": 11756,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Yes, with the right assistant—but check which calendar it connects to and what it can actually do.** Some services you text in iMessage say they can check, add, and edit Google Calendar events. For example, [Arden](https://www.tryarden.io/) advertises those features. You may need to connect your calendar account first.\n\nApple’s built-in Calendar can also create events from a description, but that’s different from managing your work calendar by texting an assistant. Apple’s [Calendar guide](https://support.apple.com/en-ge/guide/iphone/dom122pp864g/27/ios/27) describes creating events through Apple Intelligence, and [Messages for Business](https://support.apple.com/en-lb/102053) is for chatting with businesses, such as to schedule appointments.\n\nBefore relying on a third-party assistant for work, check that it supports your calendar provider—especially if you use Microsoft 365 or a company-managed account—and confirm whether it can view availability, edit or cancel events, and handle meeting invitations. A tool that only adds events may not be enough to manage your calendar end to end.",
+ "search": {
+  "queries": [
+   "iMessage AI assistant manage calendar text assistant calendar events iMessage",
+   "iMessage calendar assistant add events via text Apple Messages calendar integration",
+   "Apple Messages business chat calendar assistant iMessage calendar schedule"
+  ],
+  "results": [
+   {
+    "url": "https://www.theatlantic.com/technology/2026/11/ai-agents-holiday-shopping-muse/689587/?utm_source=openai",
+    "title": "Here Comes Santa Claude"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.tryarden.io/",
+    "title": "Arden - Your AI Assistant"
+   },
+   {
+    "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
+    "title": "Here are the top AI agents that can live in your text messages  | TechCrunch"
+   },
+   {
+    "url": "https://techcrunch.com/2026/10/24/all-the-ai-agents-that-can-live-in-your-text-messages/",
+    "title": "Here are the top AI agents that can live in your text messages  | TechCrunch"
+   },
+   {
+    "url": "https://www.apple.com/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/",
+    "title": "Apple Intelligence brings powerful AI capabilities into everyday experiences - Apple"
+   },
+   {
+    "url": "https://ec.europa.eu/competition/digital_markets_act/cases/202344/DMA_100013_215.pdf",
+    "title": "(142) Furthermore, the fact that other undertakings providing similar NIICS may have adopted a remuneration model different from Apple’s remuneration model does not call into question that iMessage is a service normally provided for remuneration. Quite the contrary, the fact that other undertakings providing similar NIICS request a remuneration for that service corroborates the Commission’s finding that NIICS like iMessage are ‘normally provided for remuneration’."
+   },
+   {
+    "url": "https://eaglenewswire.com/news/redirect/?story=4cebf586d169b40a6e1838d399c8715270dea883220a13f799c7d1ca52f7a496",
+    "title": "Here are the top AI agents that can live in your text messages  | TechCrunch"
+   },
+   {
+    "url": "https://support.apple.com/en-lb/102053",
+    "title": "How to use Messages for Business - Apple Support (LB)"
+   },
+   {
+    "url": "https://imessageagent.directory/",
+    "title": "Find AI Agents for iMessage & Apple Messages"
+   },
+   {
+    "url": "https://support.apple.com/en-ge/guide/iphone/dom122pp864g/27/ios/27",
+    "title": "Use Apple Intelligence to stay organized and get things done on iPhone - Apple Support (GE)"
+   },
+   {
+    "url": "https://meetlucas.ai/mums/",
+    "title": "Lucas for busy mums | Lucas"
+   },
+   {
+    "url": "https://support.apple.com/en-mt/guide/iphone/iph3d110f84/ios",
+    "title": "Create and edit events in Calendar on iPhone - Apple Support (MT)"
+   },
+   {
+    "url": "https://appleinsider.com/inside/ios/tips/how-to-get-the-most-from-the-calendar-app-in-ios/amp/",
+    "title": "How to get the most from the Calendar app in iOS | AppleInsider"
+   },
+   {
+    "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/now-add-calendar-events-directly-181835521.html",
+    "title": "You can now add calendar events directly from the Messages app on iPhone"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dNASCxGFoHg",
+    "title": "How I use iMessage and AI to run my life - YouTube"
+   },
+   {
+    "url": "https://www.ciscolive.com/c/dam/r/ciscolive/emea/docs/2024/pdf/BRKCOL-2722.pdf",
+    "title": "Please read"
+   },
+   {
+    "url": "https://quiq.com/wp-content/uploads/2022/06/The-essential-guide-on-Apple-messages-for-Business.pdf",
+    "title": "Apple Business Chat ebook-220308"
+   },
+   {
+    "url": "https://netstorage.ringcentral.com/documents/apple_miniguide.pdf",
+    "title": "RingCentral | The customer service guide to Apple business chat"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=F0zYGs3l4W0",
+    "title": "How to Enable/Disable Suggested Actions in Messages on iPhone - YouTube"
+   },
+   {
+    "url": "https://static-assets.fs.liveperson.com/ABC/Apple_Implementation_Guide.pdf",
+    "title": "Apple - Brand-Facing Implementation Guide"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1co2qlm",
+    "title": "Am I the only one with this new issue? Links to calendar via iMessage."
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/173vhuz",
+    "title": "Creating events in calendar"
+   },
+   {
+    "url": "https://www.reddit.com/r/ios/comments/1co8wsb",
+    "title": "NEW Issue with hyperlink and create an event to calender"
+   },
+   {
+    "url": "https://www.reddit.com/r/apple/comments/1wn58l4/two_cool_siri_ai_interactions/",
+    "title": "Two Cool Siri AI Interactions"
+   },
+   {
+    "url": "https://www.reddit.com/r/apple/comments/1vb8c2m/siri_ai_whats_your_favourite_new_ability/",
+    "title": "Siri AI, what’s your favourite new ability?"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1t30u5l/calendar_multiple_add/",
+    "title": "Calendar Multiple Add"
+   },
+   {
+    "url": "https://www.reddit.com/r/iAppList/comments/1xmf7yi/ios_272_added_some_useful_features_to_apples_own/",
+    "title": "iOS 27.2 added some useful features to Apple's own apps. Here are the ones worth knowing."
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1xg5f9u/has_anyone_built_a_personal_ai_agent_that_manages/",
+    "title": "Has anyone built a personal AI agent that manages texts, emails, and conversations with persistent memory and contextual replies?"
+   },
+   {
+    "url": "https://www.reddit.com/r/alphaandbetausers/comments/1vowwc1/i_built_a_todo_list_that_lives_entirely_in/",
+    "title": "I built a todo list that lives entirely in iMessage — looking for 10 private beta testers"
+   },
+   {
+    "url": "https://www.reddit.com/r/shortcuts/comments/1o0otnt/text_message_to_calendar_event_using_weekday_names/",
+    "title": "Text Message to Calendar Event - using weekday names"
+   },
+   {
+    "url": "https://www.reddit.com/r/betatesters/comments/1vowbc3/i_built_a_todo_list_that_lives_entirely_in/",
+    "title": "I built a todo list that lives entirely in iMessage — looking for 10 private beta testers"
+   },
+   {
+    "url": "https://www.tomsguide.com/phones/iphones/the-hidden-ios-27-2-upgrade-that-turns-messages-into-one-tap-actions",
+    "title": "Apple just added Suggested Actions to iOS 27.2 - Apple Intelligence upgrade scans your texts to create one-tap buttons for Calendar, Reminders, Notes, and Maps"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/meet-tab-the-personal-ai-assistant-race-is-heating-up-with-a-brand-new-personal-sidekick",
+    "title": "Meet Tab - the personal AI assistant race is heating up with a brand new personal sidekick"
+   },
+   {
+    "url": "https://www.t3.com/tech/iphones/i-tried-siri-ai-and-the-new-apple-intelligence-here-are-my-initial-thoughts",
+    "title": "I tried Siri AI and the new Apple Intelligence - here are my initial thoughts"
+   },
+   {
+    "url": "https://www.tomsguide.com/phones/iphones/i-spent-a-week-with-siri-ai-here-are-my-honest-pros-and-cons",
+    "title": "I spent a week with Siri AI - here are my honest pros and cons"
+   },
+   {
+    "url": "https://www.tomsguide.com/news/live/wwdc-2026-live-news-updates",
+    "title": "Apple WWDC 2026 recap: Siri AI, iOS 27, Apple Intelligence, and all the biggest announcements"
+   },
+   {
+    "url": "https://www.reddit.com/r/ios/comments/1e9xlgy",
+    "title": "Take a photo of a flyer and add it to calendar"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Messages_%28Apple%29",
+    "title": "Messages (Apple)"
+   },
+   {
+    "url": "https://time.com/4391290/apple-siri-mac-desktop-laptop/",
+    "title": "Apple Finally Put Siri Where It Belongs"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30045,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 342,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "10fa94a0f9d474fc",
+ "privacy": "clear"
+}

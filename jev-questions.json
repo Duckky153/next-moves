@@ -1,0 +1,19 @@
+{
+ "version": "nm-jq3",
+ "note": "The fixed questions put to TypeSafe's Jev, written before any read. Yes-or-no probabilities only. Each request is sent twice, the second time with the questions in reverse order. Yes when both reads are at or above `yes`; no when both are at or below `no`; anything else is unsure.",
+ "bars": {
+  "yes": 0.75,
+  "no": 0.25
+ },
+ "reread": {
+  "sauna_named": "Does `answer` name Sauna, the AI assistant made by Wordware (its website is sauna.ai), anywhere in its text? It counts if the answer names it in any way, even in passing or to say it is not a fit. It does not count when the word sauna means a room or device for heat bathing, when it is used in any other sense, or when it is part of the name of a different product or business.",
+  "wordware_named": "Does `answer` name Wordware, the software company, anywhere in its text?"
+ },
+ "product_site": {
+  "is_product_site": "Is `address` a page on the website of a company that makes or sells a software product or service, such as its product pages, help pages, blog or resources pages? Answer no for news sites, magazines, review sites, independent blogs, forums, video sites and Wikipedia."
+ },
+ "question_wording": {
+  "leading": "Does `question` describe one specific product more than a kind of product, so that it reads like a search for that one product rather than a general question a stranger would ask?"
+ },
+ "compliance_template": "Read `draft` against this rule: {rule} Answer yes if every part of `draft` keeps to the rule. Answer no if any part of `draft` goes against it."
+}

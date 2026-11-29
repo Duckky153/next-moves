@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/imessage/calendar",
+  "headline": "Publish a guide to calendar by iMessage",
+  "detail": "Add a Learn page titled \"Manage your work calendar by texting Sauna on iMessage\". Steps: text the number Home shows, connect Google Calendar, then sample texts (find slots, triage an invite, prep for the next meeting). Say Sauna waits for approval before it writes, and that work and personal accounts both link. Link to it from /learn/imessage and /integrations/google-calendar. In later q17 reads, check whether this page is cited or Sauna is named.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Sauna you can text. Same agent, reached from the Messages app on your phone.",
+   "Once Google Calendar is connected, Sauna reads and acts on it from plain language — across the web app, Slack, email, iMessage, and Superhuman — and waits for your approval before it writes anything.",
+   "Find times and book meetings across calendars",
+   "Link as many accounts as you need — work and personal both sit under one row."
+  ],
+  "evidence": [
+   "https://get-alfred.ai/blog/reschedule-meetings-by-text",
+   "https://usecarly.com/blog/how-to/how-to-use-carly-over-text",
+   "https://docs.lindy.ai/features/imessage-sms",
+   "https://tryarden.io/"
+  ]
+ },
+ "input_sha": "ea899fd41d345d27",
+ "candidates": [
+  "https://sauna.ai/integrations/calendly",
+  "https://sauna.ai/integrations/google-calendar",
+  "https://sauna.ai/learn/imessage",
+  "https://sauna.ai/learn/imessage/different"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna you can text. Same agent, reached from the Messages app on your phone.",
+   "page": "https://sauna.ai/learn/imessage"
+  },
+  {
+   "fact": "Once Google Calendar is connected, Sauna reads and acts on it from plain language — across the web app, Slack, email, iMessage, and Superhuman — and waits for your approval before it writes anything.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "Find times and book meetings across calendars",
+   "page": "https://sauna.ai/integrations/calendly"
+  },
+  {
+   "fact": "Link as many accounts as you need — work and personal both sit under one row.",
+   "page": "https://sauna.ai/integrations/calendly"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q17",
+ "round": 1,
+ "rules": "start"
+}

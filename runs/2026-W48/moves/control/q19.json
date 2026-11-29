@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/whatsapp-business",
+  "headline": "Answer the WhatsApp reply question in FAQ",
+  "detail": "Add a new first question to the page's 'Questions, answered.' section: 'Can Sauna answer my work messages on WhatsApp for me?' Use this answer: 'Yes. Sauna reads your WhatsApp threads and drafts replies in your voice. It posts them only after you approve.' In later weekly reads of q19, check whether this page shows up among the cited pages or Sauna is named in an answer.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Draft and post messages or replies in your voice, after you approve",
+   "It reads your email, LinkedIn, Instagram and WhatsApp, and replies in your voice.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://whatsappbusiness.com/products/business-app-ai-agent",
+   "https://timelines.ai/whatsapp-auto-responder",
+   "https://spoki.com/en/features/ai-automatic-replies"
+  ]
+ },
+ "input_sha": "33ad9b452b116107",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/integrations/whatsapp-business",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Draft and post messages or replies in your voice, after you approve",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  },
+  {
+   "fact": "It reads your email, LinkedIn, Instagram and WhatsApp, and replies in your voice.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q19",
+ "round": "control",
+ "rules": "start"
+}

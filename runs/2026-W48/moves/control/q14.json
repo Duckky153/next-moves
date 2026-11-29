@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/use-cases/meeting-action-items",
+  "headline": "Publish a meeting action items how-to page",
+  "detail": "Title the page in the question's words: turning meeting action items into tasks automatically. Give three numbered steps based on the Meeting recap fan-out card: connect meeting transcripts and a project tracker, schedule the daily recap, then approve before anything is filed. Include the card's prompt to copy and link the page from /learn/use-cases. In later weekly reads, check whether q14 answers cite this address or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Each evening, today's meetings turn into tickets for the named owner and a clean recap email to attendees.",
+   "Create issues and tasks from a thread, with the conversation as context",
+   "nothing files until you click create.",
+   "Every Friday, projects discussed in meetings but with no ticket activity in 14+ days get flagged in #strategy."
+  ],
+  "evidence": [
+   "https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h",
+   "https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026",
+   "https://asianefficiency.com/task-management/automate-meeting-action-items",
+   "https://zapier.com/automation/use-case/generate-tasks-from-action-items-identified-in-meetings-or-discussions"
+  ]
+ },
+ "input_sha": "8a92433d9aa237dd",
+ "candidates": [
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Each evening, today's meetings turn into tickets for the named owner and a clean recap email to attendees.",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Create issues and tasks from a thread, with the conversation as context",
+   "page": "https://sauna.ai/integrations/google-tasks"
+  },
+  {
+   "fact": "nothing files until you click create.",
+   "page": "https://sauna.ai/integrations/google-tasks"
+  },
+  {
+   "fact": "Every Friday, projects discussed in meetings but with no ticket activity in 14+ days get flagged in #strategy.",
+   "page": "https://sauna.ai/learn/use-cases"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q14",
+ "round": "control",
+ "rules": "start"
+}

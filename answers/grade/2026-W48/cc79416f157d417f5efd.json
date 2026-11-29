@@ -1,0 +1,14 @@
+{
+ "request_sha": "cc79416f157d417f5efd",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It changes the FAQ question and adds a sentence to the answer, making two edits.",
+  "rule_19": "The draft describes Sauna’s summarization and decision-flagging without a contrast turn.",
+  "rule_20": "It names two things to check: cited-page appearance and whether an answer names Sauna."
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/compare/chatgpt",
+  "headline": "Retitle the FAQ on asking before sending",
+  "detail": "In the \"Good to know\" FAQ on this page, change the question \"Does it act without asking?\" to \"Does Sauna ask before it sends anything?\" Start the answer with \"Yes.\" and keep the two sentences after it as they are. That puts the question's own wording and Sauna's name right beside the approval answer. In a later weekly read, check one thing: whether any answer to q40 cites sauna.ai/compare/chatgpt.",
+  "current_line": "Does it act without asking?",
+  "note": null,
+  "sauna_facts": [
+   "Anything that writes to your tools waits for your approval. Sauna drafts it; you decide whether it goes.",
+   "Connects to your tools and does it, once you approve.",
+   "Sauna reads only what you connect, and acts only after you approve."
+  ],
+  "evidence": [
+   "https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval",
+   "https://digitaltrends.com/computing/claude-can-now-reply-to-and-send-gmail-messages-on-your-behalf",
+   "https://docs.mistral.ai/vibe/work/safety-and-approvals",
+   "https://0n3.app/agent"
+  ]
+ },
+ "input_sha": "bd1da1b3a0461323",
+ "candidates": [
+  "https://sauna.ai/compare/chatgpt",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/integrations/google-tasks",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Anything that writes to your tools waits for your approval. Sauna drafts it; you decide whether it goes.",
+   "page": "https://sauna.ai/compare/chatgpt"
+  },
+  {
+   "fact": "Connects to your tools and does it, once you approve.",
+   "page": "https://sauna.ai/compare/chatgpt"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/compare/chatgpt"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q40",
+ "round": 2,
+ "rules": "start+added"
+}

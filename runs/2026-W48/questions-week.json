@@ -1,0 +1,2390 @@
+{
+ "week": "2026-W48",
+ "reading_version": "reading-v2",
+ "tools_counted": [
+  "claude",
+  "gpt"
+ ],
+ "answers_good": 240,
+ "answers_named": 0,
+ "answers_failed": 0,
+ "wordware_named": 0,
+ "questions": [
+  {
+   "id": "q01",
+   "text": "I need an AI that finds a time that works for everyone and books the meeting.",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://cal.com/blog/best-ai-scheduling-assistant",
+    "reads": 2,
+    "kind": "other",
+    "domain": "cal.com"
+   },
+   "candidates": [
+    {
+     "url": "https://cal.com/blog/best-ai-scheduling-assistant",
+     "reads": 2,
+     "kind": "other",
+     "domain": "cal.com"
+    },
+    {
+     "url": "https://dev.to/superdots/best-ai-scheduling-assistants-for-busy-teams-128d",
+     "reads": 1,
+     "kind": "other",
+     "domain": "dev.to"
+    },
+    {
+     "url": "https://eesel.ai/blog/ai-scheduling-assistants",
+     "reads": 1,
+     "kind": "other",
+     "domain": "eesel.ai"
+    },
+    {
+     "url": "https://jotform.com/ai/agents/best-ai-scheduling-assistant",
+     "reads": 1,
+     "kind": "other",
+     "domain": "jotform.com"
+    },
+    {
+     "url": "https://retellai.com/blog/best-ai-scheduling-tools",
+     "reads": 1,
+     "kind": "other",
+     "domain": "retellai.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q02",
+   "text": "I get too many meeting invites. Can AI help me decide which to accept?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://salesmate.io/blog/ai-scheduling-assistants",
+    "reads": 2,
+    "kind": "other",
+    "domain": "salesmate.io"
+   },
+   "candidates": [
+    {
+     "url": "https://salesmate.io/blog/ai-scheduling-assistants",
+     "reads": 2,
+     "kind": "other",
+     "domain": "salesmate.io"
+    },
+    {
+     "url": "https://m365admin.handsontek.net/microsoft-365-copilot-proactively-rsvp-meetings-remove-canceled-meetings-outlook",
+     "reads": 1,
+     "kind": "other",
+     "domain": "handsontek.net"
+    },
+    {
+     "url": "https://windowsreport.com/automatically-accept-meeting-invite",
+     "reads": 1,
+     "kind": "other",
+     "domain": "windowsreport.com"
+    },
+    {
+     "url": "https://paradime.io/guides/auto-decline-meetings-openclaw-paradime",
+     "reads": 1,
+     "kind": "other",
+     "domain": "paradime.io"
+    },
+    {
+     "url": "https://workclaw.com/blog/silent-calendar-policy-use-ai-to-auto-decline-invites",
+     "reads": 1,
+     "kind": "other",
+     "domain": "workclaw.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q03",
+   "text": "What assistant can reschedule my meetings when my plans change?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://aol.com/articles/googles-gemini-ai-now-generate-163222926.html",
+    "reads": 3,
+    "kind": "other",
+    "domain": "aol.com"
+   },
+   "candidates": [
+    {
+     "url": "https://aol.com/articles/googles-gemini-ai-now-generate-163222926.html",
+     "reads": 3,
+     "kind": "other",
+     "domain": "aol.com"
+    },
+    {
+     "url": "https://windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters",
+     "reads": 1,
+     "kind": "other",
+     "domain": "windowscentral.com"
+    },
+    {
+     "url": "https://help.claralabs.com/en/articles/16162635-best-practices",
+     "reads": 1,
+     "kind": "other",
+     "domain": "claralabs.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q04",
+   "text": "My inbox is out of control. What AI can sort it and flag what needs me?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://jotform.com/ai/agents/best-email-sorter",
+    "reads": 2,
+    "kind": "other",
+    "domain": "jotform.com"
+   },
+   "candidates": [
+    {
+     "url": "https://jotform.com/ai/agents/best-email-sorter",
+     "reads": 2,
+     "kind": "other",
+     "domain": "jotform.com"
+    },
+    {
+     "url": "https://dev.to/techsifted/best-ai-inbox-management-tools-in-2026-tested-for-busy-professionals-olo",
+     "reads": 1,
+     "kind": "other",
+     "domain": "dev.to"
+    },
+    {
+     "url": "https://leavemealone.com/blog/ai-email-organizers/amp",
+     "reads": 1,
+     "kind": "other",
+     "domain": "leavemealone.com"
+    },
+    {
+     "url": "https://unite.ai/hr/best-ai-email-inbox-management-tools",
+     "reads": 1,
+     "kind": "other",
+     "domain": "unite.ai"
+    },
+    {
+     "url": "https://jotform.com/ai/best-ai-email-assistant",
+     "reads": 1,
+     "kind": "other",
+     "domain": "jotform.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q05",
+   "text": "Looking for an AI that drafts my email replies so they sound like me.",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://geekflare.com/guides/best-ai-email-assistants",
+    "reads": 2,
+    "kind": "other",
+    "domain": "geekflare.com"
+   },
+   "candidates": [
+    {
+     "url": "https://geekflare.com/guides/best-ai-email-assistants",
+     "reads": 2,
+     "kind": "other",
+     "domain": "geekflare.com"
+    },
+    {
+     "url": "https://missiveapp.com/blog/ai-email-assistant",
+     "reads": 2,
+     "kind": "other",
+     "domain": "missiveapp.com"
+    },
+    {
+     "url": "https://reply.io/blog/ai-mail-drafters",
+     "reads": 2,
+     "kind": "other",
+     "domain": "reply.io"
+    },
+    {
+     "url": "https://geekflare.com/best/best-ai-email-assistants",
+     "reads": 1,
+     "kind": "other",
+     "domain": "geekflare.com"
+    },
+    {
+     "url": "https://shopify.com/blog/best-ai-email-assistant",
+     "reads": 1,
+     "kind": "other",
+     "domain": "shopify.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q06",
+   "text": "Is there an AI that can get me to inbox zero every day?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://jotform.com/ai/best-ai-email-assistant",
+    "reads": 2,
+    "kind": "other",
+    "domain": "jotform.com"
+   },
+   "candidates": [
+    {
+     "url": "https://jotform.com/ai/best-ai-email-assistant",
+     "reads": 2,
+     "kind": "other",
+     "domain": "jotform.com"
+    },
+    {
+     "url": "https://missiveapp.com/blog/ai-email-assistant",
+     "reads": 1,
+     "kind": "other",
+     "domain": "missiveapp.com"
+    },
+    {
+     "url": "https://aol.com/articles/used-ai-become-inbox-zero-100000469.html",
+     "reads": 1,
+     "kind": "other",
+     "domain": "aol.com"
+    },
+    {
+     "url": "https://sourceforge.net/software/product/SkimAI",
+     "reads": 1,
+     "kind": "other",
+     "domain": "sourceforge.net"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q07",
+   "text": "What tool chases people who still haven't signed the contracts I sent?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://contractbook.freshdesk.com/support/solutions/articles/206000046117",
+    "reads": 3,
+    "kind": "other",
+    "domain": "freshdesk.com"
+   },
+   "candidates": [
+    {
+     "url": "https://contractbook.freshdesk.com/support/solutions/articles/206000046117",
+     "reads": 3,
+     "kind": "other",
+     "domain": "freshdesk.com"
+    },
+    {
+     "url": "https://activecampaign.com/recipes/postmark-docusign-send-signature-reminder",
+     "reads": 2,
+     "kind": "other",
+     "domain": "activecampaign.com"
+    },
+    {
+     "url": "https://lp.dropboxbusiness.com/rs/077-ZJT-858/images/Antidotes to slow hiring for time-starved HR managers and teams_Final.pdf",
+     "reads": 2,
+     "kind": "other",
+     "domain": "dropboxbusiness.com"
+    },
+    {
+     "url": "https://intercom.help/enrollsy/en/articles/5380304-how-to-send-email-reminders-for-e-signature-documents",
+     "reads": 1,
+     "kind": "other",
+     "domain": "intercom.help"
+    },
+    {
+     "url": "https://boloforms.com/signature/features/reminders",
+     "reads": 1,
+     "kind": "other",
+     "domain": "boloforms.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q08",
+   "text": "I forget to follow up when people don't reply. Can an AI handle that?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://trendhunter.com/trends/followup-reminder",
+    "reads": 2,
+    "kind": "other",
+    "domain": "trendhunter.com"
+   },
+   "candidates": [
+    {
+     "url": "https://trendhunter.com/trends/followup-reminder",
+     "reads": 2,
+     "kind": "other",
+     "domain": "trendhunter.com"
+    },
+    {
+     "url": "https://smartlead.ai/automated-email-follow-ups",
+     "reads": 2,
+     "kind": "other",
+     "domain": "smartlead.ai"
+    },
+    {
+     "url": "https://eesel.ai/blog/gmail-nudges-and-follow-up-reminders",
+     "reads": 1,
+     "kind": "other",
+     "domain": "eesel.ai"
+    },
+    {
+     "url": "https://autonoly.com/automate/automate-follow-up-emails-no-reply",
+     "reads": 1,
+     "kind": "other",
+     "domain": "autonoly.com"
+    },
+    {
+     "url": "https://yesware.com/blog/automated-email-follow-up",
+     "reads": 1,
+     "kind": "other",
+     "domain": "yesware.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q09",
+   "text": "Can an AI write reminder emails for my clients' late invoices?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business",
+    "reads": 3,
+    "kind": "forum",
+    "domain": "jeffbullas.com"
+   },
+   "candidates": [
+    {
+     "url": "https://jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business",
+     "reads": 3,
+     "kind": "forum",
+     "domain": "jeffbullas.com"
+    },
+    {
+     "url": "https://lilachbullock.com/ai-chase-late-invoices-script",
+     "reads": 2,
+     "kind": "other",
+     "domain": "lilachbullock.com"
+    },
+    {
+     "url": "https://investors.intuit.com/_assets/_88236e3a71dce010f305e798af24f6d1/intuit/news/2024-11-20_Intuit_Launches_AI_Powered_Intuit_Assist_for_1222.pdf",
+     "reads": 2,
+     "kind": "other",
+     "domain": "intuit.com"
+    },
+    {
+     "url": "https://bit.ai/ai-prompts/late-payment-reminder-email",
+     "reads": 1,
+     "kind": "other",
+     "domain": "bit.ai"
+    },
+    {
+     "url": "https://flowrite.com/template/payment-reminder-email-template",
+     "reads": 1,
+     "kind": "other",
+     "domain": "flowrite.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q10",
+   "text": "I'd like an AI to put together a briefing on my day every morning.",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141",
+    "reads": 2,
+    "kind": "other",
+    "domain": "make.com"
+   },
+   "candidates": [
+    {
+     "url": "https://community.make.com/t/how-to-build-an-ai-executive-assistant-in-make-that-emails-and-slacks-you-a-morning-brief/115141",
+     "reads": 2,
+     "kind": "other",
+     "domain": "make.com"
+    },
+    {
+     "url": "https://techcrunch.com/2025/09/25/openai-launches-chatgpt-pulse-to-proactively-write-you-morning-briefs",
+     "reads": 1,
+     "kind": "other",
+     "domain": "techcrunch.com"
+    },
+    {
+     "url": "https://tomsguide.com/ai/chatgpt-pulse-is-here-now-ai-starts-the-chat-and-curates-your-feed",
+     "reads": 1,
+     "kind": "other",
+     "domain": "tomsguide.com"
+    },
+    {
+     "url": "https://newsbytesapp.com/news/science/google-s-new-ai-agent-delivers-morning-briefings-rivals-chatgpt-pulse/story",
+     "reads": 1,
+     "kind": "other",
+     "domain": "newsbytesapp.com"
+    },
+    {
+     "url": "https://ai-retreat.umd.edu/scheduled-tasks-exercise.html",
+     "reads": 1,
+     "kind": "other",
+     "domain": "umd.edu"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q11",
+   "text": "Is there an AI that writes our team's weekly status report for me?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+    "reads": 3,
+    "kind": "other",
+    "domain": "dev.to"
+   },
+   "candidates": [
+    {
+     "url": "https://dev.to/superdots/how-to-use-ai-to-write-your-weekly-team-updates-258k",
+     "reads": 3,
+     "kind": "other",
+     "domain": "dev.to"
+    },
+    {
+     "url": "https://g2.com/products/wereport/discuss",
+     "reads": 1,
+     "kind": "other",
+     "domain": "g2.com"
+    },
+    {
+     "url": "https://sistava.com/en/ai-employee/executive-assistant/status-reports",
+     "reads": 1,
+     "kind": "other",
+     "domain": "sistava.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q12",
+   "text": "Can AI build the monthly metrics report I keep making by hand?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://dashthis.com/blog/how-to-use-ai-to-write-monthly-client-reports",
+    "reads": 3,
+    "kind": "other",
+    "domain": "dashthis.com"
+   },
+   "candidates": [
+    {
+     "url": "https://dashthis.com/blog/how-to-use-ai-to-write-monthly-client-reports",
+     "reads": 3,
+     "kind": "other",
+     "domain": "dashthis.com"
+    },
+    {
+     "url": "https://thebricks.com/resources/how-to-automate-monthly-reports-with-ai",
+     "reads": 3,
+     "kind": "other",
+     "domain": "thebricks.com"
+    },
+    {
+     "url": "https://gamma.app/explore/content/guides/how-to-generate-monthly-client-reports-automatically",
+     "reads": 2,
+     "kind": "other",
+     "domain": "gamma.app"
+    },
+    {
+     "url": "https://trumpet-maroon-65wz.squarespace.com/blog/2024/6/17/automated-insights-gemini-1-5-flash",
+     "reads": 1,
+     "kind": "other",
+     "domain": "squarespace.com"
+    },
+    {
+     "url": "https://databox.com/?p=191268",
+     "reads": 1,
+     "kind": "other",
+     "domain": "databox.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q13",
+   "text": "Which AI can brief me on who I'm meeting before each call?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://producthunt.com/products/brief-my-meeting",
+    "reads": 3,
+    "kind": "forum",
+    "domain": "producthunt.com"
+   },
+   "candidates": [
+    {
+     "url": "https://producthunt.com/products/brief-my-meeting",
+     "reads": 3,
+     "kind": "forum",
+     "domain": "producthunt.com"
+    },
+    {
+     "url": "https://wisprflow.ai/notetaker/how-to-prepare-for-a-meeting-with-ai",
+     "reads": 2,
+     "kind": "other",
+     "domain": "wisprflow.ai"
+    },
+    {
+     "url": "https://capsulecrm.com/blog/introducing-ai-meeting-prep-your-briefing-for-every-call",
+     "reads": 1,
+     "kind": "other",
+     "domain": "capsulecrm.com"
+    },
+    {
+     "url": "https://multiplayer.work/features/meetings",
+     "reads": 1,
+     "kind": "other",
+     "domain": "multiplayer.work"
+    },
+    {
+     "url": "https://brieflee.ai/",
+     "reads": 1,
+     "kind": "other",
+     "domain": "brieflee.ai"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q14",
+   "text": "How do I get action items from my meetings turned into tasks automatically?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026",
+    "reads": 2,
+    "kind": "other",
+    "domain": "tana.inc"
+   },
+   "candidates": [
+    {
+     "url": "https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026",
+     "reads": 2,
+     "kind": "other",
+     "domain": "tana.inc"
+    },
+    {
+     "url": "https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h",
+     "reads": 2,
+     "kind": "other",
+     "domain": "dev.to"
+    },
+    {
+     "url": "https://asianefficiency.com/task-management/automate-meeting-action-items",
+     "reads": 1,
+     "kind": "other",
+     "domain": "asianefficiency.com"
+    },
+    {
+     "url": "https://workspaceupdates.googleblog.com/2026/10/find-your-routine-next-steps-on-post-meeting-screen-in-Google-Meet.html",
+     "reads": 1,
+     "kind": "other",
+     "domain": "googleblog.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q15",
+   "text": "Is there an AI that emails everyone a recap after our meetings?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://techcrunch.com/?p=2484388",
+    "reads": 3,
+    "kind": "other",
+    "domain": "techcrunch.com"
+   },
+   "candidates": [
+    {
+     "url": "https://techcrunch.com/?p=2484388",
+     "reads": 3,
+     "kind": "other",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q16",
+   "text": "Can an AI draft agendas for my meetings?",
+   "group": "jobs",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator",
+    "reads": 3,
+    "kind": "other",
+    "domain": "quillbot.com"
+   },
+   "candidates": [
+    {
+     "url": "https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator",
+     "reads": 3,
+     "kind": "other",
+     "domain": "quillbot.com"
+    },
+    {
+     "url": "https://notta.ai/en/blog/best-ai-meeting-agenda-creators",
+     "reads": 3,
+     "kind": "other",
+     "domain": "notta.ai"
+    },
+    {
+     "url": "https://gamma.app/explore/content/guides/how-to-create-meeting-agenda-document-using-ai",
+     "reads": 2,
+     "kind": "other",
+     "domain": "gamma.app"
+    },
+    {
+     "url": "https://creately.com/diagram/example/haazxGCc2OH/meeting-agenda",
+     "reads": 2,
+     "kind": "other",
+     "domain": "creately.com"
+    },
+    {
+     "url": "https://onboardmeetings.com/blog/ai-meeting-agenda-builder",
+     "reads": 1,
+     "kind": "other",
+     "domain": "onboardmeetings.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q17",
+   "text": "Can I manage my work calendar just by texting an assistant on iMessage?",
+   "group": "surfaces",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://devtoollab.com/ai-tools/dola-ai",
+    "reads": 3,
+    "kind": "other",
+    "domain": "devtoollab.com"
+   },
+   "candidates": [
+    {
+     "url": "https://devtoollab.com/ai-tools/dola-ai",
+     "reads": 3,
+     "kind": "other",
+     "domain": "devtoollab.com"
+    },
+    {
+     "url": "https://fastcompany.com/91072265/ai-calendar-assistant-dola",
+     "reads": 2,
+     "kind": "other",
+     "domain": "fastcompany.com"
+    },
+    {
+     "url": "https://get-alfred.ai/blog/reschedule-meetings-by-text",
+     "reads": 2,
+     "kind": "other",
+     "domain": "get-alfred.ai"
+    },
+    {
+     "url": "https://tryarden.io/",
+     "reads": 2,
+     "kind": "other",
+     "domain": "tryarden.io"
+    },
+    {
+     "url": "https://businesswire.com/news/home/20250917333489/en/Carly-Launches-AI-Powered-Personal-Assistant-Who-Schedules-Meetings-Over-Email-and-SMS",
+     "reads": 1,
+     "kind": "other",
+     "domain": "businesswire.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q18",
+   "text": "What AI can send a daily summary of my work to my iMessage?",
+   "group": "surfaces",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3",
+    "reads": 3,
+    "kind": "other",
+    "domain": "dev.to"
+   },
+   "candidates": [
+    {
+     "url": "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3",
+     "reads": 3,
+     "kind": "other",
+     "domain": "dev.to"
+    },
+    {
+     "url": "https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy",
+     "reads": 2,
+     "kind": "other",
+     "domain": "thenextweb.com"
+    },
+    {
+     "url": "https://ifttt.com/applets/YN5CPac2-send-a-daily-imessage-at-a-scheduled-time",
+     "reads": 2,
+     "kind": "other",
+     "domain": "ifttt.com"
+    },
+    {
+     "url": "https://contentgrip.com/chatgpt-imessage-integration",
+     "reads": 2,
+     "kind": "other",
+     "domain": "contentgrip.com"
+    },
+    {
+     "url": "https://github.com/dvdsgl/claude-imessage",
+     "reads": 1,
+     "kind": "other",
+     "domain": "github.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q19",
+   "text": "I want an AI that answers my work messages on WhatsApp for me.",
+   "group": "surfaces",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://respond.io/fr/blog/whatsapp-ai-agent",
+    "reads": 3,
+    "kind": "other",
+    "domain": "respond.io"
+   },
+   "candidates": [
+    {
+     "url": "https://respond.io/fr/blog/whatsapp-ai-agent",
+     "reads": 3,
+     "kind": "other",
+     "domain": "respond.io"
+    },
+    {
+     "url": "https://timelines.ai/whatsapp-auto-responder",
+     "reads": 3,
+     "kind": "other",
+     "domain": "timelines.ai"
+    },
+    {
+     "url": "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform",
+     "reads": 3,
+     "kind": "other",
+     "domain": "techcrunch.com"
+    },
+    {
+     "url": "https://respond.io/blog/whatsapp-general-purpose-chatbots-ban",
+     "reads": 3,
+     "kind": "other",
+     "domain": "respond.io"
+    },
+    {
+     "url": "https://blog.jestor.com/tools-to-automate-whatsapp-responses-with-ai-2026-2",
+     "reads": 2,
+     "kind": "other",
+     "domain": "jestor.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q20",
+   "text": "I'm in too many WhatsApp groups. Can an AI summarize what I missed?",
+   "group": "surfaces",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries",
+    "reads": 3,
+    "kind": "other",
+    "domain": "whatsapp.com"
+   },
+   "candidates": [
+    {
+     "url": "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries",
+     "reads": 3,
+     "kind": "other",
+     "domain": "whatsapp.com"
+    },
+    {
+     "url": "https://macrumors.com/2025/06/26/whatsapp-now-summarizes-unread-messages-ai",
+     "reads": 3,
+     "kind": "other",
+     "domain": "macrumors.com"
+    },
+    {
+     "url": "https://businesstoday.in/technology/news/story/whatsapp-is-using-meta-ai-to-read-your-group-chats-but-your-messages-are-still-private-481906-2025-06-26",
+     "reads": 3,
+     "kind": "other",
+     "domain": "businesstoday.in"
+    },
+    {
+     "url": "https://notebookcheck.net/WhatsApp-introduces-AI-powered-summaries-for-unread-messages.1045127.0.html",
+     "reads": 2,
+     "kind": "other",
+     "domain": "notebookcheck.net"
+    },
+    {
+     "url": "https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries?lang=en",
+     "reads": 2,
+     "kind": "other",
+     "domain": "whatsapp.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q21",
+   "text": "Back from vacation. Is there an AI that can catch me up on Slack?",
+   "group": "surfaces",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+    "reads": 1,
+    "kind": "other",
+    "domain": "axios.com"
+   },
+   "candidates": [
+    {
+     "url": "https://axios.com/2024/02/14/slack-salesforce-generative-ai-productivity",
+     "reads": 1,
+     "kind": "other",
+     "domain": "axios.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q22",
+   "text": "Can an AI turn a long Slack thread into a ticket for me?",
+   "group": "surfaces",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://jotform.com/blog/linear-slack-integration-create-issues-from-slack",
+    "reads": 1,
+    "kind": "other",
+    "domain": "jotform.com"
+   },
+   "candidates": [
+    {
+     "url": "https://jotform.com/blog/linear-slack-integration-create-issues-from-slack",
+     "reads": 1,
+     "kind": "other",
+     "domain": "jotform.com"
+    },
+    {
+     "url": "https://trendhunter.com/trends/skipper-ai",
+     "reads": 1,
+     "kind": "other",
+     "domain": "trendhunter.com"
+    },
+    {
+     "url": "https://builder.aws.com/content/3E7S9SANtf4iodpZ7hKKhIOBStm/less-toil-more-flow-automating-the-path-from-request-to-implementation",
+     "reads": 1,
+     "kind": "other",
+     "domain": "aws.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q23",
+   "text": "Is there an AI assistant I can forward emails to and get a draft reply back?",
+   "group": "surfaces",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://forwardloops.com/blog/can-ai-reply-to-my-emails-what-it-can-and-cant-do",
+    "reads": 2,
+    "kind": "other",
+    "domain": "forwardloops.com"
+   },
+   "candidates": [
+    {
+     "url": "https://forwardloops.com/blog/can-ai-reply-to-my-emails-what-it-can-and-cant-do",
+     "reads": 2,
+     "kind": "other",
+     "domain": "forwardloops.com"
+    },
+    {
+     "url": "https://producthunt.com/products/2siq-effortless-ai-email-replies/reviews",
+     "reads": 1,
+     "kind": "forum",
+     "domain": "producthunt.com"
+    },
+    {
+     "url": "https://support.myaskai.com/features/email-assistant",
+     "reads": 1,
+     "kind": "other",
+     "domain": "myaskai.com"
+    },
+    {
+     "url": "https://forwardloops.com/",
+     "reads": 1,
+     "kind": "other",
+     "domain": "forwardloops.com"
+    },
+    {
+     "url": "https://jace.ai/",
+     "reads": 1,
+     "kind": "other",
+     "domain": "jace.ai"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q24",
+   "text": "Can I email a long PDF to an AI and get a short summary back?",
+   "group": "surfaces",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+    "reads": 3,
+    "kind": "other",
+    "domain": "make.com"
+   },
+   "candidates": [
+    {
+     "url": "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+     "reads": 3,
+     "kind": "other",
+     "domain": "make.com"
+    },
+    {
+     "url": "https://mailsummary.to/",
+     "reads": 3,
+     "kind": "other",
+     "domain": "mailsummary.to"
+    },
+    {
+     "url": "https://val.town/embed/x/charmaine/emailValHandler/README",
+     "reads": 2,
+     "kind": "other",
+     "domain": "val.town"
+    },
+    {
+     "url": "https://neura.market/workflow/automate-pdf-processing-summarization-openai",
+     "reads": 2,
+     "kind": "other",
+     "domain": "neura.market"
+    },
+    {
+     "url": "https://scrapernode.github.io/awesome-n8n-templates/templates/ai-tools/7610-analyze-legal-documents-with-gpt-o4-mini-plus-gmail-google-sheets",
+     "reads": 1,
+     "kind": "other",
+     "domain": "scrapernode.github.io"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q25",
+   "text": "I'm a recruiter. What AI can schedule interviews across my hiring panel?",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://joveo.com/ai-interview-scheduling",
+    "reads": 3,
+    "kind": "other",
+    "domain": "joveo.com"
+   },
+   "candidates": [
+    {
+     "url": "https://joveo.com/ai-interview-scheduling",
+     "reads": 3,
+     "kind": "other",
+     "domain": "joveo.com"
+    },
+    {
+     "url": "https://dev.to/superdots/ai-interview-scheduling-stop-wasting-10-hours-a-week-on-calendar-tetris-1olo",
+     "reads": 2,
+     "kind": "other",
+     "domain": "dev.to"
+    },
+    {
+     "url": "https://mokahr.io/articles/en/the-best-panel-interview-scheduling-tool",
+     "reads": 2,
+     "kind": "other",
+     "domain": "mokahr.io"
+    },
+    {
+     "url": "https://lever.co/insights/best-interview-scheduling-software",
+     "reads": 1,
+     "kind": "other",
+     "domain": "lever.co"
+    },
+    {
+     "url": "https://phenom.com/blog/what-tools-help-recruiters-with-interview-scheduling",
+     "reads": 1,
+     "kind": "other",
+     "domain": "phenom.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q26",
+   "text": "As a lawyer, I want an AI to pull the key deadlines out of long contracts.",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://spellbook.com/learn/contract-data-extraction",
+    "reads": 3,
+    "kind": "other",
+    "domain": "spellbook.com"
+   },
+   "candidates": [
+    {
+     "url": "https://spellbook.com/learn/contract-data-extraction",
+     "reads": 3,
+     "kind": "other",
+     "domain": "spellbook.com"
+    },
+    {
+     "url": "https://clio.com/resources/ai-for-lawyers/ai-contract-management",
+     "reads": 3,
+     "kind": "other",
+     "domain": "clio.com"
+    },
+    {
+     "url": "https://lawnext.com/2023/12/with-launch-of-new-ai-features-lawtoolbox-is-first-legal-app-approved-for-use-with-copilot-for-microsoft-365.html",
+     "reads": 3,
+     "kind": "other",
+     "domain": "lawnext.com"
+    },
+    {
+     "url": "https://dotlegal.com/en/product/ai-features/contract-obligations",
+     "reads": 3,
+     "kind": "other",
+     "domain": "dotlegal.com"
+    },
+    {
+     "url": "https://ironcladapp.com/journal/legal-ai/harnessing-ai-for-contract-analysis",
+     "reads": 2,
+     "kind": "other",
+     "domain": "ironcladapp.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q27",
+   "text": "I'm a financial analyst. Can an AI draft my monthly variance commentary?",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+    "reads": 3,
+    "kind": "other",
+    "domain": "ca-sakshi-jain.github.io"
+   },
+   "candidates": [
+    {
+     "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+     "reads": 3,
+     "kind": "other",
+     "domain": "ca-sakshi-jain.github.io"
+    },
+    {
+     "url": "https://getaleph.com/answers/automate-month-end-close-commentary-ai",
+     "reads": 2,
+     "kind": "other",
+     "domain": "getaleph.com"
+    },
+    {
+     "url": "https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis",
+     "reads": 2,
+     "kind": "other",
+     "domain": "rework.com"
+    },
+    {
+     "url": "https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026",
+     "reads": 2,
+     "kind": "other",
+     "domain": "chatfin.ai"
+    },
+    {
+     "url": "https://solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production",
+     "reads": 2,
+     "kind": "other",
+     "domain": "solverglobal.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q28",
+   "text": "I sell insurance. Is there an AI that preps me for client policy renewals?",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time",
+    "reads": 2,
+    "kind": "other",
+    "domain": "agentforthefuture.com"
+   },
+   "candidates": [
+    {
+     "url": "https://agentforthefuture.com/how-ai-reduced-insurance-renewal-processing-time",
+     "reads": 2,
+     "kind": "other",
+     "domain": "agentforthefuture.com"
+    },
+    {
+     "url": "https://completeaitraining.com/prompts/draft-an-annual-renewal-review-summary",
+     "reads": 2,
+     "kind": "other",
+     "domain": "completeaitraining.com"
+    },
+    {
+     "url": "https://kya-audit.com/solutions/insurance-brokers",
+     "reads": 2,
+     "kind": "other",
+     "domain": "kya-audit.com"
+    },
+    {
+     "url": "https://topai.tools/s/insurance-renewal-automation",
+     "reads": 1,
+     "kind": "other",
+     "domain": "topai.tools"
+    },
+    {
+     "url": "https://completeaitraining.com/news/benavest-and-gyde-introduce-ai-tools-to-help-health",
+     "reads": 1,
+     "kind": "other",
+     "domain": "completeaitraining.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q29",
+   "text": "I'm a content marketer. Can an AI turn one blog post into social posts?",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://copy.ai/blog/ai-for-social-media",
+    "reads": 3,
+    "kind": "other",
+    "domain": "copy.ai"
+   },
+   "candidates": [
+    {
+     "url": "https://copy.ai/blog/ai-for-social-media",
+     "reads": 3,
+     "kind": "other",
+     "domain": "copy.ai"
+    },
+    {
+     "url": "https://planable.io/repurpose-blog-post-into-social-media-post",
+     "reads": 3,
+     "kind": "other",
+     "domain": "planable.io"
+    },
+    {
+     "url": "https://semrush.com/blog/content-repurposing-tools",
+     "reads": 3,
+     "kind": "other",
+     "domain": "semrush.com"
+    },
+    {
+     "url": "https://aioseo.com/1gjv",
+     "reads": 2,
+     "kind": "other",
+     "domain": "aioseo.com"
+    },
+    {
+     "url": "https://meetedgar.com/blog/ways-to-repurpose-content-for-social-media-with-ai",
+     "reads": 1,
+     "kind": "other",
+     "domain": "meetedgar.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q30",
+   "text": "Sales rep here. I want an AI that researches each prospect before I reach out.",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://rox.com/articles/ai-prospecting-tools",
+    "reads": 2,
+    "kind": "other",
+    "domain": "rox.com"
+   },
+   "candidates": [
+    {
+     "url": "https://rox.com/articles/ai-prospecting-tools",
+     "reads": 2,
+     "kind": "other",
+     "domain": "rox.com"
+    },
+    {
+     "url": "https://technologyadvice.com/blog/sales/best-ai-prospecting-tools",
+     "reads": 1,
+     "kind": "other",
+     "domain": "technologyadvice.com"
+    },
+    {
+     "url": "https://business.linkedin.com/sell/sales-navigator",
+     "reads": 1,
+     "kind": "social",
+     "domain": "linkedin.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q31",
+   "text": "I'm a real estate agent. What AI can follow up with my leads until they reply?",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up",
+    "reads": 3,
+    "kind": "other",
+    "domain": "resimpli.com"
+   },
+   "candidates": [
+    {
+     "url": "https://resimpli.com/blog/can-ai-automate-real-estate-lead-follow-up",
+     "reads": 3,
+     "kind": "other",
+     "domain": "resimpli.com"
+    },
+    {
+     "url": "https://myaifrontdesk.com/ai-sales-follow-up-automation/real-estate-agents",
+     "reads": 3,
+     "kind": "other",
+     "domain": "myaifrontdesk.com"
+    },
+    {
+     "url": "https://sierrainteractive.com/insights/blog/real-estate-task-automation-speed-to-lead",
+     "reads": 1,
+     "kind": "other",
+     "domain": "sierrainteractive.com"
+    },
+    {
+     "url": "https://ai.realm.realty/",
+     "reads": 1,
+     "kind": "other",
+     "domain": "realm.realty"
+    },
+    {
+     "url": "https://modai.org/",
+     "reads": 1,
+     "kind": "other",
+     "domain": "modai.org"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q32",
+   "text": "What AI can help a compliance officer like me track regulatory deadlines?",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://thomsonreuters.com/en/institute/articles/ai-driven-regulatory-compliance",
+    "reads": 3,
+    "kind": "other",
+    "domain": "thomsonreuters.com"
+   },
+   "candidates": [
+    {
+     "url": "https://thomsonreuters.com/en/institute/articles/ai-driven-regulatory-compliance",
+     "reads": 3,
+     "kind": "other",
+     "domain": "thomsonreuters.com"
+    },
+    {
+     "url": "https://navex.com/en-us/platform/risk-governance/regulatory-change-management",
+     "reads": 3,
+     "kind": "other",
+     "domain": "navex.com"
+    },
+    {
+     "url": "https://resolver.com/blog/ai-and-regulatory-compliance",
+     "reads": 1,
+     "kind": "other",
+     "domain": "resolver.com"
+    },
+    {
+     "url": "https://avatier.com/blog/regulatory-change-management",
+     "reads": 1,
+     "kind": "other",
+     "domain": "avatier.com"
+    },
+    {
+     "url": "https://int-comp.org/insight/ai-in-compliance",
+     "reads": 1,
+     "kind": "other",
+     "domain": "int-comp.org"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q33",
+   "text": "I manage a medical office. Can an AI draft our front-desk staff schedule?",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation",
+    "reads": 3,
+    "kind": "other",
+    "domain": "enterprisedna.co"
+   },
+   "candidates": [
+    {
+     "url": "https://enterprisedna.co/resources/guides/medical-practice-staff-scheduling-automation",
+     "reads": 3,
+     "kind": "other",
+     "domain": "enterprisedna.co"
+    },
+    {
+     "url": "https://aafp.org/sponsored-resources/how-ai-reduces-front-desk-burden-improved-scheduling-communication-and-access",
+     "reads": 3,
+     "kind": "other",
+     "domain": "aafp.org"
+    },
+    {
+     "url": "https://curogram.com/blog/conversational-ai-for-patient-scheduling-in-clinics?hs_amp=true",
+     "reads": 2,
+     "kind": "other",
+     "domain": "curogram.com"
+    },
+    {
+     "url": "https://eeoc.gov/sites/default/files/2024-04/20240429_What is the EEOCs role in AI.pdf",
+     "reads": 2,
+     "kind": "other",
+     "domain": "eeoc.gov"
+    },
+    {
+     "url": "https://techtarget.com/healthtechanalytics/feature/AI-fills-staffing-gaps-but-who-manages-the-AI",
+     "reads": 1,
+     "kind": "other",
+     "domain": "techtarget.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q34",
+   "text": "I'm a supply chain manager. Can AI write the emails to suppliers about delays?",
+   "group": "roles",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent",
+    "reads": 3,
+    "kind": "other",
+    "domain": "sikich.com"
+   },
+   "candidates": [
+    {
+     "url": "https://sikich.com/insight/from-inbox-chaos-to-proactive-procurement-meet-the-d365-finance-supply-chain-management-supplier-communications-agent",
+     "reads": 3,
+     "kind": "other",
+     "domain": "sikich.com"
+    },
+    {
+     "url": "https://sysgenpro.com/ai/manufacturing-ai-automation-for-procurement-delays-and-supplier-coordination",
+     "reads": 2,
+     "kind": "other",
+     "domain": "sysgenpro.com"
+    },
+    {
+     "url": "https://ycombinator.com/launches/LXP-mandel-ai-never-chase-suppliers-for-updates-again",
+     "reads": 2,
+     "kind": "other",
+     "domain": "ycombinator.com"
+    },
+    {
+     "url": "https://cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business",
+     "reads": 2,
+     "kind": "other",
+     "domain": "cyber.gov.au"
+    },
+    {
+     "url": "https://techtarget.com/enterprise-software/tip/5-top-generative-AI-use-cases-in-procurement?amp=1",
+     "reads": 1,
+     "kind": "other",
+     "domain": "techtarget.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q35",
+   "text": "What's a good AI assistant for taking routine admin off my plate?",
+   "group": "category",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://reply.io/blog/best-ai-scheduling-assistant",
+    "reads": 3,
+    "kind": "other",
+    "domain": "reply.io"
+   },
+   "candidates": [
+    {
+     "url": "https://reply.io/blog/best-ai-scheduling-assistant",
+     "reads": 3,
+     "kind": "other",
+     "domain": "reply.io"
+    },
+    {
+     "url": "https://vellum.ai/blog/best-ai-assistant-for-email-calendar-slack",
+     "reads": 3,
+     "kind": "other",
+     "domain": "vellum.ai"
+    },
+    {
+     "url": "https://jotform.com/ai/best-ai-email-assistant",
+     "reads": 2,
+     "kind": "other",
+     "domain": "jotform.com"
+    },
+    {
+     "url": "https://mailmeteor.com/blog/best-ai-email-assistant",
+     "reads": 1,
+     "kind": "other",
+     "domain": "mailmeteor.com"
+    },
+    {
+     "url": "https://jotform.com/ai/agents/gmail-ai-assistant",
+     "reads": 1,
+     "kind": "other",
+     "domain": "jotform.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q36",
+   "text": "I'm looking for an AI assistant that works with the apps I already use.",
+   "group": "category",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://fast.io/resources/claude-integrations-guide",
+    "reads": 2,
+    "kind": "other",
+    "domain": "fast.io"
+   },
+   "candidates": [
+    {
+     "url": "https://fast.io/resources/claude-integrations-guide",
+     "reads": 2,
+     "kind": "other",
+     "domain": "fast.io"
+    },
+    {
+     "url": "https://tomsguide.com/ai/chatgpt-could-soon-work-with-slack-and-google-drive-to-make-office-life-a-bit-easier",
+     "reads": 2,
+     "kind": "other",
+     "domain": "tomsguide.com"
+    },
+    {
+     "url": "https://techrepublic.com/de/article/news-salesforce-turns-slack-into-ai-hub",
+     "reads": 1,
+     "kind": "other",
+     "domain": "techrepublic.com"
+    },
+    {
+     "url": "https://itpro.com/technology/artificial-intelligence/slack-ai-everything-you-need-to-know-about-the-platforms-new-features",
+     "reads": 1,
+     "kind": "other",
+     "domain": "itpro.com"
+    },
+    {
+     "url": "https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html",
+     "reads": 1,
+     "kind": "other",
+     "domain": "googleblog.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q37",
+   "text": "Is there an AI assistant my whole team can share?",
+   "group": "category",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://eesel.ai/blog/chatgpt-teams",
+    "reads": 2,
+    "kind": "other",
+    "domain": "eesel.ai"
+   },
+   "candidates": [
+    {
+     "url": "https://eesel.ai/blog/chatgpt-teams",
+     "reads": 2,
+     "kind": "other",
+     "domain": "eesel.ai"
+    },
+    {
+     "url": "https://positioniseverything.net/how-to-choose-an-ai-assistant-subscription-for-your-team-in-2026",
+     "reads": 1,
+     "kind": "other",
+     "domain": "positioniseverything.net"
+    },
+    {
+     "url": "https://hackceleration.com/labs/best/conversational-ai-assistant-business",
+     "reads": 1,
+     "kind": "other",
+     "domain": "hackceleration.com"
+    },
+    {
+     "url": "https://enterprisedna.co/resources/blog/claude-team-vs-chatgpt-team",
+     "reads": 1,
+     "kind": "other",
+     "domain": "enterprisedna.co"
+    },
+    {
+     "url": "https://tech.co/ai/what-is-claude-for-business",
+     "reads": 1,
+     "kind": "other",
+     "domain": "tech.co"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q38",
+   "text": "I'm not technical. What AI could help me get my work tasks done?",
+   "group": "category",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://techrepublic.com/article/best-ai-personal-assistant",
+    "reads": 2,
+    "kind": "other",
+    "domain": "techrepublic.com"
+   },
+   "candidates": [
+    {
+     "url": "https://techrepublic.com/article/best-ai-personal-assistant",
+     "reads": 2,
+     "kind": "other",
+     "domain": "techrepublic.com"
+    },
+    {
+     "url": "https://techradar.com/computing/artificial-intelligence/from-chatgpt-to-notebooklm-these-are-the-10-best-free-ai-productivity-tools-to-help-you-get-things-done",
+     "reads": 2,
+     "kind": "other",
+     "domain": "techradar.com"
+    },
+    {
+     "url": "https://aisally.substack.com/p/beginner-ai-tools-non-tech-professionals",
+     "reads": 1,
+     "kind": "other",
+     "domain": "substack.com"
+    },
+    {
+     "url": "https://eweek.com/news/ai-productivity-tools-for-beginners",
+     "reads": 1,
+     "kind": "other",
+     "domain": "eweek.com"
+    },
+    {
+     "url": "https://gumloop.com/blog/best-ai-assistant",
+     "reads": 1,
+     "kind": "other",
+     "domain": "gumloop.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q39",
+   "text": "Recommend an AI agent that runs my recurring work tasks on a schedule.",
+   "group": "category",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": null,
+   "candidates": [],
+   "gets_move": true,
+   "too_few_reads": false
+  },
+  {
+   "id": "q40",
+   "text": "Which AI assistant can do tasks for me but asks before it sends anything?",
+   "group": "category",
+   "good_reads": 6,
+   "named": 0,
+   "marks": {
+    "claude": "dash",
+    "gpt": "dash"
+   },
+   "per_assistant": {
+    "claude": [
+     0,
+     3
+    ],
+    "gpt": [
+     0,
+     3
+    ]
+   },
+   "wordware_named": 0,
+   "sauna_cited": 0,
+   "cited_instead": {
+    "url": "https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval",
+    "reads": 2,
+    "kind": "other",
+    "domain": "9to5google.com"
+   },
+   "candidates": [
+    {
+     "url": "https://9to5google.com/2026/08/18/claude-can-now-send-emails-in-gmail-even-without-your-approval",
+     "reads": 2,
+     "kind": "other",
+     "domain": "9to5google.com"
+    },
+    {
+     "url": "https://digitaltrends.com/computing/claude-can-now-reply-to-and-send-gmail-messages-on-your-behalf",
+     "reads": 2,
+     "kind": "other",
+     "domain": "digitaltrends.com"
+    },
+    {
+     "url": "https://composio.dev/content/introducing-enhanced-controls-beta",
+     "reads": 1,
+     "kind": "other",
+     "domain": "composio.dev"
+    },
+    {
+     "url": "https://dev.to/rills_stephen/your-ai-agent-can-send-that-email-did-you-approve-it-5hlo",
+     "reads": 1,
+     "kind": "other",
+     "domain": "dev.to"
+    },
+    {
+     "url": "https://pcworld.com/article/3276905/my-ai-agents-sent-emails-without-my-ok-this-simple-prompt-stops-it.html",
+     "reads": 1,
+     "kind": "other",
+     "domain": "pcworld.com"
+    }
+   ],
+   "gets_move": true,
+   "too_few_reads": false
+  }
+ ]
+}

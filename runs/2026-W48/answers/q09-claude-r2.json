@@ -1,0 +1,114 @@
+{
+ "question_id": "q09",
+ "question_sha": "3d4428f8bfc94d9f",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:31:00Z",
+ "finished_at": "2026-11-25T22:31:15Z",
+ "duration_ms": 14366,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can write reminder emails for late invoices. Several tools and guides exist for this.\n\n**How to do it**\n- **Use a general AI assistant or a dedicated generator.** Taskade has a [free AI Payment Reminder Generator](https://www.taskade.com/generate/freelancing/payment-reminder). Bit.ai has a [late payment reminder prompt](https://bit.ai/ai-prompts/late-payment-reminder-email). Flowrite has a [payment reminder template](https://flowrite.com/template/payment-reminder-email-template).\n- **Give it the specifics.** Include the client name, invoice number, amount, due date, days overdue, and payment link. A [Jeff Bullas forum thread](https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/) has a copy-paste prompt with these placeholders.\n- **Write a sequence, not one email.** A common pattern is a friendly nudge, then a firmer follow-up, then a final notice. Taskade has a [prompt for an overdue invoice reminder sequence](https://www.taskade.com/prompts/invoicing-and-payments/write-overdue-invoice-reminder-sequence). The Bullas thread suggests timing them at roughly 0–7, 8–21, and 22+ days overdue.\n- **Be specific about tone.** [Lilach Bullock's guide](https://www.lilachbullock.com/ai-chase-late-invoices-script/) says AI drafts tend to be too soft by default. Ask for something short, factual, and direct, ending with one clear question, such as \"When can I expect payment?\"\n\n**Things to watch**\n- **Read each email before it goes out.** Check the amounts, dates, and tone, especially for a long-standing client.\n- **AI can't fix the cause of late payment.** Unclear payment terms or a missing PO number will still hold things up.\n- **Check the legal side for final notices.** If you mention late fees or collections, make sure they match your contract and local rules.\n\nIf you want to avoid copy-pasting, many invoicing and accounting tools can send scheduled reminders automatically. You can have an AI write the template wording once and reuse it there.\n\nI can draft a three-stage sequence for you if you tell me your usual payment terms and the tone you prefer.\n\nSources:\n- [Taskade AI Payment Reminder Generator](https://www.taskade.com/generate/freelancing/payment-reminder)\n- [Bit.ai late payment reminder prompt](https://bit.ai/ai-prompts/late-payment-reminder-email)\n- [Flowrite payment reminder template](https://flowrite.com/template/payment-reminder-email-template)\n- [Jeff Bullas thread on AI invoice reminders](https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/)\n- [Taskade overdue invoice reminder sequence prompt](https://www.taskade.com/prompts/invoicing-and-payments/write-overdue-invoice-reminder-sequence)\n- [Lilach Bullock on using AI to chase late invoices](https://www.lilachbullock.com/ai-chase-late-invoices-script/)",
+ "search": {
+  "queries": [
+   "AI to write late invoice payment reminder emails"
+  ],
+  "results": [
+   {
+    "url": "https://fiverr.com/hugomoai/write-follow-up-emails-for-late-payments-and-client-ghosting",
+    "title": "I will write late payment follow up emails for overdue invoices"
+   },
+   {
+    "url": "https://www.taskade.com/generate/freelancing/payment-reminder",
+    "title": "💼 AI Payment Reminder Generator"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business/",
+    "title": "how can i use ai to automate invoices and late payment reminders for a small business"
+   },
+   {
+    "url": "https://www.taskade.com/prompts/invoicing-and-payments/write-overdue-invoice-reminder-sequence",
+    "title": "write overdue invoice reminder sequence"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=90851",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-payment-reminders-late-paying-clients/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-invoices-script/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.taskade.com/templates/invoice/past-due-invoice-reminder",
+    "title": "past due invoice reminder"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-paying-clients-small-business/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=92410",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://bit.ai/ai-prompts/late-payment-reminder-email",
+    "title": "AI-POWERED DOCS & WIKIS"
+   },
+   {
+    "url": "https://flowrite.com/template/payment-reminder-email-template",
+    "title": "payment reminder email template"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-invoices-small-business/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=90878",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-invoice-payments/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-invoice-chasing-emails-that-get-paid/",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.lilachbullock.com/?p=91740",
+    "title": "Asset 20 8 2"
+   },
+   {
+    "url": "https://www.jeffbullas.com/thread/can-ai-help-automate-invoicing-payment-reminders-and-collections-for-my-small-business/",
+    "title": "can ai help automate invoicing payment reminders and collections for my small business"
+   },
+   {
+    "url": "https://www.lilachbullock.com/ai-chase-late-paying-clients/",
+    "title": "Asset 20 8 2"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1202,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 1897
+ },
+ "raw_sha256": "2e2019422b9e75a2",
+ "privacy": "clear"
+}

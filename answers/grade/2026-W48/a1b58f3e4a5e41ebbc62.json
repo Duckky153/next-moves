@@ -1,0 +1,12 @@
+{
+ "request_sha": "a1b58f3e4a5e41ebbc62",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_19": "The draft describes Sauna without contrast turns.",
+  "rule_20": "It names one thing to check: whether the page lists Sauna."
+ }
+}

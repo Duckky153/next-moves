@@ -1,0 +1,14 @@
+{
+ "request_sha": "e331934d5f441c8aca1f",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "no",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It replaces one subhead and adds no FAQ.",
+  "rule_19": "The replacement says “into a one-screen brief” and then lists follow-up drafts, a contrast-free description.",
+  "rule_20": "The weekly read checks both citations to the page and naming Sauna for renewal prep."
+ }
+}

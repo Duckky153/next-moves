@@ -1,0 +1,105 @@
+{
+ "note": "Fingerprints of locked files; tests fail if one changes.",
+ "stages": {
+  "questions": {
+   "locked_at": "2026-11-25T16:26:13",
+   "files": {
+    "questions.json": "3914cdecd8ce0897df8f4357db67c46fb6fc9a31c7e1a7618609e9b7a88f32cd",
+    "practice.json": "30f889f0899f723f6c56da53eb036cfd6269c599d523f39a7b68fec881e6752a",
+    "questions-wording.json": "672a18a66aa7f3e505b486a4adb4f46111addfb3d60e5adfc43846d673301907"
+   }
+  },
+  "standard": {
+   "locked_at": "2026-11-25T16:54:01",
+   "files": {
+    "rules/review-standard.md": "6da77e0727edb199ebe3d4f8a5cd09d5644215ac9ca30c8f6173227909fbb4bf"
+   }
+  },
+  "before-scored": {
+   "locked_at": "2026-11-25T17:05:24",
+   "files": {
+    "rules/reading.md": "5021c92486feefb39b438868dcdaf22fa51c16d48678f4b53eacd4f56bd90a4f",
+    "read.py": "50660c9774c7e4e9781ecf6942ea96aa4c0ae8ff8f433276ccc3f2dcb6b75278",
+    "links.py": "81b602e3fc18d8dcaa3b3914922a4c01784d71ca5ad37ddeb1d8a5e564ffefd9",
+    "weekly.py": "aad9022884c1602197cbd4cc6b5af8f3fc0682a2bd679eb3a5acd8746cec4616",
+    "jev-questions.json": "88296dbd2817786fe5a73466253f9eaec5c28fc2128c5088e19eca4ef11b364d",
+    "check.py": "412131062d129508bcf60dee39a5cbd7451f675e5aec0e3eb0ec4d47ad5fc0ff",
+    "jev_check.py": "d70ee61a11185ba92726631ce076d840335b76f9201bb8ce692e8cddfa146d56",
+    "prompts/ask.txt": "812c4b6715490152dc14016eaa6b699e6c4fb732c2b61d1f728b3414e21f8c60",
+    "prompts/claude-system.txt": "58ab558d0b971a3bdf411c3897a97291756b37a6f8fa52400659f23fbea22e43",
+    "prompts/draft-system.txt": "c294c2aabff7d5530e30eb66d99607109fb471b50cab429df410879d88635f08",
+    "prompts/settle-system.txt": "ba41e4b86726dce929da1cccdac0b64f1ae687c209c245f3458dadcb741d66cb",
+    "prompts/grade.txt": "e9ded056a65a521c2f936422422696d50c1873df9ffd8a7dcd525d4bf2b3cf80",
+    "rules/drafting.md": "cde6cf979ecf080e651d17983f88d6dde70689f7be370a89a44366c031f2671b",
+    "rules/products.json": "1fbde3db5432a3d08c1d640ea3718247ad245031c9fadc4a6ded0429e4131328",
+    "rules/privacy.md": "726aa1b68a8da21cef48ed1d2da0320b7721c38700545bad929be61ac52fafb0",
+    "schema/move.json": "e3d4bbed62c3f4f14f67660fc46c21c56b6ae07f8273927480e1da92d73d229d",
+    "schema/grade.json": "acd13198c4e64ad0a4024ac9a734bfaa0f95ab49a5572264b6b789f302bc09b7",
+    "draft.py": "5f929a2426fe0c1fd86a08a6593129a186b322602eb8ac34a3ae2ce6074fdfdf",
+    "loop.py": "d3401c30f39da15768b3f7674ed6b2d52a6b9c1db1320422829649914e5e147b",
+    "grade.py": "63be7e60e0489206c6e77a6aa32efa56c34af5e6a0efc6727a7c4ec8cd2ac346",
+    "ask.py": "353b2ae817345053302b611c6d45ea6b6d13710e7452dd10e47fe1f65ec010c7",
+    "runner.py": "6ffd121e0e979dfa4d03f6bd161f62ba30cc4dd5855738a2dd0dea8e5d65c2f1",
+    "settings.json": "f0700229fcc37f88d19b8b45331a6a2763e9eb4095600f7ad52f33b55bfff78a",
+    "pass-rules.json": "f128c63ccd2ca6ad461b54c6a8c88c9850e0eca544bd3c85679461eb9f842132",
+    "data/public_suffix_list.dat": "cd1866797f7e9707269cabaf71e46f522299efadd504cdcd429af486bb620de2",
+    "privacy.py": "a8bb53bcb5684ebc9b2dc6a423a8d9f8418aafbad76c9e21e99293b5ab378070"
+   }
+  },
+  "split-2026-W48": {
+   "locked_at": "2026-11-25T17:58:58",
+   "files": {
+    "runs/2026-W48/split.json": "f7dac27f08952acda5a7d74a80ca10398e34fccb1698115e0704cadc174a7e55"
+   }
+  },
+  "amend-1-2026-W48": {
+   "locked_at": "2026-11-28T14:37:20",
+   "files": {
+    "settings.json": "284058d8cad89abb8c37ab1c475fcbc76c88c53969155e8ef52c24dee8aa7afc"
+   },
+   "supersedes": [
+    "settings.json"
+   ],
+   "reason": "Weekly drafting cap 140 to 200: 22 round-1 drafts were redone after the product-name list was looked over late (CHANGES.md); round 2 needs about 70 more"
+  },
+  "amend-2-2026-W48": {
+   "locked_at": "2026-11-28T19:07:36",
+   "files": {
+    "loop.py": "6aa7606835b5ffbb9937fae49c542c6885e1fb62fb39c08370fbe2a338262e10"
+   },
+   "supersedes": [
+    "loop.py"
+   ],
+   "reason": "Before any decision became a rule: identical rule words for the same kinds, written for several moves, become one rule that lists every move, instead of copies (the AI reviewer reused one line for three new-page moves and one line for two others)."
+  },
+  "rules-2026-W48": {
+   "locked_at": "2026-11-28T19:07:49",
+   "files": {
+    "rules/drafting.md": "cde6cf979ecf080e651d17983f88d6dde70689f7be370a89a44366c031f2671b",
+    "runs/2026-W48/decisions.json": "0d168b8cbc72053ebccb4e311e63c28aea517f649d7d1351df23be1b8f89415d",
+    "runs/2026-W48/split.json": "f7dac27f08952acda5a7d74a80ca10398e34fccb1698115e0704cadc174a7e55",
+    "runs/2026-W48/rules-added.json": "44d2b919fc565de504c3a6b986ade34c4f4b1950effb06d17df56de1164ed80d"
+   }
+  },
+  "amend-3-2026-W48": {
+   "locked_at": "2026-11-28T19:38:03",
+   "files": {
+    "loop.py": "953313919515aaf7aa6e0a1ed4b6a6ab2f7a59ecd1f3197b500bfca7f297853b"
+   },
+   "supersedes": [
+    "loop.py"
+   ],
+   "reason": "After the rule check ran, before anything was published: the own-rule count (pass-rules P2) and the validity count covered only the first move behind each merged rule, because amend-2 merged identical rules. pass-rules.json defines P2 over every move with a change request, so the count now covers all seven. No grade was re-run; the saved grades are reused."
+  },
+  "amend-4-2026-W48": {
+   "locked_at": "2026-11-28T20:02:51",
+   "files": {
+    "runs/2026-W48/decisions.json": "c8666431d09d20b6efd1cc21f536587e871d34927b89c32c39b91d7c470bff83"
+   },
+   "supersedes": [
+    "runs/2026-W48/decisions.json"
+   ],
+   "reason": "After the rule check, before publishing: only the decided_by_note text was reworded so it describes who decided without quoting a private conversation. No decision, rule or kind changed."
+  }
+ }
+}

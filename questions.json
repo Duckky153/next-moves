@@ -1,0 +1,328 @@
+{
+ "version": "q-v1",
+ "written": "2026-11-25",
+ "questions": [
+  {
+   "id": "q01",
+   "group": "jobs",
+   "slot": "scheduling",
+   "text": "I need an AI that finds a time that works for everyone and books the meeting.",
+   "source_page": "https://www.sauna.ai/integrations/google-calendar",
+   "basis": "Find times and book meetings across calendars"
+  },
+  {
+   "id": "q02",
+   "group": "jobs",
+   "slot": "scheduling",
+   "text": "I get too many meeting invites. Can AI help me decide which to accept?",
+   "source_page": "https://www.sauna.ai/learn/use-cases",
+   "basis": "Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone."
+  },
+  {
+   "id": "q03",
+   "group": "jobs",
+   "slot": "scheduling",
+   "text": "What assistant can reschedule my meetings when my plans change?",
+   "source_page": "https://www.sauna.ai/compare/motion",
+   "basis": "Sauna can schedule and reschedule by connecting your calendar, but its real job is doing the work, not auto-planning your day."
+  },
+  {
+   "id": "q04",
+   "group": "jobs",
+   "slot": "inbox",
+   "text": "My inbox is out of control. What AI can sort it and flag what needs me?",
+   "source_page": "https://www.sauna.ai/integrations/gmail",
+   "basis": "Triage the inbox and flag what needs you, with one-line context"
+  },
+  {
+   "id": "q05",
+   "group": "jobs",
+   "slot": "inbox",
+   "text": "Looking for an AI that drafts my email replies so they sound like me.",
+   "source_page": "https://www.sauna.ai/integrations/outlook",
+   "basis": "Draft replies in your voice, grounded in the thread's history"
+  },
+  {
+   "id": "q06",
+   "group": "jobs",
+   "slot": "inbox",
+   "text": "Is there an AI that can get me to inbox zero every day?",
+   "source_page": "https://www.sauna.ai/",
+   "basis": "@Sauna in Superhuman to help in any thread and hit that inbox-zero daily."
+  },
+  {
+   "id": "q07",
+   "group": "jobs",
+   "slot": "follow-ups",
+   "text": "What tool chases people who still haven't signed the contracts I sent?",
+   "source_page": "https://www.sauna.ai/integrations/docusign",
+   "basis": "Track who hasn't signed and draft the chase"
+  },
+  {
+   "id": "q08",
+   "group": "jobs",
+   "slot": "follow-ups",
+   "text": "I forget to follow up when people don't reply. Can an AI handle that?",
+   "source_page": "https://www.sauna.ai/use-cases/executive-assistants",
+   "basis": "Keep the running list of what the exec owes whom and what's owed them, and draft the nudges so nothing waits on a forgotten reply."
+  },
+  {
+   "id": "q09",
+   "group": "jobs",
+   "slot": "follow-ups",
+   "text": "Can an AI write reminder emails for my clients' late invoices?",
+   "source_page": "https://www.sauna.ai/use-cases/billing-specialists",
+   "basis": "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send."
+  },
+  {
+   "id": "q10",
+   "group": "jobs",
+   "slot": "reports",
+   "text": "I'd like an AI to put together a briefing on my day every morning.",
+   "source_page": "https://www.sauna.ai/learn/use-cases",
+   "basis": "A morning briefing from your calendar, inbox, Slack, tickets, MRR, and yesterday's meeting notes — delivered to your phone before you wake up."
+  },
+  {
+   "id": "q11",
+   "group": "jobs",
+   "slot": "reports",
+   "text": "Is there an AI that writes our team's weekly status report for me?",
+   "source_page": "https://www.sauna.ai/integrations/asana",
+   "basis": "Pull a status report grouped by owner — shipped, blocked, next"
+  },
+  {
+   "id": "q12",
+   "group": "jobs",
+   "slot": "reports",
+   "text": "Can AI build the monthly metrics report I keep making by hand?",
+   "source_page": "https://www.sauna.ai/integrations/google-sheets",
+   "basis": "Run a recurring metrics pack on a schedule"
+  },
+  {
+   "id": "q13",
+   "group": "jobs",
+   "slot": "meetings",
+   "text": "Which AI can brief me on who I'm meeting before each call?",
+   "source_page": "https://www.sauna.ai/integrations/microsoft-365",
+   "basis": "Prep you for each meeting with who they are and what to expect"
+  },
+  {
+   "id": "q14",
+   "group": "jobs",
+   "slot": "meetings",
+   "text": "How do I get action items from my meetings turned into tasks automatically?",
+   "source_page": "https://www.sauna.ai/learn/use-cases",
+   "basis": "Each evening, today's meetings turn into tickets for the named owner and a clean recap email to attendees."
+  },
+  {
+   "id": "q15",
+   "group": "jobs",
+   "slot": "meetings",
+   "text": "Is there an AI that emails everyone a recap after our meetings?",
+   "source_page": "https://www.sauna.ai/use-cases/project-managers",
+   "basis": "Turn a meeting transcript into assigned tickets and a clean recap email to attendees."
+  },
+  {
+   "id": "q16",
+   "group": "jobs",
+   "slot": "meetings",
+   "text": "Can an AI draft agendas for my meetings?",
+   "source_page": "https://www.sauna.ai/integrations/google-calendar",
+   "basis": "Draft the agenda and the follow-up"
+  },
+  {
+   "id": "q17",
+   "group": "surfaces",
+   "slot": "imessage",
+   "text": "Can I manage my work calendar just by texting an assistant on iMessage?",
+   "source_page": "https://www.sauna.ai/integrations/calendly",
+   "basis": "Once Calendly is connected, Sauna reads and acts on it from plain language — across the web app, Slack, email, iMessage, and Superhuman — and waits for your approval before it writes anything."
+  },
+  {
+   "id": "q18",
+   "group": "surfaces",
+   "slot": "imessage",
+   "text": "What AI can send a daily summary of my work to my iMessage?",
+   "source_page": "https://www.sauna.ai/learn/imessage/sessions",
+   "basis": "Scheduled tasks can fire here. Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session."
+  },
+  {
+   "id": "q19",
+   "group": "surfaces",
+   "slot": "whatsapp",
+   "text": "I want an AI that answers my work messages on WhatsApp for me.",
+   "source_page": "https://www.sauna.ai/",
+   "basis": "It reads your email, LinkedIn, Instagram and WhatsApp, and replies in your voice."
+  },
+  {
+   "id": "q20",
+   "group": "surfaces",
+   "slot": "whatsapp",
+   "text": "I'm in too many WhatsApp groups. Can an AI summarize what I missed?",
+   "source_page": "https://www.sauna.ai/integrations/whatsapp-business",
+   "basis": "Sauna lives inside WhatsApp Business: it reads the threads that need you, summarizes what you missed, and posts back once you approve — so WhatsApp Business becomes a place work gets done, not just discussed."
+  },
+  {
+   "id": "q21",
+   "group": "surfaces",
+   "slot": "slack",
+   "text": "Back from vacation. Is there an AI that can catch me up on Slack?",
+   "source_page": "https://www.sauna.ai/for-slack",
+   "basis": "Coming back from a week off or a long weekend, ask for a summary by channel."
+  },
+  {
+   "id": "q22",
+   "group": "surfaces",
+   "slot": "slack",
+   "text": "Can an AI turn a long Slack thread into a ticket for me?",
+   "source_page": "https://www.sauna.ai/integrations/slack",
+   "basis": "Turn a conversation into a ticket, a doc, or a scheduled task"
+  },
+  {
+   "id": "q23",
+   "group": "surfaces",
+   "slot": "email",
+   "text": "Is there an AI assistant I can forward emails to and get a draft reply back?",
+   "source_page": "https://www.sauna.ai/",
+   "basis": "Forward emails to Sauna and it'll triage, draft replies, and book follow-ups in your voice."
+  },
+  {
+   "id": "q24",
+   "group": "surfaces",
+   "slot": "email",
+   "text": "Can I email a long PDF to an AI and get a short summary back?",
+   "source_page": "https://www.sauna.ai/learn/email/different",
+   "basis": "Work with files. Sauna reads attachments and writes files back as app.sauna.ai links."
+  },
+  {
+   "id": "q25",
+   "group": "roles",
+   "slot": "professional-technical-services",
+   "text": "I'm a recruiter. What AI can schedule interviews across my hiring panel?",
+   "source_page": "https://www.sauna.ai/use-cases/recruiters",
+   "basis": "Find the interview slot across the panel's calendars, draft the invite and the candidate prep email, and chase the feedback after each round."
+  },
+  {
+   "id": "q26",
+   "group": "roles",
+   "slot": "professional-technical-services",
+   "text": "As a lawyer, I want an AI to pull the key deadlines out of long contracts.",
+   "source_page": "https://www.sauna.ai/use-cases/lawyers",
+   "basis": "Summarize a contract or filing, flag the unusual clauses and the deadlines, and pull the obligations into a checklist you can act on."
+  },
+  {
+   "id": "q27",
+   "group": "roles",
+   "slot": "finance-insurance",
+   "text": "I'm a financial analyst. Can an AI draft my monthly variance commentary?",
+   "source_page": "https://www.sauna.ai/use-cases/financial-analysts",
+   "basis": "Compare to last period, flag the lines that moved beyond your threshold, and draft the explanation in plain English."
+  },
+  {
+   "id": "q28",
+   "group": "roles",
+   "slot": "finance-insurance",
+   "text": "I sell insurance. Is there an AI that preps me for client policy renewals?",
+   "source_page": "https://www.sauna.ai/use-cases/insurance-agents",
+   "basis": "Pull each policy coming up for renewal with the client's history and current coverage into a one-screen brief, with the talking points and any cross-sell worth raising."
+  },
+  {
+   "id": "q29",
+   "group": "roles",
+   "slot": "information-media",
+   "text": "I'm a content marketer. Can an AI turn one blog post into social posts?",
+   "source_page": "https://www.sauna.ai/use-cases/content-marketers",
+   "basis": "Turn a published article into a LinkedIn carousel, a thread, a newsletter blurb, and three social posts — each rewritten for the channel, not just truncated."
+  },
+  {
+   "id": "q30",
+   "group": "roles",
+   "slot": "sales-wholesale-retail",
+   "text": "Sales rep here. I want an AI that researches each prospect before I reach out.",
+   "source_page": "https://www.sauna.ai/use-cases/sales-representatives",
+   "basis": "A one-screen read on a company and contact — what they do, recent news, the likely hook — before you reach out."
+  },
+  {
+   "id": "q31",
+   "group": "roles",
+   "slot": "real-estate",
+   "text": "I'm a real estate agent. What AI can follow up with my leads until they reply?",
+   "source_page": "https://www.sauna.ai/use-cases/real-estate-agents",
+   "basis": "Draft the response to every new inquiry in your voice and keep the cadence going until they reply."
+  },
+  {
+   "id": "q32",
+   "group": "roles",
+   "slot": "government-compliance",
+   "text": "What AI can help a compliance officer like me track regulatory deadlines?",
+   "source_page": "https://www.sauna.ai/use-cases/compliance-officers",
+   "basis": "A recurring view of what's due and what's overdue across your obligations, with reminders drafted."
+  },
+  {
+   "id": "q33",
+   "group": "roles",
+   "slot": "healthcare-administration",
+   "text": "I manage a medical office. Can an AI draft our front-desk staff schedule?",
+   "source_page": "https://www.sauna.ai/use-cases/medical-office-managers",
+   "basis": "Builds the front-desk and MA coverage schedule against time-off, clinic hours, and visit volume, and drafts the swap when someone calls out so no session runs short."
+  },
+  {
+   "id": "q34",
+   "group": "roles",
+   "slot": "manufacturing-supply",
+   "text": "I'm a supply chain manager. Can AI write the emails to suppliers about delays?",
+   "source_page": "https://www.sauna.ai/use-cases/supply-chain-managers",
+   "basis": "Turn a delay, a forecast change, or an expedite into the supplier email or escalation, grounded in the data, ready to send."
+  },
+  {
+   "id": "q35",
+   "group": "category",
+   "slot": "category",
+   "text": "What's a good AI assistant for taking routine admin off my plate?",
+   "source_page": "https://www.sauna.ai/solutions",
+   "basis": "Whatever your job, Sauna does the busywork around it — in your tools, in your voice, with your approval."
+  },
+  {
+   "id": "q36",
+   "group": "category",
+   "slot": "category",
+   "text": "I'm looking for an AI assistant that works with the apps I already use.",
+   "source_page": "https://www.sauna.ai/integrations",
+   "basis": "Sauna works with the tools you already use"
+  },
+  {
+   "id": "q37",
+   "group": "category",
+   "slot": "category",
+   "text": "Is there an AI assistant my whole team can share?",
+   "source_page": "https://www.sauna.ai/",
+   "basis": "Yes — Sauna is multiplayer. Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person."
+  },
+  {
+   "id": "q38",
+   "group": "category",
+   "slot": "category",
+   "text": "I'm not technical. What AI could help me get my work tasks done?",
+   "source_page": "https://www.sauna.ai/pricing",
+   "basis": "None at all. Sauna is built to feel as natural as texting a teammate."
+  },
+  {
+   "id": "q39",
+   "group": "category",
+   "slot": "category",
+   "text": "Recommend an AI agent that runs my recurring work tasks on a schedule.",
+   "source_page": "https://www.sauna.ai/learn/web-app/scheduled",
+   "basis": "Pick a cadence, write the prompt, choose where you want the result land, and Sauna runs it on its own."
+  },
+  {
+   "id": "q40",
+   "group": "category",
+   "slot": "category",
+   "text": "Which AI assistant can do tasks for me but asks before it sends anything?",
+   "source_page": "https://www.sauna.ai/compare/chatgpt",
+   "basis": "Anything that writes to your tools waits for your approval."
+  }
+ ],
+ "frozen": "2026-11-25",
+ "note": "Frozen. A changed list is a new version, never an edit. Written from Sauna's own pages by rule (plan section 6); each basis is copied word for word from its source page."
+}

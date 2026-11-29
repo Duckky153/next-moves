@@ -1,0 +1,110 @@
+{
+ "question_id": "q01",
+ "question_sha": "a8b80c8c736207a7",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:45:51Z",
+ "finished_at": "2026-11-25T22:46:06Z",
+ "duration_ms": 15431,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several AI scheduling tools can find a time that suits a group and book it. The best one depends on where your attendees are and how you coordinate. I only ran one search and read the result summaries, not the full reviews. Many of the reviews are vendor-published or affiliate-driven, so check each vendor's site for current features and pricing.\n\n**Options**\n- **Calendly:** Zapier picks it as the best AI scheduling assistant for automating meetings end to end. It's a good fit if you want people to pick a slot from shared availability. Jotform's review says it has fewer AI features than some rivals. ([Zapier](https://zapier.com/blog/ai-scheduling-tools/), [Jotform](https://www.jotform.com/ai/agents/best-ai-scheduling-assistant/))\n- **Reclaim:** It syncs with Google and Outlook calendars and was ranked best overall in a roundup on Reclaim's own blog, so that ranking is self-interested. ([Reclaim](https://reclaim.ai/blog/ai-meeting-assistants))\n- **Clockwise:** It suits teams with a lot of meetings. It finds good slots and can move flexible meetings to make room. ([Retell AI](https://www.retellai.com/blog/best-ai-scheduling-tools))\n- **Clara:** It handles the email back-and-forth with attendees and confirms the meeting. It's useful when the people are external. ([Retell AI](https://www.retellai.com/blog/best-ai-scheduling-tools))\n- **Slackbot:** It checks Google or Outlook calendars and suggests times inside Slack. It works best if your team already lives there. ([Slack](https://slack.com/blog/productivity/simplify-your-days-with-ai-scheduling-assistant))\n- **Lindy:** It books over email and Slack and also handles follow-up notes. ([Resident](https://resident.com/technology-and-digital-resources/2026/11/13/the-9-best-ai-scheduling-assistants-in-2026-by-job))\n\n**Quick pick**\n- Everyone is on one internal team: Clockwise, Reclaim or Slackbot.\n- Some attendees are external: Calendly or Clara.\n- You want an agent that handles email and Slack for you: Lindy.\n\nWhichever you choose, the tool can only see calendars that are connected or shared with it. Attendees outside your organization will usually need to pick from a link or reply to an email.\n\nSources:\n- [9 best AI scheduling assistants for a smarter calendar in 2026 (Jotform)](https://www.jotform.com/ai/agents/best-ai-scheduling-assistant/)\n- [AI scheduling tools (Zapier)](https://zapier.com/blog/ai-scheduling-tools/)\n- [AI scheduling assistant (Slack)](https://slack.com/blog/productivity/simplify-your-days-with-ai-scheduling-assistant)\n- [The 9 Best AI Scheduling Assistants in 2026, by Job (Resident)](https://resident.com/technology-and-digital-resources/2026/11/13/the-9-best-ai-scheduling-assistants-in-2026-by-job)\n- [Reclaim.ai Blog](https://reclaim.ai/blog/ai-meeting-assistants)\n- [Best AI scheduling tools (Retell AI)](https://www.retellai.com/blog/best-ai-scheduling-tools)",
+ "search": {
+  "queries": [
+   "best AI meeting scheduling assistant finds time for everyone and books meeting"
+  ],
+  "results": [
+   {
+    "url": "https://www.jotform.com/ai/agents/best-ai-scheduling-assistant/",
+    "title": "9 best AI scheduling assistants for a smarter calendar in 2026"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling.",
+    "title": "best ai scheduling"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-scheduling-tools/",
+    "title": "ai scheduling tools"
+   },
+   {
+    "url": "https://www.salesmate.io/blog/ai-scheduling-assistants/",
+    "title": "ai scheduling assistants"
+   },
+   {
+    "url": "https://slack.com/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://slack.com/intl/en-in/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://zapier.com/de/blog/small-business-scheduling-tips/",
+    "title": "small business scheduling tips"
+   },
+   {
+    "url": "https://resident.com/technology-and-digital-resources/2026/11/13/the-9-best-ai-scheduling-assistants-in-2026-by-job",
+    "title": "The 9 Best AI Scheduling Assistants in 2026, by Job"
+   },
+   {
+    "url": "https://thedigitalprojectmanager.com/tools/ai-scheduling-assistant/",
+    "title": "ai scheduling assistant"
+   },
+   {
+    "url": "https://www.cirrusinsight.com/blog/ai-scheduling-assistant-software?hs_amp=true",
+    "title": "Sales Intelligence & Automation Blog"
+   },
+   {
+    "url": "https://reclaim.ai/blog/ai-meeting-assistants",
+    "title": "Reclaim.ai Blog"
+   },
+   {
+    "url": "https://sourceforge.net/software/ai-scheduling-assistants",
+    "title": "Compare the Top AI Scheduling Assistants in 2026"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling/%5C",
+    "title": "zapier.com"
+   },
+   {
+    "url": "https://www.retellai.com/nl/blog/best-ai-scheduling-tools",
+    "title": "I Tested the Top 10 AI Scheduling Tools in 2026 (+Reviews)"
+   },
+   {
+    "url": "https://www.retellai.com/blog/best-ai-scheduling-tools",
+    "title": "best ai scheduling tools"
+   },
+   {
+    "url": "https://www.unite.ai/?p=346761",
+    "title": "www.unite.ai"
+   },
+   {
+    "url": "https://www.eesel.ai/blog/ai-scheduling-assistants",
+    "title": "7 best AI scheduling assistants in 2026 (we tested them)"
+   },
+   {
+    "url": "https://blog.hubspot.com/sales/ai-scheduling-assistant",
+    "title": "I Tested 2025’s 7 Best AI Scheduling Assistants, Here’s What I Found"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1244,
+  "cache_read_input_tokens": 2846,
+  "cache_creation_input_tokens": 1936
+ },
+ "raw_sha256": "a38f24bb787ae91f",
+ "privacy": "clear"
+}

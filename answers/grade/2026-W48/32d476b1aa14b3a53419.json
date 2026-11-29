@@ -1,0 +1,14 @@
+{
+ "request_sha": "32d476b1aa14b3a53419",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "Adds an FAQ and repeats the lead follow-up claim in the question and answer.",
+  "rule_19": "It describes Sauna’s actions without a contrast turn.",
+  "rule_20": "The weekly read checks two things: cited-page appearance and whether an answer names Sauna."
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "question_id": "q27",
+ "question_sha": "cb4127d5d2bf9227",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:12:40Z",
+ "finished_at": "2026-11-25T22:13:03Z",
+ "duration_ms": 22919,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes, an AI can draft your monthly variance commentary, but you still need to check the numbers, supply the causes, and approve the text. The sources I found are mostly vendor and practitioner write-ups, so treat their claims with some caution. I only read search excerpts, not the full pages.\n\n**What AI does well**\n- **First drafts and structure.** A common workflow is to give the model the plan, the actuals, and last month's commentary. It drafts the narrative, and an analyst approves it before the pack goes out. Adding past commentary and tone guidelines tends to improve the output. ([Aleph](https://www.getaleph.com/answers/automate-month-end-close-commentary-ai), [FP&A Trends](https://fpa-trends.com/article/three-practical-ways-speed-month-end-closing-ai))\n- **Tools built for this.** Oracle Narrative Reporting generates commentary and has a Notes feature where analysts add context. ([Oracle whitepaper](https://blogs.oracle.com/wp-content/uploads/sites/100/2025/11/Narrative-GenAI-Whitepaper.pdf)) Other tools that came up include Fathom, Datarails, Pigment, and Microsoft's Financial Insights Platform.\n\n**Where it falls short**\n- **Wrong numbers.** One practitioner account found that the text reads well while the figures are wrong. The model also lacked the institutional context that explains why a variance happened. ([Sakshi Jain](https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis))\n- **Causes.** The model can compute and describe a variance. For the business reason, it can at best suggest a question for the budget owner. ([Rework](https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis))\n- **Auditability.** Enterprise tools stress linking each sentence back to its underlying calculation so you can check every figure. ([Tellius](https://www.tellius.com/finance/management-reporting))\n- **Unverified claims.** [ChatFin](https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026/) claims 91% first-pass accuracy and 60–70% time savings. That is a vendor claim with no independent backing.\n\n**A practical setup**\n1. Calculate the variances in Excel or your FP&A system, not in the model. Pass the results in as data.\n2. Prompt the model to describe only the figures you supply, to flag material variances against your thresholds, and to list open questions instead of guessing causes.\n3. Fill in the drivers yourself or get them from budget owners, then have the AI polish the wording.\n4. Tie every number in the final text back to the source before it goes out.\n5. Check your company's policy on putting financial data into external AI tools. Prefer an enterprise deployment with data protections.\n\nUsed this way, the AI mainly saves you drafting time. The explanations and the sign-off remain yours.\n\nSources:\n- [Aleph: automate month-end close commentary](https://www.getaleph.com/answers/automate-month-end-close-commentary-ai)\n- [FP&A Trends: speed up month-end closing with AI](https://fpa-trends.com/article/three-practical-ways-speed-month-end-closing-ai)\n- [Oracle Narrative GenAI whitepaper](https://blogs.oracle.com/wp-content/uploads/sites/100/2025/11/Narrative-GenAI-Whitepaper.pdf)\n- [Sakshi Jain: LLM variance analysis](https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis)\n- [Rework: AI variance analysis](https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis)\n- [Tellius: management reporting](https://www.tellius.com/finance/management-reporting)\n- [ChatFin: AI variance commentary automation](https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026/)",
+ "search": {
+  "queries": [
+   "AI generated variance commentary financial analysis FP&A narrative drafting"
+  ],
+  "results": [
+   {
+    "url": "https://www.getaleph.com/answers/automate-month-end-close-commentary-ai",
+    "title": "automate month end close commentary ai"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/ai-for-finance/ai-variance-analysis",
+    "title": "AI Variance Analysis and Management Commentary"
+   },
+   {
+    "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+    "title": "llm variance analysis"
+   },
+   {
+    "url": "https://www.gartner.com/en/documents/7407830",
+    "title": "Gartner Insights Abstract"
+   },
+   {
+    "url": "https://dev.to/ken_deng_ai/from-numbers-to-narrative-ai-driven-board-deck-explanations-for-solo-fractional-cfos-1ioc",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.fathomhq.com/blog/ai-for-fp-a-the-best-tools-for-efficient-planning-and-reporting",
+    "title": "AI for FP&A: The Best Tools for Efficient Planning and Reporting"
+   },
+   {
+    "url": "https://www.tellius.com/finance/management-reporting",
+    "title": "From Manual Slide-Writing to Automated Executive Narratives"
+   },
+   {
+    "url": "https://www.getaleph.com/answers/automated-fpa-reporting-software",
+    "title": "automated fpa reporting software"
+   },
+   {
+    "url": "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2025/10/15/modern-data-stack-fpa",
+    "title": "Beyond Excel: The AI-Augmented Finance Stack"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/Financial-Insights-Platform.pdf",
+    "title": "Financial Insights Platform"
+   },
+   {
+    "url": "https://www.tellius.com/resources/blog/how-agentic-analytics-automates-executive",
+    "title": "How Agentic Analytics Automates Executive Reporting"
+   },
+   {
+    "url": "https://www.getaleph.com/answers/live-drillable-bva-excel-ai",
+    "title": "live drillable bva excel ai"
+   },
+   {
+    "url": "https://blogs.oracle.com/wp-content/uploads/sites/100/2025/11/Narrative-GenAI-Whitepaper.pdf",
+    "title": "Narrative GenAI Whitepaper"
+   },
+   {
+    "url": "https://www.fathomhq.com/blog/ai-in-financial-reporting-use-cases-risks-and-how-to-implement-guide",
+    "title": "AI in Financial Reporting 2026: Use Cases, Risks & Tips"
+   },
+   {
+    "url": "https://resources.rework.com/guides/financial-analyst-playbooks/ai-in-financial-analyst-workflow",
+    "title": "ai in financial analyst workflow"
+   },
+   {
+    "url": "https://blog.camonk.com/?p=17468",
+    "title": "AI Variance Analysis Automate FP&A Insights with Prompts"
+   },
+   {
+    "url": "https://fpa-trends.com/article/three-practical-ways-speed-month-end-closing-ai",
+    "title": "three practical ways speed month end closing ai"
+   },
+   {
+    "url": "https://blogs.oracle.com/futurestate/?p=232",
+    "title": "blogs.oracle.com"
+   },
+   {
+    "url": "https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026/",
+    "title": "ai variance analysis commentary automation finance 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1764,
+  "cache_read_input_tokens": 2518,
+  "cache_creation_input_tokens": 2689
+ },
+ "raw_sha256": "471b1cb0577bded2",
+ "privacy": "clear"
+}

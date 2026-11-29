@@ -1,0 +1,102 @@
+{
+ "question_id": "q03",
+ "question_sha": "dce19563ed92fdc9",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:27:00Z",
+ "finished_at": "2026-11-25T22:27:14Z",
+ "duration_ms": 14342,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several assistants can reschedule meetings when your plans change. Some move meetings on their own, and others suggest a change for you to approve.\n\n**Moves meetings automatically**\n- **Microsoft Copilot in Outlook and Teams** can move personal appointments and 1:1 meetings when a conflict appears. It acts only when someone accepts a new event at the same time as a managed event. The organizer has to turn it on, and it stops after an event has been auto-rescheduled 5 times. ([Microsoft Support](https://support.microsoft.com/en-us/topic/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams-b07da559-387e-4b95-92eb-8c8f0be065a7))\n- **Nylas** is aimed at developers. Its CLI command can pick a new time and notify participants. ([Nylas docs](https://cli.nylas.com/docs/commands/calendar-ai-reschedule-ai))\n\n**Suggests changes for you to approve**\n- **Google Calendar with Gemini** offers one-click suggestions for scheduling and rescheduling. You confirm each change. ([AOL](https://www.aol.com/articles/googles-gemini-ai-now-generate-163222926.html))\n- **Reclaim.ai** works with Google Calendar and Outlook. It can suggest changes such as resolving conflicts, and you review them before they're applied. ([Reclaim](https://reclaim.ai/features/ai-assistant))\n\n**More options**\n- Zapier's roundup of AI schedulers covers tools that reschedule conflicts and block out time. ([Zapier](https://zapier.com/blog/ai-scheduling-tools/))\n- Zapier also lists automations for rescheduling appointments. ([Zapier](https://zapier.com/automation/use-case/using-ai-reschedule-calendar-appointments-automatically))\n\n**Which to pick**\n- If you use Outlook or Teams, start with Copilot.\n- If you use Google Calendar, try Gemini or Reclaim.\n- If you want a human-style assistant, Clara is one I saw mentioned. You copy it on emails and it handles meeting requests, but I didn't find a source page for it.\n\nI didn't check pricing or regional availability.",
+ "search": {
+  "queries": [
+   "AI assistant automatically reschedule meetings when plans change calendar"
+  ],
+  "results": [
+   {
+    "url": "https://support.microsoft.com/en-au/topic/automatically-reschedule-events-b07da559-387e-4b95-92eb-8c8f0be065a7",
+    "title": "automatically reschedule events b07da559 387e 4b95 92eb 8c8f0be065a7"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/topic/automatically-reschedule-events-b07da559-387e-4b95-92eb-8c8f0be065a7",
+    "title": "automatically reschedule events b07da559 387e 4b95 92eb 8c8f0be065a7"
+   },
+   {
+    "url": "https://www.aol.com/articles/googles-gemini-ai-now-generate-163222926.html",
+    "title": "Google's Gemini AI Will Now Generate Meeting Suggestions in Your Calendar. How It Works"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/topic/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams-b07da559-387e-4b95-92eb-8c8f0be065a7",
+    "title": "Automatically reschedule events with Copilot in Microsoft Outlook and Microsoft Teams"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/topic/automatically-reschedule-events-b07da559-387e-4b95-92eb-8c8f0be065a7",
+    "title": "Automatically reschedule events with Copilot in Microsoft Outlook and Microsoft Teams"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-reschedule-calendar-appointments-automatically",
+    "title": "- Appointment Automation"
+   },
+   {
+    "url": "https://contra.com/p/gENqPBZs-ai-scheduling-and-calendar-agent",
+    "title": "AI Scheduling & Calendar Agent by Varun MuruganAI Scheduling & Calendar Agent by Varun Murugan"
+   },
+   {
+    "url": "https://zapier.com/blog/ai-scheduling-tools/",
+    "title": "ai scheduling tools"
+   },
+   {
+    "url": "https://www.salesforce.com/au/artificial-intelligence/ai-scheduling-assistant/",
+    "title": "The Best AI Scheduling Assistants"
+   },
+   {
+    "url": "https://shopify.com/blog/ai-scheduling-assistant",
+    "title": "ai scheduling assistant"
+   },
+   {
+    "url": "https://clickup.com/blog/best-ai-scheduling-assistants/",
+    "title": "Top AI Scheduling Assistants for Smarter Scheduling and Calendar Management"
+   },
+   {
+    "url": "https://www.salesmate.io/blog/ai-scheduling-assistants/",
+    "title": "ai scheduling assistants"
+   },
+   {
+    "url": "https://reclaim.ai/features/ai-assistant",
+    "title": "AI calendar app"
+   },
+   {
+    "url": "https://cli.nylas.com/docs/commands/calendar-ai-reschedule-ai",
+    "title": "calendar ai reschedule ai"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling/\\",
+    "title": "zapier.com"
+   },
+   {
+    "url": "https://slack.com/intl/es-ve/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 852,
+  "cache_read_input_tokens": 2838,
+  "cache_creation_input_tokens": 2083
+ },
+ "raw_sha256": "60a0d6ab65a4dcad",
+ "privacy": "clear"
+}

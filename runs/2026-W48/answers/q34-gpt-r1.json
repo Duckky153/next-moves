@@ -1,0 +1,129 @@
+{
+ "question_id": "q34",
+ "question_sha": "ee1cdb7ac407a763",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:06:10Z",
+ "finished_at": "2026-11-25T22:06:21Z",
+ "duration_ms": 11521,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft routine supplier emails about delays, including asking for the reason, a confirmed delivery date, and recovery steps. A supply-chain publication gives a similar example prompt for an order that’s five days late: [Supply Chain 24/7](https://www.supplychain247.com/article/how-to-use-ai-for-supply-chain-tasks/tms).\n\nTreat it as a first draft. Check the order details, dates, quantities, commitments, and tone before sending; don’t let AI invent facts or make promises on your behalf. For an urgent delay or a sensitive supplier relationship, a phone call may be a better first step, followed by an email summary ([NIST](https://www.nist.gov/system/files/documents/2025/01/15/MEP_WP%231%20SRM_Compliance%20Approved_Final.pdf)). Use an AI tool approved by your company, and avoid putting confidential supplier or business information into a consumer tool ([CNIL guidance](https://www.cnil.fr/en/cnils-qa-use-generative-ai-systems)).",
+ "search": {
+  "queries": [
+   "AI write supplier emails delays supply chain communication human review guidance",
+   "generative AI business email human review accuracy official guidance"
+  ],
+  "results": [
+   {
+    "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/generative-ai/guide-use-generative-ai.html",
+    "title": "Guide on the use of generative artificial intelligence - Canada.ca"
+   },
+   {
+    "url": "https://www.toronto.ca/legdocs/mmis/2025/hl/bgrd/backgroundfile-258274.pdf",
+    "title": "Attachment 1: The City of Toronto Guidance for the Responsible Use of Generative Artificial Intelligence"
+   },
+   {
+    "url": "https://blog.gopenai.com/ai-vendor-management-agents-automating-supplier-communication-35d1c119210e",
+    "title": "AI Vendor Management Agents: Automating Supplier Communication | by Saikiran Bavandla | Oct, 2026 | GoPenAI"
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/guidance-to-civil-servants-on-use-of-generative-ai/guidance-to-civil-servants-on-use-of-generative-ai?trk=public_post_comment-text",
+    "title": "Guidance to civil servants on use of generative AI - GOV.UK"
+   },
+   {
+    "url": "https://ico.org.uk/media2/u3ad0ucv/internal-ai-use-policy_dec25.pdf",
+    "title": "Internal AI Use Policy"
+   },
+   {
+    "url": "https://its.ny.gov/system/files/documents/2026/06/nys-g25-002-generative-ai-guidance.pdf",
+    "title": "Generative Artificial Intelligence Use in the Workplace"
+   },
+   {
+    "url": "https://ico.org.uk/for-organisations/advice-and-services/audits/data-protection-audit-framework/toolkits/artificial-intelligence/human-review/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Human review"
+   },
+   {
+    "url": "https://www.nist.gov/system/files/documents/2025/01/15/MEP_WP%231%20SRM_Compliance%20Approved_Final.pdf",
+    "title": "Navigating Supply Chain Challenges in Food Manufacturing"
+   },
+   {
+    "url": "https://media.frc.org.uk/documents/Generative_and_Agentic_AI_Guidance_crosPeBU.pdf",
+    "title": "Generative and Agentic AI Guidance"
+   },
+   {
+    "url": "https://publications.gc.ca/collections/collection_2024/sct-tbs/BT48-37-2024-eng.pdf",
+    "title": "• Be transparent about your use of generative AI, including by notifying users if they are interacting with a system rather than a human. Where relevant, include a disclaimer to minimize liability risks."
+   },
+   {
+    "url": "https://ico.org.uk/about-the-ico/what-we-do/our-work-on-artificial-intelligence/generative-ai-third-call-for-evidence/",
+    "title": "Generative AI third call for evidence: accuracy of training data and model outputs"
+   },
+   {
+    "url": "https://www.information-compliance.admin.cam.ac.uk/data-protection/guidance/ai-guidance",
+    "title": "AI guidance | Information Compliance"
+   },
+   {
+    "url": "https://www.edps.europa.eu/data-protection/our-role-supervisor/first-edps-orientations-euis-using-generative-ai_en",
+    "title": "First EDPS Orientations for EUIs using Generative AI | European Data Protection Supervisor"
+   },
+   {
+    "url": "https://www.cnil.fr/en/cnils-qa-use-generative-ai-systems",
+    "title": "CNIL's Q&A on the Use of Generative AI Systems | CNIL"
+   },
+   {
+    "url": "https://www.supplychain247.com/article/how-to-use-ai-for-supply-chain-tasks/tms",
+    "title": "10 Routine Supply Chain Tasks You Should Use AI For - Supply Chain 24/7"
+   },
+   {
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-individual-rights-in-our-ai-systems/?q=machine%2Blearning",
+    "title": "How do we ensure individual rights in our AI systems?"
+   },
+   {
+    "url": "https://journals.sagepub.com/doi/10.1177/23294906251322890",
+    "title": "A Genre, Scoring, and Authorship Analysis of AI-Generated and Human-Written Refusal Emails"
+   },
+   {
+    "url": "https://www.frc.org.uk/docs/9258/html/",
+    "title": "Generative and Agentic AI Guidance factsheet (HTML version)"
+   },
+   {
+    "url": "https://dev.time.com/7216284/dont-let-ai-write-your-emails-essay/",
+    "title": "Why You Shouldn't Let AI Write Your Emails"
+   },
+   {
+    "url": "https://www.techradar.com/pro/should-ai-write-your-marketing-emails-where-to-automate-and-where-to-step-in",
+    "title": "Should AI write your marketing emails? Where to automate and where to step in"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-to-write-an-email-then-i-asked-claude-to-tell-me-if-it-was-well-written-the-results-were-surprising",
+    "title": "I asked ChatGPT to write an email, then I asked Claude to tell me if it was well written - the results were surprising"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/one-size-fits-all-agent-governance-sets-enterprises-up-to-fail",
+    "title": "'One-size-fits-all' agent governance sets enterprises up to fail"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/real-people-at-ai-companies-may-be-reading-your-private-chats-heres-how-to-protect-yourself",
+    "title": "Real people at AI companies may be reading your private chats - here's how to protect yourself"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26158,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 316,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "e19b875f2b759105",
+ "privacy": "clear"
+}

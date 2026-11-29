@@ -1,0 +1,187 @@
+{
+ "question_id": "q18",
+ "question_sha": "1759dfb0076b0b42",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:22:35Z",
+ "finished_at": "2026-11-25T22:22:55Z",
+ "duration_ms": 19842,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "No single AI does this out of the box. Several tools can, though, and the best fit depends on how much setup you want.\n\n**Easiest: hosted assistants that text you**\n- **Lindy** can send a recurring briefing over iMessage. It can include calendar, email, weather and news. See [Lindy's iMessage & SMS docs](https://www.lindy.ai/docs/features/imessage-sms.md).\n- **Folk** advertises an AI morning briefing delivered to iMessage. Its listed pricing is Pro $20/mo and Max $100/mo. See [Folk's use case page](https://www.getfolk.app/use-cases/ai-morning-briefing.md).\n- **Pally** has an [iMessage daily recap recipe](https://pally.com/recipes/imessage-daily-recap). It uses a Mac companion app that reads your iMessage history and sends the recap.\n\n**Self-hosted: OpenClaw**\n- A ClawHub skill, [daily-briefing-skill](https://clawhub.ai/justasknudge/daily-briefing-skill), sends a briefing over iMessage at 7am daily. It depends on the third-party `imsg` and `icalBuddy` tools.\n- Scheduling uses OpenClaw's cron. [Hostinger's guide](https://www.hostinger.com/in/tutorials/how-to-build-daily-recap-assistant-openclaw/) says it only fires while the gateway is running, so you need an always-on machine.\n- I found no official OpenClaw documentation for iMessage support, so read the skill's source and test it before relying on it.\n\n**DIY on a Mac**\n- You can write a script that runs each morning, generates a summary with an AI model, and sends it through the Messages app with AppleScript. See [this DEV Community example](https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3).\n\n**Other options**\n- **ChatGPT** now has a Messages integration on Mac that can read, summarize and send messages once you grant permission. I found no confirmed built-in daily schedule. See [ContentGrip's coverage](https://www.contentgrip.com/chatgpt-imessage-integration/).\n- **Apple Shortcuts** can build a daily digest, per [PCWorld](https://pcworld.com/article/3237141/get-a-daily-iphone-briefing-with-one-simple-apple-ai-prompt.html). The article doesn't say it sends to iMessage.\n\n**Caveats**\n- Apple has no official iMessage API for developers. One company reported that heavy automated sending got its Apple account banned (see [Lindy's engineering post](https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works)). Keep your volume low.\n- Giving an assistant access to your messages is a real privacy decision.\n- None of these tools summarizes \"your work\" by default. You have to connect your calendar, email, docs or task tools yourself.\n\nIf you're not technical, start with Lindy. If you want control and have a Mac that stays on, use the OpenClaw or AppleScript route.\n\nSources:\n- [Lindy iMessage & SMS docs](https://www.lindy.ai/docs/features/imessage-sms.md)\n- [Folk AI morning briefing](https://www.getfolk.app/use-cases/ai-morning-briefing.md)\n- [Pally iMessage daily recap](https://pally.com/recipes/imessage-daily-recap)\n- [ClawHub daily-briefing-skill](https://clawhub.ai/justasknudge/daily-briefing-skill)\n- [Hostinger OpenClaw daily recap guide](https://www.hostinger.com/in/tutorials/how-to-build-daily-recap-assistant-openclaw/)\n- [DEV Community example](https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3)\n- [ContentGrip on ChatGPT in iMessage](https://www.contentgrip.com/chatgpt-imessage-integration/)\n- [PCWorld daily iPhone briefing](https://pcworld.com/article/3237141/get-a-daily-iphone-briefing-with-one-simple-apple-ai-prompt.html)\n- [Lindy engineering post](https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works)",
+ "search": {
+  "queries": [
+   "AI assistant send daily summary to iMessage",
+   "OpenClaw iMessage daily briefing scheduled summary"
+  ],
+  "results": [
+   {
+    "url": "https://www.hostinger.com/au/tutorials/?p=143758",
+    "title": "How to build a daily recap assistant with OpenClaw"
+   },
+   {
+    "url": "https://www.hostinger.com/ca/tutorials/?p=144214",
+    "title": "Summer Sale: up to 80% off Claim deal"
+   },
+   {
+    "url": "https://www.hostinger.com/ng/tutorials/?p=146837",
+    "title": "How to build a daily recap assistant with OpenClaw"
+   },
+   {
+    "url": "https://www.hostinger.com/au/tutorials/how-to-build-daily-recap-assistant-openclaw/",
+    "title": "How to build a daily recap assistant with OpenClaw"
+   },
+   {
+    "url": "https://www.hostinger.com/tutorials/?p=147515",
+    "title": "How to build a daily recap assistant with OpenClaw"
+   },
+   {
+    "url": "https://www.hostinger.com/in/tutorials/how-to-build-daily-recap-assistant-openclaw/",
+    "title": "How to build a daily recap assistant with OpenClaw"
+   },
+   {
+    "url": "https://www.hostinger.com/in/tutorials/?p=132937",
+    "title": "How to build a daily recap assistant with OpenClaw"
+   },
+   {
+    "url": "https://www.hostinger.com/uk/tutorials/?p=132089",
+    "title": "Summer Sale: up to 80% off Claim deal"
+   },
+   {
+    "url": "https://www.hostinger.com/ph/tutorials/how-to-build-daily-recap-assistant-openclaw/",
+    "title": "How to build a daily recap assistant with OpenClaw"
+   },
+   {
+    "url": "https://dev.to/zacvibecodez/the-daily-intelligence-briefing-openclaws-most-popular-37kk",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://dev.to/zacvibecodez/openclaw-daily-briefing-wake-up-to-a-ready-made-morning-1h4d",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.tencentcloud.com/techpedia/140821",
+    "title": "Technology Encyclopedia Home >OpenClaw Daily Briefing - Automatically Summarizing Key Work and Life Information"
+   },
+   {
+    "url": "https://szaher.github.io/openclaw-enterprise/user-guide/daily-briefing",
+    "title": "Daily Briefing¶"
+   },
+   {
+    "url": "https://clawhub.ai/justasknudge/daily-briefing-skill",
+    "title": "daily briefing skill"
+   },
+   {
+    "url": "https://skills.sh/openclaw/skills/daily-briefing",
+    "title": "skills/openclaw/skills/Daily Briefing"
+   },
+   {
+    "url": "https://it-huset.github.io/openclaw-guide/docs/recipes/morning-briefing",
+    "title": "Morning Briefing"
+   },
+   {
+    "url": "https://skills.sh/openclaw/skills/daily-briefing-hub",
+    "title": "daily briefing hub"
+   },
+   {
+    "url": "https://blink.new/blog/openclaw-daily-briefing-telegram",
+    "title": "openclaw daily briefing telegram"
+   },
+   {
+    "url": "https://skills.sh/openclaw/skills/ai-daily-briefing",
+    "title": "ai daily briefing"
+   },
+   {
+    "url": "https://www.home-assistant.io/voice_control/assist_daily_summary/",
+    "title": "Daily summary by Assist"
+   },
+   {
+    "url": "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.contentgrip.com/chatgpt-imessage-integration/",
+    "title": "ChatGPT moves into iMessage, and the real story is permission"
+   },
+   {
+    "url": "https://ifttt.com/applets/YN5CPac2-send-a-daily-imessage-at-a-scheduled-time",
+    "title": "YN5CPac2 send a daily imessage at a scheduled time"
+   },
+   {
+    "url": "https://www.getfolk.app/use-cases/ai-morning-briefing.md",
+    "title": "# an ai that texts you a morning briefing"
+   },
+   {
+    "url": "https://www.skool.com/cliefnotes/built-an-always-on-ai-chief-of-staff-that-texts-me",
+    "title": "built an always on ai chief of staff that texts me"
+   },
+   {
+    "url": "https://www.citybiz.co/?p=892581",
+    "title": "www.citybiz.co"
+   },
+   {
+    "url": "https://app.therundown.ai/guides/how-to-connect-chatgpt-to-imessage-and-what-it-can-do",
+    "title": "Keep going"
+   },
+   {
+    "url": "https://cybernews.com/tech/openai-chatgpt-apple-messages/",
+    "title": "Not a big fan of texting? You can now let ChatGPT do that for you"
+   },
+   {
+    "url": "https://docs.ncnynl.com/en/home-assistant/voice_control/assist_daily_summary/",
+    "title": "Daily summary by Assist"
+   },
+   {
+    "url": "https://docs.lindy.ai/features/imessage-sms.md",
+    "title": "> ## Documentation Index"
+   },
+   {
+    "url": "https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy",
+    "title": "OpenAI ships a Messages plugin that summarises who you talk to and what about"
+   },
+   {
+    "url": "https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works",
+    "title": "Lindy /engineering"
+   },
+   {
+    "url": "https://valueaddvc.com/pulse/chatgpt-apple-messages-plugin-2026",
+    "title": "chatgpt apple messages plugin 2026"
+   },
+   {
+    "url": "https://pally.com/recipes/imessage-daily-recap",
+    "title": "All recipes"
+   },
+   {
+    "url": "https://pcworld.com/article/3237141/get-a-daily-iphone-briefing-with-one-simple-apple-ai-prompt.html",
+    "title": "get a daily iphone briefing with one simple apple ai prompt"
+   },
+   {
+    "url": "https://aichief.com/news/top-ai-assistants-you-can-text-directly-to-handle-tasks/",
+    "title": "top ai assistants you can text directly to handle tasks"
+   },
+   {
+    "url": "https://www.lindy.ai/docs/features/imessage-sms.md",
+    "title": "# iMessage & SMS"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1711,
+  "cache_read_input_tokens": 2840,
+  "cache_creation_input_tokens": 3799
+ },
+ "raw_sha256": "7fd200c94bf00667",
+ "privacy": "clear"
+}

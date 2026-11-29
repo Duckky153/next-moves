@@ -1,0 +1,326 @@
+{
+ "question_id": "q14",
+ "question_sha": "b37ad9fbdb1ab26c",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:38:29Z",
+ "finished_at": "2026-11-25T22:38:49Z",
+ "duration_ms": 20224,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Set up a workflow with three parts: **capture the meeting → extract action items → create tasks in your task app**.\n\n- **If you already use Asana:** Its AI Meetings feature transcribes meetings, summarizes them, and suggests action items you can turn into Asana tasks. See [Asana’s setup guide](https://help.asana.com/s/article/asana-for-team-meetings).\n- **If you use Microsoft Teams and Planner:** Use meeting notes to add a shared task list; those tasks sync with a Planner plan. See [Microsoft’s guide to task lists in meeting notes](https://support.microsoft.com/en-gb/planner/add-a-task-list-to-meeting-notes). Teams Copilot can also suggest action items from a meeting, as described in [Microsoft’s Copilot guide](https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams).\n- **If your meeting tool and task app don’t connect directly:** Use an automation service such as Zapier. Set the trigger to a new meeting transcript, have AI extract each action item, then create a task in your task manager. Zapier has examples for [creating action items from transcripts](https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-action-items-from-meeting-transcripts-for-coordinators) and [creating tasks from meeting action items](https://zapier.com/automation/use-case/generate-tasks-from-action-items-identified-in-meetings-or-discussions).\n\nFor the extraction step, ask it to return each item’s **task, owner, and due date**, leaving the owner or date blank when the meeting didn’t specify one. It’s sensible to have uncertain items wait for your review before they’re assigned, since transcripts can misattribute a commitment.",
+ "search": {
+  "queries": [
+   "official meeting AI action items automatically create tasks integrations project management",
+   "official Microsoft Teams Copilot action items create Planner tasks meeting recap",
+   "official Zoom AI Companion meeting summary action items tasks integration",
+   "site:help.asana.com AI Meetings tasks action items create task meeting",
+   "site:help.fathom.video create tasks action items Asana integration meeting",
+   "site:guide.fireflies.ai action items tasks integrations Asana Trello",
+   "official Zapier meeting transcript action items create task automation"
+  ],
+  "results": [
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-to-do-survived-years-of-neglect-but-its-now-headed-to-the-microsoft-graveyard",
+    "title": "Microsoft's answer for personal Microsoft To Do users is an export button and a goodbye"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams?wt.mc_id=M365-MVP-5005370",
+    "title": "Catch up on meetings with Microsoft Copilot in Teams | Microsoft Support"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-sales-copilot/create-planner-tasks",
+    "title": "Create Planner tasks from suggested tasks | Microsoft Learn"
+   },
+   {
+    "url": "https://media.zoom.com/download/assets/Unlock%2BAI%2BCompanion%27s%2BPotential/732c559290c911ef999ea686e1d9339f",
+    "title": "When you don’t have time for your next steps..."
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/planner/add-a-task-list-to-meeting-notes",
+    "title": "Add a task list to meeting notes | Microsoft Support"
+   },
+   {
+    "url": "https://support.zoom.com/hc/en/article?ampDeviceId=22fcaf77-1b89-47f6-8a58-ee2898ce58d4&ampSessionId=undefined&id=zm_kb&sysparm_article=KB0057749",
+    "title": "Enabling or disabling meeting questions with AI Companion"
+   },
+   {
+    "url": "https://news.zoom.com/zoom-rolls-out-new-agentic-ai-offerings-to-save-time-and-drive-connections/",
+    "title": "Zoom rolls out new agentic AI offerings to save time and drive connections | Zoom"
+   },
+   {
+    "url": "https://www.zoom.com/en/products/ai-assistant/?device=c&keyword=ai+assistant+for+zoom+meetings&matchtype=e&network=g&zcid=13679",
+    "title": "Zoom’s smart AI assistant that empowers you | Zoom"
+   },
+   {
+    "url": "https://asana.com/features/project-management/meetings",
+    "title": "AI Meetings: Turn what’s said into what’s done. • Asana"
+   },
+   {
+    "url": "https://support.microsoft.com/en-gb/teams/copilot/how-to-use-microsoft-365-copilot-in-teams-chats-and-channels?nochrome=true",
+    "title": "How to use Microsoft Copilot in Teams chats and channels | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/meetings/customize-recap-summaries-in-microsoft-teams",
+    "title": "Customize recap summaries in Microsoft Teams | Microsoft Support"
+   },
+   {
+    "url": "https://www.zoom.com/en/products/whats-new/",
+    "title": "What's New at Zoom | Zoom"
+   },
+   {
+    "url": "https://www.zoom.com/en/products/ai-assistant/features/ai-note-taking/?ampDeviceId=f6ced667-a0aa-4a39-b5c2-c35a08a9ccf7&ampSessionId=undefined&categories=security-privacy&filter-countries=&filter-industries=Education+-+K-12&keywords=%3Ffrom%3D1&onlycontent=1&optimizely_user_id=a916f6f81cd61f75eb1d87620d9ab0df&page=1&sort=newest",
+    "title": "AI note taker: Your AI Meeting Assistant | Zoom"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Lvis6ejOaB4",
+    "title": "Microsoft Teams - Turn meetings into actionable insights - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yCEPYl8o4iA",
+    "title": "Catch up your way with Copilot in Teams - YouTube"
+   },
+   {
+    "url": "https://investors.zoom.us/node/11641/pdf",
+    "title": "Zoom introduces Zoom AI Companion — available at no additional cost with paid Zoom user accounts"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/MicrosoftTeamsBlog/turn-meetings-into-momentum-with-microsoft-365-copilot/4545675",
+    "title": "Turn meetings into momentum with Microsoft 365 Copilot | Microsoft Community Hub"
+   },
+   {
+    "url": "https://marketingassets.microsoft.com/gdc/gdcYgibMP/original?ocid=eml_pg497534_gdc_comm_mw",
+    "title": "Microsoft Copilot Experience Guide"
+   },
+   {
+    "url": "https://academictech.vcu.edu/media/academic-tech/zoom/zoom-ai-companion/BestPracticeUseCaseGuide-Meetings.pdf",
+    "title": "# AI Companion for Zoom Meetings"
+   },
+   {
+    "url": "https://www.csulb.edu/sites/default/files/2024/documents/Zoom-AI-Companion-Guide-Staff.pdf",
+    "title": "# ZOOM AI COMPANION GUIDE FOR STAFF"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/mcaps/dau/documents/fy25/Copilot-Generate-meeting-notes.pdf",
+    "title": "# Generate Meeting Notes using Copilot"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftTeams/comments/1xxqti5/a_tutorial_video_on_how_to_use_new_and_updated/",
+    "title": "A tutorial video on how to use NEW and updated Facilitator in Teams meetings"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1vadjlq/copilot_meeting_facilitator_feature_link_to/",
+    "title": "Co-Pilot Meeting Facilitator feature link to Planner"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1xxqt4g/a_tutorial_video_on_how_to_use_new_and_updated/",
+    "title": "A tutorial video on how to use NEW and updated Facilitator in Teams meetings"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1iopruu",
+    "title": "How do I automatically create an MS Planner or To-Do task from Teams meetings follow-up items?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1jod6iv",
+    "title": "Creating Tasks from Meeting Minutes"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1qr8mte/trouble_populating_a_meeting_minutes_report_with/",
+    "title": "Trouble Populating a Meeting Minutes Report with Transcription From Teams Meeting"
+   },
+   {
+    "url": "https://www.reddit.com/r/productivity/comments/1r3b27u/zoom_ai_companion_vs_dedicated_notetakers/",
+    "title": "Zoom AI companion vs dedicated notetakers"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rotdnz/m365_copilot_for_project_managers_12_prompts_i/",
+    "title": "M365 Copilot for project managers, 12 prompts I tested that actually pull from your Planner, Project, and Teams data"
+   },
+   {
+    "url": "https://www.reddit.com/r/MicrosoftTeams/comments/1g56h4r",
+    "title": "Optimized Copilot Prompts?"
+   },
+   {
+    "url": "https://www.reddit.com/r/Zoom/comments/1hyjngc/ai_companion_issues_meeting_summaries_not/",
+    "title": "AI Companion issues: Meeting summaries not generated"
+   },
+   {
+    "url": "https://www.reddit.com/r/Zoom/comments/1u9i76x/zoom_automation_workflow_to_save_my_notes_meeting/",
+    "title": "Zoom Automation Workflow to Save My Notes Meeting Transcript"
+   },
+   {
+    "url": "https://www.reddit.com/r/Zoom/comments/1skmhkn/how_do_i_access_meeting_transcript_templates_ive/",
+    "title": "How do I access meeting transcript templates I've created??"
+   },
+   {
+    "url": "https://www.itpro.com/software/zoom-users-can-now-create-their-own-custom-ai-agents",
+    "title": "Zoom users can now create their own custom AI agents"
+   },
+   {
+    "url": "https://apnews.com/article/c700299371ca7cfec77dafdfb948067f",
+    "title": "AI notetakers promise easy meeting recaps, but some professionals question their use"
+   },
+   {
+    "url": "https://www.techradar.com/pro/zoom-has-a-host-of-new-ai-tools-it-thinks-can-supercharge-your-productivity",
+    "title": "Zoom has a host of new AI tools it thinks can supercharge your productivity"
+   },
+   {
+    "url": "https://www.axios.com/2024/06/05/asana-ai-teammates-generative-ai-genai-chatbot",
+    "title": "Asana's new \"AI teammates\" will do work for you"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-reclaimed-15-hours-this-week-with-ai-agents-here-is-the-exact-setup-i-used-to-automate-my-workflow",
+    "title": "I reclaimed 15 hours this week with AI Agents - here is the exact setup I used to automate my workflow"
+   },
+   {
+    "url": "https://www.windowscentral.com/microsoft/microsoft-teams/microsoft-teams-just-added-an-app-to-help-you-skip-meetings",
+    "title": "Microsoft Teams just added an app to help you skip meetings"
+   },
+   {
+    "url": "https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-action-items-from-meeting-transcripts-for-coordinators",
+    "title": "Create action items from meeting transcripts for coordinators | Zapier"
+   },
+   {
+    "url": "https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-action-items-and-summaries-from-meeting-transcripts",
+    "title": "Create action items and summaries from meeting transcripts | Zapier"
+   },
+   {
+    "url": "https://help.asana.com/s/article/asana-for-team-meetings?nocache=https%3A%2F%2Fhelp.asana.com%2Fs%2Farticle%2Fasana-for-team-meetings%3Flanguage%3Dpt_BR",
+    "title": "Asana for team meetings: agendas & notes | Help Center"
+   },
+   {
+    "url": "https://help.asana.com/s/article/zoom-and-asana-integration?language=en-US",
+    "title": "Zoom & Asana: add meetings to your tasks | Help Center"
+   },
+   {
+    "url": "https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-meeting-notes-and-action-tasks-for-team",
+    "title": "Create meeting notes and action tasks for team | Zapier"
+   },
+   {
+    "url": "https://help.asana.com/s/article/how-to-create-a-zoom-call-notes-workflow-with-ai-studio?nocache=https%3A%2F%2Fhelp.asana.com%2Fs%2Farticle%2Fhow-to-create-a-zoom-call-notes-workflow-with-ai-studio%3Flanguage%3Den_US",
+    "title": "How to build a Zoom call notes workflow in Asana | Help Center"
+   },
+   {
+    "url": "https://help.asana.com/s/article/chat-with-dash?nocache=https%3A%2F%2Fhelp.asana.com%2Fs%2Farticle%2Fchat-with-dash%3Flanguage%3Dzh_TW",
+    "title": "Chat with Dash | Asana Help Center"
+   },
+   {
+    "url": "https://zapier.com/blog/automate-meetings/",
+    "title": "Automate your meetings | Zapier"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/document-action-items-from-meetings",
+    "title": "Meeting Action Items"
+   },
+   {
+    "url": "https://help.asana.com/s/article/ai-teammates?nocache=https%3A%2F%2Fhelp.asana.com%2Fs%2Farticle%2Fai-teammates%3Flanguage%3Den_US",
+    "title": "Asana AI Teammates: collaborative AI agents | Help Center"
+   },
+   {
+    "url": "https://zapier.com/blog/what-you-should-automate/",
+    "title": "5 ways to cut out busywork at work with automation | Zapier"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/generate-tasks-from-action-items-identified-in-meetings-or-discussions",
+    "title": "Auto-create meeting tasks"
+   },
+   {
+    "url": "https://go.openai.com/rs/504-SWE-347/images/ChatGPT-Team-Guide.pdf?version=1",
+    "title": "Prepare and run productive meetings"
+   },
+   {
+    "url": "https://d1.awsstatic.com/events/Summits/reinvent2023/AIM333_Explore-text-generation-FMs-for-top-use-cases-with-Amazon-Bedrock.pdf",
+    "title": "Using this event template"
+   },
+   {
+    "url": "https://cdn.openai.com/business-guides-and-resources/how-small-teams-win-with-chatgpt.pdf",
+    "title": "Prepare and run productive meetings"
+   },
+   {
+    "url": "https://catalog.cloudblue.com/extensions/zapier/basic-concepts-3/?pdf=7364",
+    "title": "Basic Concepts"
+   },
+   {
+    "url": "https://s3.amazonaws.com/kajabi-storefronts-production/file-uploads/sites/2147832515/themes/2163208356/downloads/726bd47-cd1d-d71e-cec0-1b77e5e77a_100_Ways_to_Use_AI_for_Small_Business_Owners.pdf",
+    "title": "Manus"
+   },
+   {
+    "url": "https://b2saas.com/uploads/topics/files/zapier/1.pdf",
+    "title": "Getting Started"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SFVfLfVI5PI",
+    "title": "AI Use Cases: Use Zapier to Automatically Update Your CRM After Every Sales Call - YouTube"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=iO7YqZIe_I0",
+    "title": "New Features! Zapier Newsletter (June 2024) - YouTube"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-reclaimed-15-hours-this-week-with-ai-agents-here-is-the-exact-setup-i-used-to-automate-my-workflow",
+    "title": "I reclaimed 15 hours this week with AI Agents - here is the exact setup I used to automate my workflow"
+   },
+   {
+    "url": "https://www.reddit.com/r/zapier/comments/1l4pg5i/need_to_extract_a_list_of_action_items_from/",
+    "title": "Need to extract a list of action items from Fathom AI"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-chatgpt-prompts-i-wish-id-known-about-sooner",
+    "title": "I test ChatGPT for a living - 7 prompts I wish I'd known about sooner"
+   },
+   {
+    "url": "https://www.techradar.com/best/best-ai-tools",
+    "title": "I tried 70+ best AI tools in 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/zapier/comments/1gvvbm1/is_it_possible_at_all_to_copy_part_of_an_email/",
+    "title": "Is it possible at all to Copy part of an email and paste it on chat GPT (with specific prompt)"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/otter-ai-wants-to-bring-agents-to-third-party-systems",
+    "title": "Otter.ai wants to bring agents to all third party systems - with transcription just the start"
+   },
+   {
+    "url": "https://www.reddit.com/r/zapier/comments/1mj7xzw/human_approval_step_new_to_zapier/",
+    "title": "Human Approval Step - New to Zapier"
+   },
+   {
+    "url": "https://www.reddit.com/r/Notion/comments/1rjbbm4/how_do_you_track_action_items_from_meetings/",
+    "title": "How do you track action items from meetings? Genuinely curious how people handle this"
+   },
+   {
+    "url": "https://www.reddit.com/r/zapier/comments/1mj8h8n/ama_with_nocodeops_by_zapier_senior_community/",
+    "title": "AMA with NoCodeOps By Zapier Senior Community Manager Claudia Cafeo"
+   },
+   {
+    "url": "https://www.reddit.com/r/n8n/comments/1vqny0v/meeting_transcript_action_items_minutes_and_a/",
+    "title": "Meeting transcript → action items, minutes and a follow-up email that never auto-sends (free template)"
+   },
+   {
+    "url": "https://www.reddit.com/r/automation/comments/1mkg5fk/anyone_automate_action_items_from_meetings_via/",
+    "title": "Anyone automate action items from meetings via transcription?"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-can-learn-your-repetitive-tasks-by-watching-you-here-are-7-prompts-to-try",
+    "title": "ChatGPT can learn your repetitive tasks by watching you - here are 7 prompts to try"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57512,
+  "cached_input_tokens": 39168,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 650,
+  "reasoning_output_tokens": 46
+ },
+ "raw_sha256": "3c97420dbba5cf15",
+ "privacy": "clear"
+}

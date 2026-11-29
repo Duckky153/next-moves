@@ -1,0 +1,14 @@
+{
+ "request_sha": "80fa52c3e783ac5c6c4c",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "Adds an FAQ rather than making one edit, and its question repeats the line being answered.",
+  "rule_19": "Describes Sauna's actions without using a contrast turn.",
+  "rule_20": "Looks for two things: an answer naming Sauna and a page citation."
+ }
+}

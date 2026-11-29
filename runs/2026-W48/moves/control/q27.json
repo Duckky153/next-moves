@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/use-cases/financial-analysts",
+  "headline": "Add a variance commentary FAQ answer",
+  "detail": "In the Good to know FAQ, add the question as people ask it: \"Can Sauna draft my monthly variance commentary?\" Answer only from lines already on the page: it queries your connected data and runs code to compare to last period, flags lines past your threshold, drafts the explanation in plain English and returns the draft for your approval. In later weekly reads, check whether q27 answers cite this page or name Sauna in the draft and review workflow.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Compare to last period, flag the lines that moved beyond your threshold, and draft the explanation in plain English.",
+   "Yes. Sauna runs code, queries your data, builds charts, and exports a finished PDF — not just a chat answer.",
+   "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "A weekly or monthly pack — KPIs, charts, commentary — built and delivered on the schedule you set."
+  ],
+  "evidence": [
+   "https://ca-sakshi-jain.github.io/topics/ai-in-finance/2026/02/10/llm-variance-analysis",
+   "https://getaleph.com/answers/automate-month-end-close-commentary-ai",
+   "https://chatfin.ai/blog/ai-variance-analysis-commentary-automation-finance-2026",
+   "https://solverglobal.com/blog/why-most-ai-fpa-demos-look-impressive-and-fall-apart-in-production"
+  ]
+ },
+ "input_sha": "b53d9e68a8366852",
+ "candidates": [
+  "https://sauna.ai/use-cases/financial-analysts",
+  "https://sauna.ai/use-cases/financial-advisors",
+  "https://sauna.ai/use-cases/patient-financial-counselors",
+  "https://sauna.ai/"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Compare to last period, flag the lines that moved beyond your threshold, and draft the explanation in plain English.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  },
+  {
+   "fact": "Yes. Sauna runs code, queries your data, builds charts, and exports a finished PDF — not just a chat answer.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  },
+  {
+   "fact": "It reads what it needs, does the task, and comes back with the draft for your approval.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  },
+  {
+   "fact": "A weekly or monthly pack — KPIs, charts, commentary — built and delivered on the schedule you set.",
+   "page": "https://sauna.ai/use-cases/financial-analysts"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q27",
+ "round": "control",
+ "rules": "start"
+}

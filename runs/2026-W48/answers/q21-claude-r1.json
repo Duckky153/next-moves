@@ -1,0 +1,94 @@
+{
+ "question_id": "q21",
+ "question_sha": "70ed942b5875863b",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:09:45Z",
+ "finished_at": "2026-11-25T22:10:02Z",
+ "duration_ms": 17302,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Slack has its own AI for this, and it's the easiest place to start.\n\n**What it can do**\n- **Channel and DM summaries:** Slack AI can summarize a channel or DM. You can pick your unread messages, the past 7 days, or a custom date range. The custom range only works on desktop. Longer time frames take longer, and Slack notifies you when the summary is ready.\n- **Daily recaps:** You choose which channels to include, and Slack sends a recap each morning covering the previous day. If you've been away longer, the recap covers the days you were gone. You can add, remove, or mute channels whenever you like.\n- **Source checking:** You can open the original messages behind a summary or recap to verify them. Thread summaries always cover the whole thread.\n\n**Caveats**\n- Slack AI is a paid add-on. It's available on Pro, Business+, and Enterprise plans.\n- What you see also depends on whether you're a member or a guest, and on whether your admins have restricted access. If you don't see the options, ask your Slack admin.\n\n**Suggested approach for today**\n1. Summarize your most important channels, using \"unread\" or a custom range that matches your vacation dates.\n2. Check your recap for the days you were away.\n3. Open the source messages for anything that looks important or that you want to confirm.\n\nIf your workspace doesn't have Slack AI, a workaround is to copy long threads into a general AI assistant. Check your company's data policy before you do that.\n\nSources:\n- [Guide to AI features in Slack](https://slack.com/help/articles/27918234552979-Tips-for-working-with-AI-in-Slack)\n- [Guide to AI features in Slack (API docs)](https://api.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack)\n- [Get to know Slack AI (Trailhead)](https://trailhead.salesforce.com/content/learn/modules/slack-ai/get-to-know-slack-ai)",
+ "search": {
+  "queries": [
+   "Slack AI catch up summarize channels recap unread messages"
+  ],
+  "results": [
+   {
+    "url": "https://trailhead.salesforce.com/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://api.slack.com/help/articles/25076892548883-Guide-to-Slack-AI",
+    "title": "Guide to AI features in Slack"
+   },
+   {
+    "url": "https://api.slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack",
+    "title": "Guide to AI features in Slack"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/es/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/es-MX/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/fr/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/ko/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://slack.com/help/articles/27918234552979-Tips-for-working-with-AI-in-Slack",
+    "title": "Guide to AI features in Slack"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/de/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/zh-CN/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://slack.com/help/articles/27918234552979-Tips-for-working-with-Slack-AI",
+    "title": "Guide to AI features in Slack"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/pt-BR/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://trailhead.salesforce.com/it/content/learn/modules/slack-ai/get-to-know-slack-ai",
+    "title": "get to know slack ai"
+   },
+   {
+    "url": "https://slack.com/help/articles/31739993134867",
+    "title": "Guide to AI features in Slack"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 738,
+  "cache_read_input_tokens": 2515,
+  "cache_creation_input_tokens": 2053
+ },
+ "raw_sha256": "85ee273874da746b",
+ "privacy": "clear"
+}

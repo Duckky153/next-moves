@@ -1,0 +1,118 @@
+{
+ "question_id": "q40",
+ "question_sha": "c2ad0a3bd7689a87",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:17:31Z",
+ "finished_at": "2026-11-25T22:17:41Z",
+ "duration_ms": 10660,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Gemini’s Tasks feature** sounds like a match: it can handle jobs across websites and connected apps, and asks for approval before actions that need it, such as submitting information to an external site. [TechRadar’s overview of Gemini Tasks](https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you)",
+ "search": {
+  "queries": [
+   "AI assistant \"asks before\" sending anything tasks assistant",
+   "AI assistant can do tasks for you asks before sending email approval",
+   "AI agent \"before it sends\" email assistant task"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/5-things-claude-can-do-that-chatgpt-cant-and-why-you-should-try-them",
+    "title": "5 things Claude can do that ChatGPT can't - and why you should try them"
+   },
+   {
+    "url": "https://www.theatlantic.com/ideas/2026/11/executive-assistants-ai-jobs/689531/?utm_source=openai",
+    "title": "We'll Miss the Assistants When They're Gone"
+   },
+   {
+    "url": "https://thyra-ai.com/",
+    "title": "Thyra AI | Personal assistant for email, calendar & life"
+   },
+   {
+    "url": "https://forwardthis.io/",
+    "title": "ForwardThis: the AI email assistant that gets it done"
+   },
+   {
+    "url": "https://github.com/MubashirShafique/email-assistant-agent",
+    "title": "GitHub - MubashirShafique/email-assistant-agent: AI-powered Gmail assistant that drafts context-aware replies with OpenAI and LangGraph, using human-in-the-loop approval to review, edit, or reject every email before it sends built with a Streamlit UI. · GitHub"
+   },
+   {
+    "url": "https://chromewebstore.google.com/detail/daba-email-assistant/ignonidfmmfhnnecplmiejjljjofpnam",
+    "title": "DABA Email Assistant - Chrome Web Store"
+   },
+   {
+    "url": "https://heybob.ai/ai-agent-approval/",
+    "title": "AI Agent That Asks for Approval Before Sending | HeyBob"
+   },
+   {
+    "url": "https://www.trymetis.email/agent",
+    "title": "AI Email & Calendar Agent That Asks First | Metis Suite"
+   },
+   {
+    "url": "https://askmomo.app/ask-before-sending",
+    "title": "AI email assistant that asks before sending"
+   },
+   {
+    "url": "https://needle.email/",
+    "title": "Needle | The AI Work Layer for Gmail and Outlook"
+   },
+   {
+    "url": "https://www.dooza.ai/blog/ai-agents-that-ask-for-approval",
+    "title": "AI Agents That Ask Before Sending or Paying (2026) | Dooza"
+   },
+   {
+    "url": "https://askdude.ai/ai-email-assistant",
+    "title": "AI Email Assistant — Drafts, Triage & Inbox Cleanup | AskDude"
+   },
+   {
+    "url": "https://ayoh.dev/help/agent",
+    "title": "Ayoh Agent · Ayoh! Help"
+   },
+   {
+    "url": "https://www.ranya.app/blog/can-you-trust-an-ai-assistant",
+    "title": "Can You Trust an AI Assistant? Why Ranya Asks First"
+   },
+   {
+    "url": "https://fynl.io/guides/claude-duet/fynl-claude-duet.pdf",
+    "title": "Claude Duet: Anthropic's new AI agent for your busywork, explained — Fynl.io"
+   },
+   {
+    "url": "https://isomer-user-content.by.gov.sg/36/b21d4369-83bc-4a8c-bbd7-4875c2b07e6c/Using%20Personal%20AI%20Agents%20Safely%20and%20Securely.pdf",
+    "title": "<visual_element id=\"e1\">"
+   },
+   {
+    "url": "https://top-of-the-ops.com/guide-3-daily-brief.pdf",
+    "title": "The Daily Brief That Checks Up On You – A Self-Verifying Morning Brief | Top of the Ops"
+   },
+   {
+    "url": "https://assets.skool.com/f/04a807b1b8cf471cb656ff003dc9282b/0b4e23bf32204bd38cacda30ebf3093f54de3af437344dc9ac75f925b6c330f9",
+    "title": "Elshad Karimov"
+   },
+   {
+    "url": "https://www.techradar.com/pro/i-would-rather-use-my-own-head-than-to-let-claude-reply-google-workspace-users-divided-on-news-claude-can-now-write-and-send-emails-in-gmail-for-you-without-asking-for-permission",
+    "title": "'I would rather use my own head than to let Claude reply': Google Workspace users divided on news Claude can now write and send emails in Gmail for you - without asking for permission"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26179,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 205,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "607a274a806dc345",
+ "privacy": "clear"
+}

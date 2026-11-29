@@ -1,0 +1,62 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/email/different",
+  "headline": "Spell out emailing a PDF for a summary",
+  "detail": "Replace the Work with files line with: \"Work with files. Email a PDF to hey@sauna.ai from your account address, ask for a short summary, and Sauna replies on the same thread. Attachments can be images, PDFs, spreadsheets, audio notes; files Sauna writes come back as app.sauna.ai links.\" In later weekly reads of q24, check whether any answer cites this page or names Sauna as a way to email a PDF and get a summary back.",
+  "current_line": "Work with files. Sauna reads attachments and writes files back as app.sauna.ai links.",
+  "note": null,
+  "sauna_facts": [
+   "Ask anything. Research, draft, summarize, analyze.",
+   "Attachments come through as files inside the session. Images, PDFs, spreadsheets, audio notes.",
+   "Sauna replies from the same address, on the same thread.",
+   "Email hey@sauna.ai from the address that's on your Sauna account."
+  ],
+  "evidence": [
+   "https://community.make.com/t/pdf-to-chatgpt-summarize-send-email-with-summary/49194",
+   "https://mailsummary.to/",
+   "https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt"
+  ]
+ },
+ "input_sha": "125d52884ba99726",
+ "candidates": [
+  "https://sauna.ai/learn/email/different",
+  "https://sauna.ai/learn/email",
+  "https://sauna.ai/learn/email/replies",
+  "https://sauna.ai/learn/email/sessions"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Ask anything. Research, draft, summarize, analyze.",
+   "page": "https://sauna.ai/learn/email/different"
+  },
+  {
+   "fact": "Attachments come through as files inside the session. Images, PDFs, spreadsheets, audio notes.",
+   "page": "https://sauna.ai/learn/email"
+  },
+  {
+   "fact": "Sauna replies from the same address, on the same thread.",
+   "page": "https://sauna.ai/learn/email/replies"
+  },
+  {
+   "fact": "Email hey@sauna.ai from the address that's on your Sauna account.",
+   "page": "https://sauna.ai/learn/email"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q24",
+ "round": 1,
+ "rules": "start"
+}

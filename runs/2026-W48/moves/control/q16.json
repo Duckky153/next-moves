@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/meeting-agendas",
+  "headline": "Publish a Sauna meeting agenda page",
+  "detail": "Page answering \"Can an AI draft agendas for my meetings?\" in its title and first line. Open with a direct yes: with Google Calendar connected, Sauna drafts the agenda and the follow-up, preps you for each meeting, and waits for your approval before it writes anything. Add one example prompt and a short FAQ, and link it from the Google Calendar integration page. In later weekly reads, check whether q16 answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Connect Google Calendar and Sauna handles the logistics: it preps you for each meeting, triages invites, finds times and books across calendars, and drafts the agenda and follow-up.",
+   "04 Draft the agenda and the follow-up",
+   "Prep you for each meeting with who they are and what to expect",
+   "and waits for your approval before it writes anything."
+  ],
+  "evidence": [
+   "https://clickup.com/features/ai/meeting-agenda-generator",
+   "https://quillbot.com/i-writing-tools/ai-meeting-agenda-generator",
+   "https://taskade.com/agents/business/meeting-agenda-generator",
+   "https://notta.ai/en/blog/best-ai-meeting-agenda-creators"
+  ]
+ },
+ "input_sha": "fbe8279b3f6daea2",
+ "candidates": [
+  "https://sauna.ai/integrations/google-calendar",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Connect Google Calendar and Sauna handles the logistics: it preps you for each meeting, triages invites, finds times and books across calendars, and drafts the agenda and follow-up.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "04 Draft the agenda and the follow-up",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "Prep you for each meeting with who they are and what to expect",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "and waits for your approval before it writes anything.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q16",
+ "round": "control",
+ "rules": "start"
+}

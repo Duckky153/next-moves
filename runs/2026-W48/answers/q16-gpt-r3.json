@@ -1,0 +1,150 @@
+{
+ "question_id": "q16",
+ "question_sha": "f6a1d8aeaa9b1b3d",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:40:32Z",
+ "finished_at": "2026-11-25T22:40:42Z",
+ "duration_ms": 9970,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can draft an agenda from a meeting title, goal, duration, notes, or relevant documents. For example, Zoom says its AI can use previous meeting materials or generate an agenda from the meeting title, while Microsoft Copilot can draft an agenda in Outlook using details you provide or files you select. [Zoom’s agenda guide](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0081706) · [Microsoft’s Copilot guide](https://support.microsoft.com/en-us/outlook/copilot-outlook/create-a-meeting-agenda-with-copilot-in-outlook)\n\nYou can also ask a general-purpose AI assistant directly:\n\n> Draft a 45-minute agenda for a project kickoff. The goal is to agree on scope, owners, and next steps. Include time for questions.\n\nReview the draft to make sure the topics, timing, and decisions match what your group needs.",
+ "search": {
+  "queries": [
+   "AI draft meeting agenda official Microsoft Copilot meeting agenda",
+   "AI create meeting agenda Google Gemini official",
+   "AI meeting agenda generator official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-tested-gpt-6-2-vs-gemini-4-hydrogen-on-5-tasks-it-wasnt-even-close",
+    "title": "I tested GPT-6.2 vs. Gemini 4 Hydrogen on 5 tasks - it wasn't even close"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-just-made-its-ai-agent-free-here-are-5-everyday-jobs-you-can-now-ask-gemini-tasks-to-do-for-you",
+    "title": "I tried Google's free AI agent for handling everyday chores"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/google-gemini-can-now-take-control-of-your-mac-but-you-might-not-want-to-give-it-full-access-to-everything",
+    "title": "Google Gemini can now perform agentic tasks on your Mac"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/google-gemini-ai-gets-a-token-saving-update-that-anyone-can-appreciate-and-better-native-file-support",
+    "title": "Google Gemini AI gets a token saving update that anyone can appreciate - and better native file support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/copilot-outlook/create-a-meeting-agenda-with-copilot-in-outlook",
+    "title": "Create a meeting agenda with Copilot in Outlook | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/outlook/prepare-for-your-meeting-with-copilot",
+    "title": "Prepare for your meeting with Copilot | Microsoft Support"
+   },
+   {
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0081706",
+    "title": "Generating meeting agendas with AI"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes?trk=public_post_comment-text",
+    "title": "Release Notes for Microsoft 365 Copilot | Microsoft Learn"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365-life-hacks/everyday-ai/time-saving-tips/how-to-organize-meetings-with-ai",
+    "title": "How to organize meetings with AI – Microsoft 365"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams",
+    "title": "Catch up on meetings with Microsoft Copilot in Teams | Microsoft Support"
+   },
+   {
+    "url": "https://dir.md/support.microsoft.com/en-us/office/create-a-meeting-agenda-with-copilot-in-outlook-31a44dfa-62bb-4751-82c4-14327a26759f/",
+    "title": "How to create a Meeting Agenda with Copilot in Outlook"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mcaps/documents/fy26/QRG-Gather-team-feedback.pdf",
+    "title": "Using Copilot Business Chat in Teams"
+   },
+   {
+    "url": "https://word.cloud.microsoft/create/en/meeting-minutes/",
+    "title": "Meeting minutes: AI note taking by Microsoft Word | Microsoft Word"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=9QP-QEUf00o",
+    "title": "Making an Agenda for a Meeting Using Copilot in Outlook | Microsoft 365 - YouTube"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/MicrosoftTeamsBlog/turn-meetings-into-momentum-with-microsoft-365-copilot/4545675",
+    "title": "Turn meetings into momentum with Microsoft 365 Copilot | Microsoft Community Hub"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/copilot/facilitator-in-microsoft-teams-meetings?wt.mc_id=M365-MVP-5005370",
+    "title": "Facilitator in Microsoft Teams meetings | Microsoft Support"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/worklab/how-ai-can-help-build-more-intentional-meetings/",
+    "title": "How AI Can Help Build More Intentional Meetings"
+   },
+   {
+    "url": "https://adoption.microsoft.com/en-us/copilot/prompt-gallery/?steps=prepare-for-an-all-hands-meeting",
+    "title": "Prompt Gallery – Microsoft Adoption"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/quick_start_guide_to_google_ai.pdf",
+    "title": "A Quick-Start Guide"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uLgGkXAmyDQ",
+    "title": "Create a Meeting Agenda in Seconds - YouTube"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/nonprofits/pdfs/Great-Copilot-Journey-Infographic.pdf",
+    "title": "# The Great Microsoft 365 Copilot Journey"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/mcaps/dau/documents/fy25/Copilot-Generate-meeting-notes.pdf",
+    "title": "# Generate Meeting Notes using Copilot"
+   },
+   {
+    "url": "https://carecomputers.co.uk/wp-content/uploads/2024/07/2024-Q3-Navigating-Microsoft-365.pdf",
+    "title": "# Copilot in Teams"
+   },
+   {
+    "url": "https://go.openai.com/rs/504-SWE-347/images/ChatGPT-Team-Guide.pdf?version=1",
+    "title": "Prepare and run productive meetings"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1y507rd/copilot_meetingrecap_prompt/",
+    "title": "Copilot meeting-recap prompt"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1u0e58w/i_built_a_meeting_minutes_agent_for_free_copilot/",
+    "title": "I built a Meeting Minutes agent for free Copilot Chat that refuses to invent action owners. Full instruction block below."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26060,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 286,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "e03ef2696cace6c9",
+ "privacy": "clear"
+}

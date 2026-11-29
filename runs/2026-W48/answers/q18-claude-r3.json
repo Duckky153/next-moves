@@ -1,0 +1,110 @@
+{
+ "question_id": "q18",
+ "question_sha": "1759dfb0076b0b42",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:50:55Z",
+ "finished_at": "2026-11-25T22:51:14Z",
+ "duration_ms": 19647,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "No single AI does this by default, but several options can text you a daily summary on iMessage. I didn't test any of them.\n\n**Ready-made services**\n- **Folk:** It says it can send a personal briefing every morning to iMessage or Telegram. The Pro tier is $20/month. ([Folk](https://www.getfolk.app/use-cases/ai-morning-briefing.md))\n- **Lindy:** It supports iMessage and SMS, and you can ask in plain language for a daily briefing, such as a 7am summary of calendar, email, weather and news. ([Lindy docs](https://www.lindy.ai/docs/features/imessage-sms.md))\n- **Pally:** Its \"iMessage daily recap\" recipe runs an end-of-day sweep and sends the result as a private message. It uses a Mac companion app. ([Pally](https://pally.com/recipes/imessage-daily-recap))\n\n**ChatGPT**\n- OpenAI added a Messages integration to ChatGPT. It can read and summarize your conversations and send messages once you grant permissions. I found no confirmation that it sends scheduled daily digests, so check that first. ([The Next Web](https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy), [Cybernews](https://cybernews.com/tech/openai-chatgpt-apple-messages/))\n\n**Build it yourself on a Mac**\n- One developer wrote an AI agent that texts them summaries every morning. It uses a scheduled script and AppleScript to tell the Messages app to send the text to their own number. This is the most flexible option, and it can summarize your own work files, notes or git activity. ([DEV Community](https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3))\n- You can also use [IFTTT's scheduled iMessage applet](https://ifttt.com/applets/YN5CPac2-send-a-daily-imessage-at-a-scheduled-time) as the delivery step.\n\n**Caveats**\n- Apple has no official iMessage API. Lindy wrote that its launch-day volume got its Apple account banned, and that it later switched to a third-party managed iMessage API. ([Lindy engineering blog](https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works))\n- Giving an AI access to your message history is a real privacy trade-off. ([ContentGrip](https://www.contentgrip.com/chatgpt-imessage-integration/))\n\nIf your \"work\" lives in email, calendar and chat, Lindy or Folk is the easiest route. If it's files or code on your Mac, the DIY script is the better fit.\n\nSources:\n- [Folk](https://www.getfolk.app/use-cases/ai-morning-briefing.md)\n- [Lindy docs](https://www.lindy.ai/docs/features/imessage-sms.md)\n- [Lindy engineering blog](https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works)\n- [Pally](https://pally.com/recipes/imessage-daily-recap)\n- [The Next Web](https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy)\n- [Cybernews](https://cybernews.com/tech/openai-chatgpt-apple-messages/)\n- [ContentGrip](https://www.contentgrip.com/chatgpt-imessage-integration/)\n- [DEV Community](https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3)\n- [IFTTT](https://ifttt.com/applets/YN5CPac2-send-a-daily-imessage-at-a-scheduled-time)",
+ "search": {
+  "queries": [
+   "AI assistant send daily summary to iMessage"
+  ],
+  "results": [
+   {
+    "url": "https://www.home-assistant.io/voice_control/assist_daily_summary/",
+    "title": "Daily summary by Assist"
+   },
+   {
+    "url": "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.contentgrip.com/chatgpt-imessage-integration/",
+    "title": "ChatGPT moves into iMessage, and the real story is permission"
+   },
+   {
+    "url": "https://ifttt.com/applets/YN5CPac2-send-a-daily-imessage-at-a-scheduled-time",
+    "title": "YN5CPac2 send a daily imessage at a scheduled time"
+   },
+   {
+    "url": "https://www.getfolk.app/use-cases/ai-morning-briefing.md",
+    "title": "# an ai that texts you a morning briefing"
+   },
+   {
+    "url": "https://www.skool.com/cliefnotes/built-an-always-on-ai-chief-of-staff-that-texts-me",
+    "title": "built an always on ai chief of staff that texts me"
+   },
+   {
+    "url": "https://www.citybiz.co/?p=892581",
+    "title": "www.citybiz.co"
+   },
+   {
+    "url": "https://app.therundown.ai/guides/how-to-connect-chatgpt-to-imessage-and-what-it-can-do",
+    "title": "Keep going"
+   },
+   {
+    "url": "https://cybernews.com/tech/openai-chatgpt-apple-messages/",
+    "title": "Not a big fan of texting? You can now let ChatGPT do that for you"
+   },
+   {
+    "url": "https://docs.ncnynl.com/en/home-assistant/voice_control/assist_daily_summary/",
+    "title": "Daily summary by Assist"
+   },
+   {
+    "url": "https://docs.lindy.ai/features/imessage-sms.md",
+    "title": "> ## Documentation Index"
+   },
+   {
+    "url": "https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy",
+    "title": "OpenAI ships a Messages plugin that summarises who you talk to and what about"
+   },
+   {
+    "url": "https://www.lindy.ai/blog/imessage-api-three-rewrites-one-apple-ban-and-what-actually-works",
+    "title": "Lindy /engineering"
+   },
+   {
+    "url": "https://valueaddvc.com/pulse/chatgpt-apple-messages-plugin-2026",
+    "title": "chatgpt apple messages plugin 2026"
+   },
+   {
+    "url": "https://pally.com/recipes/imessage-daily-recap",
+    "title": "All recipes"
+   },
+   {
+    "url": "https://pcworld.com/article/3237141/get-a-daily-iphone-briefing-with-one-simple-apple-ai-prompt.html",
+    "title": "get a daily iphone briefing with one simple apple ai prompt"
+   },
+   {
+    "url": "https://aichief.com/news/top-ai-assistants-you-can-text-directly-to-handle-tasks/",
+    "title": "top ai assistants you can text directly to handle tasks"
+   },
+   {
+    "url": "https://www.lindy.ai/docs/features/imessage-sms.md",
+    "title": "# iMessage & SMS"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1406,
+  "cache_read_input_tokens": 2840,
+  "cache_creation_input_tokens": 2154
+ },
+ "raw_sha256": "19ba45c928291fb7",
+ "privacy": "clear"
+}

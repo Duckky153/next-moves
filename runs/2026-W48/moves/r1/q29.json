@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/use-cases/repurpose-blog-post-to-social-posts",
+  "headline": "Publish a blog-to-social repurposing page",
+  "detail": "Brief: a page titled 'Turn one blog post into social posts with Sauna'. Open with a direct yes and the list: carousel, thread, newsletter blurb, three social posts. Add a copyable example prompt, the brand voice answer and the approval-before-publishing answer. Link it from the content marketers and content writers pages. In later weekly reads of q29, check whether this address or the content marketers page shows up in cited pages and whether answers name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Turn a published article into a LinkedIn carousel, a thread, a newsletter blurb, and three social posts — each rewritten for the channel, not just truncated.",
+   "Sauna turns an approved article into a LinkedIn post, a newsletter blurb, and a thread, keeping each native to its channel.",
+   "Show it a few published pieces or your style guide once, and its workspace memory keeps your voice so later drafts inherit it.",
+   "No. Sauna drafts, schedules, and stages the post in your CMS; publishing waits for your approval."
+  ],
+  "evidence": [
+   "https://planable.io/repurpose-blog-post-into-social-media-post",
+   "https://zapier.com/blog/repurpose-content-for-social-with-ai",
+   "https://taskade.com/convert/featured/blog-to-social-content",
+   "https://semrush.com/blog/content-repurposing-tools"
+  ]
+ },
+ "input_sha": "82c62b1ab9150c60",
+ "candidates": [
+  "https://sauna.ai/use-cases/content-marketers",
+  "https://sauna.ai/use-cases/content-operations-managers",
+  "https://sauna.ai/use-cases/content-strategists",
+  "https://sauna.ai/use-cases/content-writers"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Turn a published article into a LinkedIn carousel, a thread, a newsletter blurb, and three social posts — each rewritten for the channel, not just truncated.",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  },
+  {
+   "fact": "Sauna turns an approved article into a LinkedIn post, a newsletter blurb, and a thread, keeping each native to its channel.",
+   "page": "https://sauna.ai/use-cases/content-writers"
+  },
+  {
+   "fact": "Show it a few published pieces or your style guide once, and its workspace memory keeps your voice so later drafts inherit it.",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  },
+  {
+   "fact": "No. Sauna drafts, schedules, and stages the post in your CMS; publishing waits for your approval.",
+   "page": "https://sauna.ai/use-cases/content-marketers"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q29",
+ "round": 1,
+ "rules": "start"
+}

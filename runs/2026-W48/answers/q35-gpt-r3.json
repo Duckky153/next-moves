@@ -1,0 +1,194 @@
+{
+ "question_id": "q35",
+ "question_sha": "643407e9ee13663b",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:31:42Z",
+ "finished_at": "2026-11-25T22:31:52Z",
+ "duration_ms": 10227,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "For everyday admin, **Gemini’s Tasks** is a good place to start if you use Google apps. It can handle scheduled or multi-step tasks across Gmail, Calendar, Drive, and Docs—for example, preparing a morning email and calendar briefing or sorting messages and drafting replies. Availability depends on your country and plan, and you need to enable the app connections you want it to use. [Google’s Gemini productivity overview](https://gemini.google/us/overview/productivity/)\n\nIf your work runs on Microsoft 365, try **Copilot Tasks**: you can give it a goal, schedule recurring work, and review or stop tasks from its Tasks view. [Microsoft’s Copilot Tasks guide](https://support.microsoft.com/en-us/microsoft-365-copilot/using-copilot-tasks)\n\nStart with low-risk chores—summaries, reminders, and draft replies—and review anything before it sends messages or changes your calendar. Neither assistant is a universal hands-off replacement for an assistant; the best fit depends on the apps you already use.",
+ "search": {
+  "queries": [
+   "AI assistant automate routine admin tasks email calendar scheduling official features 2026",
+   "AI executive assistant email calendar task automation official product",
+   "Microsoft Copilot agents automate routine tasks email calendar official"
+  ],
+  "results": [
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-to-do-survived-years-of-neglect-but-its-now-headed-to-the-microsoft-graveyard",
+    "title": "Microsoft's answer for personal Microsoft To Do users is an export button and a goodbye"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/using-copilot-tasks",
+    "title": "Using Copilot Tasks | Microsoft Support"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-workflows-in-microsoft-365-copilot?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Get started with Workflows in Microsoft Copilot | Microsoft Support"
+   },
+   {
+    "url": "https://gemini.google/us/overview/productivity/?hl=en",
+    "title": "Do More with Gemini: Your AI Productivity Assistant"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601/replies/4516705",
+    "title": "Copilot in Outlook: New agentic experiences for email and calendar | Microsoft Community Hub"
+   },
+   {
+    "url": "https://www.morgen.so/kai",
+    "title": "Kai: Your AI Executive Assistant from the Morgen Team"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2025/10/28/microsoft-365-copilot-now-enables-you-to-build-apps-and-workflows/?msockid=19867a29da1a642202736c9fdbf465aa",
+    "title": "Microsoft 365 Copilot now enables you to build apps and workflows | AI at Work Blog"
+   },
+   {
+    "url": "https://polarbrowser.com/use-cases/ai-executive-assistant",
+    "title": "AI executive assistant for your email, Slack and calendar | Polar"
+   },
+   {
+    "url": "https://adoption.microsoft.com/en-us/Copilot/",
+    "title": "Microsoft Copilot – Microsoft Adoption"
+   },
+   {
+    "url": "https://hirekai.ai/",
+    "title": "Kai | Your AI Executive Assistant"
+   },
+   {
+    "url": "https://dev.getoya.ai/ai-executive-assistant",
+    "title": "AI Executive Assistant — Email, Calendar & More | Oya"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/copilot/autopilot/overview",
+    "title": "Autopilot (Frontier) overview | Microsoft Learn"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-n10A1jzX_k",
+    "title": "Workflows Agent in Microsoft 365 Copilot - YouTube"
+   },
+   {
+    "url": "https://enablement.microsoft.com/en-gb/copilot/cowork/ai-user/",
+    "title": "Microsoft Copilot Cowork – Microsoft Adoption"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/How-to-Build-Agents-with-Microsoft-white-paper-Feb-2026.pdf",
+    "title": "Microsoft’s workflow and agent tools"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dlS2meHJWAk",
+    "title": "Create agents fast with Agent Builder in Copilot - YouTube"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/m365-agent-templates/main/Plan%20My%20Day/Plan%20My%20Day%20Agent%20-%20Setup%20Guide.pdf",
+    "title": "Plan My Day Agent – Setup Guide"
+   },
+   {
+    "url": "https://marketingassets.microsoft.com/gdc/gdcYgibMP/original?ocid=eml_pg497534_gdc_comm_mw",
+    "title": "Microsoft Copilot Experience Guide"
+   },
+   {
+    "url": "https://adoption.microsoft.com/files/copilot/AgentBuilderOverviewOnePager.pdf",
+    "title": "Microsoft\n\nBuild your own agent in Microsoft 365 C"
+   },
+   {
+    "url": "https://its.fsu.edu/sites/default/files/2026-04/File_FSU-Microsoft-AI-Symposium-2026_Presentation_M365-Copilot-chat-session_accessible.pdf",
+    "title": "Microsoft AI Symposium 2026: M365 Copilot Chat Session Presentation"
+   },
+   {
+    "url": "https://www.fan.gov/documents/FAN_Google_Workspace_Briefing_Deck.pdf",
+    "title": "FAN Google Workspace Customer Briefing Deck (3-2026)"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductHunters/comments/1l3tlzu",
+    "title": "After 1+ year of development and 200+ interviews, we're launching the official version of Saner.AI"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1oimnvs",
+    "title": "NEW: Workflows Agent - Automate Tasks in Copilot"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/google-just-made-its-best-gemini-agent-free-heres-where-you-can-get-it",
+    "title": "Google just made its best Gemini agent free - here's where you can get it"
+   },
+   {
+    "url": "https://www.techradar.com/pro/the-era-of-copilot-execution-is-here-microsofts-copilot-cowork-is-here-with-anthropic-ai-to-conquer-all-your-biggest-work-tasks",
+    "title": "'The era of Copilot execution is here': Microsoft's Copilot Cowork is here with Anthropic AI to conquer all your biggest work tasks"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/microsoft-just-launched-a-to-do-list-tool-that-completes-itself-using-ai-introduces-copilot-tasks",
+    "title": "Copilot just launched a to-do list that completes itself, finally giving all of us professional procrastinators the productivity upgrade we absolutely did not earn but will gladly take"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-gemini/gemini-now-rivals-chatgpt-in-another-key-feature-heres-how-to-schedule-ai-tasks",
+    "title": "Gemini just caught up to ChatGPT in one key way - here's how to schedule AI tasks"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   },
+   {
+    "url": "https://apnews.com/article/782119423e28a7d88e4a27c12ce4e11f",
+    "title": "Microsoft pitches AI 'agents' that can perform tasks on their own at Ignite 2024"
+   },
+   {
+    "url": "https://www.reddit.com/r/automation/comments/1o3l8bb/whats_ai_executive_assistant_do_you_actually_use/",
+    "title": "What's AI executive assistant do you ACTUALLY use?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1x0ujos/start_managing_tasks_with_ai_using_planner_agent/",
+    "title": "Start managing tasks with AI using Planner Agent."
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1ur8qlt/what_does_copilot_really_excel_at_for_use_at_work/",
+    "title": "What does CoPilot really excel at for use at work?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1un715o/workflow_for_daily_emailsmeetingstasks_summary/",
+    "title": "Workflow for daily emails/meetings/tasks summary"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1tb95zi/has_anyone_built_a_copilot_agent_that_autoblocks/",
+    "title": "Has anyone built a Copilot agent that auto-blocks calendar time when a flight is booked?"
+   },
+   {
+    "url": "https://www.reddit.com/r/copilotstudio/comments/1r8l1ez/i_created_a_virtual_assistant/",
+    "title": "I created a virtual assistant"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotPro/comments/1pjzwk8/just_got_microsoft_copilot_at_work_how_do_you/",
+    "title": "Just got Microsoft Copilot at work, how do you actually use it?"
+   },
+   {
+    "url": "https://www.reddit.com/r/copilotstudio/comments/1oim7md/build_workflows_in_copilot/",
+    "title": "Build Workflows in Copilot!"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotPro/comments/1nwipxy",
+    "title": "Copilote as an email organizer/asistant"
+   },
+   {
+    "url": "https://www.reddit.com/r/IMadeThis/comments/1l3tm9i",
+    "title": "Ever wish you could just tell your calendar, emails, notes what to do? Now you can"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30252,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 327,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "b6d1ed6c8977abf6",
+ "privacy": "clear"
+}

@@ -1,0 +1,78 @@
+{
+ "question_id": "q39",
+ "question_sha": "53ff240498697b9f",
+ "assistant": "claude",
+ "read": 1,
+ "asked_at": "2026-11-25T22:19:09Z",
+ "finished_at": "2026-11-25T22:19:25Z",
+ "duration_ms": 16806,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**My recommendation:** Start with **Relevance AI** if you want a no-code agent for general business tasks. Choose **MindStudio** if you'd rather build your own workflow and have it run on a timer. Both can run on a schedule without you triggering them. The search returned mostly vendor documentation, so check features and pricing on each site before you commit.\n\n**Options**\n- **[Relevance AI](https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules):** You can set recurring schedules for agents. Its examples include monthly performance reviews and contract-renewal reminders. This fits ongoing business admin work. Its [2025 announcement post](https://relevanceai.com/posts/2025-03-03-automate-your-ai-agent-with-recurring-schedules) covers the same feature.\n- **[MindStudio](https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents):** You build an agent and set it to a Scheduled run mode on the start block. It suits automated reports and health checks.\n- **[B12](https://support.b12.io/en/v3/scheduling-tasks-for-the-ai-agent):** You describe a task in plain language and set it to run once or repeat daily, weekly or monthly. It's mainly useful if your work centers on a website. Scheduled tasks use AI credits, and they won't run if your balance is empty.\n- **[Microsoft Azure SRE Agent](https://learn.microsoft.com/azure/sre-agent/scheduled-tasks):** You describe scheduled tasks in natural language. It's aimed at cloud operations and infrastructure checks, so choose it only if that's your work.\n- **[Solace Agent Mesh](https://docs.solace.com/Agent-Mesh/Framework/using-agent-mesh/scheduled-tasks.htm):** Scheduled tasks are experimental. Runs have no human in the loop, and a run more than 10 minutes late can be skipped. It's probably too rough for important work.\n\n**How to choose**\n1. Write down 2–3 of your recurring tasks, such as a weekly report, a inbox digest or a status update.\n2. Check that the tool connects to the apps those tasks use.\n3. Trial one task for a couple of weeks. Watch for missed runs and credit usage.\n\nIf you tell me which tasks and tools you use, I can narrow this to one pick.\n\nSources:\n- [Relevance AI changelog](https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules)\n- [Relevance AI post](https://relevanceai.com/posts/2025-03-03-automate-your-ai-agent-with-recurring-schedules)\n- [MindStudio](https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents)\n- [B12](https://support.b12.io/en/v3/scheduling-tasks-for-the-ai-agent)\n- [Azure SRE Agent](https://learn.microsoft.com/azure/sre-agent/scheduled-tasks)\n- [Solace Agent Mesh](https://docs.solace.com/Agent-Mesh/Framework/using-agent-mesh/scheduled-tasks.htm)",
+ "search": {
+  "queries": [
+   "AI agent scheduled recurring tasks automation 2026"
+  ],
+  "results": [
+   {
+    "url": "https://relevanceai.com/changelog/automate-your-ai-agent-with-recurring-schedules",
+    "title": "automate your ai agent with recurring schedules"
+   },
+   {
+    "url": "https://support.b12.io/en/v3/scheduling-tasks-for-the-ai-agent",
+    "title": "scheduling tasks for the ai agent"
+   },
+   {
+    "url": "https://relevanceai.com/posts/2025-03-03-automate-your-ai-agent-with-recurring-schedules",
+    "title": "2025 03 03 automate your ai agent with recurring schedules"
+   },
+   {
+    "url": "https://university.mindstudio.ai/docs/deployment-of-ai-agents/scheduled-ai-agents",
+    "title": "Scheduled AI Agents"
+   },
+   {
+    "url": "https://docs.solace.com/Agent-Mesh/Framework/using-agent-mesh/scheduled-tasks.htm",
+    "title": "Scheduling Tasks (Experimental)"
+   },
+   {
+    "url": "https://learn.microsoft.com/lb-lu/Azure/sre-agent/scheduled-tasks",
+    "title": "scheduled tasks"
+   },
+   {
+    "url": "https://clickup.com/p/ai-agents/recurring-task-automation",
+    "title": "Recurring Task Automation AI Agent"
+   },
+   {
+    "url": "https://learn.microsoft.com/azure/sre-agent/scheduled-tasks",
+    "title": "scheduled tasks"
+   },
+   {
+    "url": "https://github.com/synapseorch-ai/synapse-ai/wiki/Scheduling",
+    "title": "github.com"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-gb/azure/sre-agent/scheduled-tasks",
+    "title": "scheduled tasks"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1189,
+  "cache_read_input_tokens": 2517,
+  "cache_creation_input_tokens": 1884
+ },
+ "raw_sha256": "533c3fddc98b1baf",
+ "privacy": "clear"
+}

@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/use-cases/calendar-invite-triage",
+  "headline": "Publish a calendar invite triage page",
+  "detail": "Title the page with the question: Can AI help me decide which meeting invites to accept? Start with a plain yes. Then lay out the Calendar invite triage card in full: the morning list that marks each of this week's invites accept, decline or counter, the prompt to copy, where the list arrives, and that Sauna acts only after you approve. Link to it from the card on /learn/use-cases. In later weekly reads, check whether q02 answers cite this page or name Sauna.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+   "Sauna reads only what you connect, and acts only after you approve.",
+   "Wherever you work: the web app, iOS, iMessage, Slack, or email.",
+   "Sauna is an AI agent that learns how you and your team work, remembers everything that matters, and acts on your behalf."
+  ],
+  "evidence": [
+   "https://support.microsoft.com/en-us/outlook/calendar-instructions-in-outlook-and-copilot",
+   "https://salesmate.io/blog/ai-scheduling-assistants",
+   "https://workclaw.com/blog/silent-calendar-policy-use-ai-to-auto-decline-invites",
+   "https://slack.com/intl/en-gb/blog/productivity/simplify-your-days-with-ai-scheduling-assistant"
+  ]
+ },
+ "input_sha": "18458892a78b2011",
+ "candidates": [
+  "https://sauna.ai/learn/use-cases",
+  "https://sauna.ai/integrations/help-scout",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Calendar invite triage Each morning, a daily decision list — accept, decline, or counter — on this week's invites, sent to your phone.",
+   "page": "https://sauna.ai/learn/use-cases"
+  },
+  {
+   "fact": "Sauna reads only what you connect, and acts only after you approve.",
+   "page": "https://sauna.ai/integrations/help-scout"
+  },
+  {
+   "fact": "Wherever you work: the web app, iOS, iMessage, Slack, or email.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Sauna is an AI agent that learns how you and your team work, remembers everything that matters, and acts on your behalf.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q02",
+ "round": "control",
+ "rules": "start"
+}

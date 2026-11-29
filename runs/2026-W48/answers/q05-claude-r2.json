@@ -1,0 +1,106 @@
+{
+ "question_id": "q05",
+ "question_sha": "9c18928169384a2b",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:25:26Z",
+ "finished_at": "2026-11-25T22:25:46Z",
+ "duration_ms": 20211,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Several tools learn your voice from your sent mail and draft replies in it. The best choice depends on which email app you already use.\n\n**If you want something built into your current email:**\n- **Gmail \"Help me write\"** can match the tone and style of emails you've written before, according to [Android Central](https://www.androidcentral.com/apps-software/gmail/gmails-help-me-write-can-now-mimic-how-you-speak-to-create-emails-for-you). It's the easiest option if you already use Gmail. [YourStory](https://yourstory.com/ai-story/google-ai-email-assistant-personalized-replies) also covers Google's push toward replies that sound like you.\n- **Spark Mail** has a [My Writing Style](https://sparkmailapp.com/blog/my-writing-style) feature. It analyzes samples of your recent emails and applies that style to the drafts its AI writes.\n- **Superhuman** has an auto-draft feature that writes replies based on your tone in earlier conversations. [TechCrunch](https://techcrunch.com/2026/07/14/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies/) reviewed it.\n\n**If you want an add-on that works with your current inbox:**\n- **Fyxer** [learns your voice](https://www.fyxer.com/blog/how-fyxer-learns-your-voice) and drafts replies for you.\n- **SaneBox's SaneDrafts** [automatically writes reply drafts in your voice](https://www.sanebox.com/help/464-reply-draft-sanedrafts-automatically-generate-email-replies-in-your-voice). It skips automated mail such as receipts.\n- **ForthWrite** [works with Gmail and Outlook](https://theresanaiforthat.com/ai/forthwrite/) and learns from your sent mail.\n- **Ellie** [uses your past sent emails to mimic your language and tone](https://theresanaiforthat.com/ai/ellie/?term=allie).\n- **Grammarly** lets you [set your preferred voice](https://grammarly.com/blog/grammarlygo-email-replies) so replies sound like you.\n\n**Tips:**\n- Most of these tools need access to your mailbox. Read each vendor's privacy terms before you connect.\n- Try one or two free trials and compare the drafts with how you actually write. Quality varies by person.\n- Tools that learn from your sent folder usually do better if that folder has plenty of typical replies. Edit the early drafts so the tool picks up your habits.\n\nIf you tell me whether you use Gmail, Outlook or something else, I can narrow this to one pick.\n\nSources:\n- [Gmail's 'Help me write' can now mimic how you speak](https://www.androidcentral.com/apps-software/gmail/gmails-help-me-write-can-now-mimic-how-you-speak-to-create-emails-for-you)\n- [YourStory: Google's AI will reply to emails just like you speak](https://yourstory.com/ai-story/google-ai-email-assistant-personalized-replies)\n- [Spark Mail My Writing Style](https://sparkmailapp.com/blog/my-writing-style)\n- [TechCrunch on Superhuman Auto Drafts](https://techcrunch.com/2026/07/14/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies/)\n- [Fyxer](https://www.fyxer.com/blog/how-fyxer-learns-your-voice)\n- [SaneBox SaneDrafts](https://www.sanebox.com/help/464-reply-draft-sanedrafts-automatically-generate-email-replies-in-your-voice)\n- [ForthWrite](https://theresanaiforthat.com/ai/forthwrite/)\n- [Ellie](https://theresanaiforthat.com/ai/ellie/?term=allie)\n- [Grammarly](https://grammarly.com/blog/grammarlygo-email-replies)",
+ "search": {
+  "queries": [
+   "AI email assistant that drafts replies in your writing style"
+  ],
+  "results": [
+   {
+    "url": "https://grammarly.com/blog/grammarlygo-email-replies",
+    "title": "grammarlygo email replies"
+   },
+   {
+    "url": "https://chromewebstore.google.com/detail/gmecfmdepjbciklfnnimheadhknfelfj/",
+    "title": "Item logo image for EmailResponder"
+   },
+   {
+    "url": "https://chrome.google.com/webstore/detail/ellie-your-professional-a/mhcnlcilgicfodlpjcacgglchmpoojcp/reviews",
+    "title": "chrome.google.com"
+   },
+   {
+    "url": "https://www.g2.com/products/draftr/discuss",
+    "title": "www.g2.com"
+   },
+   {
+    "url": "https://blog.acer.com/en/discussion/1340/personalize-your-email-tone-with-an-ai-assistant",
+    "title": "personalize your email tone with an ai assistant"
+   },
+   {
+    "url": "https://workspace.google.com/u/0/marketplace/app/ai_email_writer/931037258446",
+    "title": "Save hours every week by letting AI write your emails for you. Powered by ChatGPT in Gmail™ 🚀💌"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/ai_email_writer/931037258446",
+    "title": "Google Workspace Marketplace"
+   },
+   {
+    "url": "https://yourstory.com/ai-story/google-ai-email-assistant-personalized-replies",
+    "title": "Google’s AI will reply to emails just like you speak"
+   },
+   {
+    "url": "https://sparkmailapp.com/blog/my-writing-style",
+    "title": "My Writing Style drafts +AI emails in your unique voice"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/ai%5c_email%5c_writer/931037258446",
+    "title": "Save hours every week by letting AI write your emails for you. Powered by ChatGPT in Gmail™ 🚀💌"
+   },
+   {
+    "url": "https://www.sanebox.com/help/464-reply-draft-sanedrafts-automatically-generate-email-replies-in-your-voice",
+    "title": "464 reply draft sanedrafts automatically generate email replies in your voice"
+   },
+   {
+    "url": "https://www.fyxer.com/blog/how-fyxer-learns-your-voice",
+    "title": "Back to Blog"
+   },
+   {
+    "url": "https://theresanaiforthat.com/ai/ellie/?term=allie",
+    "title": "Ellie - Your AI Email Assistant"
+   },
+   {
+    "url": "https://techcrunch.com/2026/07/14/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies/",
+    "title": "Superhuman Auto Drafts"
+   },
+   {
+    "url": "https://theresanaiforthat.com/ai/forthwrite/",
+    "title": "theresanaiforthat.com"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/gmail/gmails-help-me-write-can-now-mimic-how-you-speak-to-create-emails-for-you",
+    "title": "Gmail's 'Help me write' can now mimic how you speak to create emails for you"
+   },
+   {
+    "url": "https://www.eesel.ai/product/ai-email-writer",
+    "title": "AI drafting assistant for your"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1421,
+  "cache_read_input_tokens": 2844,
+  "cache_creation_input_tokens": 2079
+ },
+ "raw_sha256": "00a8adc594399338",
+ "privacy": "clear"
+}

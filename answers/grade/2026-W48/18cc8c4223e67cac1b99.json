@@ -1,0 +1,14 @@
+{
+ "request_sha": "18cc8c4223e67cac1b99",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ and a separate weekly-read check, which names two things.",
+  "rule_19": "The draft describes Sauna’s capabilities without using a contrast turn.",
+  "rule_20": "The later weekly read checks one thing: whether any q27 answer cites this page."
+ }
+}

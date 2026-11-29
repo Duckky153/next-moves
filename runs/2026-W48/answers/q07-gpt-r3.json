@@ -1,0 +1,94 @@
+{
+ "question_id": "q07",
+ "question_sha": "b3c5a27d02b71efb",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:32:11Z",
+ "finished_at": "2026-11-25T22:32:19Z",
+ "duration_ms": 7395,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "**Flowsign** automatically reminds candidates and clients who haven’t signed the contracts you sent. [Flowsign’s recruitment page](https://flowsign.app/recruitment) describes sending contracts from templates and following up with automatic reminders.",
+ "search": {
+  "queries": [
+   "\"chases people\" \"contracts\" \"signed\" tool",
+   "tool chase people who haven't signed contracts sent e-signature reminders",
+   "\"haven't signed\" contracts chase tool"
+  ],
+  "results": [
+   {
+    "url": "https://flowsign.app/recruitment",
+    "title": "E-signatures for recruitment and staffing agencies - Flowsign"
+   },
+   {
+    "url": "https://equipdash.com/help/waivers/consent-tracker/",
+    "title": "The Consent Tracker | EquipDash Help Centre"
+   },
+   {
+    "url": "https://lp.dropboxbusiness.com/rs/077-ZJT-858/images/Antidotes%20to%20slow%20hiring%20for%20time-starved%20HR%20managers%20and%20teams_Final.pdf",
+    "title": "#3\n\nTrack candidate signing progress in real time"
+   },
+   {
+    "url": "https://www.turtleaicoworker.com/products/contracts-and-signatures-desk",
+    "title": "Contracts and Signatures Desk · Turtle AI Coworker"
+   },
+   {
+    "url": "https://www.contractsafe.com/support/e-sign",
+    "title": "How to send contracts for e-signature in ContractSafe"
+   },
+   {
+    "url": "https://99datarooms.com/blog/chase-a-signature-without-starting-over/",
+    "title": "How to Chase a Signature Without Starting Over"
+   },
+   {
+    "url": "https://www.generalinput.com/prompts/chase-unsigned-contracts-and-nudge-stalled-signers-daily",
+    "title": "Automatically chase unsigned contracts every weekday"
+   },
+   {
+    "url": "https://ziffysign.com/use-cases/sales-contracts",
+    "title": "Digital Sales Contracts E-Signatures | Ziffysign"
+   },
+   {
+    "url": "https://signsafe.app/en/signature-status-and-notifications/",
+    "title": "Signature status and notifications: who has signed | SignSafe"
+   },
+   {
+    "url": "https://cdn.document360.io/e3626857-1fb5-4e27-b278-2d3fc5508be4/Images/Documentation/Contract%20Insight%2017.5.0%20Update%20Release%20Notes.pdf",
+    "title": "CobbleStone Software – Contract Insight Release Notes (Version 17.5.0)"
+   },
+   {
+    "url": "https://www.everbird.ai/products/contract-agent",
+    "title": "Contract Agent: EverBird Chases Contracts Opened but Never Signed"
+   },
+   {
+    "url": "https://doc.oodrive.com/EN/Sign/PDF/administrator-guide-oodrive-sign.pdf",
+    "title": "Administrator Guide - Oodrive Sign - 09-04-2025"
+   },
+   {
+    "url": "https://cdn.wildapricot.com/238961/resources/Documents/Fall%202024%20%20CC%20Book%20Combined%20Notes.pdf?Key-Pair-Id=K27MGQSHTHAGGF&Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vY2RuLndpbGRhcHJpY290LmNvbS8yMzg5NjEvcmVzb3VyY2VzL0RvY3VtZW50cy9GYWxsJTIwMjAyNCUyMCUyMENDJTIwQm9vayUyMENvbWJpbmVkJTIwTm90ZXMucGRmP3ZlcnNpb249MTczNTgzODIxMDAwMCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3NDczMDM0MH0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=JZQxTLO0F85G5SLJOyBhc26Aa29K4PSQ79KPk~oMfw9iInA~1tMTTzfPxuNhaE7bnMTCUB9tnHCy9oNAo5lGH6a2auyDIEwt2-f48BLZ~GJz73XDMn5FDbgE4C4vrYQ69NN6OJ3fFNJ7wnRaSwlZAwZ6Ptgqb7E3OUlrJLyfawMCBTZQdCaWfr20vXCWusR2BwebdyXnHBwzAGAG7rmFvfuuBAPfvCJO80YeSkidxeEVvGIJHUAwpKp-iA~lXUv9kCW0Vd4FX5DbZ25NWEz-FTOSZaaMlhhxJpdj7BzdIznzYpMPALpj5KFCDKv5bhhxPvi98MN71mzEvs-haRPUNA__&version=1735838210000",
+    "title": "The Agents Association"
+   },
+   {
+    "url": "https://www.tomsguide.com/buying-guide/best-e-signature-software",
+    "title": "The best e-signature software in 2026"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26042,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 153,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "972f7e59e7d98845",
+ "privacy": "clear"
+}

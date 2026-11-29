@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/imessage",
+  "headline": "Add a calendar line to the iMessage page",
+  "detail": "Right after 'Send a question, leave a voice note, drop a screenshot, Sauna replies in the thread.', add one sentence: 'With Google Calendar connected, you can text Sauna to find times, book meetings and triage invites, and it waits for your approval before it writes anything.' Link 'Google Calendar' to /integrations/google-calendar. In a later weekly read, look for whether any q17 answer cites sauna.ai/learn/imessage.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Sauna you can text. Same agent, reached from the Messages app on your phone.",
+   "Once Google Calendar is connected, Sauna reads and acts on it from plain language — across the web app, Slack, email, iMessage, and Superhuman — and waits for your approval before it writes anything.",
+   "03 Find times and book meetings across calendars",
+   "02 Triage invites — accept, decline, or counter — with one-line reasoning"
+  ],
+  "evidence": [
+   "https://docs.lindy.ai/features/imessage-sms",
+   "https://tryarden.io/",
+   "https://get-alfred.ai/blog/reschedule-meetings-by-text",
+   "https://usecarly.com/blog/how-to/how-to-use-carly-over-text"
+  ]
+ },
+ "input_sha": "05a06a8ebd3b3255",
+ "candidates": [
+  "https://sauna.ai/integrations/calendly",
+  "https://sauna.ai/integrations/google-calendar",
+  "https://sauna.ai/learn/imessage",
+  "https://sauna.ai/learn/imessage/different"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna you can text. Same agent, reached from the Messages app on your phone.",
+   "page": "https://sauna.ai/learn/imessage"
+  },
+  {
+   "fact": "Once Google Calendar is connected, Sauna reads and acts on it from plain language — across the web app, Slack, email, iMessage, and Superhuman — and waits for your approval before it writes anything.",
+   "page": "https://sauna.ai/integrations/google-calendar"
+  },
+  {
+   "fact": "03 Find times and book meetings across calendars",
+   "page": "https://sauna.ai/integrations/calendly"
+  },
+  {
+   "fact": "02 Triage invites — accept, decline, or counter — with one-line reasoning",
+   "page": "https://sauna.ai/integrations/calendly"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q17",
+ "round": 2,
+ "rules": "start+added"
+}

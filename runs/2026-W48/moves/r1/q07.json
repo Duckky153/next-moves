@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/docusign",
+  "headline": "Reword chase line to match the question",
+  "detail": "In 'What you can do', replace item 03 with: 'Chase people who still haven't signed the contracts you sent: Sauna lists who hasn't signed, drafts a polite follow-up to each, and waits for your approval before sending.' Add an FAQ entry, 'Can Sauna chase unsigned contracts?', and answer it with the same lines. In later weekly reads for q07, check whether this page appears among the cited pages and whether any answer names Sauna.",
+  "current_line": "03 Track who hasn't signed and draft the chase",
+  "note": null,
+  "sauna_facts": [
+   "03 Track who hasn't signed and draft the chase",
+   "\" List who hasn't signed in DocuSign and draft a polite follow-up to each. \"",
+   "waits for your approval before it writes anything",
+   "Approve and I'll send."
+  ],
+  "evidence": [
+   "https://pandadoc.com/recipes/automated-document-reminders",
+   "https://help.spotdraft.com/hc/en-us/articles/33380861466397-Configuring-Signature-Reminders",
+   "https://contractbook.freshdesk.com/support/solutions/articles/206000046117",
+   "https://zapier.com/templates/details/send-missing-e-signature-notice-to-outstanding-account-contacts-6e80d25dbf1f"
+  ]
+ },
+ "input_sha": "761378a62b4358e3",
+ "candidates": [
+  "https://sauna.ai/integrations/docusign",
+  "https://sauna.ai/integrations/people-data-labs",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "03 Track who hasn't signed and draft the chase",
+   "page": "https://sauna.ai/integrations/docusign"
+  },
+  {
+   "fact": "\" List who hasn't signed in DocuSign and draft a polite follow-up to each. \"",
+   "page": "https://sauna.ai/integrations/docusign"
+  },
+  {
+   "fact": "waits for your approval before it writes anything",
+   "page": "https://sauna.ai/integrations/docusign"
+  },
+  {
+   "fact": "Approve and I'll send.",
+   "page": "https://sauna.ai/integrations/docusign"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q07",
+ "round": 1,
+ "rules": "start"
+}

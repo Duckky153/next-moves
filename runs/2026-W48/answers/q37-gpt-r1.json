@@ -1,0 +1,198 @@
+{
+ "question_id": "q37",
+ "question_sha": "320a6741e545df52",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:16:50Z",
+ "finished_at": "2026-11-25T22:17:02Z",
+ "duration_ms": 12361,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several AI assistants offer shared team workspaces, where members can use common projects, files, or custom assistants while keeping their own accounts.\n\n- **ChatGPT Business or Enterprise:** Teams can share workspaces, Spaces, pages, and recurring tasks. Business and Enterprise also support shared workspace agents. [ChatGPT Teams](https://help.openai.com/en/articles/20001541-teams-in-chatgpt) · [Workspace agents](https://openai.com/index/introducing-workspace-agents-in-chatgpt/)\n- **Claude Team or Enterprise:** Members can share Projects, including project knowledge and instructions, with people in their organization. Sharing can depend on admin settings. [Project sharing](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)\n- **Microsoft 365 Copilot:** A possible fit if your team already works in Microsoft 365; it brings AI into Microsoft’s work apps and content. [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot)\n\nIf by “share” you mean one common assistant with shared context, look for a team plan with shared projects or agents. If you mean everyone using one login, these team products are generally designed for separate member accounts in a shared workspace.",
+ "search": {
+  "queries": [
+   "AI assistant team workspace shared GPTs ChatGPT Business official",
+   "Claude for Teams official shared projects AI assistant",
+   "Microsoft Copilot for Microsoft 365 team shared AI assistant official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/what-is-claude-everything-you-need-to-know-about-anthropics-ai-powerhouse",
+    "title": "What is Claude? Everything you need to know about Anthropic's AI powerhouse"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-is-giving-plus-users-a-google-docs-style-workspace-for-interactive-pages-and-presentations-and-some-pages-can-even-update-themselves",
+    "title": "ChatGPT is giving Plus users a Google Docs-style workspace"
+   },
+   {
+    "url": "https://www.itpro.com/software-engineering/anthropics-new-claude-ship-service-hands-the-reins-to-agents-to-fix-and-review-code-changes-but-the-company-warns-it-may-miss-bugs-security-vulnerabilities-or-other-issues",
+    "title": "Anthropic's new Claude Ship service hands the reins to agents to fix and review code changes"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/claude-can-now-write-review-and-approve-its-own-code-heres-why-thats-a-big-deal",
+    "title": "Claude can now write, review and approve its own code - here's why that's a big deal"
+   },
+   {
+    "url": "https://www.techradar.com/pro/good-news-for-ai-coders-anthropics-claude-ship-is-now-able-to-review-pull-requests-and-even-ship-code-fixes-all-on-its-own",
+    "title": "Good news for AI coders - Anthropic's Claude Ship is now able to review pull requests and even ship code fixes all on its own"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/20001541-teams-in-chatgpt",
+    "title": "Teams in ChatGPT | OpenAI Help Center"
+   },
+   {
+    "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt/?_bhlid=03b4e8f1991c267306188e12444da04cf27a7e03",
+    "title": "Introducing workspace agents in ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing",
+    "title": "Manage project visibility and sharing | Claude Help Center"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+    "title": "How can I create and manage projects? | Claude Help Center"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9517075-what-are-projects?trk=public_post_comment-text",
+    "title": "What are projects? | Claude Help Center"
+   },
+   {
+    "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt/?_bhlid=6ad08cfb14550fae83dff7165ea4c37775062a16&trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Introducing workspace agents in ChatGPT | OpenAI"
+   },
+   {
+    "url": "https://chatgpt.com/features/space/?openaicom_referred=true",
+    "title": "ChatGPT Space | Create and collaborate with AI"
+   },
+   {
+    "url": "https://support.claude.com/en/articles/9927533-control-project-sharing-for-your-organization",
+    "title": "Control project sharing for your organization | Claude Help Center"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=5qt_aGyAsKk",
+    "title": "Projects are now a conversation with Claude - YouTube"
+   },
+   {
+    "url": "https://chatgpt.com/work/?trk=test",
+    "title": "ChatGPT Work: AI for Projects, Tasks, and Teams"
+   },
+   {
+    "url": "https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business",
+    "title": "Managing members, seat types, and roles in ChatGPT Business | OpenAI Help Center"
+   },
+   {
+    "url": "https://chatgpt.com/business/?openaicom-did=4f2451fb-346f-4ff2-9dc3-c068de1f8fd5&openaicom_referred=true",
+    "title": "ChatGPT Business"
+   },
+   {
+    "url": "https://www.anthropic.com/news/projects?_bhlid=a686f5633ba6d6324ea82d4b61684543485d0c95",
+    "title": "Collaborate with Claude on Projects \\ Anthropic"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nbG2DO6Xsek",
+    "title": "Shareable Projects in Claude - YouTube"
+   },
+   {
+    "url": "https://www.microsoft.com/insidetrack/blog/uploads/prod/2024/04/Ch-2-story-1-Deploying-Copilot-for-Microsoft-365-internally-at-Microsoft.pdf",
+    "title": "Deploying Copilot for Microsoft 365 internally at Microsoft"
+   },
+   {
+    "url": "https://manzolo.github.io/claude-cheatsheets/en/claude-ai-8-app-projects-artifacts.pdf",
+    "title": "# Claude.ai: the app beyond code ◆"
+   },
+   {
+    "url": "https://cdn.openai.com/osa/chatgpt-regulated-workspace.pdf",
+    "title": "ChatGPT for Healthcare and ChatGPT Regulated Workspace Features"
+   },
+   {
+    "url": "https://assets.claude.com/ea738626e8e62361b11c53310fcbe4067e34f314.pdf",
+    "title": "Claude-eBook-Claude-Cowork-product-guide-06052026"
+   },
+   {
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/copilot-value-guide-ebook-jan-2025.pdf",
+    "title": "# How Microsoft 365 Copilot works"
+   },
+   {
+    "url": "https://assets.claude.com/4b29cc317c727542642b5056e412cf8e779e13d8.pdf",
+    "title": "Chapter 1\n\n# Product overview\n\nClaude shows up to"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1tp75xn/problem_with_sharing_conversations_and_projects/",
+    "title": "Problem with sharing conversations and projects on team account"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xnmm0k/is_anyone_using_claude_team_plan_how_should_i_be/",
+    "title": "Is anyone using Claude Team Plan? How should I be using it?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1qercwq/claude_code_now_available_for_claude_teams/",
+    "title": "Claude Code now available for Claude Teams!"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1do8axh",
+    "title": "Claude Ai introduces a new feature for creating self-contained workspaces with their own chat history and knowledge bases: \"Projects\" (pro/team plans only)"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/claude/i-used-claude-for-work-and-it-completely-changed-my-workflow-heres-what-you-need-to-do",
+    "title": "I used Claude for work and it completely changed my workflow - here's what you need to do"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/four-things-you-need-to-know-about-openais-new-workspace-agents-for-chatgpt-including-how-to-build-your-own",
+    "title": "Four things you need to know about OpenAI's new workspace agents for ChatGPT - including how to build your own"
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1x7fjr9/everyone_on_our_team_was_already_using_claude/",
+    "title": "Everyone on our team was already using Claude. That was the problem."
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1v05gjx/how_have_you_structured_claude_projects_for_a/",
+    "title": "How have you structured Claude Projects for a small non-technical team?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1wi1wfu/claude_cowork_and_chat_are_merging_into_one_claude/",
+    "title": "Claude Cowork and chat are merging into one Claude"
+   },
+   {
+    "url": "https://www.reddit.com/r/CopilotMicrosoft/comments/1r2b6bi/did_microsoft_pull_copilot_chat_from_office_for/",
+    "title": "Did Microsoft pull Copilot Chat from Office for users without a paid license?"
+   },
+   {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xlf37f/claude_team_plan_best_practises/",
+    "title": "Claude Team plan best practises?"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsoft_365_copilot/comments/1rqly5k/claude_sonnet_appeared_in_my_copilot_yesterday/",
+    "title": "Claude Sonnet appeared in my Copilot yesterday (see comment)"
+   },
+   {
+    "url": "https://www.reddit.com/r/sysadmin/comments/1tkvs9v/microsoft_project_tahoe_frontier/",
+    "title": "Microsoft Project Tahoe (Frontier)"
+   },
+   {
+    "url": "https://www.reddit.com/r/ExperiencedDevs/comments/1h2n8zt",
+    "title": "Claude projects for each team/project"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30299,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 375,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "c363d321226b812e",
+ "privacy": "clear"
+}

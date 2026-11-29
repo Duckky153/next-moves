@@ -1,0 +1,114 @@
+{
+ "question_id": "q26",
+ "question_sha": "66dd01df6eb69a78",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:05:49Z",
+ "finished_at": "2026-11-25T22:06:05Z",
+ "duration_ms": 15453,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you want an AI to pull deadlines from long contracts, look for tools that extract **notice periods, renewal dates, and obligation deadlines**, show where each date came from in the contract, and let you review it before adding it to a calendar or tracker.\n\n- **[Clara](https://clara.legal/)** looks like a direct fit for individual contract review: it says it extracts deadlines, renewal dates, and notice periods and supports calendar export.\n- **[ContractSafe AI Assistant](https://www.contractsafe.com/support/what-does-the-aissistant-tool-search-for)** extracts key dates and obligations, including nonrenewal deadlines. It lets you edit or reject suggestions and advises checking important results against the source language.\n- **[.legal AI Contract Obligations](https://www.dotlegal.com/en/product/ai-features/contract-obligations)** reads a contract and proposes obligations with descriptions and dates for you to review and approve.\n- **[Luminance](https://www.luminance.com/customers/how-apem-transformed-legal-ai)** is geared toward legal teams managing a contract portfolio; its customer story describes alerts for commencement, break-clause, and expiration dates.\n\nFor a lawyer, I’d prioritize **source-linked results and human review**. Contract deadlines can depend on definitions, notice mechanics, holidays, or dates established elsewhere in the agreement, so treat extracted dates as a first pass and verify the clause and calculation before relying on them.",
+ "search": {
+  "queries": [
+   "AI contract deadline extraction legal contract dates obligations tool official",
+   "legal AI contract review extract deadlines dates official Luminance",
+   "contract lifecycle management AI dates deadlines obligations extraction official"
+  ],
+  "results": [
+   {
+    "url": "https://www.luminance.com/solutions/department/legal",
+    "title": "Legal | Luminance"
+   },
+   {
+    "url": "https://www.luminance.com/customers/how-apem-transformed-legal-ai",
+    "title": "Using contract data to manage risk, protect revenue and answer business questions | Luminance"
+   },
+   {
+    "url": "https://www.dotlegal.com/en/product/ai-features/contract-obligations",
+    "title": "AI Contract Obligations | .legal"
+   },
+   {
+    "url": "https://www.luminance.com/blogs/agentic-contract-workflows-and-negotiation",
+    "title": "Luminance Product Pulse: AI contract review, agentic workflows, and more intelligent negotiations"
+   },
+   {
+    "url": "https://www.luminance.com/legal-ai-software/",
+    "title": "Legal AI Software"
+   },
+   {
+    "url": "https://www.advokatura.lv/sites/default/files/2025-05/CCBE_Guide-on_the_use_of_AI_based_tools_by_lawyers_law_firms_2022.pdf",
+    "title": "## 5.2.3. Analysis based on information extraction: extracting time, relations (citations), content of contractual provisions and facts"
+   },
+   {
+    "url": "https://www.luminance.com/press-releases/luminance-launches-new-legal-ai-with-institutional-memory-addressing-enterprise-amnesia-and-giving-legal-teams-30-of-their-time-back",
+    "title": "Luminance Launches New Legal AI With Institutional Memory, Addressing Enterprise 'Amnesia' and Giving Legal Teams 30% of Their Time Back - Accelerate legal work with Contract Intelligence | Luminance"
+   },
+   {
+    "url": "https://www.luminance.com/files/brochures/Diligence-AI%20for%20Automated%20Contract%20Review-2024.pdf",
+    "title": "Luminance\nLegal-Grade™ AIDILIGENCEAI for Automated"
+   },
+   {
+    "url": "https://solutions.unstract.com/legal/extract-data-from-contracts",
+    "title": "Contract Data Extraction & Contract OCR | Unstract"
+   },
+   {
+    "url": "https://www.luminance.com/blogs/create-maintain-contract-playbooks-lumi",
+    "title": "AI contract review: Create and refine playbooks with Lumi"
+   },
+   {
+    "url": "https://www.luminance.com/platform/product/negotiation",
+    "title": "AI Contract Negotiation | Luminance"
+   },
+   {
+    "url": "https://clara.legal/",
+    "title": "Clara — AI-Powered Contract Review"
+   },
+   {
+    "url": "https://www.extend.ai/legal-tech",
+    "title": "Legal Tech Document Processing & Contract Extraction API | Extend"
+   },
+   {
+    "url": "https://www.contractsafe.com/support/what-does-the-aissistant-tool-search-for",
+    "title": "What is [AI]ssistant? AI data extraction in ContractSafe"
+   },
+   {
+    "url": "https://info.sirionlabs.com/hubfs/Resources/ProductBrief/SirionLabs_Product_Brief_AI-driven_Contract_Extraction.pdf?hsLang=en",
+    "title": "2. ExtractAI"
+   },
+   {
+    "url": "https://www.luminance.com/files/brochures/Using%20Luminance%27s%20AI%20to%20Save%20Time%20and%20Cost%20%28UK%29%20%281%29.pdf",
+    "title": "Luminance\nLegal-Grade™ AIUsing Luminance’s AI\nto S"
+   },
+   {
+    "url": "https://assets.ctfassets.net/3fcisxc3a6xz/5jOe2SkPowLYvLfZgah4Xo/d09b426f5e2ac0bdd00fb7c0d66a0189/AI_Extension_for_CLM_datasheet.pdf",
+    "title": "DocuSign\n\nDatasheet  \nAI Extension for CLM\n\n# Docu"
+   },
+   {
+    "url": "https://www.luminance.com/files/brochures/Corporate%20Product%20Sheet%202025%20%28UK%29.pdf",
+    "title": "Wherever Computer"
+   },
+   {
+    "url": "https://www.techradar.com/pro/docusign-promises-a-new-generation-of-smarter-actionable-contracts-with-ai-powered-review-and-approval-tools",
+    "title": "Docusign promises 'a new generation of smarter, actionable contracts' with AI-powered review and approval tools"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30150,
+  "cached_input_tokens": 10880,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 408,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "eab2e92a6bd84536",
+ "privacy": "clear"
+}

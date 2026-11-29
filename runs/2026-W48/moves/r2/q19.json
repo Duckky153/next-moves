@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/integrations/whatsapp-business",
+  "headline": "Rewrite WhatsApp Business page hero line",
+  "detail": "In the hero, replace the intro sentence under \"AI Agent for WhatsApp Business\" with: \"Sauna answers your work messages in WhatsApp Business for you: it reads the threads that need you, drafts replies in your voice, and posts them once you approve.\" Leave the FAQ as it is. In a later weekly read, check one thing: whether any read of this question cites sauna.ai/integrations/whatsapp-business.",
+  "current_line": "Sauna lives inside WhatsApp Business: it reads the threads that need you, summarizes what you missed, and posts back once you approve — so WhatsApp Business becomes a place work gets done, not just discussed.",
+  "note": null,
+  "sauna_facts": [
+   "Sauna reads the threads that need you, summarizes what you missed, drafts replies in your voice, and turns a conversation into a ticket or a task",
+   "Draft and post messages or replies in your voice, after you approve",
+   "waits for your approval before it writes anything"
+  ],
+  "evidence": [
+   "https://whatsappbusiness.com/products/business-app-ai-agent",
+   "https://timelines.ai/whatsapp-auto-responder",
+   "https://respond.io/fr/blog/whatsapp-ai-agent"
+  ]
+ },
+ "input_sha": "748775c6ce27cbd0",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/integrations/whatsapp-business",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna reads the threads that need you, summarizes what you missed, drafts replies in your voice, and turns a conversation into a ticket or a task",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  },
+  {
+   "fact": "Draft and post messages or replies in your voice, after you approve",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  },
+  {
+   "fact": "waits for your approval before it writes anything",
+   "page": "https://sauna.ai/integrations/whatsapp-business"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q19",
+ "round": 2,
+ "rules": "start+added"
+}

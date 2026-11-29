@@ -1,0 +1,194 @@
+{
+ "question_id": "q29",
+ "question_sha": "fc8224cf41928faf",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:23:29Z",
+ "finished_at": "2026-11-25T22:23:40Z",
+ "duration_ms": 11183,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI can turn a blog post into drafts for platforms like LinkedIn, Instagram, or X. It can pull out key ideas and reshape them as short posts, captions, or a series of updates. Tools such as [HubSpot’s social post generator](https://www.hubspot.com/products/artificial-intelligence/AI-social) and [Buffer’s AI Assistant](https://support.buffer.com/en-us/articles/using-buffers-ai-assistant-qbBulfw9sn) support creating or repurposing social copy.\n\nFor better results, give it the blog text, name the platform and audience, and specify your brand voice and how many drafts you want. Then review the drafts for accuracy, tone, and platform fit before posting; Buffer also recommends fact-checking AI-generated content.",
+ "search": {
+  "queries": [
+   "AI repurpose blog post into social media posts official tool blog to social",
+   "HubSpot AI social media post generator blog URL repurpose content",
+   "Buffer AI assistant repurpose blog content social posts"
+  ],
+  "results": [
+   {
+    "url": "https://buffer.com/integrations/openai-ai-assistant",
+    "title": "OpenAI (AI Assistant) and Buffer Integration | Connect your favorite apps to Buffer"
+   },
+   {
+    "url": "https://support.buffer.com/en-us/articles/using-buffers-ai-assistant-qbBulfw9sn",
+    "title": "Help Center - Using Buffer's AI Assistant"
+   },
+   {
+    "url": "https://buffer.com/resources/introducing-buffers-ai-assistant/",
+    "title": "Introducing Buffer's AI Assistant"
+   },
+   {
+    "url": "https://buffer.com/resources/how-we-use-ai-in-content/",
+    "title": "How We Use AI on the Content Team at Buffer"
+   },
+   {
+    "url": "https://buffer.com/resources/introducing-ai-made-for-social-media-buffers-ai-assistant/",
+    "title": "Introducing AI made for Social Media — Buffer’s AI Assistant"
+   },
+   {
+    "url": "https://www.hubspot.com/products/artificial-intelligence/AI-social",
+    "title": "AI Social Media Post Generator | HubSpot"
+   },
+   {
+    "url": "https://help.enji.co/en/articles/11973126-how-to-repurpose-blogs-content-and-generate-social-media-content-from-blogs-and-other-content",
+    "title": "How to repurpose blogs/content and generate social media content from blogs and other content | Enji Help Center"
+   },
+   {
+    "url": "https://knowledge.hubspot.com/social/use-hubspots-ai-assistant-to-create-social-posts?Page=blog",
+    "title": "Create and refine social posts with Breeze Assistant"
+   },
+   {
+    "url": "https://support.buffer.com/articles/using-buffers-ai-assistant-qbBulfw9sn",
+    "title": "Help Center - Using Buffer's AI Assistant"
+   },
+   {
+    "url": "https://buffer.com/resources/repurposing-content-guide/",
+    "title": "The Ultimate Guide to Repurposing Content (With Examples)"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=43lXX5aiVMQ",
+    "title": "How I Use Buffer with Claude (Full MCP Setup) - YouTube"
+   },
+   {
+    "url": "https://buffer.com/resources/ai-social-media/",
+    "title": "The Beginner’s Guide to Using AI for Social Media Scheduling"
+   },
+   {
+    "url": "https://buffer.com/create?cta=bufferSite-globalNav-tools-create-1",
+    "title": "Social Media Content Tools for Effortless Creation | Buffer"
+   },
+   {
+    "url": "https://citewake.com/data/editions/2026-11/ai-writing-assistants.pdf",
+    "title": "AI writing assistants: what AI recommends, November 2026"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YPpwCiZDgfI",
+    "title": "How I Built an AI Social Media Coach From My Own Data (in 15 Minutes) - YouTube"
+   },
+   {
+    "url": "https://www.hubspot.com/hubfs/docs/how-to-brainstorm-content-that-rocks-and-converts.pdf",
+    "title": "How To Brainstorm Content That Rocks And Converts"
+   },
+   {
+    "url": "https://tmng-al.uspto.gov/resting2/api/casedoc/cms/case/99402420/office-action/OfficeAction7994438.pdf",
+    "title": "Non-Final Action [99402420]"
+   },
+   {
+    "url": "https://www.hubspot.com/hubfs/Content%20Offers/AI-Marketing-Report-2023-V3.pdf?hubs_offer=offers.hubspot.com%2Fai-marketing&hubs_signup-cta=Download%2520Now&hubs_signup-url=offers.hubspot.com%2Fai-marketing",
+    "title": "AI for Repurposing Content"
+   },
+   {
+    "url": "https://26921880.fs1.hubspotusercontent-eu1.net/hubfs/26921880/insights/2025%20HubSpot%20Product%20Updates%20J%C3%BAnius%28M%C3%A1jus%29.pdf",
+    "title": "05 - May (April) 2025 Product Updates másolata"
+   },
+   {
+    "url": "https://digitalmarketingu.com/wp-content/uploads/2024/02/Session-3-20th-Feb-24.pdf",
+    "title": "# Examples of AI Prompts for Repurposing Content"
+   },
+   {
+    "url": "https://www.reddit.com/r/hubspot/comments/1xf9tpd/is_anyone_actually_using_the_content_remix_and/",
+    "title": "Is anyone actually using the content remix and social post creator in HubSpot?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SaaS/comments/1nlby2a",
+    "title": "We built an “AI content repurposer” for creators/SMBs. Free demo (no login). Would love SaaS-ey feedback on pricing & onboarding."
+   },
+   {
+    "url": "https://www.reddit.com/r/ArtificialNtelligence/comments/1tukd4q/i_tested_3_ai_tools_that_turn_one_piece_of/",
+    "title": "I tested 3 AI tools that turn one piece of content into a full week of social posts"
+   },
+   {
+    "url": "https://www.techradar.com/reviews/buffer",
+    "title": "Buffer review"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-analyzed-200-ai-business-ideas-these-are-the-5-easiest-to-launch-by-monday",
+    "title": "I analyzed 200 AI business ideas - these 5 are the only ones I'd recommend for a work-from-home venture"
+   },
+   {
+    "url": "https://www.reddit.com/r/AIContentAutomators/comments/1ru3ssz/spent_2_weeks_automating_social_media_captions/",
+    "title": "Spent 2 weeks automating social media captions with ChatGPT + Buffer ($210 earned): Here's the workflow that actually made money 💰"
+   },
+   {
+    "url": "https://www.techradar.com/pro/hubspot-aeo-review",
+    "title": "HubSpot AEO review 2026"
+   },
+   {
+    "url": "https://www.reddit.com/r/socialmedia/comments/1rxxicc/how_do_you_repurpose_content_for_multiple_clients/",
+    "title": "How do you repurpose content for multiple clients across 7 platforms — what's your actual workflow?"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1v3kagn/my_blog_posts_kept_dying_with_12_views_each_so_i/",
+    "title": "My blog posts kept dying with 12 views each, so I built a free tool that turns them into social posts. First signup within a day."
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-use-googles-notebooklm-every-day-these-5-tricks-completely-changed-how-i-create-content",
+    "title": "I use Google's NotebookLM every day - these 5 tricks completely changed how I create content"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-tested-chatgpt-vs-gemini-with-101-prompts-heres-what-blew-my-mind",
+    "title": "I tested ChatGPT vs Gemini with 101 prompts across 15 categories - here's the overall winner"
+   },
+   {
+    "url": "https://www.reddit.com/r/SaaS/comments/1nu4wkz/i_was_drowning_in_content_drafts_built_an_ai_that/",
+    "title": "I was drowning in content drafts → built an AI that repurposes 1 idea into 8 platforms"
+   },
+   {
+    "url": "https://www.reddit.com/r/alphaandbetausers/comments/1o5szu1",
+    "title": "[Feedback Wanted] PostPulsar – AI tool that turns your blog posts into ready-to-share social media content"
+   },
+   {
+    "url": "https://www.axios.com/newsletters/axios-communicators-d6b289f0-8c97-11ef-b8ba-cdfef263b86e",
+    "title": "🩺 AI status check"
+   },
+   {
+    "url": "https://www.reddit.com/r/AIContentAutomators/comments/1smfymy/most_ai_income_secrets_are_bs_heres_my_2month/",
+    "title": "Most AI income \"secrets\" are BS: Here's my 2-month workflow for ~$300/mo with ChatGPT & social media automation 💰"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsaas/comments/1n35gge",
+    "title": "Repurposing blog posts into LinkedIn & Twitter content feels like a full-time job… anyone else?"
+   },
+   {
+    "url": "https://www.reddit.com/r/indiehackers/comments/1o63mky",
+    "title": "PostPulsar – AI tool that repurposes blog posts into social media content (looking for feedback)"
+   },
+   {
+    "url": "https://www.reddit.com/r/AIContentAutomators/comments/1r2al21/spent_90_days_automating_social_media_posts_for/",
+    "title": "Spent 90 days automating social media posts for clients with AI: ($750/month earned with Jasper & Buffer, here's the workflow) 💰"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Buffer_%28application%29",
+    "title": "Buffer (application)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30283,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 268,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "f85abe8549804e4f",
+ "privacy": "clear"
+}

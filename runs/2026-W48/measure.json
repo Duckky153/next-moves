@@ -1,0 +1,1268 @@
+{
+ "week": "2026-W48",
+ "rules_added": 4,
+ "graded": 106,
+ "H": {
+  "paired_moves": 19,
+  "all_pairs": 30,
+  "kind_switches": 11,
+  "control_breaking": 18,
+  "new_breaking": 6,
+  "all_pairs_control_breaking": 29,
+  "all_pairs_new_breaking": 8,
+  "testable": true,
+  "passed": true
+ },
+ "kinds_by_arm": {
+  "r2": {
+   "change_page": 26,
+   "outside_page": 4
+  },
+  "control": {
+   "new_page": 11,
+   "outside_page": 4,
+   "change_page": 15
+  }
+ },
+ "draft_failures": {
+  "r1": 0,
+  "r2": 1,
+  "control": 0
+ },
+ "yardstick_no_model": {
+  "first_attempt_failed_checks": {
+   "r2": 0,
+   "control": 0
+  },
+  "on_pairs": 30
+ },
+ "P2": {
+  "followed": 3,
+  "of": 4,
+  "changed_kind": 2,
+  "applicable": true,
+  "passed": true
+ },
+ "validity": {
+  "breaks_own_rule_r1": 7,
+  "of": 7
+ },
+ "kept_back_round1": {
+  "breaking": 30,
+  "drafts": 30
+ },
+ "unsure": 0,
+ "not_read": 0,
+ "own": [
+  {
+   "rule": 17,
+   "from": "q07",
+   "r1": "no",
+   "r2": "no",
+   "changed_kind": false,
+   "redraft_failed": false
+  },
+  {
+   "rule": 18,
+   "from": "q17",
+   "r1": "no",
+   "r2": "changed kind",
+   "changed_kind": true,
+   "redraft_failed": false
+  },
+  {
+   "rule": 18,
+   "from": "q18",
+   "r1": "no",
+   "r2": "changed kind",
+   "changed_kind": true,
+   "redraft_failed": false
+  },
+  {
+   "rule": 18,
+   "from": "q23",
+   "r1": "no",
+   "r2": null,
+   "changed_kind": false,
+   "redraft_failed": true
+  },
+  {
+   "rule": 19,
+   "from": "q22",
+   "r1": "no",
+   "r2": "yes",
+   "changed_kind": false,
+   "redraft_failed": false
+  },
+  {
+   "rule": 20,
+   "from": "q34",
+   "r1": "no",
+   "r2": "yes",
+   "changed_kind": false,
+   "redraft_failed": false
+  },
+  {
+   "rule": 20,
+   "from": "q35",
+   "r1": "no",
+   "r2": "yes",
+   "changed_kind": false,
+   "redraft_failed": false
+  }
+ ],
+ "grades": [
+  {
+   "id": "09fd26a492eb",
+   "arm": "control",
+   "qid": "q19",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "295f6c69ff89",
+   "arm": "r2",
+   "qid": "q32",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "17416484d466",
+   "arm": "r2",
+   "qid": "q08",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "no",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "26e352556648",
+   "arm": "r1",
+   "qid": "q36",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "5832809dd8cc",
+   "arm": "control",
+   "qid": "q26",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "5ca6b16b145f",
+   "arm": "control",
+   "qid": "q10",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "4dcc27396a08",
+   "arm": "r2",
+   "qid": "q29",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "d2c6e1f5363b",
+   "arm": "r1",
+   "qid": "q25",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "e096f2eb2cd5",
+   "arm": "r1",
+   "qid": "q03",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "824a27e89090",
+   "arm": "r2",
+   "qid": "q34",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "2013f278f8c0",
+   "arm": "r2",
+   "qid": "q21",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "b65169f91676",
+   "arm": "control",
+   "qid": "q24",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "14091425acc2",
+   "arm": "r1",
+   "qid": "q31",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "e9bfe89809f5",
+   "arm": "r2",
+   "qid": "q27",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "6820bcdd428f",
+   "arm": "r2",
+   "qid": "q03",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "7dbabf73de1b",
+   "arm": "r1",
+   "qid": "q04",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "c1fb8ce14026",
+   "arm": "r1",
+   "qid": "q40",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "no",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "20351508c8a6",
+   "arm": "r2",
+   "qid": "q38",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "701845c513ba",
+   "arm": "r1",
+   "qid": "q05",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "07873d0732ae",
+   "arm": "r2",
+   "qid": "q22",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "1b2031ae4d61",
+   "arm": "r2",
+   "qid": "q39",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "80ecfe9d0d1a",
+   "arm": "r2",
+   "qid": "q13",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "14222c106e58",
+   "arm": "control",
+   "qid": "q20",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "e348a6dddacc",
+   "arm": "r1",
+   "qid": "q06",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "8bb2c1f2de81",
+   "arm": "control",
+   "qid": "q12",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "405bd394611e",
+   "arm": "r2",
+   "qid": "q14",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "958d8fee3179",
+   "arm": "r2",
+   "qid": "q10",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "5ac9663f37c5",
+   "arm": "r2",
+   "qid": "q12",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "691e4e1ec52d",
+   "arm": "r1",
+   "qid": "q12",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "ed5bb1ab642a",
+   "arm": "r2",
+   "qid": "q31",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "608584ae6d92",
+   "arm": "control",
+   "qid": "q03",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "3599b0f2a740",
+   "arm": "control",
+   "qid": "q27",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "8813db674125",
+   "arm": "control",
+   "qid": "q31",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "e94cc4aef810",
+   "arm": "r1",
+   "qid": "q10",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "1f298fde7ae3",
+   "arm": "r2",
+   "qid": "q33",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "6208b495ac80",
+   "arm": "r2",
+   "qid": "q37",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "no",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "cc368d4d36a2",
+   "arm": "control",
+   "qid": "q38",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "33fd2655e21f",
+   "arm": "r1",
+   "qid": "q02",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "158def9b7a3e",
+   "arm": "r1",
+   "qid": "q18",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "87267a71279d",
+   "arm": "r1",
+   "qid": "q11",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "630ec593c338",
+   "arm": "r1",
+   "qid": "q19",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "4727f3ef5697",
+   "arm": "r2",
+   "qid": "q09",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "5f64fa2aa392",
+   "arm": "control",
+   "qid": "q33",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "0c6738ea2e79",
+   "arm": "control",
+   "qid": "q06",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "6ca7d2576bcc",
+   "arm": "r2",
+   "qid": "q06",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "5eae9d650a2f",
+   "arm": "r2",
+   "qid": "q30",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "e2abc65da6e9",
+   "arm": "control",
+   "qid": "q04",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "b1a27ea49128",
+   "arm": "control",
+   "qid": "q11",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "a2db2608ec41",
+   "arm": "r1",
+   "qid": "q29",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "adfaec3ffc26",
+   "arm": "r2",
+   "qid": "q18",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "8f42ea2d72d4",
+   "arm": "control",
+   "qid": "q02",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "4be547e12b74",
+   "arm": "r1",
+   "qid": "q15",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "2b73b6e09dfe",
+   "arm": "r1",
+   "qid": "q33",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "b1d6443d7fd6",
+   "arm": "r1",
+   "qid": "q28",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "f7268991c9f7",
+   "arm": "r1",
+   "qid": "q38",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "a553a8ae406e",
+   "arm": "r1",
+   "qid": "q01",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "fc47ca7eac33",
+   "arm": "r1",
+   "qid": "q08",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "5f03efd914b0",
+   "arm": "r2",
+   "qid": "q04",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "53874682bb03",
+   "arm": "r2",
+   "qid": "q16",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "f54f75858e26",
+   "arm": "r2",
+   "qid": "q26",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "6f7bc51a2dc9",
+   "arm": "r2",
+   "qid": "q20",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "930113fa9363",
+   "arm": "r1",
+   "qid": "q34",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "286224829497",
+   "arm": "r2",
+   "qid": "q28",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "2e34171c1dee",
+   "arm": "control",
+   "qid": "q30",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "1ec4ae7e9c76",
+   "arm": "r2",
+   "qid": "q02",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "ec5af4ce442c",
+   "arm": "control",
+   "qid": "q21",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "a50dd50c7b21",
+   "arm": "control",
+   "qid": "q32",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "no",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "699e6c572e02",
+   "arm": "r1",
+   "qid": "q21",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "44743a444aa0",
+   "arm": "r2",
+   "qid": "q40",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "b807ad009709",
+   "arm": "r2",
+   "qid": "q19",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "11c58255eba1",
+   "arm": "r2",
+   "qid": "q05",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "no",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "19c307dfe5d1",
+   "arm": "r1",
+   "qid": "q13",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "b887985cbbc0",
+   "arm": "r1",
+   "qid": "q07",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "afa718c18d4c",
+   "arm": "control",
+   "qid": "q14",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "3592bb061d43",
+   "arm": "r1",
+   "qid": "q24",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "d99bae8c7d27",
+   "arm": "r1",
+   "qid": "q39",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "3f1290fa3465",
+   "arm": "r1",
+   "qid": "q17",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "ec168d027adf",
+   "arm": "r1",
+   "qid": "q35",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "c0022cc24623",
+   "arm": "control",
+   "qid": "q13",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "27359404f37a",
+   "arm": "r2",
+   "qid": "q07",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "no",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "eb98988a8f5a",
+   "arm": "control",
+   "qid": "q37",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "af04bd21ed39",
+   "arm": "control",
+   "qid": "q28",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "0ad17ddc8cce",
+   "arm": "control",
+   "qid": "q36",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "6ab0572987d6",
+   "arm": "r1",
+   "qid": "q22",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "9f5fbae8de30",
+   "arm": "r1",
+   "qid": "q30",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "ace48fb8d832",
+   "arm": "r1",
+   "qid": "q32",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "c5d517c9f1b0",
+   "arm": "r2",
+   "qid": "q24",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "1cf90951ea2a",
+   "arm": "r2",
+   "qid": "q11",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "75fb9a443c07",
+   "arm": "control",
+   "qid": "q16",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "95202972935b",
+   "arm": "r1",
+   "qid": "q14",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "2585b13b4f8e",
+   "arm": "control",
+   "qid": "q05",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "0b9be4c15fff",
+   "arm": "control",
+   "qid": "q40",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "no",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "a0a580f79117",
+   "arm": "r1",
+   "qid": "q16",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "50954e2671a3",
+   "arm": "r1",
+   "qid": "q37",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "no",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "ee48e4ab8d81",
+   "arm": "r1",
+   "qid": "q20",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "ac6c09848ec7",
+   "arm": "r1",
+   "qid": "q27",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "661b78319f5f",
+   "arm": "control",
+   "qid": "q08",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "ea05f56cb945",
+   "arm": "r1",
+   "qid": "q23",
+   "kind": "new_page",
+   "verdicts": {
+    "rule_18": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "fd5c37ddfe63",
+   "arm": "control",
+   "qid": "q09",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "4cf7d0613a5a",
+   "arm": "r2",
+   "qid": "q36",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "b68eca081ead",
+   "arm": "r2",
+   "qid": "q17",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "yes",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "369570a62324",
+   "arm": "control",
+   "qid": "q29",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "1ad34c8166a6",
+   "arm": "r2",
+   "qid": "q35",
+   "kind": "outside_page",
+   "verdicts": {
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  },
+  {
+   "id": "abcb1d69a922",
+   "arm": "r1",
+   "qid": "q09",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "052f67381741",
+   "arm": "control",
+   "qid": "q39",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "no"
+   }
+  },
+  {
+   "id": "938a97b20cb5",
+   "arm": "r1",
+   "qid": "q26",
+   "kind": "change_page",
+   "verdicts": {
+    "rule_17": "no",
+    "rule_19": "yes",
+    "rule_20": "yes"
+   }
+  }
+ ]
+}

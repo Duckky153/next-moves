@@ -1,0 +1,102 @@
+{
+ "question_id": "q14",
+ "question_sha": "b37ad9fbdb1ab26c",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:34:17Z",
+ "finished_at": "2026-11-25T22:34:36Z",
+ "duration_ms": 18925,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "You can do this in two ways. The first is a meeting recorder that detects action items. The second is an automation that sends those items to your task app.\n\n**1. Use a meeting recorder that detects action items**\n- **Asana:** Its [AI Meetings feature](https://asana.com/features/project-management/meetings) can turn action items into tasks and assign them. You review each suggestion before it becomes a task. It's on the Advanced, Enterprise, and Enterprise+ plans.\n- **Zoom AI Companion:** According to [Tana's roundup](https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026), it turns action items into Zoom Tasks on paid plans. Sending them to other tools takes a paid add-on.\n- **Notion:** Its AI can pull tasks out of a transcript on a page. Per the [DEV Community review](https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h), the output is a table of task, owner, deadline, and priority. Custom Agents can also watch for new meeting notes and create tasks. See the [Tana roundup](https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026).\n- **Otter.ai and Fireflies.ai:** Both detect tasks and deadlines. They can also push them into tools like Asana or Trello.\n\n**2. Connect the recorder to your task app with Zapier**\nIf your recorder and task manager don't connect directly, Zapier has ready-made templates:\n- [Fireflies action items → Asana tasks → Slack notice](https://zapier.com/templates/details/4c34c4472a2fe8953059f6321e14d26ab81d62aee2e87c64c5eaeaea129a8311)\n- [Create tasks and subtasks from AI meeting notes](https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-task-and-subtasks-from-ai-meeting-notes)\n- [Create assigned tasks from meeting action items](https://zapier.com/automations/business-owners/task-management/task-assignment-routing/create-assigned-tasks-from-meeting-action-items-for-teams)\n\n**Basic setup**\n1. Choose a recorder that joins your calls (Zoom, Meet, or Teams) and generates summaries.\n2. Choose where tasks should go (Asana, Trello, Notion, and so on).\n3. Connect the two with the built-in integration, or with a Zapier template. Map the fields: title, assignee, due date, and a link to the meeting notes.\n4. Have the tool propose tasks for review first, or send them to a triage list. AI sometimes misses owners or invents deadlines.\n5. Say action items aloud during the meeting, for example \"Sam will send the proposal by Friday.\" Clear owners and dates make extraction more accurate.\n\n**Caveats:** Most of these sources are vendor pages, Zapier templates, or blog reviews. The Tana post comes from a competing product. Plans and pricing change, so check each vendor's current documentation.\n\nSources:\n- [Asana AI Meetings](https://asana.com/features/project-management/meetings)\n- [Tana: 7 AI meeting tools](https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026)\n- [DEV Community review](https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h)\n- [Zapier: Fireflies → Asana → Slack](https://zapier.com/templates/details/4c34c4472a2fe8953059f6321e14d26ab81d62aee2e87c64c5eaeaea129a8311)\n- [Zapier: tasks and subtasks from AI meeting notes](https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-task-and-subtasks-from-ai-meeting-notes)\n- [Zapier: assigned tasks from meeting action items](https://zapier.com/automations/business-owners/task-management/task-assignment-routing/create-assigned-tasks-from-meeting-action-items-for-teams)",
+ "search": {
+  "queries": [
+   "automatically turn meeting action items into tasks (Asana, Notion, Otter, Fireflies, Zoom AI Companion)"
+  ],
+  "results": [
+   {
+    "url": "https://asana.com/ko/features/project-management/meetings",
+    "title": "asana.com"
+   },
+   {
+    "url": "https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-task-and-subtasks-from-ai-meeting-notes",
+    "title": "create task and subtasks from ai meeting notes"
+   },
+   {
+    "url": "https://asana.com/features/project-management/meetings",
+    "title": "asana.com"
+   },
+   {
+    "url": "https://zapier.com/automation/use-case/using-ai-track-and-manage-followup-actions-from-meetings",
+    "title": "- Task Automation"
+   },
+   {
+    "url": "https://asana.com/features/project-management/meetings.md",
+    "title": "asana.com"
+   },
+   {
+    "url": "https://asana.com/pl/features/project-management/meetings",
+    "title": "asana.com"
+   },
+   {
+    "url": "https://dev.to/stevenclarkwoods44/best-ai-tool-for-converting-meeting-notes-to-action-items-333h",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://tana.inc/blog/7-ai-meeting-tools-that-turn-talk-into-action-2026",
+    "title": "7 AI meeting tools that turn talk into action"
+   },
+   {
+    "url": "https://zapier.com/automations/business-owners/task-management/task-assignment-routing/create-assigned-tasks-from-meeting-action-items-for-teams",
+    "title": "create assigned tasks from meeting action items for teams"
+   },
+   {
+    "url": "https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-task-records-from-meeting-action-items-for-team",
+    "title": "create task records from meeting action items for team"
+   },
+   {
+    "url": "https://asana.com/de/features/project-management/meetings",
+    "title": "asana.com"
+   },
+   {
+    "url": "https://zapier.com/automations/business-owners/task-management/task-assignment-routing/create-task-from-meeting-action-item-with-context",
+    "title": "create task from meeting action item with context"
+   },
+   {
+    "url": "https://zapier.com/automations/executives/meeting-management/action-item-tracking/create-project-tasks-from-fellow-meeting-notes",
+    "title": "create project tasks from fellow meeting notes"
+   },
+   {
+    "url": "https://zapier.com/automations/business-owners/task-management/task-assignment-routing/create-task-items-from-ai-meeting-action-lists",
+    "title": "create task items from ai meeting action lists"
+   },
+   {
+    "url": "https://zapier.com/templates/details/4c34c4472a2fe8953059f6321e14d26ab81d62aee2e87c64c5eaeaea129a8311",
+    "title": "Extract action items from Fireflies.ai, create tasks in Asana, and notify team in Slack"
+   },
+   {
+    "url": "https://affine.pro/blog/ai-note-taker-that-identifies-action-items",
+    "title": "ai note taker that identifies action items"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1537,
+  "cache_read_input_tokens": 2842,
+  "cache_creation_input_tokens": 2035
+ },
+ "raw_sha256": "334979ff59e90372",
+ "privacy": "clear"
+}

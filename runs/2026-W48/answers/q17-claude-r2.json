@@ -1,0 +1,94 @@
+{
+ "question_id": "q17",
+ "question_sha": "b39523b16fc8343e",
+ "assistant": "claude",
+ "read": 2,
+ "asked_at": "2026-11-25T22:33:57Z",
+ "finished_at": "2026-11-25T22:34:12Z",
+ "duration_ms": 14255,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. Several third-party assistants let you manage a calendar by texting over iMessage. Apple doesn't offer this itself, and I only read the search results, not the vendors' own pricing pages. Check current details before you commit.\n\n- **Lindy:** Its [iMessage & SMS docs](https://docs.lindy.ai/features/imessage-sms) describe an assistant you text, with no app to install. It can work with your email and calendar.\n- **Dola:** This calendar assistant is described as working over chat, including iMessage. See the [Fast Company coverage](https://www.fastcompany.com/91072265/ai-calendar-assistant-dola) and a [third-party listing](https://devtoollab.com/ai-tools/dola-ai). The listing says it can struggle with complex recurring events and room bookings.\n- **alfred_:** Its [blog post on rescheduling meetings by text](https://get-alfred.ai/blog/reschedule-meetings-by-text) describes texting over iMessage and SMS. It says the assistant asks you to confirm before moving meetings that involve other people. It reportedly connects to Google, Outlook and iCloud calendars.\n- **Kali** ([App Store](https://apps.apple.com/us/app/kali-ai-calendar-scheduler/id6460134539)) and **Callum** ([App Store](https://apps.apple.com/app/callum/id6757702119)): These appear to be standalone apps, so they probably don't fit an iMessage-only workflow.\n\n**Things to check for a work calendar**\n- **Calendar support:** Confirm it works with your calendar (Google, Outlook/Microsoft 365 or iCloud).\n- **IT policy:** Your employer may restrict third-party apps from accessing company calendar data. Check with IT first.\n- **Privacy:** The assistant will see meeting details and attendees.\n- **Confirmations:** Prefer one that asks before changing meetings with other people.\n- **Complex cases:** Recurring events and room bookings may be weak spots.\n- **Cost:** Paid plans reportedly run from about $10 to $50 a month, and some have free trials or tiers.\n\nSources:\n- [Lindy iMessage & SMS docs](https://docs.lindy.ai/features/imessage-sms)\n- [Fast Company on Dola](https://www.fastcompany.com/91072265/ai-calendar-assistant-dola)\n- [Dola listing](https://devtoollab.com/ai-tools/dola-ai)\n- [alfred_ blog](https://get-alfred.ai/blog/reschedule-meetings-by-text)\n- [Kali](https://apps.apple.com/us/app/kali-ai-calendar-scheduler/id6460134539)\n- [Callum](https://apps.apple.com/app/callum/id6757702119)",
+ "search": {
+  "queries": [
+   "manage work calendar by texting AI assistant on iMessage"
+  ],
+  "results": [
+   {
+    "url": "https://www.fastcompany.com/91072265/ai-calendar-assistant-dola",
+    "title": "Fast company logo"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/kali-ai-calendar-scheduler/id6460134539",
+    "title": "Kali - AI Calendar Scheduler"
+   },
+   {
+    "url": "https://www.producthunt.com/products/pinning/alternatives",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://apps.apple.com/app/callum/id6757702119",
+    "title": "apps.apple.com"
+   },
+   {
+    "url": "https://www.producthunt.com/posts/1223036",
+    "title": "www.producthunt.com"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling/\\",
+    "title": "zapier.com"
+   },
+   {
+    "url": "https://www.lindy.ai/a",
+    "title": "image of a message saying \"Trusted by 40,000+ professionals\""
+   },
+   {
+    "url": "https://devtoollab.com/ai-tools/dola-ai",
+    "title": "dola ai"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-scheduling.",
+    "title": "best ai scheduling"
+   },
+   {
+    "url": "https://help.moveworks.com/docs/calendar-management",
+    "title": "Calendar Management"
+   },
+   {
+    "url": "https://slack.com/blog/productivity/simplify-your-days-with-ai-scheduling-assistant",
+    "title": "AI scheduling assistant, symbolized by a calendar and a notebook"
+   },
+   {
+    "url": "https://get-alfred.ai/blog/reschedule-meetings-by-text",
+    "title": "Oct '266 min read"
+   },
+   {
+    "url": "https://docs.lindy.ai/features/imessage-sms",
+    "title": "imessage sms"
+   },
+   {
+    "url": "https://www.lindy.ai/docs/features/imessage-sms.md",
+    "title": "# iMessage & SMS"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1100,
+  "cache_read_input_tokens": 2848,
+  "cache_creation_input_tokens": 1549
+ },
+ "raw_sha256": "b13c28e695d176e9",
+ "privacy": "clear"
+}

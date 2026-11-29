@@ -1,0 +1,57 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/",
+  "headline": "Rewrite the homepage team-sharing FAQ",
+  "detail": "In the homepage FAQ, rename the question \"Can my whole team share one AI assistant?\" Answer: \"Yes. Sauna is multiplayer: teammates share a Sauna's context and memory through Spaces, Brain Access and Shared Folders. You can ask a colleague's Sauna a question without interrupting them.\" Link sauna.ai/learn/multiplayer. In later weekly reads of q37, check whether any read cites sauna.ai or /learn/multiplayer.",
+  "current_line": "Can my whole team use Sauna together? Yes — Sauna is multiplayer. Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person.",
+  "note": null,
+  "sauna_facts": [
+   "Yes — Sauna is multiplayer. Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person.",
+   "Multiplayer: Spaces, Brain Access, Shared Folders.",
+   "Ask a colleague's Sauna a question, pull their perspective, or tap into their knowledge directly, without interrupting them."
+  ],
+  "evidence": [
+   "https://help.openai.com/en/articles/20001541-teams-in-chatgpt",
+   "https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing",
+   "https://eesel.ai/blog/chatgpt-teams"
+  ]
+ },
+ "input_sha": "59015f8ee0223beb",
+ "candidates": [
+  "https://sauna.ai/",
+  "https://sauna.ai/brand",
+  "https://sauna.ai/compare",
+  "https://sauna.ai/compare/character-ai"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Yes — Sauna is multiplayer. Teammates share a Sauna's context and memory, so it can coordinate work across the team instead of starting from scratch with each person.",
+   "page": "https://sauna.ai/"
+  },
+  {
+   "fact": "Multiplayer: Spaces, Brain Access, Shared Folders.",
+   "page": "https://sauna.ai/compare/character-ai"
+  },
+  {
+   "fact": "Ask a colleague's Sauna a question, pull their perspective, or tap into their knowledge directly, without interrupting them.",
+   "page": "https://sauna.ai/"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q37",
+ "round": 1,
+ "rules": "start"
+}

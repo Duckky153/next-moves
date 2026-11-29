@@ -1,0 +1,150 @@
+{
+ "question_id": "q11",
+ "question_sha": "1df792ef8335096c",
+ "assistant": "gpt",
+ "read": 3,
+ "asked_at": "2026-11-25T22:41:54Z",
+ "finished_at": "2026-11-25T22:42:04Z",
+ "duration_ms": 10261,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. For example, **Notion’s Weekly Status Reporter** can be scheduled to scan Notion pages and Slack conversations, then draft a report with progress, risks, decisions, and next week’s plans. It includes links to sources so you can check the details. [See the Notion agent](https://www.notion.com/custom-agent-templates/weekly-status-reporter).\n\nIf you use Claude, its project status workflow can pull from connected sources such as email, Slack, meeting notes, and project tools, then create a leadership-ready report. [See Claude’s guide](https://academy.claude.com/use-cases/generate-project-status-reports).\n\nThe useful setup is: connect the places your team records work, choose a weekly schedule and report format, and have the AI prepare a draft for review. It can save the writing and gathering time, but you should still verify blockers, dates, and claims before sharing.",
+ "search": {
+  "queries": [
+   "AI weekly status report team updates automatically write project status report official",
+   "AI generate weekly team status report Slack project management official",
+   "AI status report generator weekly update official"
+  ],
+  "results": [
+   {
+    "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-just-got-a-massive-upgrade-it-can-now-create-documents-that-update-themselves",
+    "title": "ChatGPT just got a massive upgrade - it can now create documents that update themselves"
+   },
+   {
+    "url": "https://www.notion.com/custom-agent-templates/weekly-status-reporter",
+    "title": "Weekly status reporter | Notion Agent"
+   },
+   {
+    "url": "https://aiskillpod.com/skills/weekly-client-report",
+    "title": "Weekly client status report"
+   },
+   {
+    "url": "https://ping.ai/teams/project-management/status-reports",
+    "title": "AI Agent to Generate Project Status Reports | Automate Updates"
+   },
+   {
+    "url": "https://www.taskade.com/app/weekly-status-report-kvwukihd11gqlewe",
+    "title": "Weekly Status Report: free dashboards app template | Taskade"
+   },
+   {
+    "url": "https://academy.claude.com/use-cases/generate-project-status-reports",
+    "title": "Generate project status reports · Claude Academy"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/quick_start_guide_to_google_ai_at_work.pdf",
+    "title": "Helpful Tips for using"
+   },
+   {
+    "url": "https://sistava.com/en/ai-employee/executive-assistant/status-reports",
+    "title": "AI Status Reports for Teams and Leaders | Sistava"
+   },
+   {
+    "url": "https://gravity.fast/blog/ai-agent-for-weekly-status-report/",
+    "title": "AI Agent for Weekly Status Reports | Gravity"
+   },
+   {
+    "url": "https://app.decimal.ai/skills/sgharlow-weekly-status-report",
+    "title": "Weekly Status Report · sgharlow | DecimalAI"
+   },
+   {
+    "url": "https://cdck-file-uploads-us1.s3.dualstack.us-west-2.amazonaws.com/asana/original/4X/b/9/a/b9a36145ae8238bcd600271b326404218958eeb8.pdf",
+    "title": "# スマート〇〇！AIで賢くタスク管理"
+   },
+   {
+    "url": "https://wikis.mit.edu/confluence/download/export/pdfexport-20260623-230626-1233-737955/Weekly%2BProject%2BStatus%2BReport_7ce6275273a9463388b70ebeacb7925e-230626-1233-737956.pdf?contentType=application%2Fpdf",
+    "title": "Weekly Project Status Report"
+   },
+   {
+    "url": "https://investors.asana.com/static-files/aaa31e30-4bd2-4af8-8861-5165914a0638",
+    "title": "ASANA FY24 10-K"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/skills_in_gemini_101_handbook_v4.pdf",
+    "title": "27987 Gemini Skills Handbook"
+   },
+   {
+    "url": "https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final_linkedin.pdf",
+    "title": "You need to update your manager based on the activity from the last call. You want to templatize how your project status updates are delivered. You open a new Google Doc, and you prompt Gemini in Docs by selecting **Help me write**. You type:"
+   },
+   {
+    "url": "https://juicyagents.com/workflows/project-status-brief",
+    "title": "Write my weekly project update from Slack, email and the board | JuicyAgents"
+   },
+   {
+    "url": "https://aivopass.com/product/project-status-reports/",
+    "title": "Weekly Project Status Report — Done-for-You Automation | AivoPass"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=p_slDAvPjv0",
+    "title": "How to Schedule a Weekly Metrics Report With ChatGPT Work - YouTube"
+   },
+   {
+    "url": "https://www.techradar.com/ai-platforms-assistants/i-used-chatgpt-in-slack-to-turn-team-chats-into-weekly-status-reports",
+    "title": "I used ChatGPT in Slack to turn team chats into weekly status reports"
+   },
+   {
+    "url": "https://yeos.ai/en/use-cases/projektstatusbericht-mit-ki",
+    "title": "Create project status reports with AI | yeos"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fcfbAAczSJg",
+    "title": "Easy project management and reporting with Notion AI and Custom Agents (full tutorial) - YouTube"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-went-hands-on-with-notions-custom-agents-without-seeing-a-use-case-now-im-convinced-theyre-the-future",
+    "title": "I went hands-on with Notion's Custom Agents without seeing a use case - now I'm convinced they're the future"
+   },
+   {
+    "url": "https://www.reddit.com/r/projectmanagement/comments/1taz829/am_i_doing_this_right_status_reports/",
+    "title": "Am I doing this right? Status reports"
+   },
+   {
+    "url": "https://www.axios.com/2024/06/05/asana-ai-teammates-generative-ai-genai-chatbot",
+    "title": "Asana's new \"AI teammates\" will do work for you"
+   },
+   {
+    "url": "https://www.itpro.com/software/meet-claude-tag-anthropics-new-ai-teammate-that-works-in-slack",
+    "title": "Meet Claude Tag, Anthropic's new AI teammate that works in Slack"
+   },
+   {
+    "url": "https://www.itpro.com/software/asana-wants-every-enterprise-to-have-an-ai-chief-of-staff",
+    "title": "Asana wants every enterprise to have an AI 'chief of staff'"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1f29quv",
+    "title": "How I built an automated tool to save my sanity (and maybe yours too)"
+   },
+   {
+    "url": "https://www.reddit.com/r/EngineeringManagers/comments/1ump9js/the_status_updates_became_the_actual_work_and_im/",
+    "title": "the status updates became the actual work and I’m not sure how to stop it"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30231,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 297,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "5596111e7fbc7a3f",
+ "privacy": "clear"
+}

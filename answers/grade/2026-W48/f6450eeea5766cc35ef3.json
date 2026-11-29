@@ -1,0 +1,14 @@
+{
+ "request_sha": "f6450eeea5766cc35ef3",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "Replaces one subhead; no FAQ is added.",
+  "rule_19": "The new copy describes Sauna without a contrast turn.",
+  "rule_20": "The later weekly read checks one thing: whether an answer cites the page."
+ }
+}

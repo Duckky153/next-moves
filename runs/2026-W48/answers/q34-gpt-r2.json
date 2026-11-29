@@ -1,0 +1,138 @@
+{
+ "question_id": "q34",
+ "question_sha": "ee1cdb7ac407a763",
+ "assistant": "gpt",
+ "read": 2,
+ "asked_at": "2026-11-25T22:25:15Z",
+ "finished_at": "2026-11-25T22:25:29Z",
+ "duration_ms": 13839,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. AI is well suited to drafting supplier emails about delays: it can turn your facts into a clear, professional message and adjust the tone to be polite, firm, or urgent. Microsoft’s supplier communications guidance includes AI-generated follow-up emails, while advising users to review each message before using it ([Microsoft Learn](https://learn.microsoft.com/en-au/dynamics365/supply-chain/faq-supplier-communications-agent)).\n\nGive it verified details—such as the affected order, revised delivery date, business impact, and what response you need—and ask for a draft. Before sending, check every date and commitment, make sure the tone fits the relationship, and remove confidential information if your AI tool isn’t approved for it. Australia’s cyber security agency advises businesses to verify AI outputs and avoid putting sensitive business information into tools without understanding how that data is handled ([Australian Cyber Security Centre](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business)).\n\nFor example, you could prompt it: “Draft a concise, professional email to our supplier about PO [number], delayed by [number] days. Ask for the confirmed ship date and a recovery plan by [deadline]. Use only the facts provided; don’t invent dates or commitments.”",
+ "search": {
+  "queries": [
+   "AI write supplier emails delays supply chain communication human review",
+   "generative AI supply chain supplier communication emails guidance",
+   "AI business email human review risks hallucination privacy official"
+  ],
+  "results": [
+   {
+    "url": "https://www.techradar.com/pro/security/the-risks-of-ai-spread-faster-report-finds-workers-are-handing-over-logins-and-passwords-to-ai-as-security-teams-struggle-to-keep-pace",
+    "title": "'The risks of AI spread faster': Report finds workers are handing over logins and even passwords to AI to make their jobs easier"
+   },
+   {
+    "url": "https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/using-ai-securely-in-your-business",
+    "title": "Using AI securely in your business | cyber.gov.au"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-au/dynamics365/supply-chain/faq-supplier-communications-agent",
+    "title": "Responsible AI FAQ for the Procurement Agent (production-ready preview) - Supply Chain Management | Dynamics 365 | Microsoft Learn"
+   },
+   {
+    "url": "https://cdn.cdp.net/cdp-production/cms/guidance_docs/pdfs/000/004/436/original/Supplier_Engagement_Guide_2025.pdf",
+    "title": "Supplier Engagement Guide"
+   },
+   {
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/23294906251322890",
+    "title": "A Genre, Scoring, and Authorship Analysis of AI-Generated and Human-Written Refusal Emails"
+   },
+   {
+    "url": "https://www.cgtower.com/wp-content/uploads/2025/02/CGT-Supplier-Quality-Manual-250208.pdf",
+    "title": "Supplier Selection, Monitoring and Development"
+   },
+   {
+    "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products/_nocache",
+    "title": "Guidance on privacy and the use of commercially available AI products | OAIC"
+   },
+   {
+    "url": "https://www.eazystock.com/uk/blog-uk/where-generative-ai-can-help-supply-chain-and-purchasing-teams/",
+    "title": "Where generative AI can help supply chain and purchasing teams | EazyStock"
+   },
+   {
+    "url": "https://statadventure.com/chatgpt-for-supply-chain/",
+    "title": "How to Use ChatGPT for Supply Chain Tasks | Statadventure"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S1071581926000455",
+    "title": "Culture, emotions, and power dynamics in AI email communication"
+   },
+   {
+    "url": "https://www.supplychain247.com/article/how-to-use-ai-for-supply-chain-tasks/tms",
+    "title": "10 Routine Supply Chain Tasks You Should Use AI For - Supply Chain 24/7"
+   },
+   {
+    "url": "https://www.dhl.com/discover/en-us/b2b-advice/b2b-e-commerce-resources/what-gen-ai-means-for-the-future-of-b2b-supply-chains",
+    "title": "How Generative AI Elevates B2B Supply Chain Performance | DHL Discover"
+   },
+   {
+    "url": "https://staticcdn.mbzuai.ac.ae/mbzuaiwpprd01/PDF/MBZUAI_LLM_Report.pdf",
+    "title": "Supply chain operations:"
+   },
+   {
+    "url": "https://indax.co/blog/ai-agents-that-chase-suppliers-by-email",
+    "title": "AI agents that chase suppliers by email are the wrong fix"
+   },
+   {
+    "url": "https://journals.sagepub.com/doi/10.1177/23294906251322890",
+    "title": "A Genre, Scoring, and Authorship Analysis of AI-Generated and Human-Written Refusal Emails"
+   },
+   {
+    "url": "https://info.worldcc.com/hubfs/23488298/AI-in-S2P.pdf?hsLang=en",
+    "title": "Generative Artificial Intelligence"
+   },
+   {
+    "url": "https://www.mdpi.com/2079-8954/14/11/1478",
+    "title": "The Role of Large Language Models in Supply-Chain Decisions: A Systematic Review and Research Agenda"
+   },
+   {
+    "url": "https://www.sage.com/en-us/blog/generative-ai-in-supply-chain/",
+    "title": "Generative AI in Supply Chain | Sage Advice US"
+   },
+   {
+    "url": "https://www.appzen.com/hubfs/White%20papers/AppZen-manage-your-AP-inbox-genai-survey-data-expert-guidance_24WP03.pdf",
+    "title": "manage-your-ap-inbox-with-generative-ai-survey-data-expert-guidance_24WP03"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-to-write-an-email-then-i-asked-claude-to-tell-me-if-it-was-well-written-the-results-were-surprising",
+    "title": "I asked ChatGPT to write an email, then I asked Claude to tell me if it was well written - the results were surprising"
+   },
+   {
+    "url": "https://www.techradar.com/pro/should-ai-write-your-marketing-emails-where-to-automate-and-where-to-step-in",
+    "title": "Should AI write your marketing emails? Where to automate and where to step in"
+   },
+   {
+    "url": "https://www.theatlantic.com/culture/2026/05/typo-ai-trend-human/687237/?utm_source=apple_news",
+    "title": "The Typo Vibe Shift"
+   },
+   {
+    "url": "https://dev.time.com/7216284/dont-let-ai-write-your-emails-essay/",
+    "title": "Why You Shouldn't Let AI Write Your Emails"
+   },
+   {
+    "url": "https://www.axios.com/newsletters/axios-ai-plus-5f62baa9-9970-4336-bc5e-1328d4b11ded",
+    "title": "🤷‍♀️ Bot tone police"
+   },
+   {
+    "url": "https://apnews.com/article/449734d41d3750aad7038b761faa49c9",
+    "title": "AI agents are only as good as the personal information you share. That raises privacy concerns"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30284,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 370,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "13ed6382c7de8e4c",
+ "privacy": "clear"
+}

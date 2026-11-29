@@ -1,0 +1,61 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://www.sauna.ai/use-cases/billing-specialists",
+  "headline": "Reword dunning line as invoice reminders",
+  "detail": "In What it does, item 02, rename \"Chase overdue payments\" to \"Write reminder emails for late invoices\". Replace its line with: \"It drafts reminder emails for your clients' late invoices (dunning emails), each referencing the invoice number and amount, held for your approval before anything reaches a client.\" In later weekly reads of q09, check whether this page is cited or Sauna is named.",
+  "current_line": "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send.",
+  "note": null,
+  "sauna_facts": [
+   "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send.",
+   "Invoices and payment chasers are drafted and held; you approve every one before it reaches a client."
+  ],
+  "evidence": [
+   "https://jeffbullas.com/thread/how-can-i-use-ai-to-automate-invoices-and-late-payment-reminders-for-a-small-business",
+   "https://lilachbullock.com/ai-chase-late-invoices-script",
+   "https://taskade.com/generate/freelancing/payment-reminder"
+  ]
+ },
+ "input_sha": "0545ceb8f4727a91",
+ "candidates": [
+  "https://sauna.ai/use-cases/billing-specialists",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/",
+  "https://sauna.ai/brand"
+ ],
+ "fact_sources": [
+  {
+   "fact": "It drafts dunning emails for past-due invoices, each referencing the invoice number and amount, ready for you to send.",
+   "page": "https://sauna.ai/use-cases/billing-specialists"
+  },
+  {
+   "fact": "Invoices and payment chasers are drafted and held; you approve every one before it reaches a client.",
+   "page": "https://sauna.ai/use-cases/billing-specialists"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [
+    "C7 names another product"
+   ],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  },
+  {
+   "attempt": 2,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q09",
+ "round": 1,
+ "rules": "start"
+}

@@ -1,0 +1,51 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "outside_page",
+  "target": "https://geekflare.com/guides/best-ai-email-assistants",
+  "headline": "Ask Geekflare to consider Sauna",
+  "detail": "Send the note to Geekflare's editors through the site's contact or editorial channel. It asks them to consider Sauna for their guide to AI email assistants and points to the Outlook page as the source. In later weekly reads of q05, check two things: whether the Geekflare guide is still cited, and whether its text now lists Sauna as an assistant that drafts replies in your voice. Also note whether any read names Sauna.",
+  "current_line": null,
+  "note": "This note is from the Sauna team at Wordware. We'd like to ask your editors to consider Sauna, an AI assistant, for your guide to AI email assistants. When Outlook is connected, Sauna drafts replies in your voice, grounded in the thread's history, and nothing goes out until you review and approve it. You can check the details at sauna.ai/integrations/outlook. Thanks for reading.",
+  "sauna_facts": [
+   "Sauna works your Outlook: it triages what needs you, drafts replies in your voice, and runs the recurring sends — you review and approve before anything goes out.",
+   "02 Draft replies in your voice, grounded in the thread's history"
+  ],
+  "evidence": [
+   "https://geekflare.com/guides/best-ai-email-assistants",
+   "https://geekflare.com/best/best-ai-email-assistants"
+  ]
+ },
+ "input_sha": "425f5e77501d4e6a",
+ "candidates": [
+  "https://sauna.ai/integrations/outlook",
+  "https://sauna.ai/learn/email/replies",
+  "https://sauna.ai/for-slack",
+  "https://sauna.ai/learn/email"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Sauna works your Outlook: it triages what needs you, drafts replies in your voice, and runs the recurring sends — you review and approve before anything goes out.",
+   "page": "https://sauna.ai/integrations/outlook"
+  },
+  {
+   "fact": "02 Draft replies in your voice, grounded in the thread's history",
+   "page": "https://sauna.ai/integrations/outlook"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q05",
+ "round": 1,
+ "rules": "start"
+}

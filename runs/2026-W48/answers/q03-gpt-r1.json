@@ -1,0 +1,133 @@
+{
+ "question_id": "q03",
+ "question_sha": "dce19563ed92fdc9",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:11:33Z",
+ "finished_at": "2026-11-25T22:11:44Z",
+ "duration_ms": 11165,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "If you use Outlook, **Microsoft Copilot** can automatically reschedule personal appointments and one-on-one meetings when conflicts arise. You choose acceptable times, and Outlook shows you what it moved. [Microsoft Support: Automatically reschedule events with Copilot](https://support.microsoft.com/en-us/office/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams)\n\nFor an assistant that works through email and calendar to reschedule meetings, **Clara** is another option. [Clara AI: Best practices](https://help.claralabs.com/en/articles/16162635-best-practices)",
+ "search": {
+  "queries": [
+   "AI assistant reschedule meetings when plans change calendar assistant official",
+   "meeting scheduling assistant reschedule meetings automatically official"
+  ],
+  "results": [
+   {
+    "url": "https://support.microsoft.com/en-us/office/automatically-reschedule-events-with-copilot-in-microsoft-outlook-and-microsoft-teams",
+    "title": "Automatically reschedule events with Copilot in Microsoft Outlook and Microsoft Teams | Microsoft Support"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/ai-scheduling-assistant",
+    "title": "AI Scheduling Assistant for Outlook | Microsoft 365"
+   },
+   {
+    "url": "https://help.calendarbridge.com/user-docs/using-your-ai-scheduling-assistant/",
+    "title": "Using Your AI Scheduling Assistant - CalendarBridge Help"
+   },
+   {
+    "url": "https://help.claralabs.com/en/articles/16162635-best-practices",
+    "title": "Best Practices | Clara AI Help Center"
+   },
+   {
+    "url": "https://chromewebstore.google.com/detail/flexcal-ai-scheduling-ass/amlhnfleepgkeemaamjfiheoacnmfoho",
+    "title": "FlexCal: AI Scheduling Assistant - Chrome Web Store"
+   },
+   {
+    "url": "https://support.read.ai/hc/en-us/articles/49436786643731-Ada-Scheduling",
+    "title": "Ada - Scheduling – Read Help Center"
+   },
+   {
+    "url": "https://e-meetings.verizonbusiness.com/audioconferencing/pdf/CSA_User_Guide.pdf",
+    "title": "Conference Scheduling Assistant"
+   },
+   {
+    "url": "https://get-alfred.ai/blog/reschedule-meetings-by-text",
+    "title": "Can I Reschedule Meetings by Texting an AI Assistant? | alfred_"
+   },
+   {
+    "url": "https://www.calendar0.app/docs/ai-assistant",
+    "title": "The assistant | calendar0 Docs"
+   },
+   {
+    "url": "https://www.acg.org/sites/default/files/2026-03/ACG%20Access%20NY.pdf",
+    "title": "ACG Access, the MeetMax scheduling tool, allows participants to see who’s attending, request"
+   },
+   {
+    "url": "https://rmo.sites.olt.ubc.ca/files/2022/01/UsingSchedulingAssistant_Rev0.pdf",
+    "title": "MS Outlook Guides | UBC Library | University Archives Records Management Office"
+   },
+   {
+    "url": "https://mcp-app-store.keenethics-labs.com/app/reclaim-ai",
+    "title": "Reclaim.ai | MCP App Store"
+   },
+   {
+    "url": "https://www.onecal.io/ai-assistant",
+    "title": "AI Assistant for Google, Outlook & iCloud Calendars | OneCal"
+   },
+   {
+    "url": "https://help.reclaim.ai/en/articles/9664251-executive-assistants-guide-how-to-use-reclaim",
+    "title": "Executive Assistants Guide: How to Use Reclaim | Reclaim.ai Help Center"
+   },
+   {
+    "url": "https://sarra.ai/ai-agent-for-scheduling-meetings",
+    "title": "AI Agent for Scheduling Meetings | Sarra"
+   },
+   {
+    "url": "https://vallalkozzdigitalisan.mkik.hu/dl/partners/1512/dokumentum_5031_5.pdf",
+    "title": "Exchange content updates"
+   },
+   {
+    "url": "https://netboardme-cf1.s3.amazonaws.com/published/1518/files/8ff41d24a72267f4c41898963bd0ec78.pdf",
+    "title": "﻿\nTERENCE RABE\nOFFICE 365 FOR \nEND USERS\nDownload"
+   },
+   {
+    "url": "https://staticintl.cloudcachetci.com/doc/pdf/product/pdf/1054_35554_en.pdf",
+    "title": "Tencent VooV Meeting"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/google-just-launched-a-new-ai-agent-that-runs-your-inbox-heres-what-cc-actually-does",
+    "title": "Google just launched a new AI agent that runs your inbox: Here's what CC actually does"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/microsoft-ai-can-now-fix-your-meeting-conflicts-and-finally-prioritize-the-work-that-matters",
+    "title": "Microsoft AI can now fix your meeting conflicts - and finally prioritize the work that matters"
+   },
+   {
+    "url": "https://www.windowscentral.com/software-apps/i-cant-wait-to-use-this-new-outlook-feature-to-rearrange-my-schedule",
+    "title": "I can't wait to use this new Outlook feature to rearrange my schedule"
+   },
+   {
+    "url": "https://www.techradar.com/computing/websites-apps/timo",
+    "title": "How the iPhone app of the year finally fixed my daily focus problems"
+   },
+   {
+    "url": "https://www.techradar.com/pro/geminis-new-google-calendar-tool-might-finally-help-me-get-through-the-pain-of-organizing-my-meetings",
+    "title": "Gemini's new Google Calendar tool might finally help me get through the pain of organizing my meetings"
+   },
+   {
+    "url": "https://www.kiplinger.com/business/the-future-of-ai-powered-email",
+    "title": "The Future of AI-Powered Email"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26146,
+  "cached_input_tokens": 20224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 222,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "89cfac0bf61c70df",
+ "privacy": "clear"
+}

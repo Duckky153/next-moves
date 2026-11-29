@@ -1,0 +1,14 @@
+{
+ "request_sha": "f3ec2c3a2ca11a94ca51",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "yes",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It replaces one FAQ answer; the weekly-read check is required and does not add an FAQ.",
+  "rule_19": "The replacement describes Sauna’s capabilities without contrast turns or claims about other products.",
+  "rule_20": "The later weekly read checks one thing: whether a q03 answer cites this page."
+ }
+}

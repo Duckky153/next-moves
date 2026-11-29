@@ -1,0 +1,110 @@
+{
+ "question_id": "q40",
+ "question_sha": "c2ad0a3bd7689a87",
+ "assistant": "claude",
+ "read": 3,
+ "asked_at": "2026-11-25T22:35:46Z",
+ "finished_at": "2026-11-25T22:36:02Z",
+ "duration_ms": 15842,
+ "tool": "claude-code",
+ "tool_version": "2.1.322 (Claude Code)",
+ "model_requested": "claude-sonnet-5-5",
+ "models_reported": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "models_note": null,
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": "d5a70e3c090177b2",
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "No single assistant does this. Several can do tasks for you and ask before they send anything. Which one fits depends on what you use.\n\n- **Claude with Gmail:** Claude can reply to, send, and forward emails for you. You choose whether it asks for confirmation before sending. Team and Enterprise admins can control whether people can skip repeated approvals. ([Digital Trends](https://www.digitaltrends.com/computing/claude-can-now-reply-to-and-send-gmail-messages-on-your-behalf/))\n- **Superhuman Email Assistant:** It writes draft replies and leaves them in the thread. Nothing goes out until you review and send it. ([Superhuman](https://superhuman.com/agents/email-assistant))\n- **Lava desktop agent:** It pauses for your approval before high-stakes actions. Its docs suggest starting with low-stakes tasks. ([Lava](https://www.lava.so/docs/desktop/using-lava-safely))\n- **FlowMail:** It asks every time by default for sensitive actions like sending email. Approvals are scoped, so approving an email search doesn't approve sending. ([FlowMail](https://ljchang.github.io/flowmail-site/docs/features/agent))\n- **Webex AI Assistant:** Its \"moderated mode\" gathers the information for an action but needs your explicit approval before it runs. ([Webex](https://help.webex.com/en-us/article/kfr3d6/Understand-and-manage-AI-suggested-actions))\n\nFor a ready-made option, Claude's Gmail integration (with confirmation turned on) or Superhuman are the most direct fits. Whichever you pick, check the setting that controls approval. Some tools can be switched to act without asking.\n\nSources:\n- [Digital Trends](https://www.digitaltrends.com/computing/claude-can-now-reply-to-and-send-gmail-messages-on-your-behalf/)\n- [Superhuman](https://superhuman.com/agents/email-assistant)\n- [Lava](https://www.lava.so/docs/desktop/using-lava-safely)\n- [FlowMail](https://ljchang.github.io/flowmail-site/docs/features/agent)\n- [Webex](https://help.webex.com/en-us/article/kfr3d6/Understand-and-manage-AI-suggested-actions)",
+ "search": {
+  "queries": [
+   "AI assistant that completes tasks for you and asks for approval before sending emails or messages"
+  ],
+  "results": [
+   {
+    "url": "https://www.taskade.com/automate/gmail/approve-then-send",
+    "title": "What does this automation do?"
+   },
+   {
+    "url": "https://www.pcworld.com/article/3276905/my-ai-agents-sent-emails-without-my-ok-this-simple-prompt-stops-it.html",
+    "title": "my ai agents sent emails without my ok this simple prompt stops it"
+   },
+   {
+    "url": "https://www.digitaltrends.com/computing/claude-can-now-reply-to-and-send-gmail-messages-on-your-behalf/",
+    "title": "claude can now reply to and send gmail messages on your behalf"
+   },
+   {
+    "url": "https://ljchang.github.io/flowmail-site/docs/features/agent",
+    "title": "ljchang.github.io"
+   },
+   {
+    "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course/tool-approval-fjpd0",
+    "title": "tool approval fjpd0"
+   },
+   {
+    "url": "https://dev.to/kristoffer_nordstrom/i-called-them-suggestions-2c0c",
+    "title": "DEV Community"
+   },
+   {
+    "url": "https://www.lava.so/docs/desktop/using-lava-safely",
+    "title": "using lava safely"
+   },
+   {
+    "url": "https://intercom.help/loadops/en/articles/12745873-ai-guardrails-and-approvals",
+    "title": "12745873 ai guardrails and approvals"
+   },
+   {
+    "url": "https://help.webex.com/en-us/article/kfr3d6/Understand-and-manage-AI-suggested-actions",
+    "title": "In this article"
+   },
+   {
+    "url": "https://www.agentmail.to/blog/human-in-the-loop-ai-email-agent",
+    "title": "We raised $6M in Seed FundingRead more"
+   },
+   {
+    "url": "https://freedom251.com/how-to-use-ai-assistants-to-complete-tasks-without-opening-individual-apps/",
+    "title": "how to use ai assistants to complete tasks without opening individual apps"
+   },
+   {
+    "url": "https://newtonhq.com/ai-assistant-integration",
+    "title": "ai assistant integration"
+   },
+   {
+    "url": "https://learn.nexudus.com/platform/ai/inbox",
+    "title": "learn.nexudus.com"
+   },
+   {
+    "url": "https://superhuman.com/agents/email-assistant",
+    "title": "Email Assistant by Superhuman Mail"
+   },
+   {
+    "url": "https://composio.dev/content/ai-executive-assistant-how-it-works-and-the-tools-to-know",
+    "title": "AI executive assistant: How it works and the tools to know"
+   },
+   {
+    "url": "https://learn.nexudus.com/platform/ai/reviewing-actions",
+    "title": "reviewing actions"
+   },
+   {
+    "url": "https://slack.com/blog/transformation/transform-your-email-experience-with-an-ai-email-assistant",
+    "title": "Planner and calendar, symbolizing AI email assistant"
+   },
+   {
+    "url": "https://learn.nexudus.com/platform/ai/reviewing-actions.md",
+    "title": "> ## Documentation Index"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 878,
+  "cache_read_input_tokens": 2848,
+  "cache_creation_input_tokens": 2162
+ },
+ "raw_sha256": "1cc04231d71fc6f5",
+ "privacy": "clear"
+}

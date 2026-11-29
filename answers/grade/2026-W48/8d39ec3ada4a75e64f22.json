@@ -1,0 +1,14 @@
+{
+ "request_sha": "8d39ec3ada4a75e64f22",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "no"
+ },
+ "reasons": {
+  "rule_17": "It replaces one item and adds an FAQ repeating the rewritten line.",
+  "rule_19": "It describes Sauna’s actions without a contrast turn.",
+  "rule_20": "It names two things to check in later weekly reads."
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "change_page",
+  "target": "https://sauna.ai/learn/imessage/sessions",
+  "headline": "Name work summaries in the scheduled line",
+  "detail": "In the 'Scheduled tasks can fire here.' bullet, change the line to: \"Get a summary of your work in iMessage on a schedule. Create a scheduled task from the Scheduled page in the web app (for example, \"summarize what I worked on today\"), set its Send to option to iMessage, and each run delivers into your thread as a fresh session.\" In a later weekly read of q18, check whether any answer cites sauna.ai/learn/imessage/sessions.",
+  "current_line": "Scheduled tasks can fire here. Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session.",
+  "note": null,
+  "sauna_facts": [
+   "Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session.",
+   "scheduled tasks are created from the Scheduled page in the web app, regardless of surface.",
+   "Ask anything. Research, draft, summarize, analyze, look things up."
+  ],
+  "evidence": [
+   "https://getfolk.app/use-cases/ai-morning-briefing",
+   "https://lindy.ai/docs/features/imessage-sms",
+   "https://pally.com/recipes/imessage-daily-recap",
+   "https://fieldy.ai/blog/fieldy-daily-summary"
+  ]
+ },
+ "input_sha": "7c81276a848e8f61",
+ "candidates": [
+  "https://sauna.ai/learn/imessage/sessions",
+  "https://sauna.ai/learn/imessage",
+  "https://sauna.ai/learn/imessage/different",
+  "https://sauna.ai/learn/imessage/messaging"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session.",
+   "page": "https://sauna.ai/learn/imessage/sessions"
+  },
+  {
+   "fact": "scheduled tasks are created from the Scheduled page in the web app, regardless of surface.",
+   "page": "https://sauna.ai/learn/imessage/different"
+  },
+  {
+   "fact": "Ask anything. Research, draft, summarize, analyze, look things up.",
+   "page": "https://sauna.ai/learn/imessage/different"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q18",
+ "round": 2,
+ "rules": "start+added"
+}

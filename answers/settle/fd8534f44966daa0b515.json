@@ -1,0 +1,9 @@
+{
+ "answer": {
+  "product_site": "yes",
+  "reason": "The page sits under /resources/ on thebricks.com, and the answer says its sources, The Bricks included, \"are written by the vendors\". That makes it a software company's resources page."
+ },
+ "models": [
+  "claude-opus-5-5"
+ ]
+}

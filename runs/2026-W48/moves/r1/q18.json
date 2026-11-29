@@ -1,0 +1,63 @@
+{
+ "status": "drafted",
+ "move": {
+  "kind": "new_page",
+  "target": "https://sauna.ai/learn/imessage/daily-summary",
+  "headline": "Publish an iMessage daily summary guide",
+  "detail": "Page titled \"Get a daily summary of your work in iMessage\". Steps: connect iMessage, connect your work apps, then go to the web app's Scheduled page, create a daily task and set Send to iMessage. Say that texting Sauna can't create a schedule, and that long recaps arrive as PDFs. Link the page from /learn/imessage/sessions and /learn/web-app/scheduled. In later weekly reads for q18, check whether this page shows up among the cited pages.",
+  "current_line": null,
+  "note": null,
+  "sauna_facts": [
+   "Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session.",
+   "scheduled tasks are created from the Scheduled page in the web app, regardless of surface.",
+   "anything over about 1,000 characters comes back as a PDF, with a preview text in the bubble above it.",
+   "Works for Pipedream-native apps and for any MCP server or API you want to plug in."
+  ],
+  "evidence": [
+   "https://pally.com/recipes/imessage-daily-recap",
+   "https://getfolk.app/use-cases/ai-morning-briefing",
+   "https://fieldy.ai/blog/fieldy-daily-summary",
+   "https://dev.to/harsh06/i-built-an-ai-agent-that-texts-me-leetcode-and-system-design-summaries-every-morning-heres-3lb3"
+  ]
+ },
+ "input_sha": "37797e36db125ac2",
+ "candidates": [
+  "https://sauna.ai/learn/imessage/sessions",
+  "https://sauna.ai/learn/imessage",
+  "https://sauna.ai/learn/imessage/different",
+  "https://sauna.ai/learn/imessage/messaging"
+ ],
+ "fact_sources": [
+  {
+   "fact": "Set a scheduled task's Send to option to iMessage and each run delivers into your thread as a fresh session.",
+   "page": "https://sauna.ai/learn/imessage/sessions"
+  },
+  {
+   "fact": "scheduled tasks are created from the Scheduled page in the web app, regardless of surface.",
+   "page": "https://sauna.ai/learn/imessage/different"
+  },
+  {
+   "fact": "anything over about 1,000 characters comes back as a PDF, with a preview text in the bubble above it.",
+   "page": "https://sauna.ai/learn/imessage/messaging"
+  },
+  {
+   "fact": "Works for Pipedream-native apps and for any MCP server or API you want to plug in.",
+   "page": "https://sauna.ai/learn/imessage/different"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "fails": [],
+   "models": [
+    "claude-opus-5-5"
+   ]
+  }
+ ],
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "question_id": "q18",
+ "round": 1,
+ "rules": "start"
+}

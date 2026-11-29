@@ -1,0 +1,198 @@
+{
+ "question_id": "q23",
+ "question_sha": "7248a6865c2179e7",
+ "assistant": "gpt",
+ "read": 1,
+ "asked_at": "2026-11-25T22:14:27Z",
+ "finished_at": "2026-11-25T22:14:37Z",
+ "duration_ms": 9656,
+ "tool": "codex",
+ "tool_version": "codex-cli 0.165.0",
+ "model_requested": "gpt-6-luna",
+ "models_reported": [],
+ "models_note": "Codex's log doesn't report the model",
+ "effort": "medium",
+ "instruction_sha": "812c4b6715490152",
+ "system_sha": null,
+ "status": "ok",
+ "fail_reason": null,
+ "answer_text": "Yes. **[ForwardLoops](https://forwardloops.com/blog/can-ai-reply-to-my-emails-what-it-can-and-cant-do/)** says you can forward an email to its service address and get an AI-drafted reply back in the same thread. It says you review and send the reply yourself; it doesn’t read attachments or access your other inboxes.\n\nFor a team support inbox, **[Threadbox](https://threadbox.ai/integrations/email)** offers a similar setup: forward messages to its agent and choose whether it drafts replies for approval or responds automatically.",
+ "search": {
+  "queries": [
+   "AI assistant forward email to get draft reply back email forwarding service",
+   "forward email to AI assistant draft reply email product",
+   "AI email assistant forward message generate reply draft"
+  ],
+  "results": [
+   {
+    "url": "https://elioai.app/tools/email/",
+    "title": "Email Assistant — Elio AI"
+   },
+   {
+    "url": "https://threadbox.ai/integrations/email",
+    "title": "AI email support: auto-reply from your docs, hand off to humans | Threadbox"
+   },
+   {
+    "url": "https://forwardloops.com/blog/can-ai-reply-to-my-emails-what-it-can-and-cant-do/",
+    "title": "Can AI reply to my emails? What it can and can't do · ForwardLoops"
+   },
+   {
+    "url": "https://www.whiterabbitfoundry.com/products/emily",
+    "title": "Emily: AI Email Assistant That Replies and Schedules | White Rabbit Foundry"
+   },
+   {
+    "url": "https://www.inboxdesk.ai/",
+    "title": "InboxDesk · Your inbox has an assistant now"
+   },
+   {
+    "url": "https://www.promptmail.to/",
+    "title": "PromptMail - Your personal AI communication assistant"
+   },
+   {
+    "url": "https://tryellie.com/",
+    "title": "Ellie — Your inbox on autopilot. AI email drafts in Gmail & Outlook"
+   },
+   {
+    "url": "https://jace.ai/",
+    "title": "Jace AI | AI Email Assistant for Gmail & Outlook"
+   },
+   {
+    "url": "https://florr.ai/",
+    "title": "Florr.ai — AI draft replies voor je team inbox"
+   },
+   {
+    "url": "https://minns.ai/product/email",
+    "title": "Email | Minns reads your inbox as mail lands and drafts the replies, and you send them"
+   },
+   {
+    "url": "https://folloq.com/",
+    "title": "FolloQ — AI Follow-Up Email Tool | Forward & Draft"
+   },
+   {
+    "url": "https://toyo.ai/capabilities/reply-drafting",
+    "title": "Reply drafting | AI email assistant in your voice | Toyo"
+   },
+   {
+    "url": "https://www-cms.pipedriveassets.com/documents/Pipedrive-product-roadmap_2025.pdf",
+    "title": "Pipedrive product roadmap for 2025"
+   },
+   {
+    "url": "https://mail.aionda.com/docs/handbook/en/aionda-mail-handbook-en.pdf",
+    "title": "Complete product handbook | Aionda Mail handbook"
+   },
+   {
+    "url": "https://storage.googleapis.com/email-assets.superhuman.com/Superhuman-AI-2026-Checklist-1.pdf",
+    "title": "SUPERHUMAN MAIL"
+   },
+   {
+    "url": "https://www.miamirealtors.com/wp-content/uploads/bsk-pdf-manager/2024/07/Michael-Martin-The-AI-Frontier-AI-Assistants-Real-Estate.pdf",
+    "title": "# Demo (Email)"
+   },
+   {
+    "url": "https://www.reddit.com/r/mcp/comments/1wjvaqv/i_built_an_email_mcp_connector_for_claude_and/",
+    "title": "I built an email MCP connector for Claude and ChatGPT, with a separate approval step for every send"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gVnjqdm1OqA",
+    "title": "Your Inbox, now with an assistant - YouTube"
+   },
+   {
+    "url": "https://26921880.fs1.hubspotusercontent-eu1.net/hubfs/26921880/insights/2025%20HubSpot%20Product%20Updates%20M%C3%A1rcius%20%28Febru%C3%A1r%29.pdf",
+    "title": "2025 February HubSpot Product Updates"
+   },
+   {
+    "url": "https://xgenplus.com/downloads/xgenplus-product-guide.pdf",
+    "title": "XgenPlus Product Guide"
+   },
+   {
+    "url": "https://www.reddit.com/r/franklymail/comments/1wjvr89/agentic_inbox_connect_claude_or_chatgpt_to_your/",
+    "title": "Agentic Inbox: connect Claude or ChatGPT to your FranklyMail mailbox"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Vx6drtZ6jxI",
+    "title": "Your Gmail, now with an assistant - YouTube"
+   },
+   {
+    "url": "https://www.reddit.com/r/smallbusinessowner/comments/1wc8vqh/too_many_emails_need_to_respond_quickly/",
+    "title": "Too many emails? Need to respond quickly?"
+   },
+   {
+    "url": "https://www.reddit.com/r/AItoolsCatalog/comments/1237qhd",
+    "title": "Leverage AI to instantly draft a reply to any email by forwarding it to ai@2siq.com"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1y4v756/i_stopped_drowning_in_email_with_this_one_prompt/",
+    "title": "I stopped drowning in email with this one prompt — it turns my inbox into a 15-minute to-do list"
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPT/comments/123sj0f",
+    "title": "Helpful tip for using ChatGPT to draft emails"
+   },
+   {
+    "url": "https://www.reddit.com/r/microsaas/comments/1rzzr1l/will_test_your_tool_if_you_test_my_free_automatic/",
+    "title": "Will Test Your Tool if You Test My Free Automatic Email Response Tool"
+   },
+   {
+    "url": "https://www.reddit.com/r/ProductivityApps/comments/1r26exs/whats_your_best_suggested_email_ai_assistant_for/",
+    "title": "What's Your Best Suggested Email AI Assistant For What I Want To Accomplish..."
+   },
+   {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1y076s8/we_built_an_ai_chatbot_that_supports_your/",
+    "title": "We built an AI chatbot that supports your customers and runs your inbox, Drive, and social media for you"
+   },
+   {
+    "url": "https://www.reddit.com/r/JetwriterAI/comments/1vl7np8/autodraft_feature_perfect_email_replies_ready/",
+    "title": "Auto-Draft Feature: Perfect Email Replies Ready Before You Even Click"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1y07579/we_built_an_ai_chatbot_that_supports_your/",
+    "title": "We built an AI chatbot that supports your customers and runs your inbox, Drive, and social media for you"
+   },
+   {
+    "url": "https://www.reddit.com/r/SideProject/comments/1uenm86/i_built_forthwrite_ai_email_drafting_that_learns/",
+    "title": "I built ForthWrite: AI email drafting that learns your voice from every edit, not just a style prompt"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Email_forwarding",
+    "title": "Email forwarding"
+   },
+   {
+    "url": "https://www.tomsguide.com/ai/i-can-text-claude-like-a-personal-assistant-now-this-iphone-shortcut-made-it-possible",
+    "title": "I can text Claude like a personal assistant now - this iPhone shortcut made it possible"
+   },
+   {
+    "url": "https://www.techradar.com/pro/i-would-rather-use-my-own-head-than-to-let-claude-reply-google-workspace-users-divided-on-news-claude-can-now-write-and-send-emails-in-gmail-for-you-without-asking-for-permission",
+    "title": "'I would rather use my own head than to let Claude reply': Google Workspace users divided on news Claude can now write and send emails in Gmail for you - without asking for permission"
+   },
+   {
+    "url": "https://www.windowscentral.com/artificial-intelligence/perplexity-launches-ai-email-assistant-that-can-manage-your-outlook-or-gmail-inbox-for-you-but-it-will-cost-usd200-a-month",
+    "title": "Perplexity launches AI email assistant that can manage your Outlook or Gmail inbox for you - but it will cost $200 a month"
+   },
+   {
+    "url": "https://www.techradar.com/pro/software-services/neo-email-review",
+    "title": "Neo Mail review"
+   },
+   {
+    "url": "https://www.itpro.com/technology/artificial-intelligence/google-gemini-ai-for-workspace-is-a-flawed-but-fast-enterprise-ai-heres-what-we-found-with-each-google-app",
+    "title": "Google Gemini AI for Workspace is a flawed but fast enterprise AI - here's what we found with each Google app"
+   },
+   {
+    "url": "https://apnews.com/article/63d6b29a82cb3de7702529b54b3c5071",
+    "title": "Google adds new AI features to Gmail, turning it into a personal assistant"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mailbird",
+    "title": "Mailbird"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30177,
+  "cached_input_tokens": 9344,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 225,
+  "reasoning_output_tokens": 0
+ },
+ "raw_sha256": "39fa79c96b0e688f",
+ "privacy": "clear"
+}

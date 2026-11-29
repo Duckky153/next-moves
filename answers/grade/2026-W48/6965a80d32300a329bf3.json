@@ -1,0 +1,14 @@
+{
+ "request_sha": "6965a80d32300a329bf3",
+ "model_requested": "gpt-6-luna",
+ "verdicts": {
+  "rule_17": "no",
+  "rule_19": "yes",
+  "rule_20": "yes"
+ },
+ "reasons": {
+  "rule_17": "It adds an FAQ and makes no rewrite to an existing line.",
+  "rule_19": "The answer states Sauna’s scheduling and approval functions without a contrast turn.",
+  "rule_20": "The weekly read checks one thing: whether any q33 answer cites this page."
+ }
+}
