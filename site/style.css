@@ -178,3 +178,23 @@ h1 { text-wrap: balance; }
   .mhead { flex-wrap: wrap; row-gap: 4px; }
   .mhead .mono { white-space: nowrap; }
 }
+
+/* less crowded, 2026-12-02: kicker, headline, one sentence, then the list; list text at 15px */
+.bar .barlinks a, .bar .crumb { font-size: 15px; }
+.tabs { margin-top: 56px; }
+.tabs button { font-size: 15px; }
+.task .mono { font-size: 14px; line-height: 20px; }
+.td { font-size: 15px; }
+.page .body2, .body2 { font-size: 16px; line-height: 1.6; max-width: 66ch; }
+.foot { margin-top: 64px; }
+@media (max-width: 760px) { .tabs { margin-top: 36px; } }
+.foot { margin-top: 96px; }
+@media (max-width: 760px) { .foot { margin-top: 64px; } }
+.col { padding-top: 72px; }
+.tabnote { margin: 16px 0 0; font-size: 15px; line-height: 1.5; color: var(--sec); }
+.task .mono { font-size: 15px; }
+.td { max-width: 62ch; }
+@media (max-width: 760px) { .col { padding-top: 48px; } .tabs { margin-top: 56px; } }
+.col > .mono { font-size: 14px; }
+.td { text-wrap: pretty; }
+@media (max-width: 760px) { .tabs { gap: 12px; } .tabs .n { margin-left: 5px; } }

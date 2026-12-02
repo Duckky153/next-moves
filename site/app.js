@@ -6,7 +6,7 @@
     (location.hostname === "127.0.0.1" || location.hostname === "localhost");
   var app = document.getElementById("app");
   var REPO = "https://github.com/Duckky153/next-moves";
-  var ROWS = 12;
+  var ROWS = 8;
   var WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
   var TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
   function num(n) { if (n < 20) return WORDS[n]; if (n < 100) return TENS[Math.floor(n / 10)] + (n % 10 ? "-" + WORDS[n % 10] : ""); return String(n); }
@@ -89,21 +89,27 @@
     var c = D.count, n = counts();
     if (!state.tab || !n[state.tab]) state.tab = TABS.filter(function (t) { return n[t]; })[0] || "Waiting";
     var ctx = !D.decided_by ? "context" : D.decided_by === "ai-reviewer" ? "context_done_ai" : "context_done";
-    var h = '<p class="mono">' + esc(fmt("kicker", { dates: D.dates })) + "</p>" +
+    var h = '<p class="mono">' + esc(W.kicker_short) + "</p>" +
       "<h1>" + esc(fmt("headline_a", c)) + " <em>" + esc(fmt("headline_b", c)) + "</em></h1>" +
-      '<p class="lede">' + esc(fmt(ctx, { questions: num(D.questions), Review: Num(D.split.review), review: num(D.split.review), held: num(D.split.held),
-        approved: num((D.review || {}).approved || 0), changes: num((D.review || {}).changes || 0),
-        q: D.questions, asks: D.reads_each, tools: D.tools.length, review_n: D.split.review, held_n: D.split.held,
-        approved_n: (D.review || {}).approved || 0, changes_n: (D.review || {}).changes || 0 })) +
+      '<p class="lede">' + esc(fmt(ctx, {})) +
       (c.failed ? esc(fmt("context_failed", { failed: c.failed })) : "") + "</p>";
+    return h + listRest(n);
+  }
+  // what the week shows, on the "How it was checked" page
+  function findingsText() {
     var F = D.findings;
-    if (F) h += '<div class="why finds"><p class="mono">' + esc(W.findings_title) + "</p><p>" + esc(fmt("findings", {
+    if (!F) return "";
+    return fmt("findings", {
       sauna: F.sauna_results === 0 ? "none" : F.sauna_results.toLocaleString("en-US"), results: F.results.toLocaleString("en-US"),
       links: F.links.toLocaleString("en-US"), reddit: F.reddit.toLocaleString("en-US"), youtube: F.youtube.toLocaleString("en-US"),
-      top: F.top, top_q: F.top_questions, questions: F.questions })) + "</p></div>";
-    h += '<div class="tabs" role="tablist">' + TABS.filter(function (t) { return n[t]; }).map(function (t) {
+      top: F.top, top_q: F.top_questions, questions: F.questions });
+  }
+  function listRest(n) {
+    var h = '<div class="tabs" role="tablist">' + TABS.filter(function (t) { return n[t]; }).map(function (t) {
       return '<button role="tab" data-tab="' + esc(t) + '" aria-selected="' + (state.tab === t) + '">' + esc(tabName(t)) + '<span class="n">' + n[t] + "</span></button>";
     }).join("") + "</div>";
+    var note = (D.decided_by && W.tab_notes_decided && W.tab_notes_decided[state.tab]) || (W.tab_notes || {})[state.tab];
+    if (note) h += '<p class="tabnote">' + esc(note) + "</p>";
     var list = D.moves.filter(function (m) { return m.status === state.tab; });
     var shown = state.expanded || list.length <= ROWS + 2 ? list : list.slice(0, ROWS);
     if (!list.length) h += '<p class="lede">' + esc(W.no_moves) + "</p>";
@@ -255,6 +261,7 @@
   function checksView() {
     var ck = D.checks || {};
     var h = '<a class="back" href="#">' + ICON.back + esc(W.all_moves) + '</a><div class="page"><h2>' + esc(W.checks_title) + "</h2>";
+    if (D.findings) h += '<p class="mono">' + esc(W.findings_title) + '</p><p class="body2">' + esc(findingsText()) + "</p>";
     h += '<p class="mono">' + esc(W.checks_asked) + '</p><p class="body2">' + esc(fmt("checks_asked_line", {
       tools: D.tools.map(function (t) { var x = { name: t.name, model: t.model.replace(/-/g, "\u2011"), note: t.note }; return t.note ? fmt("tool_note", x) : fmt("tool", x); }).join(W.and), dates: D.dates.replace(/ (\d)/g, "\u00a0$1"), reads: D.reads_each })) + "</p>";
     h += '<p class="mono">' + esc(W.checks_who) + '</p><p class="body2">' +

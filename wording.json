@@ -119,7 +119,7 @@
  ],
  "page": {
   "title": "Next moves",
-  "context": "A weekly check of whether AI assistants name Sauna, with a drafted next move (such as a page change or a note) where they don’t. This week: {q} questions × {asks} asks × {tools} assistants, web search on. {review_n} drafted moves wait for a decision; {held_n} more are held back to test the rules those decisions write.",
+  "context": "A weekly check of whether AI assistants name Sauna, with a drafted next move for each question where they don’t.",
   "context_failed": " {failed} reads failed and aren’t counted.",
   "tool": "{name} ({model})",
   "tool_note": "{name} ({note} {model})",
@@ -240,7 +240,7 @@
    "Waiting": "Waiting",
    "Approved": "Approved",
    "Kept back": "Held back",
-   "Draft failed": "Failed"
+   "Draft failed": "No draft"
   },
   "row_cited": "Cited instead of Sauna: {domain}",
   "row_for": "For “{question}”",
@@ -255,12 +255,12 @@
   "named_word": "named Sauna",
   "cited_word": "Cited",
   "rules_link": "The rules the drafts follow",
-  "context_done": "A weekly check of whether AI assistants name Sauna, with a drafted next move (such as a page change or a note) where they don’t. This week: {q} questions × {asks} asks × {tools} assistants, web search on. A person approved {approved_n} of {review_n} moves and sent {changes_n} back; their notes became rules. {held_n} more were held back to test them.",
+  "context_done": "A weekly check of whether AI assistants name Sauna, with a drafted next move for each question where they don’t.",
   "no_cited_none": "No page cited",
   "question_n": "Question {n}",
   "copy_note": "Copy the note",
   "hide_answer": "Hide the full answer",
-  "context_done_ai": "A weekly check of whether AI assistants name Sauna, with a drafted next move (such as a page change or a note) where they don’t. This week: {q} questions × {asks} asks × {tools} assistants, web search on. An AI reviewer approved {approved_n} of {review_n} moves and sent {changes_n} back; its notes became rules. {held_n} more were held back to test them.",
+  "context_done_ai": "A weekly check of whether AI assistants name Sauna, with a drafted next move for each question where they don’t.",
   "checks_who": "Who decided",
   "checks_who_ai": "An AI reviewer, not a person, judged this week’s moves against the written standard.",
   "checks_who_person": "A person decided this week’s moves on the local review page.",
@@ -288,6 +288,16 @@
    "outside_page": "notes",
    "community": "community briefs"
   },
-  "applies_only": "{kinds} only"
+  "applies_only": "{kinds} only",
+  "kicker_short": "Claude Code and Codex",
+  "tab_notes": {
+   "Approved": "Moves the AI reviewer approved.",
+   "Waiting": "Drafted moves waiting for a decision.",
+   "Kept back": "Kept out of review to test the new rules.",
+   "Draft failed": "The draft failed the automatic checks twice, so there’s no move."
+  },
+  "tab_notes_decided": {
+   "Waiting": "Sent back by the AI reviewer, then drafted again with its new rules."
+  }
  }
 }
