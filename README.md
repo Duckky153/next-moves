@@ -2,11 +2,9 @@
 
 A weekly check of whether AI assistants name Sauna, with a proposed next move for each question where they don't.
 
-Every week it puts forty questions someone new to Sauna might ask to Claude Code and Codex, with web search on, three times each. Code reads every answer for whether Sauna is named and which pages are cited. Where Sauna mostly isn't named, a model drafts one next move. A reviewer approves each move in a review set or sends it back with a rule, and the rules shape the next drafts.
+Every week it asks Claude Code and Codex forty questions someone new to Sauna might ask, with web search on, three times each. Code reads every answer for whether Sauna is named and which pages are cited. Where Sauna mostly isn't named, a model drafts one next move. A reviewer approves each move in a review set or sends it back with a rule, and the rules shape the next drafts.
 
-Sauna's posting says: "Ship programmatic SEO and AEO with an engineering partner. Answer engines cite YouTube, Reddit, and credible third-party coverage, so the work runs wider than our own pages." This is a first version of the system I'd run for that.
-
-**The week of Nov 23, 2026:** Sauna was named in 0 of 240 answers (0 of 120 from each tool), and no answer cited a sauna.ai page, so all 40 questions got a drafted move. An AI reviewer sent 7 of the 10 reviewed moves back, which made 4 new rules. On the held-back moves drafted the same kind both ways, 6 of 19 drafts written with the new rules broke at least one of them, against 18 of 19 written without them.
+**The week of Nov 23, 2026:** Sauna was named in 0 of 240 answers (0 of 120 from each tool), and no answer cited a sauna.ai page, so all 40 questions got a drafted move. An AI reviewer sent 7 of the 10 reviewed moves back, which made 4 new rules. 19 held-back moves came out the same kind of move both ways: drafted with the new rules, 6 of the 19 broke at least one of them; without, 18 of the 19 did.
 
 **The page:** https://duckky153.github.io/next-moves/
 
