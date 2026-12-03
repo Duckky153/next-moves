@@ -93,7 +93,7 @@
  "how_repo": "The test write-up",
  "and": " and ",
  "checks_asked": "What was asked",
- "checks_asked_line": "Each question went {reads} times to each of {tools} on {dates}, through their command-line tools with web search on. Times are New York time.",
+ "checks_asked_line": "Each question went {reads} times to each of {tools} on {dates}, through their command-line tools with web search on, standing in for the chat apps buyers use. Times are New York time.",
  "reread_none": "A second model, from another company, rereads answers that mention Sauna. None did this week.",
  "checks_sites": "For notes to outside pages, the second model also removed {n} company websites an earlier filter let through.",
  "checks_test_pending": "This runs after the waiting moves are decided and drafted again.",
@@ -146,7 +146,7 @@
  "checks_who_ai": "An AI reviewer, not a person, judged this week’s moves against the written standard.",
  "checks_who_person": "A person decided this week’s moves on the local review page.",
  "checks_who_pending": "The review set hasn’t been decided yet.",
- "checks_who_link": "Its reason for each move",
+ "checks_who_link": "the review notes",
  "h_approved_ai": "Approved by the AI reviewer",
  "h_changes_ai": "The AI reviewer asked for changes:",
  "rules_added_ai": "New this week, from the AI reviewer",
@@ -179,5 +179,9 @@
  },
  "tab_notes_decided": {
   "Waiting": "Sent back by the AI reviewer, then drafted again with its new rules."
+ },
+ "checks_who_link_lead": "Its reason for each move is in ",
+ "title_display": {
+  "q25": "Retitle recruiter page for panel scheduling"
  }
 }

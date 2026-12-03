@@ -46,3 +46,24 @@ A fresh review of the demo film found page wording to fix. No number changed.
 - The list shows what the week found (none of 6,528 search results on sauna.ai; Reddit and YouTube barely cited; the outside site cited for the most questions), computed by `build.py` from the saved answers.
 - "Quoted from" under a draft is now "Sauna lines from": the lines are on Sauna's pages word for word, but the new copy may reword them.
 - The cited-page check line on "How it was checked" is plainer.
+
+## Readability pass (2026-12-01)
+
+A fresh reader's report on how hard the page was to read. No number or result changed.
+
+- The opening line gives the week as 40 questions × 3 asks × 2 assistants, so 240 adds up; the tab once called "Waiting" is "Revised", and the page opens on Approved.
+- The rule test sits under its own label at reading size; labels are 13 px or more.
+- The project's word "read" shows as "check" or "answer" on move pages; "Why this move" is "Evidence"; "Not sent." is "Not live."; the hype-word list and the review standard are linked.
+
+## Less crowded (2026-12-02)
+
+The first screen holds a kicker, the headline, one sentence and the list. No number or result changed.
+
+- The opening paragraph's counts and "What the week shows" moved to "How it was checked"; a one-line note under the tabs says what each tab holds; "Failed" is "No draft"; the list shows up to 8 rows before "Show all".
+
+## After the second film review (2026-12-02)
+
+- "Who decided" ends in a sentence: "Its reason for each move is in the review notes."
+- "What was asked" says the two tools stand in for the chat apps buyers use.
+- Question 25's title shows as "Retitle recruiter page for panel scheduling" (the README lists every display change).
+- The page description no longer says "AEO"; the README no longer quotes the job posting.

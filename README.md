@@ -81,7 +81,12 @@ python3 build.py 2026-W49
 - One week so far, so there's no change from last week yet.
 - This week's rules came from an AI reviewer, not a person, and the grader is one model. Nineteen pairs is a small test.
 - Rule 18 favours editing an existing page over a new one. A growth team building pages at scale might reject it.
-- Drafts are shown as the model wrote them, except that codes like "q15" read as "question 15" and quote marks are made curly. All 39 end with a line on what to look for next week, and questions 1 and 16 quote two page headings run together.
+- Drafts are shown as the model wrote them, with display changes to the wording that keep the meaning (`words()` and `paras()` in `site/app.js`):
+  - codes like "q15" read as "question 15", and quote marks are made curly;
+  - the project's word "read" shows as "check" for a weekly run and as "answer" for one answer, and the words around it are adjusted to read plainly: "check the weekly reads" shows as "look at the weekly checks", "any of them cite" as "any answer cites", "check whether" after a weekly check as "see whether" or "look for", a few clauses are reordered ("In a later weekly check, look for one thing:"), and "later q17 reads" gains "weekly";
+  - on the page, a leading "To see if it landed" is dropped under the label that already says it;
+  - question 25's title, "Add panel scheduling to recruiter title", shows as "Retitle recruiter page for panel scheduling", because the original reads like a job title.
+  The copy button makes the same changes, except that it keeps the "To see if it landed" lead-in. All 39 drafts end with a line on what to look for next week, and questions 1 and 16 quote two page headings run together.
 - Code checks the Sauna lines a draft quotes, not the new copy it proposes or what it says about the answers. Question 26's draft adds claims that aren't on its page, question 30's says all six answers relied on roundups, though the Codex answers cite product sites, and question 38's makes a similar claim that holds only for Claude Code.
 - The page picker that hands the drafter Sauna pages matches words in page addresses, common words included. It never offered question 23 the email page, and offered weak pages for a few others. It's a locked file, so the fix is for next week.
 - The site check judged the same Jotform page a company website for one question and not for another, so the note for question 35 goes to Jotform's guide, and names Jotform.

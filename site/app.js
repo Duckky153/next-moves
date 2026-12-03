@@ -36,6 +36,8 @@
       .replace(/(eekly checks?(?: (?:of|for) question \d+)?[,:]) check\b/g, "$1 see")
       .replace(/\bCheck one thing in (a later weekly check):/g, "In $1, look for one thing:")
       .replace(/\bCheck in (a later weekly check) whether\b/g, "In $1, see whether")
+      .replace(/\bcheck one thing in (a later weekly check):/g, "in $1, look for one thing:")
+      .replace(/\bcheck in (a later weekly check) whether\b/g, "in $1, see whether")
       .replace(/\bread of (this question|question \d+)/g, "answer to $1").replace(/\bany read\b/g, "any answer")
       .replace(/\bany of them cite\b([^.]*?)\bor name\b/g, "any answer cites$1or names").replace(/\bany of them cite\b/g, "any answer cites")
       .replace(/\ba answer\b/g, "an answer").replace(/\blook for whether\b/g, "see whether")
@@ -73,6 +75,7 @@
   function statusName(s) { return (D.decided_by && W.statuses_decided && W.statuses_decided[s]) || W.statuses[s]; }
   function tabName(s) { return (D.decided_by && W.tabs_decided && W.tabs_decided[s]) || W.tabs[s]; }
   function statusTag(m) { return '<span class="tst">' + dot(m.status) + esc(statusName(m.status)) + "</span>"; }
+  function titleOf(m) { return m.draft ? ((W.title_display || {})[m.id] || m.draft.title) : quotes(m.question); }
   function moveById(id) { for (var i = 0; i < D.moves.length; i++) if (D.moves[i].id === id) return D.moves[i]; return null; }
   function bar() {
     return '<div class="bar"><a class="name" href="#">' + esc(W.title) + '</a><span class="crumb">' + esc(D.week_label) + "</span>" +
@@ -117,7 +120,7 @@
       var cite = m.cited ? fmt("row_cited", { domain: m.cited.domain }) :
         (m.reads.some(function (r) { return r.domains && r.domains.length; }) ? W.no_cited : W.no_cited_none);
       return '<li><a class="task" href="#move-' + esc(m.id) + '">' + icon(m) +
-        '<span class="tbody"><span class="mono">' + esc(kindLabel(m)) + '</span><span class="tt">' + esc(m.draft ? m.draft.title : quotes(m.question)) + "</span>" +
+        '<span class="tbody"><span class="mono">' + esc(kindLabel(m)) + '</span><span class="tt">' + esc(titleOf(m)) + "</span>" +
         '<span class="td">' + esc(m.draft ? fmt("row_for", { question: quotes(m.question) }) : cite) + "</span></span>" +
         '<span class="arr">' + ICON.arrow + "</span></a></li>";
     }).join("") + "</ul>";
@@ -227,7 +230,7 @@
       '<div class="mhead">' + (m.draft || m.status === "Kept back" ? icon(m) : "") + '<span class="mono">' + esc(kindLabel(m)) + "</span>" +
       (m.status === "Approved" && D.decided_by === "ai-reviewer" ? '<span class="tst">' + dot(m.status) + esc(W.h_approved_ai) + "</span>" :
         m.status === "Draft failed" ? "" : statusTag(m)) + "</div>" +
-      "<h1>" + esc(m.draft ? m.draft.title : quotes(m.question)) + "</h1>" +
+      "<h1>" + esc(titleOf(m)) + "</h1>" +
       (m.draft ? '<p class="lede">' + esc(fmt("for_question", { n: m.n, question: quotes(m.question) })) + "</p>" : "") +
       '<div class="why"><p class="mono">' + esc(W.why_title) + "</p><p>" + esc(why(m)) + "</p></div>" +
       sheet(m) + answers(m) + history(m) +
@@ -267,7 +270,7 @@
     h += '<p class="mono">' + esc(W.checks_who) + '</p><p class="body2">' +
       esc(!D.decided_by ? W.checks_who_pending : D.decided_by === "ai-reviewer" ? W.checks_who_ai : W.checks_who_person)
         .replace("the written standard", '<a href="' + REPO + '/blob/main/rules/review-standard.md">the written standard</a>') +
-      (D.decided_by === "ai-reviewer" ? ' <a href="' + REPO + '/blob/main/reviews/ai-review-' + esc(D.week) + '.md">' + esc(W.checks_who_link) + "</a>" : "") + "</p>";
+      (D.decided_by === "ai-reviewer" ? " " + esc(W.checks_who_link_lead) + '<a href="' + REPO + '/blob/main/reviews/ai-review-' + esc(D.week) + '.md">' + esc(W.checks_who_link) + "</a>." : "") + "</p>";
     h += '<p class="mono">' + esc(W.checks_reread) + '</p><p class="body2">' +
       esc(ck.reread && ck.reread.reread ? fmt("foot_reread", { n: ck.reread.reread, agreed: ck.reread.agreed }) : W.reread_none) + "</p>";
     if (ck.sites) h += '<p class="body2">' + esc(fmt("checks_sites", { n: ck.sites.skipped })) + "</p>";
@@ -340,7 +343,7 @@
     if (cp) cp.onclick = function () {
       var m = moveById(state.move), d = m && m.draft;
       if (!d) return;
-      var text = d.kind === "outside_page" && d.note ? words(d.note) : [d.title, d.target, words(d.detail), words(d.note)].filter(Boolean).join("\n\n");
+      var text = d.kind === "outside_page" && d.note ? words(d.note) : [titleOf(m), d.target, words(d.detail), words(d.note)].filter(Boolean).join("\n\n");
       var label = cp.textContent;
       var done = function () { cp.textContent = W.copied; setTimeout(function () { cp.textContent = label; }, 2000); };
       var select = function () { var el = document.getElementById("note") || document.querySelector(".sheet .para"); if (!el) return; var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
